@@ -1,0 +1,1524 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_ToolOptions</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="tooltoolg.html">PV_ToolGears</a></td>
+    <td class="navbar" style="width:20%;">  <a href="tooltoolpric.html">PV_ToolPrice</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_ToolOptions</h1>
+<p>Tooling Library Tool Options table</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Schema Area</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> tooltooloptn      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>600</td>
+    <td>AutoLinkItemDie</td>
+    <td><a href="00-cross-a.html#AutoLinkItemDie"><small>X</small></a></td>
+    <td>Auto link item to die</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto create item die link":T99<br>D: 0 - Do not create item die link
+1 - Create item die link</td>
+  </tr>
+  <tr class="evenrow">
+    <td>620</td>
+    <td>AutoPostCosts</td>
+    <td><a href="00-cross-a.html#AutoPostCosts"><small>X</small></a></td>
+    <td>Auto post job costs</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto post job costs to tool allocations":T99<br>D: 0 - Do not auto post job costs to tool allocations
+1 - Auto post job costs to tool allocations</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>640</td>
+    <td>DeleteCheckLevel</td>
+    <td><a href="00-cross-d.html#DeleteCheckLevel"><small>X</small></a></td>
+    <td>Validate when deleting tool specifications</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Level of validation when deleting tool specifications
+0 = Never
+1 = Warn Only
+2 = Prevent if linked to a master estimate
+3 = Prevent if linked to a master or production estimate
+4 = Prevent if linked to any estimate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record identifier</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>590</td>
+    <td>ToolCodeLevel</td>
+    <td><a href="00-cross-t.html#ToolCodeLevel"><small>X</small></a></td>
+    <td>Tooling library code level</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Tooling library code level":T99<br>D: Tooling library code level
+0 = company level;
+1 = plant level</td>
+  </tr>
+  <tr class="evenrow">
+    <td>560</td>
+    <td>toolOptCoater</td>
+    <td><a href="00-cross-t.html#toolOptCoater"><small>X</small></a></td>
+    <td>Coater recs used</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>toolOptCoaterCode</td>
+    <td><a href="00-cross-t.html#toolOptCoaterCode"><small>X</small></a></td>
+    <td>Coater Plate code</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>toolOptCoaterNextNo</td>
+    <td><a href="00-cross-t.html#toolOptCoaterNextNo"><small>X</small></a></td>
+    <td>Coater plate next number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>420</td>
+    <td>toolOptCoaterPrefix</td>
+    <td><a href="00-cross-t.html#toolOptCoaterPrefix"><small>X</small></a></td>
+    <td>Coater plate code prefix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>430</td>
+    <td>toolOptCoaterSize</td>
+    <td><a href="00-cross-t.html#toolOptCoaterSize"><small>X</small></a></td>
+    <td>Coater plate code number size</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>toolOptCoaterSuffix</td>
+    <td><a href="00-cross-t.html#toolOptCoaterSuffix"><small>X</small></a></td>
+    <td>Coater plate code suffix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>570</td>
+    <td>toolOptColour</td>
+    <td><a href="00-cross-t.html#toolOptColour"><small>X</small></a></td>
+    <td>Colour recs used</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>460</td>
+    <td>toolOptColourCode</td>
+    <td><a href="00-cross-t.html#toolOptColourCode"><small>X</small></a></td>
+    <td>Colour control code</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>490</td>
+    <td>toolOptColourNextNo</td>
+    <td><a href="00-cross-t.html#toolOptColourNextNo"><small>X</small></a></td>
+    <td>Colour control next number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>toolOptColourPrefix</td>
+    <td><a href="00-cross-t.html#toolOptColourPrefix"><small>X</small></a></td>
+    <td>Colour control code prefix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>toolOptColourSize</td>
+    <td><a href="00-cross-t.html#toolOptColourSize"><small>X</small></a></td>
+    <td>Colour control number size</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>500</td>
+    <td>toolOptColourSuffix</td>
+    <td><a href="00-cross-t.html#toolOptColourSuffix"><small>X</small></a></td>
+    <td>Colour control code suffix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>toolOptCounter</td>
+    <td><a href="00-cross-t.html#toolOptCounter"><small>X</small></a></td>
+    <td>Counter plate recs used</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>toolOptCounterCode</td>
+    <td><a href="00-cross-t.html#toolOptCounterCode"><small>X</small></a></td>
+    <td>Counter plate code</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>toolOptCounterNextNo</td>
+    <td><a href="00-cross-t.html#toolOptCounterNextNo"><small>X</small></a></td>
+    <td>Counter next number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>toolOptCounterPrefix</td>
+    <td><a href="00-cross-t.html#toolOptCounterPrefix"><small>X</small></a></td>
+    <td>Counter code prefix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>toolOptCounterSize</td>
+    <td><a href="00-cross-t.html#toolOptCounterSize"><small>X</small></a></td>
+    <td>Counter code number size</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>360</td>
+    <td>toolOptCounterSuffix</td>
+    <td><a href="00-cross-t.html#toolOptCounterSuffix"><small>X</small></a></td>
+    <td>Counter code suffix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>toolOptCrease</td>
+    <td><a href="00-cross-t.html#toolOptCrease"><small>X</small></a></td>
+    <td>Creasing tool recs used</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>toolOptCreaseCode</td>
+    <td><a href="00-cross-t.html#toolOptCreaseCode"><small>X</small></a></td>
+    <td>Creasing tool code</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>toolOptCreaseNextNo</td>
+    <td><a href="00-cross-t.html#toolOptCreaseNextNo"><small>X</small></a></td>
+    <td>Creasing next number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>toolOptCreasePrefix</td>
+    <td><a href="00-cross-t.html#toolOptCreasePrefix"><small>X</small></a></td>
+    <td>Creasing code prefix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>toolOptCreaseSize</td>
+    <td><a href="00-cross-t.html#toolOptCreaseSize"><small>X</small></a></td>
+    <td>Creasing code number size</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>toolOptCreaseSuffix</td>
+    <td><a href="00-cross-t.html#toolOptCreaseSuffix"><small>X</small></a></td>
+    <td>Creasing code suffix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>toolOptCyl</td>
+    <td><a href="00-cross-t.html#toolOptCyl"><small>X</small></a></td>
+    <td>Cylinder recs used</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>toolOptCylCode</td>
+    <td><a href="00-cross-t.html#toolOptCylCode"><small>X</small></a></td>
+    <td>Cylinder code</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>toolOptCylNextNo</td>
+    <td><a href="00-cross-t.html#toolOptCylNextNo"><small>X</small></a></td>
+    <td>Cylinder next number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>toolOptCylPrefix</td>
+    <td><a href="00-cross-t.html#toolOptCylPrefix"><small>X</small></a></td>
+    <td>Cylinder code prefix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>toolOptCylSize</td>
+    <td><a href="00-cross-t.html#toolOptCylSize"><small>X</small></a></td>
+    <td>Cylinder code number size</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>toolOptCylSuffix</td>
+    <td><a href="00-cross-t.html#toolOptCylSuffix"><small>X</small></a></td>
+    <td>Cylinder code suffix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>toolOptDie</td>
+    <td><a href="00-cross-t.html#toolOptDie"><small>X</small></a></td>
+    <td>Die records used</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>toolOptDieCode</td>
+    <td><a href="00-cross-t.html#toolOptDieCode"><small>X</small></a></td>
+    <td>Die code</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>toolOptDieNextNo</td>
+    <td><a href="00-cross-t.html#toolOptDieNextNo"><small>X</small></a></td>
+    <td>Die next number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>toolOptDiePrefix</td>
+    <td><a href="00-cross-t.html#toolOptDiePrefix"><small>X</small></a></td>
+    <td>Die code prefix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>toolOptDieSize</td>
+    <td><a href="00-cross-t.html#toolOptDieSize"><small>X</small></a></td>
+    <td>Die code number size</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>380</td>
+    <td>toolOptDieSuffix</td>
+    <td><a href="00-cross-t.html#toolOptDieSuffix"><small>X</small></a></td>
+    <td>Die code suffix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>toolOptEmboss</td>
+    <td><a href="00-cross-t.html#toolOptEmboss"><small>X</small></a></td>
+    <td>Embossing tool recs used</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>toolOptEmbossCode</td>
+    <td><a href="00-cross-t.html#toolOptEmbossCode"><small>X</small></a></td>
+    <td>Embossing tool code</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>toolOptEmbossNextNo</td>
+    <td><a href="00-cross-t.html#toolOptEmbossNextNo"><small>X</small></a></td>
+    <td>Embossing tool next number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>toolOptEmbossPrefix</td>
+    <td><a href="00-cross-t.html#toolOptEmbossPrefix"><small>X</small></a></td>
+    <td>Embossing tool code prefix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>toolOptEmbossSize</td>
+    <td><a href="00-cross-t.html#toolOptEmbossSize"><small>X</small></a></td>
+    <td>Embossing tool code no. size</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>toolOptEmbossSuffix</td>
+    <td><a href="00-cross-t.html#toolOptEmbossSuffix"><small>X</small></a></td>
+    <td>Embossing tool code suffix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>580</td>
+    <td>toolOptFilm</td>
+    <td><a href="00-cross-t.html#toolOptFilm"><small>X</small></a></td>
+    <td>Film recs used</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>510</td>
+    <td>toolOptFilmCode</td>
+    <td><a href="00-cross-t.html#toolOptFilmCode"><small>X</small></a></td>
+    <td>Film code</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>540</td>
+    <td>toolOptFilmNextNo</td>
+    <td><a href="00-cross-t.html#toolOptFilmNextNo"><small>X</small></a></td>
+    <td>Film next number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>520</td>
+    <td>toolOptFilmPrefix</td>
+    <td><a href="00-cross-t.html#toolOptFilmPrefix"><small>X</small></a></td>
+    <td>Film code prefix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>530</td>
+    <td>toolOptFilmSize</td>
+    <td><a href="00-cross-t.html#toolOptFilmSize"><small>X</small></a></td>
+    <td>Film number size</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>550</td>
+    <td>toolOptFilmSuffix</td>
+    <td><a href="00-cross-t.html#toolOptFilmSuffix"><small>X</small></a></td>
+    <td>Film code suffix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>630</td>
+    <td>ToolOptNextNum</td>
+    <td><a href="00-cross-t.html#ToolOptNextNum"><small>X</small></a></td>
+    <td>Next Number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Next tool number":T99<br>D: Next number on sequence for single tools maintenance</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>toolOptSet</td>
+    <td><a href="00-cross-t.html#toolOptSet"><small>X</small></a></td>
+    <td>Segment set records used</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>toolOptSetCode</td>
+    <td><a href="00-cross-t.html#toolOptSetCode"><small>X</small></a></td>
+    <td>Segment set code</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>320</td>
+    <td>toolOptSetNextNo</td>
+    <td><a href="00-cross-t.html#toolOptSetNextNo"><small>X</small></a></td>
+    <td>Segment set next number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>toolOptSetPrefix</td>
+    <td><a href="00-cross-t.html#toolOptSetPrefix"><small>X</small></a></td>
+    <td>Segment set code prefix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>toolOptSetSize</td>
+    <td><a href="00-cross-t.html#toolOptSetSize"><small>X</small></a></td>
+    <td>Segment set code number size</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>toolOptSetSuffix</td>
+    <td><a href="00-cross-t.html#toolOptSetSuffix"><small>X</small></a></td>
+    <td>Segment set code suffix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>toolOptCyl</td>
+    <td><a href="00-cross-t.html#toolOptCyl"><small>X</small></a></td>
+    <td>Cylinder recs used</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>toolOptCylCode</td>
+    <td><a href="00-cross-t.html#toolOptCylCode"><small>X</small></a></td>
+    <td>Cylinder code</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>toolOptCylPrefix</td>
+    <td><a href="00-cross-t.html#toolOptCylPrefix"><small>X</small></a></td>
+    <td>Cylinder code prefix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>toolOptCylSize</td>
+    <td><a href="00-cross-t.html#toolOptCylSize"><small>X</small></a></td>
+    <td>Cylinder code number size</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>toolOptCylNextNo</td>
+    <td><a href="00-cross-t.html#toolOptCylNextNo"><small>X</small></a></td>
+    <td>Cylinder next number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>toolOptDie</td>
+    <td><a href="00-cross-t.html#toolOptDie"><small>X</small></a></td>
+    <td>Die records used</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>toolOptDieCode</td>
+    <td><a href="00-cross-t.html#toolOptDieCode"><small>X</small></a></td>
+    <td>Die code</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>toolOptDiePrefix</td>
+    <td><a href="00-cross-t.html#toolOptDiePrefix"><small>X</small></a></td>
+    <td>Die code prefix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>toolOptDieSize</td>
+    <td><a href="00-cross-t.html#toolOptDieSize"><small>X</small></a></td>
+    <td>Die code number size</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>toolOptDieNextNo</td>
+    <td><a href="00-cross-t.html#toolOptDieNextNo"><small>X</small></a></td>
+    <td>Die next number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>toolOptCounter</td>
+    <td><a href="00-cross-t.html#toolOptCounter"><small>X</small></a></td>
+    <td>Counter plate recs used</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>toolOptCounterCode</td>
+    <td><a href="00-cross-t.html#toolOptCounterCode"><small>X</small></a></td>
+    <td>Counter plate code</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>toolOptCounterPrefix</td>
+    <td><a href="00-cross-t.html#toolOptCounterPrefix"><small>X</small></a></td>
+    <td>Counter code prefix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>toolOptCounterSize</td>
+    <td><a href="00-cross-t.html#toolOptCounterSize"><small>X</small></a></td>
+    <td>Counter code number size</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>toolOptCounterNextNo</td>
+    <td><a href="00-cross-t.html#toolOptCounterNextNo"><small>X</small></a></td>
+    <td>Counter next number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>toolOptCrease</td>
+    <td><a href="00-cross-t.html#toolOptCrease"><small>X</small></a></td>
+    <td>Creasing tool recs used</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>toolOptCreaseCode</td>
+    <td><a href="00-cross-t.html#toolOptCreaseCode"><small>X</small></a></td>
+    <td>Creasing tool code</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>toolOptCreasePrefix</td>
+    <td><a href="00-cross-t.html#toolOptCreasePrefix"><small>X</small></a></td>
+    <td>Creasing code prefix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>toolOptCreaseSize</td>
+    <td><a href="00-cross-t.html#toolOptCreaseSize"><small>X</small></a></td>
+    <td>Creasing code number size</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>toolOptCreaseNextNo</td>
+    <td><a href="00-cross-t.html#toolOptCreaseNextNo"><small>X</small></a></td>
+    <td>Creasing next number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>toolOptEmboss</td>
+    <td><a href="00-cross-t.html#toolOptEmboss"><small>X</small></a></td>
+    <td>Embossing tool recs used</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>toolOptEmbossCode</td>
+    <td><a href="00-cross-t.html#toolOptEmbossCode"><small>X</small></a></td>
+    <td>Embossing tool code</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>toolOptEmbossPrefix</td>
+    <td><a href="00-cross-t.html#toolOptEmbossPrefix"><small>X</small></a></td>
+    <td>Embossing tool code prefix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>toolOptEmbossSize</td>
+    <td><a href="00-cross-t.html#toolOptEmbossSize"><small>X</small></a></td>
+    <td>Embossing tool code no. size</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>toolOptEmbossNextNo</td>
+    <td><a href="00-cross-t.html#toolOptEmbossNextNo"><small>X</small></a></td>
+    <td>Embossing tool next number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>toolOptSet</td>
+    <td><a href="00-cross-t.html#toolOptSet"><small>X</small></a></td>
+    <td>Segment set records used</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>toolOptSetCode</td>
+    <td><a href="00-cross-t.html#toolOptSetCode"><small>X</small></a></td>
+    <td>Segment set code</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>toolOptSetPrefix</td>
+    <td><a href="00-cross-t.html#toolOptSetPrefix"><small>X</small></a></td>
+    <td>Segment set code prefix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>310</td>
+    <td>toolOptSetSize</td>
+    <td><a href="00-cross-t.html#toolOptSetSize"><small>X</small></a></td>
+    <td>Segment set code number size</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>320</td>
+    <td>toolOptSetNextNo</td>
+    <td><a href="00-cross-t.html#toolOptSetNextNo"><small>X</small></a></td>
+    <td>Segment set next number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>330</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>340</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record identifier</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>350</td>
+    <td>toolOptCylSuffix</td>
+    <td><a href="00-cross-t.html#toolOptCylSuffix"><small>X</small></a></td>
+    <td>Cylinder code suffix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>360</td>
+    <td>toolOptCounterSuffix</td>
+    <td><a href="00-cross-t.html#toolOptCounterSuffix"><small>X</small></a></td>
+    <td>Counter code suffix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>370</td>
+    <td>toolOptCreaseSuffix</td>
+    <td><a href="00-cross-t.html#toolOptCreaseSuffix"><small>X</small></a></td>
+    <td>Creasing code suffix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>380</td>
+    <td>toolOptDieSuffix</td>
+    <td><a href="00-cross-t.html#toolOptDieSuffix"><small>X</small></a></td>
+    <td>Die code suffix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>390</td>
+    <td>toolOptEmbossSuffix</td>
+    <td><a href="00-cross-t.html#toolOptEmbossSuffix"><small>X</small></a></td>
+    <td>Embossing tool code suffix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>400</td>
+    <td>toolOptSetSuffix</td>
+    <td><a href="00-cross-t.html#toolOptSetSuffix"><small>X</small></a></td>
+    <td>Segment set code suffix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>410</td>
+    <td>toolOptCoaterCode</td>
+    <td><a href="00-cross-t.html#toolOptCoaterCode"><small>X</small></a></td>
+    <td>Coater Plate code</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>420</td>
+    <td>toolOptCoaterPrefix</td>
+    <td><a href="00-cross-t.html#toolOptCoaterPrefix"><small>X</small></a></td>
+    <td>Coater plate code prefix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>430</td>
+    <td>toolOptCoaterSize</td>
+    <td><a href="00-cross-t.html#toolOptCoaterSize"><small>X</small></a></td>
+    <td>Coater plate code number size</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>440</td>
+    <td>toolOptCoaterNextNo</td>
+    <td><a href="00-cross-t.html#toolOptCoaterNextNo"><small>X</small></a></td>
+    <td>Coater plate next number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>450</td>
+    <td>toolOptCoaterSuffix</td>
+    <td><a href="00-cross-t.html#toolOptCoaterSuffix"><small>X</small></a></td>
+    <td>Coater plate code suffix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>460</td>
+    <td>toolOptColourCode</td>
+    <td><a href="00-cross-t.html#toolOptColourCode"><small>X</small></a></td>
+    <td>Colour control code</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>470</td>
+    <td>toolOptColourPrefix</td>
+    <td><a href="00-cross-t.html#toolOptColourPrefix"><small>X</small></a></td>
+    <td>Colour control code prefix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>480</td>
+    <td>toolOptColourSize</td>
+    <td><a href="00-cross-t.html#toolOptColourSize"><small>X</small></a></td>
+    <td>Colour control number size</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>490</td>
+    <td>toolOptColourNextNo</td>
+    <td><a href="00-cross-t.html#toolOptColourNextNo"><small>X</small></a></td>
+    <td>Colour control next number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>500</td>
+    <td>toolOptColourSuffix</td>
+    <td><a href="00-cross-t.html#toolOptColourSuffix"><small>X</small></a></td>
+    <td>Colour control code suffix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>510</td>
+    <td>toolOptFilmCode</td>
+    <td><a href="00-cross-t.html#toolOptFilmCode"><small>X</small></a></td>
+    <td>Film code</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>520</td>
+    <td>toolOptFilmPrefix</td>
+    <td><a href="00-cross-t.html#toolOptFilmPrefix"><small>X</small></a></td>
+    <td>Film code prefix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>530</td>
+    <td>toolOptFilmSize</td>
+    <td><a href="00-cross-t.html#toolOptFilmSize"><small>X</small></a></td>
+    <td>Film number size</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>540</td>
+    <td>toolOptFilmNextNo</td>
+    <td><a href="00-cross-t.html#toolOptFilmNextNo"><small>X</small></a></td>
+    <td>Film next number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>550</td>
+    <td>toolOptFilmSuffix</td>
+    <td><a href="00-cross-t.html#toolOptFilmSuffix"><small>X</small></a></td>
+    <td>Film code suffix</td>
+    <td>character</td>
+    <td>x(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>560</td>
+    <td>toolOptCoater</td>
+    <td><a href="00-cross-t.html#toolOptCoater"><small>X</small></a></td>
+    <td>Coater recs used</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>570</td>
+    <td>toolOptColour</td>
+    <td><a href="00-cross-t.html#toolOptColour"><small>X</small></a></td>
+    <td>Colour recs used</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>580</td>
+    <td>toolOptFilm</td>
+    <td><a href="00-cross-t.html#toolOptFilm"><small>X</small></a></td>
+    <td>Film recs used</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>590</td>
+    <td>ToolCodeLevel</td>
+    <td><a href="00-cross-t.html#ToolCodeLevel"><small>X</small></a></td>
+    <td>Tooling library code level</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Tooling library code level":T99<br>D: Tooling library code level
+0 = company level;
+1 = plant level</td>
+  </tr>
+  <tr class="oddrow">
+    <td>600</td>
+    <td>AutoLinkItemDie</td>
+    <td><a href="00-cross-a.html#AutoLinkItemDie"><small>X</small></a></td>
+    <td>Auto link item to die</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto create item die link":T99<br>D: 0 - Do not create item die link
+1 - Create item die link</td>
+  </tr>
+  <tr class="evenrow">
+    <td>620</td>
+    <td>AutoPostCosts</td>
+    <td><a href="00-cross-a.html#AutoPostCosts"><small>X</small></a></td>
+    <td>Auto post job costs</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto post job costs to tool allocations":T99<br>D: 0 - Do not auto post job costs to tool allocations
+1 - Auto post job costs to tool allocations</td>
+  </tr>
+  <tr class="oddrow">
+    <td>630</td>
+    <td>ToolOptNextNum</td>
+    <td><a href="00-cross-t.html#ToolOptNextNum"><small>X</small></a></td>
+    <td>Next Number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Next tool number":T99<br>D: Next number on sequence for single tools maintenance</td>
+  </tr>
+  <tr class="evenrow">
+    <td>640</td>
+    <td>DeleteCheckLevel</td>
+    <td><a href="00-cross-d.html#DeleteCheckLevel"><small>X</small></a></td>
+    <td>Validate when deleting tool specifications</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Level of validation when deleting tool specifications
+0 = Never
+1 = Warn Only
+2 = Prevent if linked to a master estimate
+3 = Prevent if linked to a master or production estimate
+4 = Prevent if linked to any estimate</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>CompIdx</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 11-4-2016 13:05</small></i></td></tr>
+</table>
+</body>
+</html>

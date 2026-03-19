@@ -1,0 +1,1046 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_JobToolHistory</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="pv_jobstepwinders.html">PV_JobStepWinders</a></td>
+    <td class="navbar" style="width:20%;">  <a href="costjbtlsp.html">PV_JobToolSpec</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_JobToolHistory</h1>
+<p></p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Schema Area</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> costjbtlhs      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>AllocationGroup</td>
+    <td><a href="00-cross-a.html#AllocationGroup"><small>X</small></a></td>
+    <td>Allocation group</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Allocation group":T99<br>D: Allocation group 
+1 = Cylinder and Stamping;
+2 = Carton Die</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>completed</td>
+    <td><a href="00-cross-c.html#completed"><small>X</small></a></td>
+    <td>Date set to history</td>
+    <td>date</td>
+    <td>99/99/9999</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>created</td>
+    <td><a href="00-cross-c.html#created"><small>X</small></a></td>
+    <td>Date created</td>
+    <td>date</td>
+    <td>99/99/9999</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>event</td>
+    <td><a href="00-cross-e.html#event"><small>X</small></a></td>
+    <td>Event</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>history</td>
+    <td><a href="00-cross-h.html#history"><small>X</small></a></td>
+    <td>Record is history</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>JobCmpNum</td>
+    <td><a href="00-cross-j.html#JobCmpNum"><small>X</small></a></td>
+    <td>Job component num</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job Component Number":T99<br>D: Job component number </td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>JobCode</td>
+    <td><a href="00-cross-j.html#JobCode"><small>X</small></a></td>
+    <td>Job Code</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>JobLineNum</td>
+    <td><a href="00-cross-j.html#JobLineNum"><small>X</small></a></td>
+    <td>Job Line</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job Line Number":T99<br>D: The line number of this job line within the job.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>kToolHistRecNum</td>
+    <td><a href="00-cross-k.html#kToolHistRecNum"><small>X</small></a></td>
+    <td>Record Number (system)</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>kToolRecNum</td>
+    <td><a href="00-cross-k.html#kToolRecNum"><small>X</small></a></td>
+    <td>Tool Rec. Num (system)</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>LinkedFromToolRecNum</td>
+    <td><a href="00-cross-l.html#LinkedFromToolRecNum"><small>X</small></a></td>
+    <td>Linked From Tool Rec. Num (system)</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>MRStepNum</td>
+    <td><a href="00-cross-m.html#MRStepNum"><small>X</small></a></td>
+    <td>MR step number</td>
+    <td>integer</td>
+    <td>zzzzzz</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job make ready step number":T99<br>D: Job make ready step number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>NumToolsAlloc</td>
+    <td><a href="00-cross-n.html#NumToolsAlloc"><small>X</small></a></td>
+    <td>Number allocated</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of tools allocated to job":T99<br>D: Number of tools allocated</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>PrevToolCode</td>
+    <td><a href="00-cross-p.html#PrevToolCode"><small>X</small></a></td>
+    <td>Prev Code</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>PrintChange</td>
+    <td><a href="00-cross-p.html#PrintChange"><small>X</small></a></td>
+    <td>Print change</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print change number":T99<br>D: Print change number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>RunStepNum</td>
+    <td><a href="00-cross-r.html#RunStepNum"><small>X</small></a></td>
+    <td>Run step number</td>
+    <td>integer</td>
+    <td>zzzzzz</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job run step number":T99<br>D: Job run step number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>SpecCode</td>
+    <td><a href="00-cross-s.html#SpecCode"><small>X</small></a></td>
+    <td>Specification code</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool specification code":T99<br>D: Tool specification code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>toolCode</td>
+    <td><a href="00-cross-t.html#toolCode"><small>X</small></a></td>
+    <td>Code</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>toolPosition</td>
+    <td><a href="00-cross-t.html#toolPosition"><small>X</small></a></td>
+    <td>Sequence</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>toolRunQty</td>
+    <td><a href="00-cross-t.html#toolRunQty"><small>X</small></a></td>
+    <td>Run quantity in impressions</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>toolType</td>
+    <td><a href="00-cross-t.html#toolType"><small>X</small></a></td>
+    <td>Tool type</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 1  - "Cylinder"
+2  - "Cutting Tool"
+3  - "Creasing Tool"
+4  - "Counter Plate"
+6  - "Embossing or Stamping Die"
+7  - "Segment Set"
+8  - "Coater Plate"
+9  - "Colour Control Card"
+10 - "Film Tool"</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>ToolTypeCode</td>
+    <td><a href="00-cross-t.html#ToolTypeCode"><small>X</small></a></td>
+    <td>Tool Type</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool type code":T99<br>D: Tool type code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>useNotes</td>
+    <td><a href="00-cross-u.html#useNotes"><small>X</small></a></td>
+    <td>Notes recorded during use</td>
+    <td>character</td>
+    <td>x(5000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>kToolHistRecNum</td>
+    <td><a href="00-cross-k.html#kToolHistRecNum"><small>X</small></a></td>
+    <td>Record Number (system)</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>JobCode</td>
+    <td><a href="00-cross-j.html#JobCode"><small>X</small></a></td>
+    <td>Job Code</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>JobLineNum</td>
+    <td><a href="00-cross-j.html#JobLineNum"><small>X</small></a></td>
+    <td>Job Line</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job Line Number":T99<br>D: The line number of this job line within the job.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>toolType</td>
+    <td><a href="00-cross-t.html#toolType"><small>X</small></a></td>
+    <td>Tool type</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 1  - "Cylinder"
+2  - "Cutting Tool"
+3  - "Creasing Tool"
+4  - "Counter Plate"
+6  - "Embossing or Stamping Die"
+7  - "Segment Set"
+8  - "Coater Plate"
+9  - "Colour Control Card"
+10 - "Film Tool"</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>history</td>
+    <td><a href="00-cross-h.html#history"><small>X</small></a></td>
+    <td>Record is history</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>event</td>
+    <td><a href="00-cross-e.html#event"><small>X</small></a></td>
+    <td>Event</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>toolRunQty</td>
+    <td><a href="00-cross-t.html#toolRunQty"><small>X</small></a></td>
+    <td>Run quantity in impressions</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>created</td>
+    <td><a href="00-cross-c.html#created"><small>X</small></a></td>
+    <td>Date created</td>
+    <td>date</td>
+    <td>99/99/9999</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>completed</td>
+    <td><a href="00-cross-c.html#completed"><small>X</small></a></td>
+    <td>Date set to history</td>
+    <td>date</td>
+    <td>99/99/9999</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>useNotes</td>
+    <td><a href="00-cross-u.html#useNotes"><small>X</small></a></td>
+    <td>Notes recorded during use</td>
+    <td>character</td>
+    <td>x(5000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>kToolRecNum</td>
+    <td><a href="00-cross-k.html#kToolRecNum"><small>X</small></a></td>
+    <td>Tool Rec. Num (system)</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>toolPosition</td>
+    <td><a href="00-cross-t.html#toolPosition"><small>X</small></a></td>
+    <td>Sequence</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>toolCode</td>
+    <td><a href="00-cross-t.html#toolCode"><small>X</small></a></td>
+    <td>Code</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>JobCmpNum</td>
+    <td><a href="00-cross-j.html#JobCmpNum"><small>X</small></a></td>
+    <td>Job component num</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job Component Number":T99<br>D: Job component number </td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>MRStepNum</td>
+    <td><a href="00-cross-m.html#MRStepNum"><small>X</small></a></td>
+    <td>MR step number</td>
+    <td>integer</td>
+    <td>zzzzzz</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job make ready step number":T99<br>D: Job make ready step number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>RunStepNum</td>
+    <td><a href="00-cross-r.html#RunStepNum"><small>X</small></a></td>
+    <td>Run step number</td>
+    <td>integer</td>
+    <td>zzzzzz</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job run step number":T99<br>D: Job run step number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>PrintChange</td>
+    <td><a href="00-cross-p.html#PrintChange"><small>X</small></a></td>
+    <td>Print change</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print change number":T99<br>D: Print change number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>AllocationGroup</td>
+    <td><a href="00-cross-a.html#AllocationGroup"><small>X</small></a></td>
+    <td>Allocation group</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Allocation group":T99<br>D: Allocation group 
+1 = Cylinder and Stamping;
+2 = Carton Die</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>LinkedFromToolRecNum</td>
+    <td><a href="00-cross-l.html#LinkedFromToolRecNum"><small>X</small></a></td>
+    <td>Linked From Tool Rec. Num (system)</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>NumToolsAlloc</td>
+    <td><a href="00-cross-n.html#NumToolsAlloc"><small>X</small></a></td>
+    <td>Number allocated</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of tools allocated to job":T99<br>D: Number of tools allocated</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>SpecCode</td>
+    <td><a href="00-cross-s.html#SpecCode"><small>X</small></a></td>
+    <td>Specification code</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool specification code":T99<br>D: Tool specification code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>ToolTypeCode</td>
+    <td><a href="00-cross-t.html#ToolTypeCode"><small>X</small></a></td>
+    <td>Tool Type</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool type code":T99<br>D: Tool type code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>PrevToolCode</td>
+    <td><a href="00-cross-p.html#PrevToolCode"><small>X</small></a></td>
+    <td>Prev Code</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>JobToolHist</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kToolHistRecNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>JobIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>RunStepNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>toolCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>history (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="oddrow">
+    <td>LinkedTool</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>history (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCmpNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PrintChange (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>LinkedFromToolRecNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>PrevToolIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PrevToolCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>history (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="oddrow">
+    <td>Tool</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kToolRecNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>ToolAlloc</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>history (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCmpNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PrintChange (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>RunStepNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>toolType (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>event (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kToolRecNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>Toolcode</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>toolCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>ToolEvent</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kToolRecNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>event (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>ToolHistory</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>history (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kToolRecNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>ToolType</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>toolType (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kToolRecNum (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 14-12-2016 09:18</small></i></td></tr>
+</table>
+</body>
+</html>

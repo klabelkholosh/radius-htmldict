@@ -1,0 +1,890 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_RunWIP</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="emonrnevtc.html">PV_RunEventCoating</a></td>
+    <td class="navbar" style="width:20%;">  <a href="costrnwipa.html">PV_RunWipAIE</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_RunWIP</h1>
+<p>WIP Calculations for the RUN</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> costrunwip      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>AbsVarValue</td>
+    <td><a href="00-cross-a.html#AbsVarValue"><small>X</small></a></td>
+    <td>Absorption variance</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Absorption Variance Value":T99<br>D: Absorption Variance Value for this Run</td>
+  </tr>
+  <tr class="evenrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>CompVarValue</td>
+    <td><a href="00-cross-c.html#CompVarValue"><small>X</small></a></td>
+    <td>Completion variance</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Completion Variance Value":T99<br>D: Completion Variance Value for this Run</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>CostVarValue</td>
+    <td><a href="00-cross-c.html#CostVarValue"><small>X</small></a></td>
+    <td>Cost price variance</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Cost Price Variance Value":T99<br>D: Cost Price Variance Value for this Run</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>CutOffDate</td>
+    <td><a href="00-cross-c.html#CutOffDate"><small>X</small></a></td>
+    <td>Cut off date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cut Off Date":T99<br>D: Transaction cut of date for this run</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>CutOffSecs</td>
+    <td><a href="00-cross-c.html#CutOffSecs"><small>X</small></a></td>
+    <td>Cut off time</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cut Off Time (in seconds)":T99<br>D: Cut off time (in seconds)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>400</td>
+    <td>Exceptions</td>
+    <td><a href="00-cross-e.html#Exceptions"><small>X</small></a></td>
+    <td>Calculated with exceptions</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Indicates that the run was performed with exceptions":T99<br>D: Indicates that the run was performed with exceptions;
+0 = No, 1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>FGSValue</td>
+    <td><a href="00-cross-f.html#FGSValue"><small>X</small></a></td>
+    <td>FGS value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Finished Goods Stock Value":T99<br>D: Finished Goods Stock value for this Run</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>LabourValue</td>
+    <td><a href="00-cross-l.html#LabourValue"><small>X</small></a></td>
+    <td>Labour value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Labour Value":T99<br>D: Value of Labour for this Run</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>MatVarValue</td>
+    <td><a href="00-cross-m.html#MatVarValue"><small>X</small></a></td>
+    <td>Material variance</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Material Variance Value":T99<br>D: Material Variance value for this Run</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>MRVarValue</td>
+    <td><a href="00-cross-m.html#MRVarValue"><small>X</small></a></td>
+    <td>Make ready variance</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Make Ready Variance Value":T99<br>D: Make Ready Variance Value for this Run</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>NonLabValue</td>
+    <td><a href="00-cross-n.html#NonLabValue"><small>X</small></a></td>
+    <td>Non labour value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Non Labour Value":T99<br>D: Value of Non Labour for this Run</td>
+  </tr>
+  <tr class="evenrow">
+    <td>330</td>
+    <td>NRVValue</td>
+    <td><a href="00-cross-n.html#NRVValue"><small>X</small></a></td>
+    <td>NRV value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Net Realisable Value":T99<br>D: Net Realisable Value for this Run</td>
+  </tr>
+  <tr class="oddrow">
+    <td>340</td>
+    <td>OversValue</td>
+    <td><a href="00-cross-o.html#OversValue"><small>X</small></a></td>
+    <td>Overs value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Overs Value":T99<br>D: Overs Value for this Run</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>PriceVarValue</td>
+    <td><a href="00-cross-p.html#PriceVarValue"><small>X</small></a></td>
+    <td>Price variance</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Price Variance Value":T99<br>D: Price Variance value for this Run</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>RateVarValue</td>
+    <td><a href="00-cross-r.html#RateVarValue"><small>X</small></a></td>
+    <td>Rates variance</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Rates Variance Value":T99<br>D: Rates Variance Value for this Run</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>RecoveryValue</td>
+    <td><a href="00-cross-r.html#RecoveryValue"><small>X</small></a></td>
+    <td>Recovery value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Recovery Value":T99<br>D: Recovery Value for this Run</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>RouteVarValue</td>
+    <td><a href="00-cross-r.html#RouteVarValue"><small>X</small></a></td>
+    <td>Routing variance</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Routing Variance Value":T99<br>D: Routing Variance Value for this Run</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>RunNumber</td>
+    <td><a href="00-cross-r.html#RunNumber"><small>X</small></a></td>
+    <td>Run number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Run Number":T99<br>D: WIP Calculation Run Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>RunOnDate</td>
+    <td><a href="00-cross-r.html#RunOnDate"><small>X</small></a></td>
+    <td>Run on</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Date WIP Calculation Run was executed":T99<br>D: Date WIP Calculation was executed</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>RunOnSecs</td>
+    <td><a href="00-cross-r.html#RunOnSecs"><small>X</small></a></td>
+    <td>Run at</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Time WIP Calculation Run was excuted (in seconds)":T99<br>D: Time WIP Calculation Run was excuted (in seconds)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>RunStatus</td>
+    <td><a href="00-cross-r.html#RunStatus"><small>X</small></a></td>
+    <td>Status</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+  <i>lip</i> "Active         ", 0,
+                  "Complete       ", 1
+  <i>tt</i> "Run Status":T99<br>D: Run Status 0 = Active 1 = Complete</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>RunVarValue</td>
+    <td><a href="00-cross-r.html#RunVarValue"><small>X</small></a></td>
+    <td>Run variance</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Run Variance Value":T99<br>D: Run Variance Value for this Run</td>
+  </tr>
+  <tr class="evenrow">
+    <td>310</td>
+    <td>ScrapVarValue</td>
+    <td><a href="00-cross-s.html#ScrapVarValue"><small>X</small></a></td>
+    <td>Scrap variance</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Scrap Variance Value":T99<br>D: Scrap Variance Value for this Run</td>
+  </tr>
+  <tr class="oddrow">
+    <td>360</td>
+    <td>SSAP9Value</td>
+    <td><a href="00-cross-s.html#SSAP9Value"><small>X</small></a></td>
+    <td>SSAP9 value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "SSAP9 Value":T99<br>D: SSAP9  Value for this Run</td>
+  </tr>
+  <tr class="evenrow">
+    <td>370</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>TRFValue</td>
+    <td><a href="00-cross-t.html#TRFValue"><small>X</small></a></td>
+    <td>TRF value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Transferred From Production Value":T99<br>D: Transferred from production value for this Run</td>
+  </tr>
+  <tr class="evenrow">
+    <td>390</td>
+    <td>WIPTrfValue</td>
+    <td><a href="00-cross-w.html#WIPTrfValue"><small>X</small></a></td>
+    <td>WIP TRF value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Work In progress transfer value for this Run":T99<br>D: Work In progress transfer value for this Run</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>WIPValue</td>
+    <td><a href="00-cross-w.html#WIPValue"><small>X</small></a></td>
+    <td>WIP value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Work In Progress Value":T99<br>D: Work In progress value for this Run</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>RunNumber</td>
+    <td><a href="00-cross-r.html#RunNumber"><small>X</small></a></td>
+    <td>Run number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Run Number":T99<br>D: WIP Calculation Run Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>RunStatus</td>
+    <td><a href="00-cross-r.html#RunStatus"><small>X</small></a></td>
+    <td>Status</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+  <i>lip</i> "Active         ", 0,
+                  "Complete       ", 1
+  <i>tt</i> "Run Status":T99<br>D: Run Status 0 = Active 1 = Complete</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>CutOffDate</td>
+    <td><a href="00-cross-c.html#CutOffDate"><small>X</small></a></td>
+    <td>Cut off date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cut Off Date":T99<br>D: Transaction cut of date for this run</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>CutOffSecs</td>
+    <td><a href="00-cross-c.html#CutOffSecs"><small>X</small></a></td>
+    <td>Cut off time</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cut Off Time (in seconds)":T99<br>D: Cut off time (in seconds)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>RunOnDate</td>
+    <td><a href="00-cross-r.html#RunOnDate"><small>X</small></a></td>
+    <td>Run on</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Date WIP Calculation Run was executed":T99<br>D: Date WIP Calculation was executed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>RunOnSecs</td>
+    <td><a href="00-cross-r.html#RunOnSecs"><small>X</small></a></td>
+    <td>Run at</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Time WIP Calculation Run was excuted (in seconds)":T99<br>D: Time WIP Calculation Run was excuted (in seconds)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>LabourValue</td>
+    <td><a href="00-cross-l.html#LabourValue"><small>X</small></a></td>
+    <td>Labour value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Labour Value":T99<br>D: Value of Labour for this Run</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>NonLabValue</td>
+    <td><a href="00-cross-n.html#NonLabValue"><small>X</small></a></td>
+    <td>Non labour value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Non Labour Value":T99<br>D: Value of Non Labour for this Run</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>WIPValue</td>
+    <td><a href="00-cross-w.html#WIPValue"><small>X</small></a></td>
+    <td>WIP value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Work In Progress Value":T99<br>D: Work In progress value for this Run</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>TRFValue</td>
+    <td><a href="00-cross-t.html#TRFValue"><small>X</small></a></td>
+    <td>TRF value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Transferred From Production Value":T99<br>D: Transferred from production value for this Run</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>FGSValue</td>
+    <td><a href="00-cross-f.html#FGSValue"><small>X</small></a></td>
+    <td>FGS value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Finished Goods Stock Value":T99<br>D: Finished Goods Stock value for this Run</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>MatVarValue</td>
+    <td><a href="00-cross-m.html#MatVarValue"><small>X</small></a></td>
+    <td>Material variance</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Material Variance Value":T99<br>D: Material Variance value for this Run</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>MRVarValue</td>
+    <td><a href="00-cross-m.html#MRVarValue"><small>X</small></a></td>
+    <td>Make ready variance</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Make Ready Variance Value":T99<br>D: Make Ready Variance Value for this Run</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>RunVarValue</td>
+    <td><a href="00-cross-r.html#RunVarValue"><small>X</small></a></td>
+    <td>Run variance</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Run Variance Value":T99<br>D: Run Variance Value for this Run</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>RouteVarValue</td>
+    <td><a href="00-cross-r.html#RouteVarValue"><small>X</small></a></td>
+    <td>Routing variance</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Routing Variance Value":T99<br>D: Routing Variance Value for this Run</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>RateVarValue</td>
+    <td><a href="00-cross-r.html#RateVarValue"><small>X</small></a></td>
+    <td>Rates variance</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Rates Variance Value":T99<br>D: Rates Variance Value for this Run</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>AbsVarValue</td>
+    <td><a href="00-cross-a.html#AbsVarValue"><small>X</small></a></td>
+    <td>Absorption variance</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Absorption Variance Value":T99<br>D: Absorption Variance Value for this Run</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>CompVarValue</td>
+    <td><a href="00-cross-c.html#CompVarValue"><small>X</small></a></td>
+    <td>Completion variance</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Completion Variance Value":T99<br>D: Completion Variance Value for this Run</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>ScrapVarValue</td>
+    <td><a href="00-cross-s.html#ScrapVarValue"><small>X</small></a></td>
+    <td>Scrap variance</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Scrap Variance Value":T99<br>D: Scrap Variance Value for this Run</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>CostVarValue</td>
+    <td><a href="00-cross-c.html#CostVarValue"><small>X</small></a></td>
+    <td>Cost price variance</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Cost Price Variance Value":T99<br>D: Cost Price Variance Value for this Run</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>NRVValue</td>
+    <td><a href="00-cross-n.html#NRVValue"><small>X</small></a></td>
+    <td>NRV value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Net Realisable Value":T99<br>D: Net Realisable Value for this Run</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>OversValue</td>
+    <td><a href="00-cross-o.html#OversValue"><small>X</small></a></td>
+    <td>Overs value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Overs Value":T99<br>D: Overs Value for this Run</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>RecoveryValue</td>
+    <td><a href="00-cross-r.html#RecoveryValue"><small>X</small></a></td>
+    <td>Recovery value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Recovery Value":T99<br>D: Recovery Value for this Run</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>SSAP9Value</td>
+    <td><a href="00-cross-s.html#SSAP9Value"><small>X</small></a></td>
+    <td>SSAP9 value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "SSAP9 Value":T99<br>D: SSAP9  Value for this Run</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>WIPTrfValue</td>
+    <td><a href="00-cross-w.html#WIPTrfValue"><small>X</small></a></td>
+    <td>WIP TRF value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Work In progress transfer value for this Run":T99<br>D: Work In progress transfer value for this Run</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>Exceptions</td>
+    <td><a href="00-cross-e.html#Exceptions"><small>X</small></a></td>
+    <td>Calculated with exceptions</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Indicates that the run was performed with exceptions":T99<br>D: Indicates that the run was performed with exceptions;
+0 = No, 1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>PriceVarValue</td>
+    <td><a href="00-cross-p.html#PriceVarValue"><small>X</small></a></td>
+    <td>Price variance</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Price Variance Value":T99<br>D: Price Variance value for this Run</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>RunNum</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>RunNumber (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 5-2-2018 08:18</small></i></td></tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,726 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.est-price-control</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="pestestpkmat.html">est-pack-mat</a></td>
+    <td class="navbar" style="width:20%;">  <a href="pestestprpar.html">est-price-param</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.est-price-control</h1>
+<p>Estimate Price Controls</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Estimating</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> pestestprcnt      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> Estimate Price Controls      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>CustMarginGroupCode</td>
+    <td><a href="00-cross-c.html#CustMarginGroupCode"><small>X</small></a></td>
+    <td>Margin Group</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin Group</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>est-price-cont-per-press</td>
+    <td><a href="00-cross-e.html#est-price-cont-per-press"><small>X</small></a></td>
+    <td>Contribution Per Press</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>est-price-dec-places</td>
+    <td><a href="00-cross-e.html#est-price-dec-places"><small>X</small></a></td>
+    <td>No of dec places</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: No of decimal places to be shown in price per unit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>est-price-discount</td>
+    <td><a href="00-cross-e.html#est-price-discount"><small>X</small></a></td>
+    <td>Discount</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Discount</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>est-price-finance</td>
+    <td><a href="00-cross-e.html#est-price-finance"><small>X</small></a></td>
+    <td>Finance</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Finance</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>est-price-fixed-days</td>
+    <td><a href="00-cross-e.html#est-price-fixed-days"><small>X</small></a></td>
+    <td>Fixed Days</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Fixed Days</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>est-price-payment-days</td>
+    <td><a href="00-cross-e.html#est-price-payment-days"><small>X</small></a></td>
+    <td>Payments Days</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Payments Days</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>est-price-percent</td>
+    <td><a href="00-cross-e.html#est-price-percent"><small>X</small></a></td>
+    <td>Estimate pricing Percentage</td>
+    <td>decimal-2 [10]</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>est-price-rebate</td>
+    <td><a href="00-cross-e.html#est-price-rebate"><small>X</small></a></td>
+    <td>Rebate</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Rebate</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>est-price-royalty</td>
+    <td><a href="00-cross-e.html#est-price-royalty"><small>X</small></a></td>
+    <td>Royalty</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Royalty</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>est-price-run-back</td>
+    <td><a href="00-cross-e.html#est-price-run-back"><small>X</small></a></td>
+    <td>Run back price required</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run back price required</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>est-price-separate-mat</td>
+    <td><a href="00-cross-e.html#est-price-separate-mat"><small>X</small></a></td>
+    <td>Separate material price</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Separate material price</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>est-price-show-price-per</td>
+    <td><a href="00-cross-e.html#est-price-show-price-per"><small>X</small></a></td>
+    <td>Show price per unit</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>est-price-show-run-on</td>
+    <td><a href="00-cross-e.html#est-price-show-run-on"><small>X</small></a></td>
+    <td>Show run on price</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>est-price-storage</td>
+    <td><a href="00-cross-e.html#est-price-storage"><small>X</small></a></td>
+    <td>Storage</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>est-price-storage-days</td>
+    <td><a href="00-cross-e.html#est-price-storage-days"><small>X</small></a></td>
+    <td>Storage Days</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Storage Days</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>k-estprice-method</td>
+    <td><a href="00-cross-k.html#k-estprice-method"><small>X</small></a></td>
+    <td>Estimating Price Method</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimating Price Method</td>
+  </tr>
+  <tr class="evenrow">
+    <td>10</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>?</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Company Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>kcusno</td>
+    <td><a href="00-cross-k.html#kcusno"><small>X</small></a></td>
+    <td>?</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>kprodgrp</td>
+    <td><a href="00-cross-k.html#kprodgrp"><small>X</small></a></td>
+    <td>?</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Product Group</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>MinorProductGroupCode</td>
+    <td><a href="00-cross-m.html#MinorProductGroupCode"><small>X</small></a></td>
+    <td>Minor Product Group</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Minor Product Group Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>module</td>
+    <td><a href="00-cross-m.html#module"><small>X</small></a></td>
+    <td>?</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>OverallPerc</td>
+    <td><a href="00-cross-o.html#OverallPerc"><small>X</small></a></td>
+    <td>Overall perc%</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Overall perc%</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>RangeMethod</td>
+    <td><a href="00-cross-r.html#RangeMethod"><small>X</small></a></td>
+    <td>Range Method</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: method used to apply range percentage:
+0 = Default percentage
+1 = Cost break</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>?</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>module</td>
+    <td><a href="00-cross-m.html#module"><small>X</small></a></td>
+    <td>?</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>kprodgrp</td>
+    <td><a href="00-cross-k.html#kprodgrp"><small>X</small></a></td>
+    <td>?</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Product Group</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>k-estprice-method</td>
+    <td><a href="00-cross-k.html#k-estprice-method"><small>X</small></a></td>
+    <td>Estimating Price Method</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimating Price Method</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>est-price-percent</td>
+    <td><a href="00-cross-e.html#est-price-percent"><small>X</small></a></td>
+    <td>Estimate pricing Percentage</td>
+    <td>decimal-2 [10]</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>est-price-storage</td>
+    <td><a href="00-cross-e.html#est-price-storage"><small>X</small></a></td>
+    <td>Storage</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>est-price-storage-days</td>
+    <td><a href="00-cross-e.html#est-price-storage-days"><small>X</small></a></td>
+    <td>Storage Days</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Storage Days</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>est-price-payment-days</td>
+    <td><a href="00-cross-e.html#est-price-payment-days"><small>X</small></a></td>
+    <td>Payments Days</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Payments Days</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>est-price-finance</td>
+    <td><a href="00-cross-e.html#est-price-finance"><small>X</small></a></td>
+    <td>Finance</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Finance</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>est-price-royalty</td>
+    <td><a href="00-cross-e.html#est-price-royalty"><small>X</small></a></td>
+    <td>Royalty</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Royalty</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>est-price-discount</td>
+    <td><a href="00-cross-e.html#est-price-discount"><small>X</small></a></td>
+    <td>Discount</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Discount</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>est-price-rebate</td>
+    <td><a href="00-cross-e.html#est-price-rebate"><small>X</small></a></td>
+    <td>Rebate</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Rebate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>est-price-cont-per-press</td>
+    <td><a href="00-cross-e.html#est-price-cont-per-press"><small>X</small></a></td>
+    <td>Contribution Per Press</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>kcusno</td>
+    <td><a href="00-cross-k.html#kcusno"><small>X</small></a></td>
+    <td>?</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>est-price-fixed-days</td>
+    <td><a href="00-cross-e.html#est-price-fixed-days"><small>X</small></a></td>
+    <td>Fixed Days</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Fixed Days</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>est-price-show-price-per</td>
+    <td><a href="00-cross-e.html#est-price-show-price-per"><small>X</small></a></td>
+    <td>Show price per unit</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>est-price-show-run-on</td>
+    <td><a href="00-cross-e.html#est-price-show-run-on"><small>X</small></a></td>
+    <td>Show run on price</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>est-price-dec-places</td>
+    <td><a href="00-cross-e.html#est-price-dec-places"><small>X</small></a></td>
+    <td>No of dec places</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: No of decimal places to be shown in price per unit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>est-price-separate-mat</td>
+    <td><a href="00-cross-e.html#est-price-separate-mat"><small>X</small></a></td>
+    <td>Separate material price</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Separate material price</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>est-price-run-back</td>
+    <td><a href="00-cross-e.html#est-price-run-back"><small>X</small></a></td>
+    <td>Run back price required</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run back price required</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>MinorProductGroupCode</td>
+    <td><a href="00-cross-m.html#MinorProductGroupCode"><small>X</small></a></td>
+    <td>Minor Product Group</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Minor Product Group Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>CustMarginGroupCode</td>
+    <td><a href="00-cross-c.html#CustMarginGroupCode"><small>X</small></a></td>
+    <td>Margin Group</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin Group</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>RangeMethod</td>
+    <td><a href="00-cross-r.html#RangeMethod"><small>X</small></a></td>
+    <td>Range Method</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: method used to apply range percentage:
+0 = Default percentage
+1 = Cost break</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>OverallPerc</td>
+    <td><a href="00-cross-o.html#OverallPerc"><small>X</small></a></td>
+    <td>Overall perc%</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Overall perc%</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>ModGrpCust</td>
+    <td>P       </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>module (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kprodgrp (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>MinorProductGroupCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>CustMarginGroupCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kcusno (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>ModGrpCust3</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>module (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kprodgrp (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kcusno (+)</td>
+    <td>character</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 22-4-2020 14:42</small></i></td></tr>
+</table>
+</body>
+</html>

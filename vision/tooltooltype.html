@@ -1,0 +1,600 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_ToolType</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="inv_tltran.html">PV_ToolTransfer</a></td>
+    <td class="navbar" style="width:20%;">  <a href="pv_tooltypenumbers.html">PV_ToolTypeNumbers</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_ToolType</h1>
+<p>Tool types</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> tooltooltype      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>DefaultToPrintFlow</td>
+    <td><a href="00-cross-d.html#DefaultToPrintFlow"><small>X</small></a></td>
+    <td>Required for printFlow default</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: When a new Tool is added in Tool Library maintenance which belongs to tool type for which this toggle is set to True.
+This would automatically set the "Required For PrintFlow" in Tool Library Maintenance --&gt; Specification page to TRUE
+0 = NO, 1 = Yes.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>Geared</td>
+    <td><a href="00-cross-g.html#Geared"><small>X</small></a></td>
+    <td>Geared</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Geared":T99<br>D: Gears teeth used in circumference calculation: 0 = No, 1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>History</td>
+    <td><a href="00-cross-h.html#History"><small>X</small></a></td>
+    <td>History recording</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "History recording":T99<br>D: History recording: 0=No, 1=Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>ItemLink</td>
+    <td><a href="00-cross-i.html#ItemLink"><small>X</small></a></td>
+    <td>Item link</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Link tool to items?":T99<br>D: Link tool to items: 0=No, 1=Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>LinkTool</td>
+    <td><a href="00-cross-l.html#LinkTool"><small>X</small></a></td>
+    <td>Linking tool</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Linking tool":T99<br>D: Linking tool: 0=No, 1=Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>OutsourcePO</td>
+    <td><a href="00-cross-o.html#OutsourcePO"><small>X</small></a></td>
+    <td>Outsource PO</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Outsource purchase order":T99<br>D: Outsource purchase order: 0=No, 1=Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>ProdMethod</td>
+    <td><a href="00-cross-p.html#ProdMethod"><small>X</small></a></td>
+    <td>Production method</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Production method":T99<br>D: Production method in which tool is used: 0 = Not Applicable, 1 = Sheet, 2 = Web</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>SpecApproval</td>
+    <td><a href="00-cross-s.html#SpecApproval"><small>X</small></a></td>
+    <td>Specification approval</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Specification approval?":T99<br>D: Specification approval status: 0 =No, 1=Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>SpecDetails</td>
+    <td><a href="00-cross-s.html#SpecDetails"><small>X</small></a></td>
+    <td>Specification details</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Specification details":T99<br>D: Specification Details: 0=Standard, 1=Carton Die, 2=Roll Label die, 3=Anilox, 4=Rotary screen, 5=Flexo plates,6=Print Cylinders</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>TargetLife</td>
+    <td><a href="00-cross-t.html#TargetLife"><small>X</small></a></td>
+    <td>Target life</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Target life":T99<br>D: Target life: 0=No, 1=Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>ToolCodeNumbering</td>
+    <td><a href="00-cross-t.html#ToolCodeNumbering"><small>X</small></a></td>
+    <td>Numbering method</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Tool code numbering method
+0 - Manual
+1 - Automatic
+2 - Automatic with override</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>ToolCodePrefix</td>
+    <td><a href="00-cross-t.html#ToolCodePrefix"><small>X</small></a></td>
+    <td>Tool code prefix</td>
+    <td>character</td>
+    <td>X(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool code prefix":T99<br>D: Allows tools codes created within a tooltype to have a designated prefix.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>ToolCodeSuffix</td>
+    <td><a href="00-cross-t.html#ToolCodeSuffix"><small>X</small></a></td>
+    <td>Tool code suffix</td>
+    <td>character</td>
+    <td>X(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool code prefix":T99<br>D: Allows tools codes created within a tooltype to have a designated suffix.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>ToolLifeTol</td>
+    <td><a href="00-cross-t.html#ToolLifeTol"><small>X</small></a></td>
+    <td>Life Tolerance %</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Life tolerance percentage":T99<br>D: Life tolerance percentage</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>ToolName</td>
+    <td><a href="00-cross-t.html#ToolName"><small>X</small></a></td>
+    <td>Tool name</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool type name":T99<br>D: Tool type name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>ToolRecord</td>
+    <td><a href="00-cross-t.html#ToolRecord"><small>X</small></a></td>
+    <td>Tool record type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool record type":T99<br>D: Tool record type: 0=Individual tool, 1=Batch tool records</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>ToolTypeCode</td>
+    <td><a href="00-cross-t.html#ToolTypeCode"><small>X</small></a></td>
+    <td>Tool Type</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool type code":T99<br>D: Tool type code</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>ToolTypeCode</td>
+    <td><a href="00-cross-t.html#ToolTypeCode"><small>X</small></a></td>
+    <td>Tool Type</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool type code":T99<br>D: Tool type code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>ToolName</td>
+    <td><a href="00-cross-t.html#ToolName"><small>X</small></a></td>
+    <td>Tool name</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool type name":T99<br>D: Tool type name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>ProdMethod</td>
+    <td><a href="00-cross-p.html#ProdMethod"><small>X</small></a></td>
+    <td>Production method</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Production method":T99<br>D: Production method in which tool is used: 0 = Not Applicable, 1 = Sheet, 2 = Web</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>Geared</td>
+    <td><a href="00-cross-g.html#Geared"><small>X</small></a></td>
+    <td>Geared</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Geared":T99<br>D: Gears teeth used in circumference calculation: 0 = No, 1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>ToolRecord</td>
+    <td><a href="00-cross-t.html#ToolRecord"><small>X</small></a></td>
+    <td>Tool record type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool record type":T99<br>D: Tool record type: 0=Individual tool, 1=Batch tool records</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>SpecDetails</td>
+    <td><a href="00-cross-s.html#SpecDetails"><small>X</small></a></td>
+    <td>Specification details</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Specification details":T99<br>D: Specification Details: 0=Standard, 1=Carton Die, 2=Roll Label die, 3=Anilox, 4=Rotary screen, 5=Flexo plates,6=Print Cylinders</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>History</td>
+    <td><a href="00-cross-h.html#History"><small>X</small></a></td>
+    <td>History recording</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "History recording":T99<br>D: History recording: 0=No, 1=Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>TargetLife</td>
+    <td><a href="00-cross-t.html#TargetLife"><small>X</small></a></td>
+    <td>Target life</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Target life":T99<br>D: Target life: 0=No, 1=Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>OutsourcePO</td>
+    <td><a href="00-cross-o.html#OutsourcePO"><small>X</small></a></td>
+    <td>Outsource PO</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Outsource purchase order":T99<br>D: Outsource purchase order: 0=No, 1=Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>LinkTool</td>
+    <td><a href="00-cross-l.html#LinkTool"><small>X</small></a></td>
+    <td>Linking tool</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Linking tool":T99<br>D: Linking tool: 0=No, 1=Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>ItemLink</td>
+    <td><a href="00-cross-i.html#ItemLink"><small>X</small></a></td>
+    <td>Item link</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Link tool to items?":T99<br>D: Link tool to items: 0=No, 1=Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>SpecApproval</td>
+    <td><a href="00-cross-s.html#SpecApproval"><small>X</small></a></td>
+    <td>Specification approval</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Specification approval?":T99<br>D: Specification approval status: 0 =No, 1=Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>ToolCodePrefix</td>
+    <td><a href="00-cross-t.html#ToolCodePrefix"><small>X</small></a></td>
+    <td>Tool code prefix</td>
+    <td>character</td>
+    <td>X(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool code prefix":T99<br>D: Allows tools codes created within a tooltype to have a designated prefix.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>ToolCodeSuffix</td>
+    <td><a href="00-cross-t.html#ToolCodeSuffix"><small>X</small></a></td>
+    <td>Tool code suffix</td>
+    <td>character</td>
+    <td>X(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool code prefix":T99<br>D: Allows tools codes created within a tooltype to have a designated suffix.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>ToolLifeTol</td>
+    <td><a href="00-cross-t.html#ToolLifeTol"><small>X</small></a></td>
+    <td>Life Tolerance %</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Life tolerance percentage":T99<br>D: Life tolerance percentage</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>DefaultToPrintFlow</td>
+    <td><a href="00-cross-d.html#DefaultToPrintFlow"><small>X</small></a></td>
+    <td>Required for printFlow default</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: When a new Tool is added in Tool Library maintenance which belongs to tool type for which this toggle is set to True.
+This would automatically set the "Required For PrintFlow" in Tool Library Maintenance --&gt; Specification page to TRUE
+0 = NO, 1 = Yes.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>ToolCodeNumbering</td>
+    <td><a href="00-cross-t.html#ToolCodeNumbering"><small>X</small></a></td>
+    <td>Numbering method</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Tool code numbering method
+0 - Manual
+1 - Automatic
+2 - Automatic with override</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>ToolType_Idx</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ToolTypeCode (+)</td>
+    <td>character</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 20-1-2017 16:15</small></i></td></tr>
+</table>
+</body>
+</html>

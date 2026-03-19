@@ -1,0 +1,203 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<link rel="stylesheet" type="text/css" href="visio.css"/>
+<title>
+Radius SFDC 15.2
+</title>
+<script type="text/javascript" language="javascript">
+function UpdateTooltip(){};
+function OnShapeClick(){};
+</script>
+
+<script src="jpg_1.js" type="text/javascript" language="javascript"></script>
+<script type="text/javascript" language="javascript">
+	if( (parent.isSVG) || 
+		(parent.isVML && parent.vmlSupported) || 
+		(parent.isXAML && parent.isUpLevel)) 
+	{
+		location.replace(parent.g_FileList[parent.g_CurPageIndex].PriImage);
+	}
+</script>
+
+
+<script type="text/javascript" language="javascript">
+var pageID = 0;
+var isUpLevel = parent.isUpLevel;
+var OnShapeClick = null;
+if (!parent.isMac)
+{
+	OnShapeClick = parent.OnShapeClick;
+}
+
+var OnShapeKey = parent.OnShapeKey;
+var UpdateTooltip = parent.UpdateTooltip;
+var clickMenu = parent.clickMenu;
+var toggleMenuDiv = parent.toggleMenuDiv;
+var toggleMenuLink = parent.toggleMenuLink;
+var GoToPage = parent.GoToPage;
+
+
+if (parent.isUpLevel)
+{
+
+	if (parent.g_FirstPageToLoad != null && parent.g_FirstPageToLoad.length > 0)
+	{
+		if (parent.g_FileList[parent.g_CurPageIndex].PageID != pageID)
+		{
+			var fileEntry = parent.g_FileList[parent.g_CurPageIndex];
+			var fileToLoad = fileToLoad = fileEntry.PriImage;
+			if (fileEntry.SecImage.length > 0)
+			{
+				fileToLoad = fileEntry.SecImage;
+			}
+
+			location.replace(fileToLoad);
+		}
+
+		parent.g_FirstPageToLoad = null;
+	}
+
+
+	var viewMgr = new parent.CViewMgr();
+	parent.viewMgr = viewMgr;
+
+	viewMgr.SupportsDetails = true;
+	viewMgr.SupportsSearch = true;
+
+	viewMgr.put_Location = ViewMgrSetRasterLocation;
+	viewMgr.visBBoxLeft = 0.585343;
+	viewMgr.visBBoxRight = 24.046996;
+	viewMgr.visBBoxBottom = 9.588467;
+	viewMgr.visBBoxTop = 33.442216;
+	viewMgr.highlightDiv = null;
+}
+
+function load ()
+{
+	if(isUpLevel)
+	{
+		arrowdiv.innerHTML = '<img id="arrowgif" alt="Shows the location of the selected shape" src="arrow.png"/>';
+
+		var pageIndex = parent.PageIndexFromID (pageID);
+		parent.CurPageUpdate (pageIndex);
+	}
+}
+
+function unload()
+{
+	if(isUpLevel)
+	{
+		viewMgr = null;
+		parent.viewMgr = null;
+	}
+}
+
+window.onload = load;
+window.onunload = unload;
+document.onclick = clickMenu;
+
+</script>
+<style type="text/css"> 
+body {
+	background:url(foo) fixed;
+	padding: 10px;
+}
+div.banner {
+	position: fixed;
+	_position: absolute;
+	top: 0;
+	left: 0;
+	_top: expression(eval(document.body.scrollTop));
+	_left: expression(eval(document.body.scrollLeft));
+	width: 100%;
+	_width: expression(eval(document.body.clientWidth));
+	margin: 0;
+	padding: 3px;
+	padding-left: 6px;
+	background:lime;
+	background-color: #FFFFC6;
+	font: 11px tahoma,arial,serif;
+	border-bottom: 2px ridge #FFFFC6;
+}
+</style>
+</head>
+
+<body class="pageView" bgcolor="#FFFFFF" style="margin: 0px">
+
+<script type="text/javascript" language="javascript">
+// Displays the banner prompt to install Silverlight
+if (parent.slSupported && !parent.slInstalled)
+{
+	var slBanner = document.createElement("div");
+	slBanner.className = "banner";
+	slBanner.innerHTML = 'To enable full functionality such as Pan and Zoom, <a href="http://www.microsoft.com/silverlight/resources/install.aspx" target="parent">click here</a> to install the Silverlight plug-in.';
+
+	document.body.appendChild(slBanner);
+	document.body.style.paddingTop = "2.5em";
+}
+</script>
+
+
+<div id="arrowdiv" style="position:absolute;top:0;left:0;visibility:hidden;z-index:5">
+</div>
+
+<div id="menu1" onclick="clickMenu()" class="hlMenu">
+</div>
+<DIV id="RasterDiv" style="margin:10px">
+
+<center>
+  <IMG id="ConvertedImage" SRC="jpg_1.jpg" ALT="Shop Floor Data Collection" name=RasterImage BORDER="0" USEMAP="#visImageMap">
+</center>
+
+<MAP NAME="visImageMap">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfeventc.html" target="_blank" COORDS="496,654,496,844,504,844,504,654,496,654" onmouseover="UpdateTooltip(this,0,87,event)" onfocus="UpdateTooltip(this,0,87,event)" onclick="return OnShapeClick(0,87,event);" onkeyup="OnShapeKey(0,87,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfeventc.html" target="_blank" COORDS="555,654,555,640,385,640,385,654,385,844,555,844,555,654" onmouseover="UpdateTooltip(this,0,87,event)" onfocus="UpdateTooltip(this,0,87,event)" onclick="return OnShapeClick(0,87,event);" onkeyup="OnShapeKey(0,87,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfjobaud.html" target="_blank" COORDS="627,654,627,768,635,768,635,654,627,654" onmouseover="UpdateTooltip(this,0,83,event)" onfocus="UpdateTooltip(this,0,83,event)" onclick="return OnShapeClick(0,83,event);" onkeyup="OnShapeKey(0,83,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfjobaud.html" target="_blank" COORDS="671,654,671,640,594,640,594,654,594,768,671,768,671,654" onmouseover="UpdateTooltip(this,0,83,event)" onfocus="UpdateTooltip(this,0,83,event)" onclick="return OnShapeClick(0,83,event);" onkeyup="OnShapeKey(0,83,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sflibtex.html" target="_blank" COORDS="1012,830,1012,945,1020,945,1020,830,1012,830" onmouseover="UpdateTooltip(this,0,79,event)" onfocus="UpdateTooltip(this,0,79,event)" onclick="return OnShapeClick(0,79,event);" onkeyup="OnShapeKey(0,79,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sflibtex.html" target="_blank" COORDS="1070,830,1070,817,969,817,969,830,969,945,1070,945,1070,830" onmouseover="UpdateTooltip(this,0,79,event)" onfocus="UpdateTooltip(this,0,79,event)" onclick="return OnShapeClick(0,79,event);" onkeyup="OnShapeKey(0,79,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfcommen.html" target="_blank" COORDS="940,654,940,777,948,777,948,654,940,654" onmouseover="UpdateTooltip(this,0,75,event)" onfocus="UpdateTooltip(this,0,75,event)" onclick="return OnShapeClick(0,75,event);" onkeyup="OnShapeKey(0,75,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfcommen.html" target="_blank" COORDS="999,654,999,640,900,640,900,654,900,777,999,777,999,654" onmouseover="UpdateTooltip(this,0,75,event)" onfocus="UpdateTooltip(this,0,75,event)" onclick="return OnShapeClick(0,75,event);" onkeyup="OnShapeKey(0,75,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfcomhis.html" target="_blank" COORDS="801,772,801,895,809,895,809,772,801,772" onmouseover="UpdateTooltip(this,0,71,event)" onfocus="UpdateTooltip(this,0,71,event)" onclick="return OnShapeClick(0,71,event);" onkeyup="OnShapeKey(0,71,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfcomhis.html" target="_blank" COORDS="860,772,860,758,763,758,763,772,763,895,860,895,860,772" onmouseover="UpdateTooltip(this,0,71,event)" onfocus="UpdateTooltip(this,0,71,event)" onclick="return OnShapeClick(0,71,event);" onkeyup="OnShapeKey(0,71,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfjobhis.html" target="_blank" COORDS="734,654,734,718,742,718,742,654,734,654" onmouseover="UpdateTooltip(this,0,67,event)" onfocus="UpdateTooltip(this,0,67,event)" onclick="return OnShapeClick(0,67,event);" onkeyup="OnShapeKey(0,67,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfjobhis.html" target="_blank" COORDS="775,654,775,640,711,640,711,654,711,718,775,718,775,654" onmouseover="UpdateTooltip(this,0,67,event)" onfocus="UpdateTooltip(this,0,67,event)" onclick="return OnShapeClick(0,67,event);" onkeyup="OnShapeKey(0,67,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfplan.html" target="_blank" COORDS="641,359,641,440,649,440,649,359,641,359" onmouseover="UpdateTooltip(this,0,63,event)" onfocus="UpdateTooltip(this,0,63,event)" onclick="return OnShapeClick(0,63,event);" onkeyup="OnShapeKey(0,63,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfplan.html" target="_blank" COORDS="682,359,682,345,594,345,594,359,594,440,682,440,682,359" onmouseover="UpdateTooltip(this,0,63,event)" onfocus="UpdateTooltip(this,0,63,event)" onclick="return OnShapeClick(0,63,event);" onkeyup="OnShapeKey(0,63,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfjobdet.html" target="_blank" COORDS="589,494,589,600,597,600,597,494,589,494" onmouseover="UpdateTooltip(this,0,59,event)" onfocus="UpdateTooltip(this,0,59,event)" onclick="return OnShapeClick(0,59,event);" onkeyup="OnShapeKey(0,59,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfjobdet.html" target="_blank" COORDS="631,494,631,480,518,480,518,494,518,600,631,600,631,494" onmouseover="UpdateTooltip(this,0,59,event)" onfocus="UpdateTooltip(this,0,59,event)" onclick="return OnShapeClick(0,59,event);" onkeyup="OnShapeKey(0,59,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfopcode.html" target="_blank" COORDS="342,875,342,965,350,965,350,875,342,875" onmouseover="UpdateTooltip(this,0,55,event)" onfocus="UpdateTooltip(this,0,55,event)" onclick="return OnShapeClick(0,55,event);" onkeyup="OnShapeKey(0,55,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfopcode.html" target="_blank" COORDS="383,875,383,861,312,861,312,875,312,965,383,965,383,875" onmouseover="UpdateTooltip(this,0,55,event)" onfocus="UpdateTooltip(this,0,55,event)" onclick="return OnShapeClick(0,55,event);" onkeyup="OnShapeKey(0,55,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfcost.html" target="_blank" COORDS="30,14,30,154,38,154,38,14,30,14" onmouseover="UpdateTooltip(this,0,51,event)" onfocus="UpdateTooltip(this,0,51,event)" onclick="return OnShapeClick(0,51,event);" onkeyup="OnShapeKey(0,51,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfcost.html" target="_blank" COORDS="90,14,90,0,0,0,0,14,0,154,90,154,90,14" onmouseover="UpdateTooltip(this,0,51,event)" onfocus="UpdateTooltip(this,0,51,event)" onclick="return OnShapeClick(0,51,event);" onkeyup="OnShapeKey(0,51,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfopeass.html" target="_blank" COORDS="1024,519,1024,600,1032,600,1032,519,1024,519" onmouseover="UpdateTooltip(this,0,47,event)" onfocus="UpdateTooltip(this,0,47,event)" onclick="return OnShapeClick(0,47,event);" onkeyup="OnShapeKey(0,47,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfopeass.html" target="_blank" COORDS="1074,519,1074,505,991,505,991,519,991,600,1074,600,1074,519" onmouseover="UpdateTooltip(this,0,47,event)" onfocus="UpdateTooltip(this,0,47,event)" onclick="return OnShapeClick(0,47,event);" onkeyup="OnShapeKey(0,47,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfopeven.html" target="_blank" COORDS="137,208,137,373,145,373,145,208,137,208" onmouseover="UpdateTooltip(this,0,43,event)" onfocus="UpdateTooltip(this,0,43,event)" onclick="return OnShapeClick(0,43,event);" onkeyup="OnShapeKey(0,43,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfopeven.html" target="_blank" COORDS="196,208,196,194,65,194,65,208,65,373,196,373,196,208" onmouseover="UpdateTooltip(this,0,43,event)" onfocus="UpdateTooltip(this,0,43,event)" onclick="return OnShapeClick(0,43,event);" onkeyup="OnShapeKey(0,43,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfstatco.html" target="_blank" COORDS="409,1018,409,1099,417,1099,417,1018,409,1018" onmouseover="UpdateTooltip(this,0,38,event)" onfocus="UpdateTooltip(this,0,38,event)" onclick="return OnShapeClick(0,38,event);" onkeyup="OnShapeKey(0,38,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfstatco.html" target="_blank" COORDS="451,1018,451,1004,369,1004,369,1018,369,1099,451,1099,451,1018" onmouseover="UpdateTooltip(this,0,38,event)" onfocus="UpdateTooltip(this,0,38,event)" onclick="return OnShapeClick(0,38,event);" onkeyup="OnShapeKey(0,38,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfgrpsta.html" target="_blank" COORDS="599,1145,599,1200,607,1200,607,1145,599,1145" onmouseover="UpdateTooltip(this,0,34,event)" onfocus="UpdateTooltip(this,0,34,event)" onclick="return OnShapeClick(0,34,event);" onkeyup="OnShapeKey(0,34,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfgrpsta.html" target="_blank" COORDS="643,1145,643,1131,554,1131,554,1145,554,1200,643,1200,643,1145" onmouseover="UpdateTooltip(this,0,34,event)" onfocus="UpdateTooltip(this,0,34,event)" onclick="return OnShapeClick(0,34,event);" onkeyup="OnShapeKey(0,34,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfgroupc.html" target="_blank" COORDS="533,1018,533,1091,541,1091,541,1018,533,1018" onmouseover="UpdateTooltip(this,0,30,event)" onfocus="UpdateTooltip(this,0,30,event)" onclick="return OnShapeClick(0,30,event);" onkeyup="OnShapeKey(0,30,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfgroupc.html" target="_blank" COORDS="577,1018,577,1004,491,1004,491,1018,491,1091,577,1091,577,1018" onmouseover="UpdateTooltip(this,0,30,event)" onfocus="UpdateTooltip(this,0,30,event)" onclick="return OnShapeClick(0,30,event);" onkeyup="OnShapeKey(0,30,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfshiftc.html" target="_blank" COORDS="359,359,359,474,367,474,367,359,359,359" onmouseover="UpdateTooltip(this,0,25,event)" onfocus="UpdateTooltip(this,0,25,event)" onclick="return OnShapeClick(0,25,event);" onkeyup="OnShapeKey(0,25,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfshiftc.html" target="_blank" COORDS="407,359,407,345,323,345,323,359,323,474,407,474,407,359" onmouseover="UpdateTooltip(this,0,25,event)" onfocus="UpdateTooltip(this,0,25,event)" onclick="return OnShapeClick(0,25,event);" onkeyup="OnShapeKey(0,25,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfpatter.html" target="_blank" COORDS="408,233,408,306,416,306,416,233,408,233" onmouseover="UpdateTooltip(this,0,21,event)" onfocus="UpdateTooltip(this,0,21,event)" onclick="return OnShapeClick(0,21,event);" onkeyup="OnShapeKey(0,21,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfpatter.html" target="_blank" COORDS="457,233,457,219,385,219,385,233,385,306,457,306,457,233" onmouseover="UpdateTooltip(this,0,21,event)" onfocus="UpdateTooltip(this,0,21,event)" onclick="return OnShapeClick(0,21,event);" onkeyup="OnShapeKey(0,21,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfhistor.html" target="_blank" COORDS="287,1018,287,1099,295,1099,295,1018,287,1018" onmouseover="UpdateTooltip(this,0,17,event)" onfocus="UpdateTooltip(this,0,17,event)" onclick="return OnShapeClick(0,17,event);" onkeyup="OnShapeKey(0,17,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfhistor.html" target="_blank" COORDS="329,1018,329,1004,235,1004,235,1018,235,1099,329,1099,329,1018" onmouseover="UpdateTooltip(this,0,17,event)" onfocus="UpdateTooltip(this,0,17,event)" onclick="return OnShapeClick(0,17,event);" onkeyup="OnShapeKey(0,17,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfspeed.html" target="_blank" COORDS="1137,208,1137,280,1145,280,1145,208,1137,208" onmouseover="UpdateTooltip(this,0,13,event)" onfocus="UpdateTooltip(this,0,13,event)" onclick="return OnShapeClick(0,13,event);" onkeyup="OnShapeKey(0,13,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfspeed.html" target="_blank" COORDS="1181,208,1181,194,1114,194,1114,208,1114,280,1181,280,1181,208" onmouseover="UpdateTooltip(this,0,13,event)" onfocus="UpdateTooltip(this,0,13,event)" onclick="return OnShapeClick(0,13,event);" onkeyup="OnShapeKey(0,13,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfsessio.html" target="_blank" COORDS="303,208,303,306,311,306,311,208,303,208" onmouseover="UpdateTooltip(this,0,8,event)" onfocus="UpdateTooltip(this,0,8,event)" onclick="return OnShapeClick(0,8,event);" onkeyup="OnShapeKey(0,8,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfsessio.html" target="_blank" COORDS="345,208,345,194,238,194,238,208,238,306,345,306,345,208" onmouseover="UpdateTooltip(this,0,8,event)" onfocus="UpdateTooltip(this,0,8,event)" onclick="return OnShapeClick(0,8,event);" onkeyup="OnShapeKey(0,8,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfmachin.html" target="_blank" COORDS="230,39,230,154,238,154,238,39,230,39" onmouseover="UpdateTooltip(this,0,4,event)" onfocus="UpdateTooltip(this,0,4,event)" onclick="return OnShapeClick(0,4,event);" onkeyup="OnShapeKey(0,4,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfmachin.html" target="_blank" COORDS="272,39,272,25,159,25,159,39,159,154,272,154,272,39" onmouseover="UpdateTooltip(this,0,4,event)" onfocus="UpdateTooltip(this,0,4,event)" onclick="return OnShapeClick(0,4,event);" onkeyup="OnShapeKey(0,4,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfdcu.html" target="_blank" COORDS="332,107,332,154,340,154,340,107,332,107" onmouseover="UpdateTooltip(this,0,1,event)" onfocus="UpdateTooltip(this,0,1,event)" onclick="return OnShapeClick(0,1,event);" onkeyup="OnShapeKey(0,1,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../sfdc/sfdcu.html" target="_blank" COORDS="373,107,373,93,312,93,312,107,312,154,373,154,373,107" onmouseover="UpdateTooltip(this,0,1,event)" onfocus="UpdateTooltip(this,0,1,event)" onclick="return OnShapeClick(0,1,event);" onkeyup="OnShapeKey(0,1,event);">
+</MAP>
+
+
+</DIV>
+</body>
+</html>

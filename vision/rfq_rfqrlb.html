@@ -1,0 +1,1010 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_RFQRollLabel</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="rfq_rfqmat.html">PV_RFQMaterial</a></td>
+    <td class="navbar" style="width:20%;">  <a href="pestrldbas.html">PV_RollLabelDieBase</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_RFQRollLabel</h1>
+<p>RFQ Roll label specific details</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> rfq_rfqrlb      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Company number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>330</td>
+    <td>CutPerCavity</td>
+    <td><a href="00-cross-c.html#CutPerCavity"><small>X</small></a></td>
+    <td>Cut per cavity</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Internal cut rule length per cavity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>DieSpecCode</td>
+    <td><a href="00-cross-d.html#DieSpecCode"><small>X</small></a></td>
+    <td>Die specification</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool specification code":T99<br>D: Tool die specification code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>DieSpecName</td>
+    <td><a href="00-cross-d.html#DieSpecName"><small>X</small></a></td>
+    <td>Die specification name</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool specification name":T99<br>D: Tooling die specification name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>FoilStamp</td>
+    <td><a href="00-cross-f.html#FoilStamp"><small>X</small></a></td>
+    <td>Foil stamp</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Foil stamp:
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>GapAcross</td>
+    <td><a href="00-cross-g.html#GapAcross"><small>X</small></a></td>
+    <td>Gap across</td>
+    <td>decimal-4</td>
+    <td>&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Gap across</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>GapDown</td>
+    <td><a href="00-cross-g.html#GapDown"><small>X</small></a></td>
+    <td>Gap down</td>
+    <td>decimal-4</td>
+    <td>&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Gap down</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>LabelDimA</td>
+    <td><a href="00-cross-l.html#LabelDimA"><small>X</small></a></td>
+    <td>Label dim A</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Label dimension A</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>LabelDimB</td>
+    <td><a href="00-cross-l.html#LabelDimB"><small>X</small></a></td>
+    <td>Label dim B</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Label dimension B</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>LabelsAcrossroll</td>
+    <td><a href="00-cross-l.html#LabelsAcrossroll"><small>X</small></a></td>
+    <td>Labels across roll</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Labels across the finished roll</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>LabelsPerSheet</td>
+    <td><a href="00-cross-l.html#LabelsPerSheet"><small>X</small></a></td>
+    <td>Labels per sheet</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Labels per sheet</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>MarginLeft</td>
+    <td><a href="00-cross-m.html#MarginLeft"><small>X</small></a></td>
+    <td>Margin left</td>
+    <td>decimal-4</td>
+    <td>&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin left</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>MarginRight</td>
+    <td><a href="00-cross-m.html#MarginRight"><small>X</small></a></td>
+    <td>Margin right</td>
+    <td>decimal-4</td>
+    <td>&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin right</td>
+  </tr>
+  <tr class="oddrow">
+    <td>380</td>
+    <td>NumberOnSheet</td>
+    <td><a href="00-cross-n.html#NumberOnSheet"><small>X</small></a></td>
+    <td>Number on sheet</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of labels on a sheet</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>PerfFullAcross</td>
+    <td><a href="00-cross-p.html#PerfFullAcross"><small>X</small></a></td>
+    <td>Full perfs. across</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of full perfs. across the web</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>PerfFullAcrossSetup</td>
+    <td><a href="00-cross-p.html#PerfFullAcrossSetup"><small>X</small></a></td>
+    <td>Full perfs. setup across</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of full perf set-ups across the web</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>PerfFullDown</td>
+    <td><a href="00-cross-p.html#PerfFullDown"><small>X</small></a></td>
+    <td>Full perfs. downs</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of full perfs. down the web</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>PerfFullDownSetup</td>
+    <td><a href="00-cross-p.html#PerfFullDownSetup"><small>X</small></a></td>
+    <td>Full perfs. setup down</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of full perf set-ups down the web</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>PerfPartAcross</td>
+    <td><a href="00-cross-p.html#PerfPartAcross"><small>X</small></a></td>
+    <td>Part perfs. across</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of part perfs. across the web</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>PerfPartAcrossSetup</td>
+    <td><a href="00-cross-p.html#PerfPartAcrossSetup"><small>X</small></a></td>
+    <td>Part perfs. setup across</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of part perf set-ups across the web</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>PerfPerCavity</td>
+    <td><a href="00-cross-p.html#PerfPerCavity"><small>X</small></a></td>
+    <td>Perf per cavity</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Perforation rule length per cavity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>PinFeed</td>
+    <td><a href="00-cross-p.html#PinFeed"><small>X</small></a></td>
+    <td>Pinfeed</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pinfeed:-
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>PinfeedCentres</td>
+    <td><a href="00-cross-p.html#PinfeedCentres"><small>X</small></a></td>
+    <td>Centres</td>
+    <td>decimal-4</td>
+    <td>&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pinfeed centre to centre dimension</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>Radius</td>
+    <td><a href="00-cross-r.html#Radius"><small>X</small></a></td>
+    <td>Radius</td>
+    <td>decimal-6</td>
+    <td>&gt;&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Corner Radius":T99<br>D: Corner Radius</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>RequestLine</td>
+    <td><a href="00-cross-r.html#RequestLine"><small>X</small></a></td>
+    <td>Request line</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique request line number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>20</td>
+    <td>RequestNum</td>
+    <td><a href="00-cross-r.html#RequestNum"><small>X</small></a></td>
+    <td>Request number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique system generated request id</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>RequestVersion</td>
+    <td><a href="00-cross-r.html#RequestVersion"><small>X</small></a></td>
+    <td>Request version</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Request version number, 
+0 = current
+highest = last amendment</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>RollWidth</td>
+    <td><a href="00-cross-r.html#RollWidth"><small>X</small></a></td>
+    <td>Roll width</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Delivered roll width</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>RoundCorners</td>
+    <td><a href="00-cross-r.html#RoundCorners"><small>X</small></a></td>
+    <td>Round corners</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Number"<br>D: Number of round corners</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>Shape</td>
+    <td><a href="00-cross-s.html#Shape"><small>X</small></a></td>
+    <td>Shape</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Shape</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>SheetDimA</td>
+    <td><a href="00-cross-s.html#SheetDimA"><small>X</small></a></td>
+    <td>Sheet dim A</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sheet dimension A</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>SheetDimB</td>
+    <td><a href="00-cross-s.html#SheetDimB"><small>X</small></a></td>
+    <td>Sheet dim B</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sheet dimension B</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>SlitsBack</td>
+    <td><a href="00-cross-s.html#SlitsBack"><small>X</small></a></td>
+    <td>Number of slits</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of slits per label</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>SlitsBackSetup</td>
+    <td><a href="00-cross-s.html#SlitsBackSetup"><small>X</small></a></td>
+    <td>No. of slit setups</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of slit set-ups</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>SlitsFace</td>
+    <td><a href="00-cross-s.html#SlitsFace"><small>X</small></a></td>
+    <td>Number of slits</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of slits per label</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>SlitsFaceSetup</td>
+    <td><a href="00-cross-s.html#SlitsFaceSetup"><small>X</small></a></td>
+    <td>No. of slit setups</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of slit set-ups</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Company number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>RequestNum</td>
+    <td><a href="00-cross-r.html#RequestNum"><small>X</small></a></td>
+    <td>Request number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique system generated request id</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>RequestVersion</td>
+    <td><a href="00-cross-r.html#RequestVersion"><small>X</small></a></td>
+    <td>Request version</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Request version number, 
+0 = current
+highest = last amendment</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>RequestLine</td>
+    <td><a href="00-cross-r.html#RequestLine"><small>X</small></a></td>
+    <td>Request line</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique request line number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>DieSpecCode</td>
+    <td><a href="00-cross-d.html#DieSpecCode"><small>X</small></a></td>
+    <td>Die specification</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool specification code":T99<br>D: Tool die specification code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>DieSpecName</td>
+    <td><a href="00-cross-d.html#DieSpecName"><small>X</small></a></td>
+    <td>Die specification name</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool specification name":T99<br>D: Tooling die specification name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>RollWidth</td>
+    <td><a href="00-cross-r.html#RollWidth"><small>X</small></a></td>
+    <td>Roll width</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Delivered roll width</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>LabelsAcrossroll</td>
+    <td><a href="00-cross-l.html#LabelsAcrossroll"><small>X</small></a></td>
+    <td>Labels across roll</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Labels across the finished roll</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>LabelsPerSheet</td>
+    <td><a href="00-cross-l.html#LabelsPerSheet"><small>X</small></a></td>
+    <td>Labels per sheet</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Labels per sheet</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>SheetDimA</td>
+    <td><a href="00-cross-s.html#SheetDimA"><small>X</small></a></td>
+    <td>Sheet dim A</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sheet dimension A</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>SheetDimB</td>
+    <td><a href="00-cross-s.html#SheetDimB"><small>X</small></a></td>
+    <td>Sheet dim B</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sheet dimension B</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>LabelDimA</td>
+    <td><a href="00-cross-l.html#LabelDimA"><small>X</small></a></td>
+    <td>Label dim A</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Label dimension A</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>LabelDimB</td>
+    <td><a href="00-cross-l.html#LabelDimB"><small>X</small></a></td>
+    <td>Label dim B</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Label dimension B</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>GapAcross</td>
+    <td><a href="00-cross-g.html#GapAcross"><small>X</small></a></td>
+    <td>Gap across</td>
+    <td>decimal-4</td>
+    <td>&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Gap across</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>GapDown</td>
+    <td><a href="00-cross-g.html#GapDown"><small>X</small></a></td>
+    <td>Gap down</td>
+    <td>decimal-4</td>
+    <td>&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Gap down</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>MarginLeft</td>
+    <td><a href="00-cross-m.html#MarginLeft"><small>X</small></a></td>
+    <td>Margin left</td>
+    <td>decimal-4</td>
+    <td>&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin left</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>MarginRight</td>
+    <td><a href="00-cross-m.html#MarginRight"><small>X</small></a></td>
+    <td>Margin right</td>
+    <td>decimal-4</td>
+    <td>&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin right</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>Shape</td>
+    <td><a href="00-cross-s.html#Shape"><small>X</small></a></td>
+    <td>Shape</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Shape</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>RoundCorners</td>
+    <td><a href="00-cross-r.html#RoundCorners"><small>X</small></a></td>
+    <td>Round corners</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Number"<br>D: Number of round corners</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>Radius</td>
+    <td><a href="00-cross-r.html#Radius"><small>X</small></a></td>
+    <td>Radius</td>
+    <td>decimal-6</td>
+    <td>&gt;&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Corner Radius":T99<br>D: Corner Radius</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>PinFeed</td>
+    <td><a href="00-cross-p.html#PinFeed"><small>X</small></a></td>
+    <td>Pinfeed</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pinfeed:-
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>PinfeedCentres</td>
+    <td><a href="00-cross-p.html#PinfeedCentres"><small>X</small></a></td>
+    <td>Centres</td>
+    <td>decimal-4</td>
+    <td>&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pinfeed centre to centre dimension</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>FoilStamp</td>
+    <td><a href="00-cross-f.html#FoilStamp"><small>X</small></a></td>
+    <td>Foil stamp</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Foil stamp:
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>PerfFullAcross</td>
+    <td><a href="00-cross-p.html#PerfFullAcross"><small>X</small></a></td>
+    <td>Full perfs. across</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of full perfs. across the web</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>PerfFullAcrossSetup</td>
+    <td><a href="00-cross-p.html#PerfFullAcrossSetup"><small>X</small></a></td>
+    <td>Full perfs. setup across</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of full perf set-ups across the web</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>PerfFullDown</td>
+    <td><a href="00-cross-p.html#PerfFullDown"><small>X</small></a></td>
+    <td>Full perfs. downs</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of full perfs. down the web</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>PerfFullDownSetup</td>
+    <td><a href="00-cross-p.html#PerfFullDownSetup"><small>X</small></a></td>
+    <td>Full perfs. setup down</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of full perf set-ups down the web</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>PerfPartAcross</td>
+    <td><a href="00-cross-p.html#PerfPartAcross"><small>X</small></a></td>
+    <td>Part perfs. across</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of part perfs. across the web</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>PerfPartAcrossSetup</td>
+    <td><a href="00-cross-p.html#PerfPartAcrossSetup"><small>X</small></a></td>
+    <td>Part perfs. setup across</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of part perf set-ups across the web</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>PerfPerCavity</td>
+    <td><a href="00-cross-p.html#PerfPerCavity"><small>X</small></a></td>
+    <td>Perf per cavity</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Perforation rule length per cavity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>CutPerCavity</td>
+    <td><a href="00-cross-c.html#CutPerCavity"><small>X</small></a></td>
+    <td>Cut per cavity</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Internal cut rule length per cavity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>SlitsFace</td>
+    <td><a href="00-cross-s.html#SlitsFace"><small>X</small></a></td>
+    <td>Number of slits</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of slits per label</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>SlitsFaceSetup</td>
+    <td><a href="00-cross-s.html#SlitsFaceSetup"><small>X</small></a></td>
+    <td>No. of slit setups</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of slit set-ups</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>SlitsBack</td>
+    <td><a href="00-cross-s.html#SlitsBack"><small>X</small></a></td>
+    <td>Number of slits</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of slits per label</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>SlitsBackSetup</td>
+    <td><a href="00-cross-s.html#SlitsBackSetup"><small>X</small></a></td>
+    <td>No. of slit setups</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of slit set-ups</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>NumberOnSheet</td>
+    <td><a href="00-cross-n.html#NumberOnSheet"><small>X</small></a></td>
+    <td>Number on sheet</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of labels on a sheet</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>MainIdx</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>RequestNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>RequestVersion (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>RequestLine (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 11-4-2016 13:05</small></i></td></tr>
+</table>
+</body>
+</html>

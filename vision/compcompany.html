@@ -1,0 +1,1106 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PM_Company</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="outscomments.html">PM_Comments</a></td>
+    <td class="navbar" style="width:20%;">  <a href="compnumber.html">PM_CompanyNumbers</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PM_Company</h1>
+<p>Company</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> compcompany      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> Company      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td><a href="systaddress.html">AddressNum</a></td>
+    <td><a href="00-cross-a.html#AddressNum"><small>X</small></a></td>
+    <td>Address number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Address Number":T99<br>D: Identifies the address of this company on the PV_Address table.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>450</td>
+    <td>AllowCanadianTaxCodes</td>
+    <td><a href="00-cross-a.html#AllowCanadianTaxCodes"><small>X</small></a></td>
+    <td>Allow Canadian tax codes</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>BACSBlockSize</td>
+    <td><a href="00-cross-b.html#BACSBlockSize"><small>X</small></a></td>
+    <td>Block size</td>
+    <td>integer</td>
+    <td>zzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default BACS output file block size</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>BACSDirectory</td>
+    <td><a href="00-cross-b.html#BACSDirectory"><small>X</small></a></td>
+    <td>Output directory</td>
+    <td>character</td>
+    <td>x(50)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Directory for BACS output file</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>BACSDriveLetter</td>
+    <td><a href="00-cross-b.html#BACSDriveLetter"><small>X</small></a></td>
+    <td>Drive letter</td>
+    <td>character</td>
+    <td>x</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Drive letter for BACS output directory/file</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>BACSFileFormat</td>
+    <td><a href="00-cross-b.html#BACSFileFormat"><small>X</small></a></td>
+    <td>BACS file format</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Standard</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>BACSFileName</td>
+    <td><a href="00-cross-b.html#BACSFileName"><small>X</small></a></td>
+    <td>File name</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default BACS output file name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>BACSUserNum</td>
+    <td><a href="00-cross-b.html#BACSUserNum"><small>X</small></a></td>
+    <td>BACS User Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Bacs user number issued by BACS service provider</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>BankAccName</td>
+    <td><a href="00-cross-b.html#BankAccName"><small>X</small></a></td>
+    <td>Bank account name</td>
+    <td>character</td>
+    <td>x(35)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Bank Account Name":T99<br>D: Bank Account Name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>BankAccNum</td>
+    <td><a href="00-cross-b.html#BankAccNum"><small>X</small></a></td>
+    <td>Bank account number</td>
+    <td>integer</td>
+    <td>&gt;&gt;99999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Bank Account Number":T99<br>D: Bank account number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td><a href="systbank.html">BankCode</a></td>
+    <td><a href="00-cross-b.html#BankCode"><small>X</small></a></td>
+    <td>Bank code</td>
+    <td>character</td>
+    <td>99-99-99</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Bank Sort Code":T99<br>D: Bank code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>500</td>
+    <td>BankCountry</td>
+    <td><a href="00-cross-b.html#BankCountry"><small>X</small></a></td>
+    <td>Banking Country</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Country code for country in which the bank is located.   Must be from the approved standard country list 
+
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>320</td>
+    <td>BaseCurrCode</td>
+    <td><a href="00-cross-b.html#BaseCurrCode"><small>X</small></a></td>
+    <td>Base currency code</td>
+    <td>character</td>
+    <td>X(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Base Currency Code":T99<br>D: Base currency code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>BICSwiftCode</td>
+    <td><a href="00-cross-b.html#BICSwiftCode"><small>X</small></a></td>
+    <td>BIC/Swift Code</td>
+    <td>character</td>
+    <td>x(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: BIC/Swift Code
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>460</td>
+    <td>ClieOpLastSeqNum</td>
+    <td><a href="00-cross-c.html#ClieOpLastSeqNum"><small>X</small></a></td>
+    <td>ClieOp sequence number</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Last ClieOp sequence number used </td>
+  </tr>
+  <tr class="evenrow">
+    <td>470</td>
+    <td>ClieOpLastSeqNumDate</td>
+    <td><a href="00-cross-c.html#ClieOpLastSeqNumDate"><small>X</small></a></td>
+    <td>ClieOp sequence number date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Date last ClieOp  sequence number was updated</td>
+  </tr>
+  <tr class="oddrow">
+    <td>20</td>
+    <td>CompName</td>
+    <td><a href="00-cross-c.html#CompName"><small>X</small></a></td>
+    <td>Company</td>
+    <td>character</td>
+    <td>X(35)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Company":T99<br>D: Company Name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>CurrentPeriodNo</td>
+    <td><a href="00-cross-c.html#CurrentPeriodNo"><small>X</small></a></td>
+    <td>Period</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Current Period Number":T99<br>D: Current period number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>CurrentQuarterNo</td>
+    <td><a href="00-cross-c.html#CurrentQuarterNo"><small>X</small></a></td>
+    <td>Quarter</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Current Quarter Number":T99<br>D: Current quarter number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>CurrentYearNo</td>
+    <td><a href="00-cross-c.html#CurrentYearNo"><small>X</small></a></td>
+    <td>Year</td>
+    <td>integer</td>
+    <td>9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Current Year Number":T99<br>D: Current year</td>
+  </tr>
+  <tr class="evenrow">
+    <td>490</td>
+    <td>EIbanNumber</td>
+    <td><a href="00-cross-e.html#EIbanNumber"><small>X</small></a></td>
+    <td>IBAN Number</td>
+    <td>character</td>
+    <td>x(34)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Electronic IBAN Number
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>ExternalRef</td>
+    <td><a href="00-cross-e.html#ExternalRef"><small>X</small></a></td>
+    <td>External reference</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Company identifier for use by external systems":T99<br>D: Company identifier for use by external systems</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td><a href="compgroup.html">GroupCode</a></td>
+    <td><a href="00-cross-g.html#GroupCode"><small>X</small></a></td>
+    <td>Group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Group Code":T99<br>D: Group code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>LogoPath</td>
+    <td><a href="00-cross-l.html#LogoPath"><small>X</small></a></td>
+    <td>Company Logo</td>
+    <td>character</td>
+    <td>X(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Company Logo":T99<br>D: Company Logo path</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>NextBillNumber</td>
+    <td><a href="00-cross-n.html#NextBillNumber"><small>X</small></a></td>
+    <td>Next  bill number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Next Bill Number":T99<br>D: Next bill number for this company.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>NextBOLNumber</td>
+    <td><a href="00-cross-n.html#NextBOLNumber"><small>X</small></a></td>
+    <td>Next bill of lading number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Next Bill of Lading Number":T99<br>D: Next bill of lading number for this plant.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>NextCreditNumber</td>
+    <td><a href="00-cross-n.html#NextCreditNumber"><small>X</small></a></td>
+    <td>Next credit number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Next Credit Note Number":T99<br>D: Next credit note number for this company.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>NextDraftBillNumber</td>
+    <td><a href="00-cross-n.html#NextDraftBillNumber"><small>X</small></a></td>
+    <td>Next  draft bill number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Next Draft Bill Number":T99<br>D: Next draft bill number for this company.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>NextDraftCreditNumber</td>
+    <td><a href="00-cross-n.html#NextDraftCreditNumber"><small>X</small></a></td>
+    <td>Next draft credit number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Next Draft Credit Note Number":T99<br>D: Next draft credit note number for this company.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>NextJobNumber</td>
+    <td><a href="00-cross-n.html#NextJobNumber"><small>X</small></a></td>
+    <td>Next job number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Next Job Number":T99<br>D: Next job number for this plant.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>NextPONumber</td>
+    <td><a href="00-cross-n.html#NextPONumber"><small>X</small></a></td>
+    <td>Next purchase order number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Next Automatic Purchase Order Number":T99<br>D: Next purchase order number for this company.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>NextShipReqNumber</td>
+    <td><a href="00-cross-n.html#NextShipReqNumber"><small>X</small></a></td>
+    <td>Next shipping request number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Next Shipping Request Number":T99<br>D: Next shipping request number for this plant.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>NextSONumber</td>
+    <td><a href="00-cross-n.html#NextSONumber"><small>X</small></a></td>
+    <td>Next sales order number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Next Automatic Sales Order Number":T99<br>D: Next sales order number for this plant.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>370</td>
+    <td>OACompany</td>
+    <td><a href="00-cross-o.html#OACompany"><small>X</small></a></td>
+    <td>Open Accounts company</td>
+    <td>integer</td>
+    <td>&gt;&gt;99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Open Accounts Company":T99<br>D: The Open Accounts company associated with this Pecas company.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>520</td>
+    <td>SEPAFileFormat</td>
+    <td><a href="00-cross-s.html#SEPAFileFormat"><small>X</small></a></td>
+    <td>SEPA file format</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+  <i>tt</i> "File format to be used in SEPA export":T99<br>D: 0 = Standard</td>
+  </tr>
+  <tr class="evenrow">
+    <td>510</td>
+    <td>SEPAUserNum</td>
+    <td><a href="00-cross-s.html#SEPAUserNum"><small>X</small></a></td>
+    <td>SEPA User Number</td>
+    <td>character</td>
+    <td>x(35)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "User number for SEPA file":T99<br>D: SEPA user number issued by SEPA service provider</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>310</td>
+    <td>VATQtrEnd</td>
+    <td><a href="00-cross-v.html#VATQtrEnd"><small>X</small></a></td>
+    <td>VAT quarter end</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "VAT Quarter End Date":T99<br>D: VAT Quarter End Date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>360</td>
+    <td>VatRegNo</td>
+    <td><a href="00-cross-v.html#VatRegNo"><small>X</small></a></td>
+    <td>VAT registration number</td>
+    <td>character</td>
+    <td>X(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "VAT Registration Number":T99<br>D: VAT Registration Number</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>CompName</td>
+    <td><a href="00-cross-c.html#CompName"><small>X</small></a></td>
+    <td>Company</td>
+    <td>character</td>
+    <td>X(35)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Company":T99<br>D: Company Name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td><a href="systaddress.html">AddressNum</a></td>
+    <td><a href="00-cross-a.html#AddressNum"><small>X</small></a></td>
+    <td>Address number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Address Number":T99<br>D: Identifies the address of this company on the PV_Address table.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>CurrentYearNo</td>
+    <td><a href="00-cross-c.html#CurrentYearNo"><small>X</small></a></td>
+    <td>Year</td>
+    <td>integer</td>
+    <td>9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Current Year Number":T99<br>D: Current year</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>CurrentQuarterNo</td>
+    <td><a href="00-cross-c.html#CurrentQuarterNo"><small>X</small></a></td>
+    <td>Quarter</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Current Quarter Number":T99<br>D: Current quarter number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>CurrentPeriodNo</td>
+    <td><a href="00-cross-c.html#CurrentPeriodNo"><small>X</small></a></td>
+    <td>Period</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Current Period Number":T99<br>D: Current period number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>NextPONumber</td>
+    <td><a href="00-cross-n.html#NextPONumber"><small>X</small></a></td>
+    <td>Next purchase order number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Next Automatic Purchase Order Number":T99<br>D: Next purchase order number for this company.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>NextBillNumber</td>
+    <td><a href="00-cross-n.html#NextBillNumber"><small>X</small></a></td>
+    <td>Next  bill number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Next Bill Number":T99<br>D: Next bill number for this company.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>NextCreditNumber</td>
+    <td><a href="00-cross-n.html#NextCreditNumber"><small>X</small></a></td>
+    <td>Next credit number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Next Credit Note Number":T99<br>D: Next credit note number for this company.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>NextDraftBillNumber</td>
+    <td><a href="00-cross-n.html#NextDraftBillNumber"><small>X</small></a></td>
+    <td>Next  draft bill number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Next Draft Bill Number":T99<br>D: Next draft bill number for this company.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>NextDraftCreditNumber</td>
+    <td><a href="00-cross-n.html#NextDraftCreditNumber"><small>X</small></a></td>
+    <td>Next draft credit number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Next Draft Credit Note Number":T99<br>D: Next draft credit note number for this company.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>NextSONumber</td>
+    <td><a href="00-cross-n.html#NextSONumber"><small>X</small></a></td>
+    <td>Next sales order number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Next Automatic Sales Order Number":T99<br>D: Next sales order number for this plant.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>NextJobNumber</td>
+    <td><a href="00-cross-n.html#NextJobNumber"><small>X</small></a></td>
+    <td>Next job number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Next Job Number":T99<br>D: Next job number for this plant.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>NextShipReqNumber</td>
+    <td><a href="00-cross-n.html#NextShipReqNumber"><small>X</small></a></td>
+    <td>Next shipping request number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Next Shipping Request Number":T99<br>D: Next shipping request number for this plant.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>NextBOLNumber</td>
+    <td><a href="00-cross-n.html#NextBOLNumber"><small>X</small></a></td>
+    <td>Next bill of lading number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Next Bill of Lading Number":T99<br>D: Next bill of lading number for this plant.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td><a href="compgroup.html">GroupCode</a></td>
+    <td><a href="00-cross-g.html#GroupCode"><small>X</small></a></td>
+    <td>Group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Group Code":T99<br>D: Group code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>VATQtrEnd</td>
+    <td><a href="00-cross-v.html#VATQtrEnd"><small>X</small></a></td>
+    <td>VAT quarter end</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "VAT Quarter End Date":T99<br>D: VAT Quarter End Date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>BaseCurrCode</td>
+    <td><a href="00-cross-b.html#BaseCurrCode"><small>X</small></a></td>
+    <td>Base currency code</td>
+    <td>character</td>
+    <td>X(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Base Currency Code":T99<br>D: Base currency code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td><a href="systbank.html">BankCode</a></td>
+    <td><a href="00-cross-b.html#BankCode"><small>X</small></a></td>
+    <td>Bank code</td>
+    <td>character</td>
+    <td>99-99-99</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Bank Sort Code":T99<br>D: Bank code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>BankAccNum</td>
+    <td><a href="00-cross-b.html#BankAccNum"><small>X</small></a></td>
+    <td>Bank account number</td>
+    <td>integer</td>
+    <td>&gt;&gt;99999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Bank Account Number":T99<br>D: Bank account number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>BankAccName</td>
+    <td><a href="00-cross-b.html#BankAccName"><small>X</small></a></td>
+    <td>Bank account name</td>
+    <td>character</td>
+    <td>x(35)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Bank Account Name":T99<br>D: Bank Account Name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>VatRegNo</td>
+    <td><a href="00-cross-v.html#VatRegNo"><small>X</small></a></td>
+    <td>VAT registration number</td>
+    <td>character</td>
+    <td>X(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "VAT Registration Number":T99<br>D: VAT Registration Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>OACompany</td>
+    <td><a href="00-cross-o.html#OACompany"><small>X</small></a></td>
+    <td>Open Accounts company</td>
+    <td>integer</td>
+    <td>&gt;&gt;99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Open Accounts Company":T99<br>D: The Open Accounts company associated with this Pecas company.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>BACSUserNum</td>
+    <td><a href="00-cross-b.html#BACSUserNum"><small>X</small></a></td>
+    <td>BACS User Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Bacs user number issued by BACS service provider</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>BACSDriveLetter</td>
+    <td><a href="00-cross-b.html#BACSDriveLetter"><small>X</small></a></td>
+    <td>Drive letter</td>
+    <td>character</td>
+    <td>x</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Drive letter for BACS output directory/file</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>BACSDirectory</td>
+    <td><a href="00-cross-b.html#BACSDirectory"><small>X</small></a></td>
+    <td>Output directory</td>
+    <td>character</td>
+    <td>x(50)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Directory for BACS output file</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>BACSFileName</td>
+    <td><a href="00-cross-b.html#BACSFileName"><small>X</small></a></td>
+    <td>File name</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default BACS output file name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>BACSFileFormat</td>
+    <td><a href="00-cross-b.html#BACSFileFormat"><small>X</small></a></td>
+    <td>BACS file format</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Standard</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>BACSBlockSize</td>
+    <td><a href="00-cross-b.html#BACSBlockSize"><small>X</small></a></td>
+    <td>Block size</td>
+    <td>integer</td>
+    <td>zzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default BACS output file block size</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>LogoPath</td>
+    <td><a href="00-cross-l.html#LogoPath"><small>X</small></a></td>
+    <td>Company Logo</td>
+    <td>character</td>
+    <td>X(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Company Logo":T99<br>D: Company Logo path</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>AllowCanadianTaxCodes</td>
+    <td><a href="00-cross-a.html#AllowCanadianTaxCodes"><small>X</small></a></td>
+    <td>Allow Canadian tax codes</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>ClieOpLastSeqNum</td>
+    <td><a href="00-cross-c.html#ClieOpLastSeqNum"><small>X</small></a></td>
+    <td>ClieOp sequence number</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Last ClieOp sequence number used </td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>ClieOpLastSeqNumDate</td>
+    <td><a href="00-cross-c.html#ClieOpLastSeqNumDate"><small>X</small></a></td>
+    <td>ClieOp sequence number date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Date last ClieOp  sequence number was updated</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>BICSwiftCode</td>
+    <td><a href="00-cross-b.html#BICSwiftCode"><small>X</small></a></td>
+    <td>BIC/Swift Code</td>
+    <td>character</td>
+    <td>x(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: BIC/Swift Code
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>EIbanNumber</td>
+    <td><a href="00-cross-e.html#EIbanNumber"><small>X</small></a></td>
+    <td>IBAN Number</td>
+    <td>character</td>
+    <td>x(34)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Electronic IBAN Number
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>500</td>
+    <td>BankCountry</td>
+    <td><a href="00-cross-b.html#BankCountry"><small>X</small></a></td>
+    <td>Banking Country</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Country code for country in which the bank is located.   Must be from the approved standard country list 
+
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>510</td>
+    <td>SEPAUserNum</td>
+    <td><a href="00-cross-s.html#SEPAUserNum"><small>X</small></a></td>
+    <td>SEPA User Number</td>
+    <td>character</td>
+    <td>x(35)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "User number for SEPA file":T99<br>D: SEPA user number issued by SEPA service provider</td>
+  </tr>
+  <tr class="evenrow">
+    <td>520</td>
+    <td>SEPAFileFormat</td>
+    <td><a href="00-cross-s.html#SEPAFileFormat"><small>X</small></a></td>
+    <td>SEPA file format</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+  <i>tt</i> "File format to be used in SEPA export":T99<br>D: 0 = Standard</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>ExternalRef</td>
+    <td><a href="00-cross-e.html#ExternalRef"><small>X</small></a></td>
+    <td>External reference</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Company identifier for use by external systems":T99<br>D: Company identifier for use by external systems</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>CompNum</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>CompName</td>
+    <td>  U     </td>
+    <td>CompName (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>ExternalRef</td>
+    <td>        </td>
+    <td>ExternalRef (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>OACompany</td>
+    <td>        </td>
+    <td>OACompany (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 5-2-2020 16:47</small></i></td></tr>
+</table>
+</body>
+</html>

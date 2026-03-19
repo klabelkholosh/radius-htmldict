@@ -1,0 +1,2462 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_XLToolSpec</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="pv_xltools.html">PV_XLTools</a></td>
+    <td class="navbar" style="width:20%;">  <a href="xlnkxltlspcr.html">PV_XLToolSpecColours</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_XLToolSpec</h1>
+<p>XLink ToolSpec Records</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Medium</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> xlnkxltlspec      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> Tool specification      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>AniloxType</td>
+    <td><a href="00-cross-a.html#AniloxType"><small>X</small></a></td>
+    <td>Anilox type</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Anilox type":T99<br>D: Anilox type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1010</td>
+    <td>ApplicationType</td>
+    <td><a href="00-cross-a.html#ApplicationType"><small>X</small></a></td>
+    <td>Application Type</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Application type of integration
+0 - Not Selected
+1 - Esko
+2 - Kodak
+3 - Fiery XF
+4 - Printflow
+5 - Portal
+6 - ECRM</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>ApprovalStatus</td>
+    <td><a href="00-cross-a.html#ApprovalStatus"><small>X</small></a></td>
+    <td>Approval status</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Approval status":T99<br>D: Approval status: 0=Blank,1=Waiting approval,2=Waiting supplier approval, 10=Approved</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>ApprovedBy</td>
+    <td><a href="00-cross-a.html#ApprovedBy"><small>X</small></a></td>
+    <td>Approved by</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Approved by":T99<br>D: User code of approving user</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>ApprovedDate</td>
+    <td><a href="00-cross-a.html#ApprovedDate"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/9999</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Date approved":T99<br>D: Date approved</td>
+  </tr>
+  <tr class="evenrow">
+    <td>450</td>
+    <td>BatchOrdered</td>
+    <td><a href="00-cross-b.html#BatchOrdered"><small>X</small></a></td>
+    <td>On order</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "On order":T99<br>D: Batch tools on order</td>
+  </tr>
+  <tr class="oddrow">
+    <td>440</td>
+    <td>BatchQty</td>
+    <td><a href="00-cross-b.html#BatchQty"><small>X</small></a></td>
+    <td>Quantity</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>  <i>tt</i> "Quantity":T99<br>D: Batch tool quantity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>680</td>
+    <td>caliper</td>
+    <td><a href="00-cross-c.html#caliper"><small>X</small></a></td>
+    <td>Caliper</td>
+    <td>decimal-4</td>
+    <td>zzzzzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 11 BY 1
+<i>tt</i> 'Caliper':T99<br>D: Caliper</td>
+  </tr>
+  <tr class="oddrow">
+    <td>760</td>
+    <td>CaliperMax</td>
+    <td><a href="00-cross-c.html#CaliperMax"><small>X</small></a></td>
+    <td>Max</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "The maximum caliper limit for this die":T99<br>D: The maximum caliper limit for this die.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>750</td>
+    <td>CaliperMin</td>
+    <td><a href="00-cross-c.html#CaliperMin"><small>X</small></a></td>
+    <td>Min</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "The minimum caliper limit for this die":T99<br>D: The minimum caliper limit for this die</td>
+  </tr>
+  <tr class="oddrow">
+    <td>380</td>
+    <td>CellDepth</td>
+    <td><a href="00-cross-c.html#CellDepth"><small>X</small></a></td>
+    <td>Cell depth</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cell depth":T99<br>D: Cell depth</td>
+  </tr>
+  <tr class="evenrow">
+    <td>730</td>
+    <td>CheckGauges</td>
+    <td><a href="00-cross-c.html#CheckGauges"><small>X</small></a></td>
+    <td>Check gauges</td>
+    <td>integer</td>
+    <td>zzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Check gauges":T99<br>D: Check gauges (Print cylinders only)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>620</td>
+    <td>ColorProfileCode</td>
+    <td><a href="00-cross-c.html#ColorProfileCode"><small>X</small></a></td>
+    <td>Color profile code</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Color profile code":T99<br>D: Color profile code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>310</td>
+    <td>Comments</td>
+    <td><a href="00-cross-c.html#Comments"><small>X</small></a></td>
+    <td>Special instructions</td>
+    <td>character</td>
+    <td>X(500)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Special instructions":T99<br>D: Special instructions</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>980</td>
+    <td>CorBlankDimA</td>
+    <td><a href="00-cross-c.html#CorBlankDimA"><small>X</small></a></td>
+    <td>Blank Dim A</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Blank Dim A":T99<br>D: Corrugated blank corr dimension (deckle)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>990</td>
+    <td>CorBlankDimB</td>
+    <td><a href="00-cross-c.html#CorBlankDimB"><small>X</small></a></td>
+    <td>Blank Dim B</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Blank Dim B":T99<br>D: Corrugated blank cutoff dimension (chop)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>950</td>
+    <td>CorDimA</td>
+    <td><a href="00-cross-c.html#CorDimA"><small>X</small></a></td>
+    <td>Width</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Container Width Dimension":T99<br>D: Container Width Dimension</td>
+  </tr>
+  <tr class="oddrow">
+    <td>960</td>
+    <td>CorDimB</td>
+    <td><a href="00-cross-c.html#CorDimB"><small>X</small></a></td>
+    <td>Length</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Container Length Dimension":T99<br>D: Container Length Dimension</td>
+  </tr>
+  <tr class="evenrow">
+    <td>970</td>
+    <td>CorDimC</td>
+    <td><a href="00-cross-c.html#CorDimC"><small>X</small></a></td>
+    <td>Depth</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Container Depth Dimension":T99<br>D: Container Depth Dimension</td>
+  </tr>
+  <tr class="oddrow">
+    <td>550</td>
+    <td>CornerNumber</td>
+    <td><a href="00-cross-c.html#CornerNumber"><small>X</small></a></td>
+    <td>Number</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Number"</td>
+  </tr>
+  <tr class="evenrow">
+    <td>540</td>
+    <td>CornerRadius</td>
+    <td><a href="00-cross-c.html#CornerRadius"><small>X</small></a></td>
+    <td>Corner radius</td>
+    <td>decimal-6</td>
+    <td>zzz9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Corner Radius":T99<br>D: Corner Radius</td>
+  </tr>
+  <tr class="oddrow">
+    <td>880</td>
+    <td>CreatedFromJob</td>
+    <td><a href="00-cross-c.html#CreatedFromJob"><small>X</small></a></td>
+    <td>Created from job</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Created from job":T99<br>D: Created from job</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>CreationDate</td>
+    <td><a href="00-cross-c.html#CreationDate"><small>X</small></a></td>
+    <td>Creation date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Date record created":T99<br>D: Date record created</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>CreationTime</td>
+    <td><a href="00-cross-c.html#CreationTime"><small>X</small></a></td>
+    <td>Creation time</td>
+    <td>character</td>
+    <td>X(5)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Creation Time":T99<br>D: Creation time of day in HH:MM format</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>CreationTimeSecs</td>
+    <td><a href="00-cross-c.html#CreationTimeSecs"><small>X</small></a></td>
+    <td>Creation time seconds</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Creation time of day in seconds after midnight format</td>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>CustCode</td>
+    <td><a href="00-cross-c.html#CustCode"><small>X</small></a></td>
+    <td>Customer code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Customer Code":T99<br>D: Customer code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>430</td>
+    <td>CutLength</td>
+    <td><a href="00-cross-c.html#CutLength"><small>X</small></a></td>
+    <td>Cut length</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cut length":T99<br>D: Cut length</td>
+  </tr>
+  <tr class="oddrow">
+    <td>340</td>
+    <td>CutSheet</td>
+    <td><a href="00-cross-c.html#CutSheet"><small>X</small></a></td>
+    <td>Cut sheet</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cut sheet":T99<br>D: Cut sheet: 0 =No, 3=Cut sheet</td>
+  </tr>
+  <tr class="evenrow">
+    <td>350</td>
+    <td>CutsheetDimA</td>
+    <td><a href="00-cross-c.html#CutsheetDimA"><small>X</small></a></td>
+    <td>Sheet size</td>
+    <td>decimal-4</td>
+    <td>zzzzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cut sheet width":T99<br>D: Cut sheet width</td>
+  </tr>
+  <tr class="oddrow">
+    <td>360</td>
+    <td>CutsheetDimB</td>
+    <td><a href="00-cross-c.html#CutsheetDimB"><small>X</small></a></td>
+    <td>Sheet size</td>
+    <td>decimal-4</td>
+    <td>zzzzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cut sheet depth":T99<br>D: Cut sheet depth</td>
+  </tr>
+  <tr class="evenrow">
+    <td>510</td>
+    <td>CutterType</td>
+    <td><a href="00-cross-c.html#CutterType"><small>X</small></a></td>
+    <td>Die type</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Die type":T99<br>D: Die type</td>
+  </tr>
+  <tr class="oddrow">
+    <td>740</td>
+    <td>CylinderType</td>
+    <td><a href="00-cross-c.html#CylinderType"><small>X</small></a></td>
+    <td>Cylinder type</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cylinder type":T99<br>D: Cylinder type: - 0=Hard case coated, 1=Aluminum, 2=Rubber coated, 3=Seamless, 4=Cartridge, 5=Magnetic</td>
+  </tr>
+  <tr class="evenrow">
+    <td>870</td>
+    <td>Dark</td>
+    <td><a href="00-cross-d.html#Dark"><small>X</small></a></td>
+    <td>Dark</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Dark tolerance sample":T99<br>D: Dark tolerance sample
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>DieType</td>
+    <td><a href="00-cross-d.html#DieType"><small>X</small></a></td>
+    <td>Die type</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Die type":T99<br>D: Die type:
+0 = Not Set / Applicable
+20 = Flat
+30 = Rotary
+31 = Rotary Gearless
+32 = Rotary + Flat</td>
+  </tr>
+  <tr class="evenrow">
+    <td>10</td>
+    <td>Direction</td>
+    <td><a href="00-cross-d.html#Direction"><small>X</small></a></td>
+    <td>Direction</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Record direction":T99<br>D: 0 = Exported from Vision
+1 = For Import to Vision</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>Drawing</td>
+    <td><a href="00-cross-d.html#Drawing"><small>X</small></a></td>
+    <td>Drawing</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Drawing reference":T99<br>D: Drawing reference</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>ErrorMessage</td>
+    <td><a href="00-cross-e.html#ErrorMessage"><small>X</small></a></td>
+    <td>Error message</td>
+    <td>character</td>
+    <td>X(2000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>e</i> <i>sz</i> 40 BY 8 <i>tt</i> "Error Message":T99<br>D: Reason for rejection by target system.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>670</td>
+    <td>ExposureCurve</td>
+    <td><a href="00-cross-e.html#ExposureCurve"><small>X</small></a></td>
+    <td>Exposure curve</td>
+    <td>decimal-3</td>
+    <td>&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Exposure curve":t99<br>D: Exposure curve</td>
+  </tr>
+  <tr class="evenrow">
+    <td>810</td>
+    <td>Family</td>
+    <td><a href="00-cross-f.html#Family"><small>X</small></a></td>
+    <td>Family</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Family":T99<br>D: Family for this colour control card</td>
+  </tr>
+  <tr class="oddrow">
+    <td>900</td>
+    <td>FluteCode1</td>
+    <td><a href="00-cross-f.html#FluteCode1"><small>X</small></a></td>
+    <td>Flute</td>
+    <td>character</td>
+    <td>x(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "First flute <i>sz</i> code":T99<br>D: First flute size code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>910</td>
+    <td>FluteCode2</td>
+    <td><a href="00-cross-f.html#FluteCode2"><small>X</small></a></td>
+    <td>Flute</td>
+    <td>character</td>
+    <td>x(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Second flute <i>sz</i> code":T99<br>D: Second flute size code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>920</td>
+    <td>FluteCode3</td>
+    <td><a href="00-cross-f.html#FluteCode3"><small>X</small></a></td>
+    <td>Flute</td>
+    <td>character</td>
+    <td>x(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Third flute <i>sz</i> code":T99<br>D: Third flute size code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>930</td>
+    <td>FluteCode4</td>
+    <td><a href="00-cross-f.html#FluteCode4"><small>X</small></a></td>
+    <td>Flute</td>
+    <td>character</td>
+    <td>x(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Fourth flute <i>sz</i> code":T99<br>D: Fourth flute size code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>GapAcross</td>
+    <td><a href="00-cross-g.html#GapAcross"><small>X</small></a></td>
+    <td>Gap Across</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Gap across":T99<br>D: Gap across</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>GapDown</td>
+    <td><a href="00-cross-g.html#GapDown"><small>X</small></a></td>
+    <td>Down</td>
+    <td>decimal-6</td>
+    <td>&gt;&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Gap down":T99<br>D: Gap down</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>GearCode</td>
+    <td><a href="00-cross-g.html#GearCode"><small>X</small></a></td>
+    <td>Gear code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Gear code":T99<br>D: Gear code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>700</td>
+    <td>GearLocation</td>
+    <td><a href="00-cross-g.html#GearLocation"><small>X</small></a></td>
+    <td>Gear location</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Gear location:- 0=Operator Side, 1=Drive Gear Side, 2=Reversible
+(Print Cylinders only)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>690</td>
+    <td>GearType</td>
+    <td><a href="00-cross-g.html#GearType"><small>X</small></a></td>
+    <td>Gear type</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Gear type":T99<br>D: Gear type:-
+0=Helical, 1=Spur</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>Geometry</td>
+    <td><a href="00-cross-g.html#Geometry"><small>X</small></a></td>
+    <td>Geometry</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Geometry":T99<br>D: Geometry</td>
+  </tr>
+  <tr class="oddrow">
+    <td>770</td>
+    <td>Grain</td>
+    <td><a href="00-cross-g.html#Grain"><small>X</small></a></td>
+    <td>Run as</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Run as: Long/Short grain ":T99<br>D: Sheet run as:
+0 = Long grain
+1 = Short grain</td>
+  </tr>
+  <tr class="evenrow">
+    <td>840</td>
+    <td>InkType</td>
+    <td><a href="00-cross-i.html#InkType"><small>X</small></a></td>
+    <td>Ink Type</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Ink type":T99<br>D: Ink type</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>Layout</td>
+    <td><a href="00-cross-l.html#Layout"><small>X</small></a></td>
+    <td>Layout</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Layout reference":T99<br>D: Layout reference</td>
+  </tr>
+  <tr class="oddrow">
+    <td>940</td>
+    <td>LegacyCode</td>
+    <td><a href="00-cross-l.html#LegacyCode"><small>X</small></a></td>
+    <td>Legacy code</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Legacy Code":T99<br>D: Legacy Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>850</td>
+    <td>Light</td>
+    <td><a href="00-cross-l.html#Light"><small>X</small></a></td>
+    <td>Light</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Light tolerance sample":T99<br>D: Light tolerance sample
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>820</td>
+    <td>LightNorm</td>
+    <td><a href="00-cross-l.html#LightNorm"><small>X</small></a></td>
+    <td>Light norm.</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Light norm.":T99<br>D: Light norm. value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>500</td>
+    <td>LinerWeight</td>
+    <td><a href="00-cross-l.html#LinerWeight"><small>X</small></a></td>
+    <td>Liner weight</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Liner weight":T99<br>D: Liner weight</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>LineScreen</td>
+    <td><a href="00-cross-l.html#LineScreen"><small>X</small></a></td>
+    <td>Line screen</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Line screen":T99<br>D: Line screen</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>LinkFile1</td>
+    <td><a href="00-cross-l.html#LinkFile1"><small>X</small></a></td>
+    <td>Link file</td>
+    <td>character</td>
+    <td>X(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "File name linked to this Tool specification":T99<br>D: File name linked to this tool spec, used to run an external file via windows</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>LinkFile2</td>
+    <td><a href="00-cross-l.html#LinkFile2"><small>X</small></a></td>
+    <td>Link file</td>
+    <td>character</td>
+    <td>X(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "File name linked to this Tool specification":T99<br>D: File name linked to this tool spec, used to run an external file via windows</td>
+  </tr>
+  <tr class="evenrow">
+    <td>790</td>
+    <td>MarginLeft</td>
+    <td><a href="00-cross-m.html#MarginLeft"><small>X</small></a></td>
+    <td>Left margin</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Margin left":T99<br>D: Left margin</td>
+  </tr>
+  <tr class="oddrow">
+    <td>800</td>
+    <td>MarginRight</td>
+    <td><a href="00-cross-m.html#MarginRight"><small>X</small></a></td>
+    <td>Right margin</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Margin right":T99<br>D: Right margin</td>
+  </tr>
+  <tr class="evenrow">
+    <td>640</td>
+    <td>MaterialType</td>
+    <td><a href="00-cross-m.html#MaterialType"><small>X</small></a></td>
+    <td>Material type</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Material type":T99<br>D: Material type</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>MinDepth</td>
+    <td><a href="00-cross-m.html#MinDepth"><small>X</small></a></td>
+    <td>Min. depth</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Min. depth":T99<br>D: Minimum depth of sheet or repeat on web</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>MinWidth</td>
+    <td><a href="00-cross-m.html#MinWidth"><small>X</small></a></td>
+    <td>Min. width</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Min. width":T99<br>D: Minimum width of sheet or web</td>
+  </tr>
+  <tr class="oddrow">
+    <td>600</td>
+    <td>NumberAcross</td>
+    <td><a href="00-cross-n.html#NumberAcross"><small>X</small></a></td>
+    <td>Number Across</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number across":T99<br>D: Number across</td>
+  </tr>
+  <tr class="evenrow">
+    <td>610</td>
+    <td>NumberDown</td>
+    <td><a href="00-cross-n.html#NumberDown"><small>X</small></a></td>
+    <td>Down</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number down":T99<br>D: Number down</td>
+  </tr>
+  <tr class="oddrow">
+    <td>780</td>
+    <td>NumberDownPrint</td>
+    <td><a href="00-cross-n.html#NumberDownPrint"><small>X</small></a></td>
+    <td>Print down</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number down print":T99<br>D: Number down print additional details on label die</td>
+  </tr>
+  <tr class="evenrow">
+    <td>710</td>
+    <td>NumberofBearers</td>
+    <td><a href="00-cross-n.html#NumberofBearers"><small>X</small></a></td>
+    <td># of Bearers</td>
+    <td>integer</td>
+    <td>zzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Bearers":T99<br>D: Bearers (Print Cylinders only)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>720</td>
+    <td>NumberofGears</td>
+    <td><a href="00-cross-n.html#NumberofGears"><small>X</small></a></td>
+    <td># of Gears</td>
+    <td>integer</td>
+    <td>zzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of gears":T99<br>D: Gears (Print Cylinders only)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>490</td>
+    <td>NumberUp</td>
+    <td><a href="00-cross-n.html#NumberUp"><small>X</small></a></td>
+    <td>Number up</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number up":T99<br>D: Number up</td>
+  </tr>
+  <tr class="oddrow">
+    <td>570</td>
+    <td>OpeningPerc</td>
+    <td><a href="00-cross-o.html#OpeningPerc"><small>X</small></a></td>
+    <td>Opening %</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>   <i>tt</i> "Opening %":t99<br>D: Opening %</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1000</td>
+    <td>PFRequired</td>
+    <td><a href="00-cross-p.html#PFRequired"><small>X</small></a></td>
+    <td>Printflow required</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>630</td>
+    <td>PlateType</td>
+    <td><a href="00-cross-p.html#PlateType"><small>X</small></a></td>
+    <td>Plate type</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plate type":T99<br>D: Plate type (item code for item where estimate use = plates)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>PressSize</td>
+    <td><a href="00-cross-p.html#PressSize"><small>X</small></a></td>
+    <td>Press Size</td>
+    <td>decimal-4</td>
+    <td>&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>   <i>tt</i> "Press <i>sz</i>":u</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>PressType</td>
+    <td><a href="00-cross-p.html#PressType"><small>X</small></a></td>
+    <td>Press type</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Press type":T99<br>D: Press type - user defined lookup</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>RecordStatus</td>
+    <td><a href="00-cross-r.html#RecordStatus"><small>X</small></a></td>
+    <td>Record status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Record status":T99<br>D: 0 = Not processed ; 1 = Processed OK ; 9 = Rejected</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>RecordType</td>
+    <td><a href="00-cross-r.html#RecordType"><small>X</small></a></td>
+    <td>Record type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Record type (Add/Modify/Delete)":T99<br>D: 0 = Add ; 1= Modify ; 2 = Delete</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>RepeatGap</td>
+    <td><a href="00-cross-r.html#RepeatGap"><small>X</small></a></td>
+    <td>Repeat gap</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Repeat gap":T99<br>D: Repeat gap</td>
+  </tr>
+  <tr class="oddrow">
+    <td>580</td>
+    <td>ScreenAngle</td>
+    <td><a href="00-cross-s.html#ScreenAngle"><small>X</small></a></td>
+    <td>Screen Angle</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Screen Angle":t99<br>D: Screen Angle</td>
+  </tr>
+  <tr class="evenrow">
+    <td>590</td>
+    <td>ScreenheadType</td>
+    <td><a href="00-cross-s.html#ScreenheadType"><small>X</small></a></td>
+    <td>Screen Head Type</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Screen Head Type":t99<br>D: Screen Head Type</td>
+  </tr>
+  <tr class="oddrow">
+    <td>560</td>
+    <td>ScreenMesh</td>
+    <td><a href="00-cross-s.html#ScreenMesh"><small>X</small></a></td>
+    <td>Screen Mesh</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>   <i>tt</i> "Screen Mesh":t99<br>D: Screen Mesh</td>
+  </tr>
+  <tr class="evenrow">
+    <td>650</td>
+    <td>ScreenRuling</td>
+    <td><a href="00-cross-s.html#ScreenRuling"><small>X</small></a></td>
+    <td>Screen ruling</td>
+    <td>decimal-3</td>
+    <td>&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Screen ruling":t99<br>D: Screen Ruling</td>
+  </tr>
+  <tr class="oddrow">
+    <td>660</td>
+    <td>Screentype</td>
+    <td><a href="00-cross-s.html#Screentype"><small>X</small></a></td>
+    <td>Screen type</td>
+    <td>decimal-3</td>
+    <td>&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Screen type":t99<br>D: Screen type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>520</td>
+    <td>Shape</td>
+    <td><a href="00-cross-s.html#Shape"><small>X</small></a></td>
+    <td>Shape</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shape":T99<br>D: Shape</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>SizeAcross</td>
+    <td><a href="00-cross-s.html#SizeAcross"><small>X</small></a></td>
+    <td>Size Across</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "<i>sz</i> across":T99<br>D: Size across</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>SizeDown</td>
+    <td><a href="00-cross-s.html#SizeDown"><small>X</small></a></td>
+    <td>Down</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "<i>sz</i> down":T99<br>D: Size down</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>SpecCode</td>
+    <td><a href="00-cross-s.html#SpecCode"><small>X</small></a></td>
+    <td>Specification code</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool specification code":T99<br>D: Tool specification code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>SpecName</td>
+    <td><a href="00-cross-s.html#SpecName"><small>X</small></a></td>
+    <td>Name</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool specification name":T99<br>D: Tool specification name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>860</td>
+    <td>Standard</td>
+    <td><a href="00-cross-s.html#Standard"><small>X</small></a></td>
+    <td>Standard</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Light tolerance sample":T99<br>D: Standard colour sample
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>530</td>
+    <td>SteelTypeCode</td>
+    <td><a href="00-cross-s.html#SteelTypeCode"><small>X</small></a></td>
+    <td>Steel Code</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Steel Code"</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>Streams</td>
+    <td><a href="00-cross-s.html#Streams"><small>X</small></a></td>
+    <td>Number of streams</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of streams":T99<br>D: Number of streams</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>StreamsNoAcross</td>
+    <td><a href="00-cross-s.html#StreamsNoAcross"><small>X</small></a></td>
+    <td>Number across stream</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number across stream":T99<br>D: Number across stream</td>
+  </tr>
+  <tr class="oddrow">
+    <td>830</td>
+    <td>SubstrateType</td>
+    <td><a href="00-cross-s.html#SubstrateType"><small>X</small></a></td>
+    <td>Substrate type</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Substrate type":T99<br>D: Substrate type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>Teeth</td>
+    <td><a href="00-cross-t.html#Teeth"><small>X</small></a></td>
+    <td>Teeth</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of gear teeth in the circumference of the gear":T99<br>D: Number of teeth in the circumference of the gear</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>ToolTypeCode</td>
+    <td><a href="00-cross-t.html#ToolTypeCode"><small>X</small></a></td>
+    <td>Tool Type</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool type code":T99<br>D: Tool type code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>890</td>
+    <td>VarnishType</td>
+    <td><a href="00-cross-v.html#VarnishType"><small>X</small></a></td>
+    <td>Varnish Type</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Varnish type":T99<br>D: Varnish type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>390</td>
+    <td>Volume</td>
+    <td><a href="00-cross-v.html#Volume"><small>X</small></a></td>
+    <td>Volume (BCM)</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Volume (BCM)":T99<br>D: Volume (BCM)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>400</td>
+    <td>VolumeTol</td>
+    <td><a href="00-cross-v.html#VolumeTol"><small>X</small></a></td>
+    <td>Volume tolerance +/-</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Volume tolerance +/-":T99<br>D: Volume tolerance +/-</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>Direction</td>
+    <td><a href="00-cross-d.html#Direction"><small>X</small></a></td>
+    <td>Direction</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Record direction":T99<br>D: 0 = Exported from Vision
+1 = For Import to Vision</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>CreationDate</td>
+    <td><a href="00-cross-c.html#CreationDate"><small>X</small></a></td>
+    <td>Creation date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Date record created":T99<br>D: Date record created</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>CreationTimeSecs</td>
+    <td><a href="00-cross-c.html#CreationTimeSecs"><small>X</small></a></td>
+    <td>Creation time seconds</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Creation time of day in seconds after midnight format</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>CreationTime</td>
+    <td><a href="00-cross-c.html#CreationTime"><small>X</small></a></td>
+    <td>Creation time</td>
+    <td>character</td>
+    <td>X(5)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Creation Time":T99<br>D: Creation time of day in HH:MM format</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>RecordType</td>
+    <td><a href="00-cross-r.html#RecordType"><small>X</small></a></td>
+    <td>Record type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Record type (Add/Modify/Delete)":T99<br>D: 0 = Add ; 1= Modify ; 2 = Delete</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>RecordStatus</td>
+    <td><a href="00-cross-r.html#RecordStatus"><small>X</small></a></td>
+    <td>Record status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Record status":T99<br>D: 0 = Not processed ; 1 = Processed OK ; 9 = Rejected</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>ErrorMessage</td>
+    <td><a href="00-cross-e.html#ErrorMessage"><small>X</small></a></td>
+    <td>Error message</td>
+    <td>character</td>
+    <td>X(2000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>e</i> <i>sz</i> 40 BY 8 <i>tt</i> "Error Message":T99<br>D: Reason for rejection by target system.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>SpecCode</td>
+    <td><a href="00-cross-s.html#SpecCode"><small>X</small></a></td>
+    <td>Specification code</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool specification code":T99<br>D: Tool specification code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>SpecName</td>
+    <td><a href="00-cross-s.html#SpecName"><small>X</small></a></td>
+    <td>Name</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool specification name":T99<br>D: Tool specification name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>ToolTypeCode</td>
+    <td><a href="00-cross-t.html#ToolTypeCode"><small>X</small></a></td>
+    <td>Tool Type</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool type code":T99<br>D: Tool type code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>DieType</td>
+    <td><a href="00-cross-d.html#DieType"><small>X</small></a></td>
+    <td>Die type</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Die type":T99<br>D: Die type:
+0 = Not Set / Applicable
+20 = Flat
+30 = Rotary
+31 = Rotary Gearless
+32 = Rotary + Flat</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>PressType</td>
+    <td><a href="00-cross-p.html#PressType"><small>X</small></a></td>
+    <td>Press type</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Press type":T99<br>D: Press type - user defined lookup</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>GearCode</td>
+    <td><a href="00-cross-g.html#GearCode"><small>X</small></a></td>
+    <td>Gear code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Gear code":T99<br>D: Gear code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>Teeth</td>
+    <td><a href="00-cross-t.html#Teeth"><small>X</small></a></td>
+    <td>Teeth</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of gear teeth in the circumference of the gear":T99<br>D: Number of teeth in the circumference of the gear</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>SizeAcross</td>
+    <td><a href="00-cross-s.html#SizeAcross"><small>X</small></a></td>
+    <td>Size Across</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "<i>sz</i> across":T99<br>D: Size across</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>SizeDown</td>
+    <td><a href="00-cross-s.html#SizeDown"><small>X</small></a></td>
+    <td>Down</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "<i>sz</i> down":T99<br>D: Size down</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>GapAcross</td>
+    <td><a href="00-cross-g.html#GapAcross"><small>X</small></a></td>
+    <td>Gap Across</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Gap across":T99<br>D: Gap across</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>GapDown</td>
+    <td><a href="00-cross-g.html#GapDown"><small>X</small></a></td>
+    <td>Down</td>
+    <td>decimal-6</td>
+    <td>&gt;&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Gap down":T99<br>D: Gap down</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>RepeatGap</td>
+    <td><a href="00-cross-r.html#RepeatGap"><small>X</small></a></td>
+    <td>Repeat gap</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Repeat gap":T99<br>D: Repeat gap</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>MinWidth</td>
+    <td><a href="00-cross-m.html#MinWidth"><small>X</small></a></td>
+    <td>Min. width</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Min. width":T99<br>D: Minimum width of sheet or web</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>MinDepth</td>
+    <td><a href="00-cross-m.html#MinDepth"><small>X</small></a></td>
+    <td>Min. depth</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Min. depth":T99<br>D: Minimum depth of sheet or repeat on web</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>Layout</td>
+    <td><a href="00-cross-l.html#Layout"><small>X</small></a></td>
+    <td>Layout</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Layout reference":T99<br>D: Layout reference</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>Drawing</td>
+    <td><a href="00-cross-d.html#Drawing"><small>X</small></a></td>
+    <td>Drawing</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Drawing reference":T99<br>D: Drawing reference</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>ApprovalStatus</td>
+    <td><a href="00-cross-a.html#ApprovalStatus"><small>X</small></a></td>
+    <td>Approval status</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Approval status":T99<br>D: Approval status: 0=Blank,1=Waiting approval,2=Waiting supplier approval, 10=Approved</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>ApprovedBy</td>
+    <td><a href="00-cross-a.html#ApprovedBy"><small>X</small></a></td>
+    <td>Approved by</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Approved by":T99<br>D: User code of approving user</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>ApprovedDate</td>
+    <td><a href="00-cross-a.html#ApprovedDate"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/9999</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Date approved":T99<br>D: Date approved</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>CustCode</td>
+    <td><a href="00-cross-c.html#CustCode"><small>X</small></a></td>
+    <td>Customer code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Customer Code":T99<br>D: Customer code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>Comments</td>
+    <td><a href="00-cross-c.html#Comments"><small>X</small></a></td>
+    <td>Special instructions</td>
+    <td>character</td>
+    <td>X(500)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Special instructions":T99<br>D: Special instructions</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>StreamsNoAcross</td>
+    <td><a href="00-cross-s.html#StreamsNoAcross"><small>X</small></a></td>
+    <td>Number across stream</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number across stream":T99<br>D: Number across stream</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>Streams</td>
+    <td><a href="00-cross-s.html#Streams"><small>X</small></a></td>
+    <td>Number of streams</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of streams":T99<br>D: Number of streams</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>CutSheet</td>
+    <td><a href="00-cross-c.html#CutSheet"><small>X</small></a></td>
+    <td>Cut sheet</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cut sheet":T99<br>D: Cut sheet: 0 =No, 3=Cut sheet</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>CutsheetDimA</td>
+    <td><a href="00-cross-c.html#CutsheetDimA"><small>X</small></a></td>
+    <td>Sheet size</td>
+    <td>decimal-4</td>
+    <td>zzzzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cut sheet width":T99<br>D: Cut sheet width</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>CutsheetDimB</td>
+    <td><a href="00-cross-c.html#CutsheetDimB"><small>X</small></a></td>
+    <td>Sheet size</td>
+    <td>decimal-4</td>
+    <td>zzzzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cut sheet depth":T99<br>D: Cut sheet depth</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>LineScreen</td>
+    <td><a href="00-cross-l.html#LineScreen"><small>X</small></a></td>
+    <td>Line screen</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Line screen":T99<br>D: Line screen</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>CellDepth</td>
+    <td><a href="00-cross-c.html#CellDepth"><small>X</small></a></td>
+    <td>Cell depth</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cell depth":T99<br>D: Cell depth</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>Volume</td>
+    <td><a href="00-cross-v.html#Volume"><small>X</small></a></td>
+    <td>Volume (BCM)</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Volume (BCM)":T99<br>D: Volume (BCM)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>VolumeTol</td>
+    <td><a href="00-cross-v.html#VolumeTol"><small>X</small></a></td>
+    <td>Volume tolerance +/-</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Volume tolerance +/-":T99<br>D: Volume tolerance +/-</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>AniloxType</td>
+    <td><a href="00-cross-a.html#AniloxType"><small>X</small></a></td>
+    <td>Anilox type</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Anilox type":T99<br>D: Anilox type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>Geometry</td>
+    <td><a href="00-cross-g.html#Geometry"><small>X</small></a></td>
+    <td>Geometry</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Geometry":T99<br>D: Geometry</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>CutLength</td>
+    <td><a href="00-cross-c.html#CutLength"><small>X</small></a></td>
+    <td>Cut length</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cut length":T99<br>D: Cut length</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>BatchQty</td>
+    <td><a href="00-cross-b.html#BatchQty"><small>X</small></a></td>
+    <td>Quantity</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>  <i>tt</i> "Quantity":T99<br>D: Batch tool quantity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>BatchOrdered</td>
+    <td><a href="00-cross-b.html#BatchOrdered"><small>X</small></a></td>
+    <td>On order</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "On order":T99<br>D: Batch tools on order</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>LinkFile1</td>
+    <td><a href="00-cross-l.html#LinkFile1"><small>X</small></a></td>
+    <td>Link file</td>
+    <td>character</td>
+    <td>X(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "File name linked to this Tool specification":T99<br>D: File name linked to this tool spec, used to run an external file via windows</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>LinkFile2</td>
+    <td><a href="00-cross-l.html#LinkFile2"><small>X</small></a></td>
+    <td>Link file</td>
+    <td>character</td>
+    <td>X(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "File name linked to this Tool specification":T99<br>D: File name linked to this tool spec, used to run an external file via windows</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>PressSize</td>
+    <td><a href="00-cross-p.html#PressSize"><small>X</small></a></td>
+    <td>Press Size</td>
+    <td>decimal-4</td>
+    <td>&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>   <i>tt</i> "Press <i>sz</i>":u</td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>NumberUp</td>
+    <td><a href="00-cross-n.html#NumberUp"><small>X</small></a></td>
+    <td>Number up</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number up":T99<br>D: Number up</td>
+  </tr>
+  <tr class="evenrow">
+    <td>500</td>
+    <td>LinerWeight</td>
+    <td><a href="00-cross-l.html#LinerWeight"><small>X</small></a></td>
+    <td>Liner weight</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Liner weight":T99<br>D: Liner weight</td>
+  </tr>
+  <tr class="oddrow">
+    <td>510</td>
+    <td>CutterType</td>
+    <td><a href="00-cross-c.html#CutterType"><small>X</small></a></td>
+    <td>Die type</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Die type":T99<br>D: Die type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>520</td>
+    <td>Shape</td>
+    <td><a href="00-cross-s.html#Shape"><small>X</small></a></td>
+    <td>Shape</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shape":T99<br>D: Shape</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>SteelTypeCode</td>
+    <td><a href="00-cross-s.html#SteelTypeCode"><small>X</small></a></td>
+    <td>Steel Code</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Steel Code"</td>
+  </tr>
+  <tr class="evenrow">
+    <td>540</td>
+    <td>CornerRadius</td>
+    <td><a href="00-cross-c.html#CornerRadius"><small>X</small></a></td>
+    <td>Corner radius</td>
+    <td>decimal-6</td>
+    <td>zzz9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Corner Radius":T99<br>D: Corner Radius</td>
+  </tr>
+  <tr class="oddrow">
+    <td>550</td>
+    <td>CornerNumber</td>
+    <td><a href="00-cross-c.html#CornerNumber"><small>X</small></a></td>
+    <td>Number</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Number"</td>
+  </tr>
+  <tr class="evenrow">
+    <td>560</td>
+    <td>ScreenMesh</td>
+    <td><a href="00-cross-s.html#ScreenMesh"><small>X</small></a></td>
+    <td>Screen Mesh</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>   <i>tt</i> "Screen Mesh":t99<br>D: Screen Mesh</td>
+  </tr>
+  <tr class="oddrow">
+    <td>570</td>
+    <td>OpeningPerc</td>
+    <td><a href="00-cross-o.html#OpeningPerc"><small>X</small></a></td>
+    <td>Opening %</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>   <i>tt</i> "Opening %":t99<br>D: Opening %</td>
+  </tr>
+  <tr class="evenrow">
+    <td>580</td>
+    <td>ScreenAngle</td>
+    <td><a href="00-cross-s.html#ScreenAngle"><small>X</small></a></td>
+    <td>Screen Angle</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Screen Angle":t99<br>D: Screen Angle</td>
+  </tr>
+  <tr class="oddrow">
+    <td>590</td>
+    <td>ScreenheadType</td>
+    <td><a href="00-cross-s.html#ScreenheadType"><small>X</small></a></td>
+    <td>Screen Head Type</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Screen Head Type":t99<br>D: Screen Head Type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>600</td>
+    <td>NumberAcross</td>
+    <td><a href="00-cross-n.html#NumberAcross"><small>X</small></a></td>
+    <td>Number Across</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number across":T99<br>D: Number across</td>
+  </tr>
+  <tr class="oddrow">
+    <td>610</td>
+    <td>NumberDown</td>
+    <td><a href="00-cross-n.html#NumberDown"><small>X</small></a></td>
+    <td>Down</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number down":T99<br>D: Number down</td>
+  </tr>
+  <tr class="evenrow">
+    <td>620</td>
+    <td>ColorProfileCode</td>
+    <td><a href="00-cross-c.html#ColorProfileCode"><small>X</small></a></td>
+    <td>Color profile code</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Color profile code":T99<br>D: Color profile code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>630</td>
+    <td>PlateType</td>
+    <td><a href="00-cross-p.html#PlateType"><small>X</small></a></td>
+    <td>Plate type</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plate type":T99<br>D: Plate type (item code for item where estimate use = plates)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>640</td>
+    <td>MaterialType</td>
+    <td><a href="00-cross-m.html#MaterialType"><small>X</small></a></td>
+    <td>Material type</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Material type":T99<br>D: Material type</td>
+  </tr>
+  <tr class="oddrow">
+    <td>650</td>
+    <td>ScreenRuling</td>
+    <td><a href="00-cross-s.html#ScreenRuling"><small>X</small></a></td>
+    <td>Screen ruling</td>
+    <td>decimal-3</td>
+    <td>&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Screen ruling":t99<br>D: Screen Ruling</td>
+  </tr>
+  <tr class="evenrow">
+    <td>660</td>
+    <td>Screentype</td>
+    <td><a href="00-cross-s.html#Screentype"><small>X</small></a></td>
+    <td>Screen type</td>
+    <td>decimal-3</td>
+    <td>&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Screen type":t99<br>D: Screen type</td>
+  </tr>
+  <tr class="oddrow">
+    <td>670</td>
+    <td>ExposureCurve</td>
+    <td><a href="00-cross-e.html#ExposureCurve"><small>X</small></a></td>
+    <td>Exposure curve</td>
+    <td>decimal-3</td>
+    <td>&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Exposure curve":t99<br>D: Exposure curve</td>
+  </tr>
+  <tr class="evenrow">
+    <td>680</td>
+    <td>caliper</td>
+    <td><a href="00-cross-c.html#caliper"><small>X</small></a></td>
+    <td>Caliper</td>
+    <td>decimal-4</td>
+    <td>zzzzzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 11 BY 1
+<i>tt</i> 'Caliper':T99<br>D: Caliper</td>
+  </tr>
+  <tr class="oddrow">
+    <td>690</td>
+    <td>GearType</td>
+    <td><a href="00-cross-g.html#GearType"><small>X</small></a></td>
+    <td>Gear type</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Gear type":T99<br>D: Gear type:-
+0=Helical, 1=Spur</td>
+  </tr>
+  <tr class="evenrow">
+    <td>700</td>
+    <td>GearLocation</td>
+    <td><a href="00-cross-g.html#GearLocation"><small>X</small></a></td>
+    <td>Gear location</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Gear location:- 0=Operator Side, 1=Drive Gear Side, 2=Reversible
+(Print Cylinders only)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>710</td>
+    <td>NumberofBearers</td>
+    <td><a href="00-cross-n.html#NumberofBearers"><small>X</small></a></td>
+    <td># of Bearers</td>
+    <td>integer</td>
+    <td>zzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Bearers":T99<br>D: Bearers (Print Cylinders only)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>720</td>
+    <td>NumberofGears</td>
+    <td><a href="00-cross-n.html#NumberofGears"><small>X</small></a></td>
+    <td># of Gears</td>
+    <td>integer</td>
+    <td>zzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of gears":T99<br>D: Gears (Print Cylinders only)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>730</td>
+    <td>CheckGauges</td>
+    <td><a href="00-cross-c.html#CheckGauges"><small>X</small></a></td>
+    <td>Check gauges</td>
+    <td>integer</td>
+    <td>zzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Check gauges":T99<br>D: Check gauges (Print cylinders only)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>740</td>
+    <td>CylinderType</td>
+    <td><a href="00-cross-c.html#CylinderType"><small>X</small></a></td>
+    <td>Cylinder type</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cylinder type":T99<br>D: Cylinder type: - 0=Hard case coated, 1=Aluminum, 2=Rubber coated, 3=Seamless, 4=Cartridge, 5=Magnetic</td>
+  </tr>
+  <tr class="oddrow">
+    <td>750</td>
+    <td>CaliperMin</td>
+    <td><a href="00-cross-c.html#CaliperMin"><small>X</small></a></td>
+    <td>Min</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "The minimum caliper limit for this die":T99<br>D: The minimum caliper limit for this die</td>
+  </tr>
+  <tr class="evenrow">
+    <td>760</td>
+    <td>CaliperMax</td>
+    <td><a href="00-cross-c.html#CaliperMax"><small>X</small></a></td>
+    <td>Max</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "The maximum caliper limit for this die":T99<br>D: The maximum caliper limit for this die.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>770</td>
+    <td>Grain</td>
+    <td><a href="00-cross-g.html#Grain"><small>X</small></a></td>
+    <td>Run as</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Run as: Long/Short grain ":T99<br>D: Sheet run as:
+0 = Long grain
+1 = Short grain</td>
+  </tr>
+  <tr class="evenrow">
+    <td>780</td>
+    <td>NumberDownPrint</td>
+    <td><a href="00-cross-n.html#NumberDownPrint"><small>X</small></a></td>
+    <td>Print down</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number down print":T99<br>D: Number down print additional details on label die</td>
+  </tr>
+  <tr class="oddrow">
+    <td>790</td>
+    <td>MarginLeft</td>
+    <td><a href="00-cross-m.html#MarginLeft"><small>X</small></a></td>
+    <td>Left margin</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Margin left":T99<br>D: Left margin</td>
+  </tr>
+  <tr class="evenrow">
+    <td>800</td>
+    <td>MarginRight</td>
+    <td><a href="00-cross-m.html#MarginRight"><small>X</small></a></td>
+    <td>Right margin</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Margin right":T99<br>D: Right margin</td>
+  </tr>
+  <tr class="oddrow">
+    <td>810</td>
+    <td>Family</td>
+    <td><a href="00-cross-f.html#Family"><small>X</small></a></td>
+    <td>Family</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Family":T99<br>D: Family for this colour control card</td>
+  </tr>
+  <tr class="evenrow">
+    <td>820</td>
+    <td>LightNorm</td>
+    <td><a href="00-cross-l.html#LightNorm"><small>X</small></a></td>
+    <td>Light norm.</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Light norm.":T99<br>D: Light norm. value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>830</td>
+    <td>SubstrateType</td>
+    <td><a href="00-cross-s.html#SubstrateType"><small>X</small></a></td>
+    <td>Substrate type</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Substrate type":T99<br>D: Substrate type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>840</td>
+    <td>InkType</td>
+    <td><a href="00-cross-i.html#InkType"><small>X</small></a></td>
+    <td>Ink Type</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Ink type":T99<br>D: Ink type</td>
+  </tr>
+  <tr class="oddrow">
+    <td>850</td>
+    <td>Light</td>
+    <td><a href="00-cross-l.html#Light"><small>X</small></a></td>
+    <td>Light</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Light tolerance sample":T99<br>D: Light tolerance sample
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>860</td>
+    <td>Standard</td>
+    <td><a href="00-cross-s.html#Standard"><small>X</small></a></td>
+    <td>Standard</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Light tolerance sample":T99<br>D: Standard colour sample
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>870</td>
+    <td>Dark</td>
+    <td><a href="00-cross-d.html#Dark"><small>X</small></a></td>
+    <td>Dark</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Dark tolerance sample":T99<br>D: Dark tolerance sample
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>880</td>
+    <td>CreatedFromJob</td>
+    <td><a href="00-cross-c.html#CreatedFromJob"><small>X</small></a></td>
+    <td>Created from job</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Created from job":T99<br>D: Created from job</td>
+  </tr>
+  <tr class="oddrow">
+    <td>890</td>
+    <td>VarnishType</td>
+    <td><a href="00-cross-v.html#VarnishType"><small>X</small></a></td>
+    <td>Varnish Type</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Varnish type":T99<br>D: Varnish type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>900</td>
+    <td>FluteCode1</td>
+    <td><a href="00-cross-f.html#FluteCode1"><small>X</small></a></td>
+    <td>Flute</td>
+    <td>character</td>
+    <td>x(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "First flute <i>sz</i> code":T99<br>D: First flute size code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>910</td>
+    <td>FluteCode2</td>
+    <td><a href="00-cross-f.html#FluteCode2"><small>X</small></a></td>
+    <td>Flute</td>
+    <td>character</td>
+    <td>x(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Second flute <i>sz</i> code":T99<br>D: Second flute size code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>920</td>
+    <td>FluteCode3</td>
+    <td><a href="00-cross-f.html#FluteCode3"><small>X</small></a></td>
+    <td>Flute</td>
+    <td>character</td>
+    <td>x(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Third flute <i>sz</i> code":T99<br>D: Third flute size code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>930</td>
+    <td>FluteCode4</td>
+    <td><a href="00-cross-f.html#FluteCode4"><small>X</small></a></td>
+    <td>Flute</td>
+    <td>character</td>
+    <td>x(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Fourth flute <i>sz</i> code":T99<br>D: Fourth flute size code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>940</td>
+    <td>LegacyCode</td>
+    <td><a href="00-cross-l.html#LegacyCode"><small>X</small></a></td>
+    <td>Legacy code</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Legacy Code":T99<br>D: Legacy Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>950</td>
+    <td>CorDimA</td>
+    <td><a href="00-cross-c.html#CorDimA"><small>X</small></a></td>
+    <td>Width</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Container Width Dimension":T99<br>D: Container Width Dimension</td>
+  </tr>
+  <tr class="evenrow">
+    <td>960</td>
+    <td>CorDimB</td>
+    <td><a href="00-cross-c.html#CorDimB"><small>X</small></a></td>
+    <td>Length</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Container Length Dimension":T99<br>D: Container Length Dimension</td>
+  </tr>
+  <tr class="oddrow">
+    <td>970</td>
+    <td>CorDimC</td>
+    <td><a href="00-cross-c.html#CorDimC"><small>X</small></a></td>
+    <td>Depth</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Container Depth Dimension":T99<br>D: Container Depth Dimension</td>
+  </tr>
+  <tr class="evenrow">
+    <td>980</td>
+    <td>CorBlankDimA</td>
+    <td><a href="00-cross-c.html#CorBlankDimA"><small>X</small></a></td>
+    <td>Blank Dim A</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Blank Dim A":T99<br>D: Corrugated blank corr dimension (deckle)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>990</td>
+    <td>CorBlankDimB</td>
+    <td><a href="00-cross-c.html#CorBlankDimB"><small>X</small></a></td>
+    <td>Blank Dim B</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Blank Dim B":T99<br>D: Corrugated blank cutoff dimension (chop)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1000</td>
+    <td>PFRequired</td>
+    <td><a href="00-cross-p.html#PFRequired"><small>X</small></a></td>
+    <td>Printflow required</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>1010</td>
+    <td>ApplicationType</td>
+    <td><a href="00-cross-a.html#ApplicationType"><small>X</small></a></td>
+    <td>Application Type</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Application type of integration
+0 - Not Selected
+1 - Esko
+2 - Kodak
+3 - Fiery XF
+4 - Printflow
+5 - Portal
+6 - ECRM</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>MainIdx</td>
+    <td>P       </td>
+    <td>Direction (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>CreationDate (+)</td>
+    <td>date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>CreationTimeSecs (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 7-2-2020 12:34</small></i></td></tr>
+</table>
+</body>
+</html>

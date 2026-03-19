@@ -1,0 +1,542 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PM_Units</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="pm_toolspeccoat.html">PM_ToolSpecCoat</a></td>
+    <td class="navbar" style="width:20%;">  <a href="userusertabl.html">PM_User</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PM_Units</h1>
+<p>Units of measure</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> itemunitmeas      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>BaseConv</td>
+    <td><a href="00-cross-b.html#BaseConv"><small>X</small></a></td>
+    <td>Metric conversion</td>
+    <td>decimal-8</td>
+    <td>-&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Metric Base Unit Conversion Factor":T99<br>D: Metric base unit conversion factor</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>BaseUnit</td>
+    <td><a href="00-cross-b.html#BaseUnit"><small>X</small></a></td>
+    <td>Base Unit</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Is this a base unit?":T99<br>D: Set to true for units which are the base unit for their unit type.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>ImpBaseConv</td>
+    <td><a href="00-cross-i.html#ImpBaseConv"><small>X</small></a></td>
+    <td>Imperial conversion</td>
+    <td>decimal-8</td>
+    <td>-&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Imperial Base Unit Conversion Factor":T99<br>D: Imperial base unit conversion factor.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>PriceDisplayDP</td>
+    <td><a href="00-cross-p.html#PriceDisplayDP"><small>X</small></a></td>
+    <td>Decimal places in price format</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Decimal places in price display format":T99<br>D: Number of decimal places in price display format.
+(Needed for crystal reports)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>PriceDisplayFormat</td>
+    <td><a href="00-cross-p.html#PriceDisplayFormat"><small>X</small></a></td>
+    <td>Price format</td>
+    <td>character</td>
+    <td>X(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Price Display Format":T99<br>D: Price display format</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>QtyDisplayDP</td>
+    <td><a href="00-cross-q.html#QtyDisplayDP"><small>X</small></a></td>
+    <td>Decimal places in quantity format</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Decimal places in quantity display format":T99<br>D: Number of decimal places in quantity display format.
+(Needed for crystal reports)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>QtyDisplayFormat</td>
+    <td><a href="00-cross-q.html#QtyDisplayFormat"><small>X</small></a></td>
+    <td>Quantity format</td>
+    <td>character</td>
+    <td>X(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Quantity Display Format":T99<br>D: Quantity display format</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>StoreFrontUnitCode</td>
+    <td><a href="00-cross-s.html#StoreFrontUnitCode"><small>X</small></a></td>
+    <td>Store Front Unit Code</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Mapped Unit Code for  Store Front</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>20</td>
+    <td>UnitCode</td>
+    <td><a href="00-cross-u.html#UnitCode"><small>X</small></a></td>
+    <td>Unit</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Unit Code":T99<br>D: Unit code
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>UnitStandard</td>
+    <td><a href="00-cross-u.html#UnitStandard"><small>X</small></a></td>
+    <td>Unit standard</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>rs</i>
+<i>rb</i> "Metric",0,"Imperial",1
+<i>v</i>
+<i>tt</i> "Unit Standard":T99<br>D: Unit standard
+
+0 = Metric
+1 = Imperial
+
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>UnitType</td>
+    <td><a href="00-cross-u.html#UnitType"><small>X</small></a></td>
+    <td>Type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> "Quantity            ",1,
+"Weight              ",2,
+"Length              ",3,
+"Area                ",4,
+"Volume              ",5,
+"Capacity            ",6,
+"Std Roll Length     ",7
+<i>tt</i> "Unit Type":T99<br>D: Unit type
+
+1 = Quantity, 2 = Weight, 3 = Length, 4 = Area, 5 = Volume
+6 = Capacity
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>VisUnitNum</td>
+    <td><a href="00-cross-v.html#VisUnitNum"><small>X</small></a></td>
+    <td>Vision unit number</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Vision Unit Number":T99<br>D: Equivalent Vision unit number.
+TEMPORARY FIELD.</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>20</td>
+    <td>UnitCode</td>
+    <td><a href="00-cross-u.html#UnitCode"><small>X</small></a></td>
+    <td>Unit</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Unit Code":T99<br>D: Unit code
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>UnitType</td>
+    <td><a href="00-cross-u.html#UnitType"><small>X</small></a></td>
+    <td>Type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> "Quantity            ",1,
+"Weight              ",2,
+"Length              ",3,
+"Area                ",4,
+"Volume              ",5,
+"Capacity            ",6,
+"Std Roll Length     ",7
+<i>tt</i> "Unit Type":T99<br>D: Unit type
+
+1 = Quantity, 2 = Weight, 3 = Length, 4 = Area, 5 = Volume
+6 = Capacity
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>BaseConv</td>
+    <td><a href="00-cross-b.html#BaseConv"><small>X</small></a></td>
+    <td>Metric conversion</td>
+    <td>decimal-8</td>
+    <td>-&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Metric Base Unit Conversion Factor":T99<br>D: Metric base unit conversion factor</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>UnitStandard</td>
+    <td><a href="00-cross-u.html#UnitStandard"><small>X</small></a></td>
+    <td>Unit standard</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>rs</i>
+<i>rb</i> "Metric",0,"Imperial",1
+<i>v</i>
+<i>tt</i> "Unit Standard":T99<br>D: Unit standard
+
+0 = Metric
+1 = Imperial
+
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>QtyDisplayFormat</td>
+    <td><a href="00-cross-q.html#QtyDisplayFormat"><small>X</small></a></td>
+    <td>Quantity format</td>
+    <td>character</td>
+    <td>X(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Quantity Display Format":T99<br>D: Quantity display format</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>PriceDisplayFormat</td>
+    <td><a href="00-cross-p.html#PriceDisplayFormat"><small>X</small></a></td>
+    <td>Price format</td>
+    <td>character</td>
+    <td>X(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Price Display Format":T99<br>D: Price display format</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>ImpBaseConv</td>
+    <td><a href="00-cross-i.html#ImpBaseConv"><small>X</small></a></td>
+    <td>Imperial conversion</td>
+    <td>decimal-8</td>
+    <td>-&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Imperial Base Unit Conversion Factor":T99<br>D: Imperial base unit conversion factor.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>BaseUnit</td>
+    <td><a href="00-cross-b.html#BaseUnit"><small>X</small></a></td>
+    <td>Base Unit</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Is this a base unit?":T99<br>D: Set to true for units which are the base unit for their unit type.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>VisUnitNum</td>
+    <td><a href="00-cross-v.html#VisUnitNum"><small>X</small></a></td>
+    <td>Vision unit number</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Vision Unit Number":T99<br>D: Equivalent Vision unit number.
+TEMPORARY FIELD.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>QtyDisplayDP</td>
+    <td><a href="00-cross-q.html#QtyDisplayDP"><small>X</small></a></td>
+    <td>Decimal places in quantity format</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Decimal places in quantity display format":T99<br>D: Number of decimal places in quantity display format.
+(Needed for crystal reports)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>PriceDisplayDP</td>
+    <td><a href="00-cross-p.html#PriceDisplayDP"><small>X</small></a></td>
+    <td>Decimal places in price format</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Decimal places in price display format":T99<br>D: Number of decimal places in price display format.
+(Needed for crystal reports)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>StoreFrontUnitCode</td>
+    <td><a href="00-cross-s.html#StoreFrontUnitCode"><small>X</small></a></td>
+    <td>Store Front Unit Code</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Mapped Unit Code for  Store Front</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>UnitCode</td>
+    <td>P U     </td>
+    <td>UnitCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>StdUnitIdx</td>
+    <td>        </td>
+    <td>UnitStandard (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>BaseUnit (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="oddrow">
+    <td>UnitType</td>
+    <td>        </td>
+    <td>UnitType (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>BaseUnit (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>UnitStandard (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 22-1-2019 18:52</small></i></td></tr>
+</table>
+</body>
+</html>

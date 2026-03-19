@@ -1,0 +1,2162 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_Job</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="PV_JDFOptions.html">PV_JDFOptions</a></td>
+    <td class="navbar" style="width:20%;">  <a href="costjobcatba.html">PV_JobCatBalance</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_Job</h1>
+<p>Job details</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> costjob      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> Job      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>ActLabourCost</td>
+    <td><a href="00-cross-a.html#ActLabourCost"><small>X</small></a></td>
+    <td>Actual labour cost</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Actual labour cost for this job":T99<br>D: Will only be populated by take-on jobs.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>ActMaterialCost</td>
+    <td><a href="00-cross-a.html#ActMaterialCost"><small>X</small></a></td>
+    <td>Actual material cost</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Actual material cost for this job":T99<br>D: Will only be populated by take-on jobs.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>460</td>
+    <td>ActOtherCost</td>
+    <td><a href="00-cross-a.html#ActOtherCost"><small>X</small></a></td>
+    <td>Actual other cost</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Actual other cost for this job":T99<br>D: Will only be populated by take-on jobs.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>450</td>
+    <td>ActOutworkCost</td>
+    <td><a href="00-cross-a.html#ActOutworkCost"><small>X</small></a></td>
+    <td>Actual outsource cost</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V:  VIEW-AS <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Actual outwork cost for this job":T99<br>D: Will only be populated by take-on jobs.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>ActTotalCost</td>
+    <td><a href="00-cross-a.html#ActTotalCost"><small>X</small></a></td>
+    <td>Actual total cost</td>
+    <td>decimal-2</td>
+    <td>zz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Actual Total Cost for this Job":T99<br>D: Actual total cost for this job</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>ActTotalRev</td>
+    <td><a href="00-cross-a.html#ActTotalRev"><small>X</small></a></td>
+    <td>Actual total revenue</td>
+    <td>decimal-2</td>
+    <td>zz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Actual Total Revenue for this Job":T99<br>D: Actual total revenue for this job</td>
+  </tr>
+  <tr class="oddrow">
+    <td>630</td>
+    <td>ClosedDate</td>
+    <td><a href="00-cross-c.html#ClosedDate"><small>X</small></a></td>
+    <td>Job Closed on</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The date on which the job was closed.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>330</td>
+    <td>CompletedDate</td>
+    <td><a href="00-cross-c.html#CompletedDate"><small>X</small></a></td>
+    <td>Job completed on</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job completed on date":T99<br>D: The date on which job was completed.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>CustCode</td>
+    <td><a href="00-cross-c.html#CustCode"><small>X</small></a></td>
+    <td>Customer code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Customer Code":T99<br>D: Customer code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>710</td>
+    <td>CustomerPO</td>
+    <td><a href="00-cross-c.html#CustomerPO"><small>X</small></a></td>
+    <td>Customer PO</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Information and reporting purposes only</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>CylindersAvail</td>
+    <td><a href="00-cross-c.html#CylindersAvail"><small>X</small></a></td>
+    <td>Cylinders Available</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Cylinders Available":T99<br>D: Cylinders available</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>CylindersDue</td>
+    <td><a href="00-cross-c.html#CylindersDue"><small>X</small></a></td>
+    <td>Cylinders due</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cylinders due date":T99<br>D: Cylinders due date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>DeliveredQty</td>
+    <td><a href="00-cross-d.html#DeliveredQty"><small>X</small></a></td>
+    <td>Quantity Delivered</td>
+    <td>integer</td>
+    <td>zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Will only be populated by take-on jobs.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>EmbossCutAvail</td>
+    <td><a href="00-cross-e.html#EmbossCutAvail"><small>X</small></a></td>
+    <td>Cutting tools available</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cutting tools available":T99<br>D: Cutting Tools Available</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>EmbossCutDue</td>
+    <td><a href="00-cross-e.html#EmbossCutDue"><small>X</small></a></td>
+    <td>Cutting tool due</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cutting tool due date":T99<br>D: Cutting tool due date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>700</td>
+    <td>EndUserPO</td>
+    <td><a href="00-cross-e.html#EndUserPO"><small>X</small></a></td>
+    <td>End User PO</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Information and reporting purposes only</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>est-k-seq</td>
+    <td><a href="00-cross-e.html#est-k-seq"><small>X</small></a></td>
+    <td>Version</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Quantity Version":T99<br>D: Estimate quantity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>EstCode</td>
+    <td><a href="00-cross-e.html#EstCode"><small>X</small></a></td>
+    <td>Estimate code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimate Code":T99<br>D: Estimate Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>EstTotalCost</td>
+    <td><a href="00-cross-e.html#EstTotalCost"><small>X</small></a></td>
+    <td>Estimated total cost</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Estimated Total Cost for this Job":T99<br>D: Estimated total cost for this job</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>EstTotalRev</td>
+    <td><a href="00-cross-e.html#EstTotalRev"><small>X</small></a></td>
+    <td>Estimated total revenue</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Estimated Total Revenue for this Job":T99<br>D: Estimated total revenue for this job</td>
+  </tr>
+  <tr class="evenrow">
+    <td>560</td>
+    <td>FieryXFJobStat</td>
+    <td><a href="00-cross-f.html#FieryXFJobStat"><small>X</small></a></td>
+    <td>Job status reported by FieryXF</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Job status reported by FieryXF
+0 = Not sent
+1 = Sent
+2 = FieryXF received
+3 = 
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>640</td>
+    <td>GLPostDate</td>
+    <td><a href="00-cross-g.html#GLPostDate"><small>X</small></a></td>
+    <td>GL Posting</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The date which the GL Postings were made.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>650</td>
+    <td>iWorkFlowJobCode</td>
+    <td><a href="00-cross-i.html#iWorkFlowJobCode"><small>X</small></a></td>
+    <td>iWorkFlow Job Number</td>
+    <td>character</td>
+    <td>x(32)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The number passed from an iWorkflow job when importing the job into Radius.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>670</td>
+    <td>iWorkflowStatus</td>
+    <td><a href="00-cross-i.html#iWorkflowStatus"><small>X</small></a></td>
+    <td>iWorkflow Status</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>680</td>
+    <td>iworkflowwiurl</td>
+    <td><a href="00-cross-i.html#iworkflowwiurl"><small>X</small></a></td>
+    <td>Work Instruction URL</td>
+    <td>character</td>
+    <td>x(400)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Iworkflow Work Instruction URL</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>JobCode</td>
+    <td><a href="00-cross-j.html#JobCode"><small>X</small></a></td>
+    <td>Job code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Job Code":T99<br>D: Job code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>490</td>
+    <td>JobCreateDate</td>
+    <td><a href="00-cross-j.html#JobCreateDate"><small>X</small></a></td>
+    <td>Job creation date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job creation date":T99<br>D: Job creation date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>JobName</td>
+    <td><a href="00-cross-j.html#JobName"><small>X</small></a></td>
+    <td>Job name</td>
+    <td>character</td>
+    <td>X(40)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Job Name":T99<br>D: Job name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>JobStatus</td>
+    <td><a href="00-cross-j.html#JobStatus"><small>X</small></a></td>
+    <td>Status</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>10</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> 
+"Pre WIP                  ",10,
+"Work In Progress         ",20,
+"Completed                ",30,
+"Ready To Delete          ",40
+<i>tt</i> "Job Status":T99<br>D: Job status
+10 = Pre WIP
+20 = Work in progress
+30 = Completed
+40 = Ready to delete
+
+
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>500</td>
+    <td>JobText</td>
+    <td><a href="00-cross-j.html#JobText"><small>X</small></a></td>
+    <td>Comments</td>
+    <td>character</td>
+    <td>x(1000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job <i>tx</i>":T99<br>D: Job text</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>JobType</td>
+    <td><a href="00-cross-j.html#JobType"><small>X</small></a></td>
+    <td>Type</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job Type":T99<br>D: Job Type
+0   = Standard
+1   = Commercial with generated Items
+2   = Commercial items from shipping requests
+10 = Pre-press job</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>LastProdRefNum</td>
+    <td><a href="00-cross-l.html#LastProdRefNum"><small>X</small></a></td>
+    <td>Production ref</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Last production reference number":T99<br>D: Last production reference number used for inventory breakdown line reference .</td>
+  </tr>
+  <tr class="evenrow">
+    <td>570</td>
+    <td>LastUpdatedDateTime</td>
+    <td><a href="00-cross-l.html#LastUpdatedDateTime"><small>X</small></a></td>
+    <td>Last updated date time</td>
+    <td>datetime-tz</td>
+    <td>99/99/9999 HH:MM:SS.SSS+HH:MM</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Last Updated Date Time with Time Zone</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>590</td>
+    <td>MaterialTraceLevel</td>
+    <td><a href="00-cross-m.html#MaterialTraceLevel"><small>X</small></a></td>
+    <td>Material Traceability Level</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Material Traceability Level":T99<br>D: The Material Traceability Level for this Job
+0 = Off
+1 = High
+9 = Low</td>
+  </tr>
+  <tr class="oddrow">
+    <td>600</td>
+    <td>MatTraceLevelSet</td>
+    <td><a href="00-cross-m.html#MatTraceLevelSet"><small>X</small></a></td>
+    <td>Traceability level set by</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Identifies how the material traceability level has been set on this job":T99<br>D: Identifies how the material traceability level was set on this job
+0 = set by the system
+1 = Manually set by the user for this job</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>MinorProductGroup</td>
+    <td><a href="00-cross-m.html#MinorProductGroup"><small>X</small></a></td>
+    <td>Minor product group</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Minor Product Group":T99<br>D: Minor Product Group</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>MRPJobType</td>
+    <td><a href="00-cross-m.html#MRPJobType"><small>X</small></a></td>
+    <td>MRP Job type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MRP job type:
+0 = Forecast & Replenishment
+1 = Forecast
+2 = Replenishment</td>
+  </tr>
+  <tr class="evenrow">
+    <td>550</td>
+    <td>MRPOverride</td>
+    <td><a href="00-cross-m.html#MRPOverride"><small>X</small></a></td>
+    <td>MRP override</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Indicates any override options for jobs created via MRP:-
+0 = No overrides
+1 = Date override
+2 = Quantity override
+3 = Date & Quantity override</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>MRPRunNumber</td>
+    <td><a href="00-cross-m.html#MRPRunNumber"><small>X</small></a></td>
+    <td>Run number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "MRP Run Number":T99<br>D: MRP Calculation Run Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>520</td>
+    <td>MRPWhouseCode</td>
+    <td><a href="00-cross-m.html#MRPWhouseCode"><small>X</small></a></td>
+    <td>Warehouse code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Warehouse Code":T99<br>D: Warehouse code.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>580</td>
+    <td>PFExported</td>
+    <td><a href="00-cross-p.html#PFExported"><small>X</small></a></td>
+    <td>?</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Inidicates whether job has been exported to Printflow</td>
+  </tr>
+  <tr class="evenrow">
+    <td>620</td>
+    <td>PFExportMode</td>
+    <td><a href="00-cross-p.html#PFExportMode"><small>X</small></a></td>
+    <td>PF export mode</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 - Exported with Job Component Num
+1 - Exported with Est Component Num</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>PlannedAvailDate</td>
+    <td><a href="00-cross-p.html#PlannedAvailDate"><small>X</small></a></td>
+    <td>Planned available date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Planned Available Date":T99<br>D: Date job line is planned to be available by.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>390</td>
+    <td>PlannedFinishDate</td>
+    <td><a href="00-cross-p.html#PlannedFinishDate"><small>X</small></a></td>
+    <td>Planned finish date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Planned Finish Date":T99<br>D: Planned Finish Date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>PlannedStartDate</td>
+    <td><a href="00-cross-p.html#PlannedStartDate"><small>X</small></a></td>
+    <td>Planned start date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Planned Start Date":T99<br>D: Date job is planned to be started by.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>PrePress</td>
+    <td><a href="00-cross-p.html#PrePress"><small>X</small></a></td>
+    <td>Pre-press Job</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Is this a pre-press job?":T99<br>D: Is this a pre-press job?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>PreviousJobCode</td>
+    <td><a href="00-cross-p.html#PreviousJobCode"><small>X</small></a></td>
+    <td>Previous Job code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Previous Job Code":T99<br>D: Previous Job code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>ProdCompDate</td>
+    <td><a href="00-cross-p.html#ProdCompDate"><small>X</small></a></td>
+    <td>Completed on</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Production completed on date":T99<br>D: The date on which production was completed for this job.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>ProdComplete</td>
+    <td><a href="00-cross-p.html#ProdComplete"><small>X</small></a></td>
+    <td>Production complete</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Indicates whether production is complete or not":T99<br>D: Indicates whether or not production is complete for a given job. If prodution is complete, no further receipts can  be made against the job.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>ProdGroupCode</td>
+    <td><a href="00-cross-p.html#ProdGroupCode"><small>X</small></a></td>
+    <td>Product group</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Product Group Code":T99<br>D: Product group code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>610</td>
+    <td>ProdStartStatus</td>
+    <td><a href="00-cross-p.html#ProdStartStatus"><small>X</small></a></td>
+    <td>Production Started</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Production started status":T99<br>D: The production started status for the job:
+0 = Not Started
+1 = Reset to Not Started
+2 = Started
+3 = Started After Reset</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>ProductionStatus</td>
+    <td><a href="00-cross-p.html#ProductionStatus"><small>X</small></a></td>
+    <td>Production status</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Production Status":T99<br>D: Status of tis job in production scheduling assistant</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>PromisedDate</td>
+    <td><a href="00-cross-p.html#PromisedDate"><small>X</small></a></td>
+    <td>Promised date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Promised date":T99<br>D: Promised date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>PSAextracted</td>
+    <td><a href="00-cross-p.html#PSAextracted"><small>X</small></a></td>
+    <td>?</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>720</td>
+    <td>QueueEntryID</td>
+    <td><a href="00-cross-q.html#QueueEntryID"><small>X</small></a></td>
+    <td>QueueEntryID</td>
+    <td>character</td>
+    <td>x(100)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: QueueEntryID for Digital WorkFlow JMF Message Tracking</td>
+  </tr>
+  <tr class="oddrow">
+    <td>400</td>
+    <td>ReconfirmStatus</td>
+    <td><a href="00-cross-r.html#ReconfirmStatus"><small>X</small></a></td>
+    <td>Reconfirm</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job has coss requiring reconfirmation":T99<br>D: Job costs requires reconfirmation.
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>RepJobCode</td>
+    <td><a href="00-cross-r.html#RepJobCode"><small>X</small></a></td>
+    <td>Replacement for job</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Job Code this job is a replacement for":T99<br>D: Job code that this job is to replace</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>ReqHaveReadyDate</td>
+    <td><a href="00-cross-r.html#ReqHaveReadyDate"><small>X</small></a></td>
+    <td>Required have ready date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Internal date to satisfy the customer required date"<br>D: Internal date to satisfy the customer required date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>RevenueAppPerc</td>
+    <td><a href="00-cross-r.html#RevenueAppPerc"><small>X</small></a></td>
+    <td>Revenue %</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>100.00</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Revenue apportionment %":T99<br>D: Revenue apportionment percentage in relation to multi plant jobs</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>RiskStock</td>
+    <td><a href="00-cross-r.html#RiskStock"><small>X</small></a></td>
+    <td>Risk stock</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Indicates whether the job is at "risk stock" status.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>690</td>
+    <td>ShipExact</td>
+    <td><a href="00-cross-s.html#ShipExact"><small>X</small></a></td>
+    <td>Ship Exact</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Information and reporting purposes only</td>
+  </tr>
+  <tr class="oddrow">
+    <td>360</td>
+    <td>SOHandlingCharges</td>
+    <td><a href="00-cross-s.html#SOHandlingCharges"><small>X</small></a></td>
+    <td>Sales order handling charges</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Sales Order Handling Charge":T99<br>D: Hold details of whether SO Handling charges have or are to be posted 
+0 = Not posted; 1 = No charges required; 2 = Charges Posted.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>StatusCode</td>
+    <td><a href="00-cross-s.html#StatusCode"><small>X</small></a></td>
+    <td>Status code</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Job Status Code":T99<br>D: Status code
+
+Maps to PV_JobStatusCode</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>ToolChange</td>
+    <td><a href="00-cross-t.html#ToolChange"><small>X</small></a></td>
+    <td>Tool data changed</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Tool data changed":T99<br>D: Tool data changed</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>ToolIssue</td>
+    <td><a href="00-cross-t.html#ToolIssue"><small>X</small></a></td>
+    <td>Issue tools</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tools":T99<br>D: Tool issues required for this job:
+0 = Not Required
+1 = To Be Allocated
+2 = Allocated</td>
+  </tr>
+  <tr class="evenrow">
+    <td>510</td>
+    <td>TrialJob</td>
+    <td><a href="00-cross-t.html#TrialJob"><small>X</small></a></td>
+    <td>Test/Trial</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Custom Field: Reporting information only. Indicates test/trial jobs. This has no other function within Vision.":T99<br>D: Custom Field: Reporting information only. Indicates test/trial jobs. This has no other function within Vision.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>660</td>
+    <td>UpdateID</td>
+    <td><a href="00-cross-u.html#UpdateID"><small>X</small></a></td>
+    <td>Update ID</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Job Update record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>540</td>
+    <td>WhouseCode</td>
+    <td><a href="00-cross-w.html#WhouseCode"><small>X</small></a></td>
+    <td>Warehouse code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Warehouse Code":T99<br>D: Warehouse code.</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>JobCode</td>
+    <td><a href="00-cross-j.html#JobCode"><small>X</small></a></td>
+    <td>Job code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Job Code":T99<br>D: Job code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>JobName</td>
+    <td><a href="00-cross-j.html#JobName"><small>X</small></a></td>
+    <td>Job name</td>
+    <td>character</td>
+    <td>X(40)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Job Name":T99<br>D: Job name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>JobStatus</td>
+    <td><a href="00-cross-j.html#JobStatus"><small>X</small></a></td>
+    <td>Status</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>10</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> 
+"Pre WIP                  ",10,
+"Work In Progress         ",20,
+"Completed                ",30,
+"Ready To Delete          ",40
+<i>tt</i> "Job Status":T99<br>D: Job status
+10 = Pre WIP
+20 = Work in progress
+30 = Completed
+40 = Ready to delete
+
+
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>StatusCode</td>
+    <td><a href="00-cross-s.html#StatusCode"><small>X</small></a></td>
+    <td>Status code</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Job Status Code":T99<br>D: Status code
+
+Maps to PV_JobStatusCode</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>EstTotalCost</td>
+    <td><a href="00-cross-e.html#EstTotalCost"><small>X</small></a></td>
+    <td>Estimated total cost</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Estimated Total Cost for this Job":T99<br>D: Estimated total cost for this job</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>ActTotalCost</td>
+    <td><a href="00-cross-a.html#ActTotalCost"><small>X</small></a></td>
+    <td>Actual total cost</td>
+    <td>decimal-2</td>
+    <td>zz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Actual Total Cost for this Job":T99<br>D: Actual total cost for this job</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>EstTotalRev</td>
+    <td><a href="00-cross-e.html#EstTotalRev"><small>X</small></a></td>
+    <td>Estimated total revenue</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Estimated Total Revenue for this Job":T99<br>D: Estimated total revenue for this job</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>ActTotalRev</td>
+    <td><a href="00-cross-a.html#ActTotalRev"><small>X</small></a></td>
+    <td>Actual total revenue</td>
+    <td>decimal-2</td>
+    <td>zz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Actual Total Revenue for this Job":T99<br>D: Actual total revenue for this job</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>EstCode</td>
+    <td><a href="00-cross-e.html#EstCode"><small>X</small></a></td>
+    <td>Estimate code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimate Code":T99<br>D: Estimate Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>est-k-seq</td>
+    <td><a href="00-cross-e.html#est-k-seq"><small>X</small></a></td>
+    <td>Version</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Quantity Version":T99<br>D: Estimate quantity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>PlannedAvailDate</td>
+    <td><a href="00-cross-p.html#PlannedAvailDate"><small>X</small></a></td>
+    <td>Planned available date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Planned Available Date":T99<br>D: Date job line is planned to be available by.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>PlannedStartDate</td>
+    <td><a href="00-cross-p.html#PlannedStartDate"><small>X</small></a></td>
+    <td>Planned start date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Planned Start Date":T99<br>D: Date job is planned to be started by.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>ProductionStatus</td>
+    <td><a href="00-cross-p.html#ProductionStatus"><small>X</small></a></td>
+    <td>Production status</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Production Status":T99<br>D: Status of tis job in production scheduling assistant</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>ToolChange</td>
+    <td><a href="00-cross-t.html#ToolChange"><small>X</small></a></td>
+    <td>Tool data changed</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Tool data changed":T99<br>D: Tool data changed</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>CylindersAvail</td>
+    <td><a href="00-cross-c.html#CylindersAvail"><small>X</small></a></td>
+    <td>Cylinders Available</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Cylinders Available":T99<br>D: Cylinders available</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>EmbossCutAvail</td>
+    <td><a href="00-cross-e.html#EmbossCutAvail"><small>X</small></a></td>
+    <td>Cutting tools available</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cutting tools available":T99<br>D: Cutting Tools Available</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>EmbossCutDue</td>
+    <td><a href="00-cross-e.html#EmbossCutDue"><small>X</small></a></td>
+    <td>Cutting tool due</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cutting tool due date":T99<br>D: Cutting tool due date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>CylindersDue</td>
+    <td><a href="00-cross-c.html#CylindersDue"><small>X</small></a></td>
+    <td>Cylinders due</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cylinders due date":T99<br>D: Cylinders due date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>ProdGroupCode</td>
+    <td><a href="00-cross-p.html#ProdGroupCode"><small>X</small></a></td>
+    <td>Product group</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Product Group Code":T99<br>D: Product group code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>CustCode</td>
+    <td><a href="00-cross-c.html#CustCode"><small>X</small></a></td>
+    <td>Customer code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Customer Code":T99<br>D: Customer code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>PSAextracted</td>
+    <td><a href="00-cross-p.html#PSAextracted"><small>X</small></a></td>
+    <td>?</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>LastProdRefNum</td>
+    <td><a href="00-cross-l.html#LastProdRefNum"><small>X</small></a></td>
+    <td>Production ref</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Last production reference number":T99<br>D: Last production reference number used for inventory breakdown line reference .</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>RepJobCode</td>
+    <td><a href="00-cross-r.html#RepJobCode"><small>X</small></a></td>
+    <td>Replacement for job</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Job Code this job is a replacement for":T99<br>D: Job code that this job is to replace</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>MRPRunNumber</td>
+    <td><a href="00-cross-m.html#MRPRunNumber"><small>X</small></a></td>
+    <td>Run number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "MRP Run Number":T99<br>D: MRP Calculation Run Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>JobType</td>
+    <td><a href="00-cross-j.html#JobType"><small>X</small></a></td>
+    <td>Type</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job Type":T99<br>D: Job Type
+0   = Standard
+1   = Commercial with generated Items
+2   = Commercial items from shipping requests
+10 = Pre-press job</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>ProdComplete</td>
+    <td><a href="00-cross-p.html#ProdComplete"><small>X</small></a></td>
+    <td>Production complete</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Indicates whether production is complete or not":T99<br>D: Indicates whether or not production is complete for a given job. If prodution is complete, no further receipts can  be made against the job.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>ProdCompDate</td>
+    <td><a href="00-cross-p.html#ProdCompDate"><small>X</small></a></td>
+    <td>Completed on</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Production completed on date":T99<br>D: The date on which production was completed for this job.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>PreviousJobCode</td>
+    <td><a href="00-cross-p.html#PreviousJobCode"><small>X</small></a></td>
+    <td>Previous Job code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Previous Job Code":T99<br>D: Previous Job code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>CompletedDate</td>
+    <td><a href="00-cross-c.html#CompletedDate"><small>X</small></a></td>
+    <td>Job completed on</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job completed on date":T99<br>D: The date on which job was completed.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>MinorProductGroup</td>
+    <td><a href="00-cross-m.html#MinorProductGroup"><small>X</small></a></td>
+    <td>Minor product group</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Minor Product Group":T99<br>D: Minor Product Group</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>PrePress</td>
+    <td><a href="00-cross-p.html#PrePress"><small>X</small></a></td>
+    <td>Pre-press Job</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Is this a pre-press job?":T99<br>D: Is this a pre-press job?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>SOHandlingCharges</td>
+    <td><a href="00-cross-s.html#SOHandlingCharges"><small>X</small></a></td>
+    <td>Sales order handling charges</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Sales Order Handling Charge":T99<br>D: Hold details of whether SO Handling charges have or are to be posted 
+0 = Not posted; 1 = No charges required; 2 = Charges Posted.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>ReqHaveReadyDate</td>
+    <td><a href="00-cross-r.html#ReqHaveReadyDate"><small>X</small></a></td>
+    <td>Required have ready date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Internal date to satisfy the customer required date"<br>D: Internal date to satisfy the customer required date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>PromisedDate</td>
+    <td><a href="00-cross-p.html#PromisedDate"><small>X</small></a></td>
+    <td>Promised date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Promised date":T99<br>D: Promised date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>PlannedFinishDate</td>
+    <td><a href="00-cross-p.html#PlannedFinishDate"><small>X</small></a></td>
+    <td>Planned finish date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Planned Finish Date":T99<br>D: Planned Finish Date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>ReconfirmStatus</td>
+    <td><a href="00-cross-r.html#ReconfirmStatus"><small>X</small></a></td>
+    <td>Reconfirm</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job has coss requiring reconfirmation":T99<br>D: Job costs requires reconfirmation.
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>ToolIssue</td>
+    <td><a href="00-cross-t.html#ToolIssue"><small>X</small></a></td>
+    <td>Issue tools</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tools":T99<br>D: Tool issues required for this job:
+0 = Not Required
+1 = To Be Allocated
+2 = Allocated</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>RevenueAppPerc</td>
+    <td><a href="00-cross-r.html#RevenueAppPerc"><small>X</small></a></td>
+    <td>Revenue %</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>100.00</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Revenue apportionment %":T99<br>D: Revenue apportionment percentage in relation to multi plant jobs</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>ActLabourCost</td>
+    <td><a href="00-cross-a.html#ActLabourCost"><small>X</small></a></td>
+    <td>Actual labour cost</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Actual labour cost for this job":T99<br>D: Will only be populated by take-on jobs.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>ActMaterialCost</td>
+    <td><a href="00-cross-a.html#ActMaterialCost"><small>X</small></a></td>
+    <td>Actual material cost</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Actual material cost for this job":T99<br>D: Will only be populated by take-on jobs.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>ActOutworkCost</td>
+    <td><a href="00-cross-a.html#ActOutworkCost"><small>X</small></a></td>
+    <td>Actual outsource cost</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V:  VIEW-AS <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Actual outwork cost for this job":T99<br>D: Will only be populated by take-on jobs.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>ActOtherCost</td>
+    <td><a href="00-cross-a.html#ActOtherCost"><small>X</small></a></td>
+    <td>Actual other cost</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Actual other cost for this job":T99<br>D: Will only be populated by take-on jobs.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>RiskStock</td>
+    <td><a href="00-cross-r.html#RiskStock"><small>X</small></a></td>
+    <td>Risk stock</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Indicates whether the job is at "risk stock" status.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>DeliveredQty</td>
+    <td><a href="00-cross-d.html#DeliveredQty"><small>X</small></a></td>
+    <td>Quantity Delivered</td>
+    <td>integer</td>
+    <td>zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Will only be populated by take-on jobs.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>JobCreateDate</td>
+    <td><a href="00-cross-j.html#JobCreateDate"><small>X</small></a></td>
+    <td>Job creation date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job creation date":T99<br>D: Job creation date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>500</td>
+    <td>JobText</td>
+    <td><a href="00-cross-j.html#JobText"><small>X</small></a></td>
+    <td>Comments</td>
+    <td>character</td>
+    <td>x(1000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job <i>tx</i>":T99<br>D: Job text</td>
+  </tr>
+  <tr class="oddrow">
+    <td>510</td>
+    <td>TrialJob</td>
+    <td><a href="00-cross-t.html#TrialJob"><small>X</small></a></td>
+    <td>Test/Trial</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Custom Field: Reporting information only. Indicates test/trial jobs. This has no other function within Vision.":T99<br>D: Custom Field: Reporting information only. Indicates test/trial jobs. This has no other function within Vision.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>520</td>
+    <td>MRPWhouseCode</td>
+    <td><a href="00-cross-m.html#MRPWhouseCode"><small>X</small></a></td>
+    <td>Warehouse code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Warehouse Code":T99<br>D: Warehouse code.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>MRPJobType</td>
+    <td><a href="00-cross-m.html#MRPJobType"><small>X</small></a></td>
+    <td>MRP Job type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MRP job type:
+0 = Forecast & Replenishment
+1 = Forecast
+2 = Replenishment</td>
+  </tr>
+  <tr class="evenrow">
+    <td>540</td>
+    <td>WhouseCode</td>
+    <td><a href="00-cross-w.html#WhouseCode"><small>X</small></a></td>
+    <td>Warehouse code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Warehouse Code":T99<br>D: Warehouse code.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>550</td>
+    <td>MRPOverride</td>
+    <td><a href="00-cross-m.html#MRPOverride"><small>X</small></a></td>
+    <td>MRP override</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Indicates any override options for jobs created via MRP:-
+0 = No overrides
+1 = Date override
+2 = Quantity override
+3 = Date & Quantity override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>560</td>
+    <td>FieryXFJobStat</td>
+    <td><a href="00-cross-f.html#FieryXFJobStat"><small>X</small></a></td>
+    <td>Job status reported by FieryXF</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Job status reported by FieryXF
+0 = Not sent
+1 = Sent
+2 = FieryXF received
+3 = 
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>570</td>
+    <td>LastUpdatedDateTime</td>
+    <td><a href="00-cross-l.html#LastUpdatedDateTime"><small>X</small></a></td>
+    <td>Last updated date time</td>
+    <td>datetime-tz</td>
+    <td>99/99/9999 HH:MM:SS.SSS+HH:MM</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Last Updated Date Time with Time Zone</td>
+  </tr>
+  <tr class="evenrow">
+    <td>580</td>
+    <td>PFExported</td>
+    <td><a href="00-cross-p.html#PFExported"><small>X</small></a></td>
+    <td>?</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Inidicates whether job has been exported to Printflow</td>
+  </tr>
+  <tr class="oddrow">
+    <td>590</td>
+    <td>MaterialTraceLevel</td>
+    <td><a href="00-cross-m.html#MaterialTraceLevel"><small>X</small></a></td>
+    <td>Material Traceability Level</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Material Traceability Level":T99<br>D: The Material Traceability Level for this Job
+0 = Off
+1 = High
+9 = Low</td>
+  </tr>
+  <tr class="evenrow">
+    <td>600</td>
+    <td>MatTraceLevelSet</td>
+    <td><a href="00-cross-m.html#MatTraceLevelSet"><small>X</small></a></td>
+    <td>Traceability level set by</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Identifies how the material traceability level has been set on this job":T99<br>D: Identifies how the material traceability level was set on this job
+0 = set by the system
+1 = Manually set by the user for this job</td>
+  </tr>
+  <tr class="oddrow">
+    <td>610</td>
+    <td>ProdStartStatus</td>
+    <td><a href="00-cross-p.html#ProdStartStatus"><small>X</small></a></td>
+    <td>Production Started</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Production started status":T99<br>D: The production started status for the job:
+0 = Not Started
+1 = Reset to Not Started
+2 = Started
+3 = Started After Reset</td>
+  </tr>
+  <tr class="evenrow">
+    <td>620</td>
+    <td>PFExportMode</td>
+    <td><a href="00-cross-p.html#PFExportMode"><small>X</small></a></td>
+    <td>PF export mode</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 - Exported with Job Component Num
+1 - Exported with Est Component Num</td>
+  </tr>
+  <tr class="oddrow">
+    <td>630</td>
+    <td>ClosedDate</td>
+    <td><a href="00-cross-c.html#ClosedDate"><small>X</small></a></td>
+    <td>Job Closed on</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The date on which the job was closed.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>640</td>
+    <td>GLPostDate</td>
+    <td><a href="00-cross-g.html#GLPostDate"><small>X</small></a></td>
+    <td>GL Posting</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The date which the GL Postings were made.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>650</td>
+    <td>iWorkFlowJobCode</td>
+    <td><a href="00-cross-i.html#iWorkFlowJobCode"><small>X</small></a></td>
+    <td>iWorkFlow Job Number</td>
+    <td>character</td>
+    <td>x(32)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The number passed from an iWorkflow job when importing the job into Radius.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>660</td>
+    <td>UpdateID</td>
+    <td><a href="00-cross-u.html#UpdateID"><small>X</small></a></td>
+    <td>Update ID</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Job Update record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>670</td>
+    <td>iWorkflowStatus</td>
+    <td><a href="00-cross-i.html#iWorkflowStatus"><small>X</small></a></td>
+    <td>iWorkflow Status</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>680</td>
+    <td>iworkflowwiurl</td>
+    <td><a href="00-cross-i.html#iworkflowwiurl"><small>X</small></a></td>
+    <td>Work Instruction URL</td>
+    <td>character</td>
+    <td>x(400)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Iworkflow Work Instruction URL</td>
+  </tr>
+  <tr class="oddrow">
+    <td>690</td>
+    <td>ShipExact</td>
+    <td><a href="00-cross-s.html#ShipExact"><small>X</small></a></td>
+    <td>Ship Exact</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Information and reporting purposes only</td>
+  </tr>
+  <tr class="evenrow">
+    <td>700</td>
+    <td>EndUserPO</td>
+    <td><a href="00-cross-e.html#EndUserPO"><small>X</small></a></td>
+    <td>End User PO</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Information and reporting purposes only</td>
+  </tr>
+  <tr class="oddrow">
+    <td>710</td>
+    <td>CustomerPO</td>
+    <td><a href="00-cross-c.html#CustomerPO"><small>X</small></a></td>
+    <td>Customer PO</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Information and reporting purposes only</td>
+  </tr>
+  <tr class="evenrow">
+    <td>720</td>
+    <td>QueueEntryID</td>
+    <td><a href="00-cross-q.html#QueueEntryID"><small>X</small></a></td>
+    <td>QueueEntryID</td>
+    <td>character</td>
+    <td>x(100)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: QueueEntryID for Digital WorkFlow JMF Message Tracking</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>JobIdx</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>CompEstIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>EstCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>CustIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>CustCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>DateTimeIdx</td>
+    <td>        </td>
+    <td>LastUpdatedDateTime (+)</td>
+    <td>datetime-tz</td>
+  </tr>
+  <tr class="oddrow">
+    <td>EstIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>EstCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>JobIdxDesc</td>
+    <td>  U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (-)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>JobStatusIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobStatus (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlannedAvailDate (+)</td>
+    <td>date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>MRPRunNumber (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>MRPIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlannedAvailDate (+)</td>
+    <td>date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>MRPRunNumber (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobStatus (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>MRPRunJobStat</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>MRPRunNumber (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobStatus (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>NoPlant</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>PSAIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PSAextracted (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="evenrow">
+    <td>ReconfirmStat</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ReconfirmStatus (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>StatusCodeIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>StatusCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>TableRecidIdx</td>
+    <td>        </td>
+    <td>TableRecId (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>ToolIssueIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ToolIssue (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlannedStartDate (+)</td>
+    <td>date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlannedAvailDate (+)</td>
+    <td>date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>XFStatIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>FieryXFJobStat (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 30-5-2019 14:06</small></i></td></tr>
+</table>
+</body>
+</html>

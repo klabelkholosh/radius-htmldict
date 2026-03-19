@@ -1,0 +1,5492 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.estroute</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="pestestropti.html">estrorigopt</a></td>
+    <td class="navbar" style="width:20%;">  <a href="pestestrqtyi.html">estrouteqtyinfo</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.estroute</h1>
+<p>Route details for each component on the version</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Estimating</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> pestestroute      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>2220</td>
+    <td>ClickCharge</td>
+    <td><a href="00-cross-c.html#ClickCharge"><small>X</small></a></td>
+    <td>Rate</td>
+    <td>decimal-6</td>
+    <td>&gt;&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Total charge per click (inclusive of options)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>2250</td>
+    <td>ClickChargeCostInd</td>
+    <td><a href="00-cross-c.html#ClickChargeCostInd"><small>X</small></a></td>
+    <td>Click Cost Ind</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Indicates if the click charge cost is to be included in the task labour cost or as a separate non labour cost.
+0 = Include in labour cost
+1 = Separate Non Labour cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>2240</td>
+    <td>ClickColours</td>
+    <td><a href="00-cross-c.html#ClickColours"><small>X</small></a></td>
+    <td>Click Colours</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The number of colour hits used in the click charge calculation for this task</td>
+  </tr>
+  <tr class="evenrow">
+    <td>2230</td>
+    <td>ClickMethodCode</td>
+    <td><a href="00-cross-c.html#ClickMethodCode"><small>X</small></a></td>
+    <td>Click Method</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Click method to be used to calculate the click charges for this task</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1890</td>
+    <td>CostGroupCode</td>
+    <td><a href="00-cross-c.html#CostGroupCode"><small>X</small></a></td>
+    <td>Cost group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cost group code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1900</td>
+    <td>CostGroupLineCode</td>
+    <td><a href="00-cross-c.html#CostGroupLineCode"><small>X</small></a></td>
+    <td>Cost group line code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cost group line code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1990</td>
+    <td>EstMrWasteWeight</td>
+    <td><a href="00-cross-e.html#EstMrWasteWeight"><small>X</small></a></td>
+    <td>MR waste</td>
+    <td>integer</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>2000</td>
+    <td>EstMrWasteWeightOr</td>
+    <td><a href="00-cross-e.html#EstMrWasteWeightOr"><small>X</small></a></td>
+    <td>MR waste override</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>2050</td>
+    <td>EstOutputWeight</td>
+    <td><a href="00-cross-e.html#EstOutputWeight"><small>X</small></a></td>
+    <td>Output weight</td>
+    <td>decimal-3</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>2060</td>
+    <td>EstOutputWeightOr</td>
+    <td><a href="00-cross-e.html#EstOutputWeightOr"><small>X</small></a></td>
+    <td>Output weight override</td>
+    <td>decimal-3</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>720</td>
+    <td>estr-assist-table-mr-cost</td>
+    <td><a href="00-cross-e.html#estr-assist-table-mr-cost"><small>X</small></a></td>
+    <td>Assist M/R cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Assistant M/R cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>740</td>
+    <td>estr-assist-table-mr-cost-or</td>
+    <td><a href="00-cross-e.html#estr-assist-table-mr-cost-or"><small>X</small></a></td>
+    <td>Assist M/R cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Assistant mr cost overridden</td>
+  </tr>
+  <tr class="oddrow">
+    <td>750</td>
+    <td>estr-assist-table-mr-cost-or-oh</td>
+    <td><a href="00-cross-e.html#estr-assist-table-mr-cost-or-oh"><small>X</small></a></td>
+    <td>Assist M/R Overhead cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Assistant mr cost Overhead overridden</td>
+  </tr>
+  <tr class="evenrow">
+    <td>710</td>
+    <td>estr-assist-table-run-cost</td>
+    <td><a href="00-cross-e.html#estr-assist-table-run-cost"><small>X</small></a></td>
+    <td>Assist Run Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Assistant run cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>730</td>
+    <td>estr-assist-table-run-cost-or</td>
+    <td><a href="00-cross-e.html#estr-assist-table-run-cost-or"><small>X</small></a></td>
+    <td>Assist Run Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Assistant run cost override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>760</td>
+    <td>estr-assist-table-run-cost-or-oh</td>
+    <td><a href="00-cross-e.html#estr-assist-table-run-cost-or-oh"><small>X</small></a></td>
+    <td>Assist run cost overhead</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Assistant run cost override Overhead</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1730</td>
+    <td>estr-BFLamSeq</td>
+    <td><a href="00-cross-e.html#estr-BFLamSeq"><small>X</small></a></td>
+    <td>BF finishing material sequence</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Business form finishing mat. that linked work centre is attached to</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1740</td>
+    <td>estr-BFLamSubSeq</td>
+    <td><a href="00-cross-e.html#estr-BFLamSubSeq"><small>X</small></a></td>
+    <td>BF finishing material sub seq.</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Business form finishing mat. that linked work centre is attached to</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>estr-c-emboss-dies</td>
+    <td><a href="00-cross-e.html#estr-c-emboss-dies"><small>X</small></a></td>
+    <td>Embossing Dies</td>
+    <td>integer</td>
+    <td> &gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Embossing Dies</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>estr-c-sheet-changes</td>
+    <td><a href="00-cross-e.html#estr-c-sheet-changes"><small>X</small></a></td>
+    <td>Sheet Changes</td>
+    <td>integer</td>
+    <td> &gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sheet Changes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>estr-c-strip</td>
+    <td><a href="00-cross-e.html#estr-c-strip"><small>X</small></a></td>
+    <td>Auto Strip</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td>A</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Stripping "A" = Auto Strip    "H" = Hand Strip</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1370</td>
+    <td>estr-CarbonChange</td>
+    <td><a href="00-cross-e.html#estr-CarbonChange"><small>X</small></a></td>
+    <td>Carbonize changes</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Carbonize changes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1380</td>
+    <td>estr-CarbonSetUp</td>
+    <td><a href="00-cross-e.html#estr-CarbonSetUp"><small>X</small></a></td>
+    <td>Carbonize set-up units</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Carbonize set-up units</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1390</td>
+    <td>estr-CarbonUnits</td>
+    <td><a href="00-cross-e.html#estr-CarbonUnits"><small>X</small></a></td>
+    <td>Carbonize units</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Carbonize units</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1560</td>
+    <td>estr-CassetteRepeat</td>
+    <td><a href="00-cross-e.html#estr-CassetteRepeat"><small>X</small></a></td>
+    <td>Print cassette repeat length</td>
+    <td>decimal-4</td>
+    <td>9999.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print cassette repeat length</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1120</td>
+    <td>estr-coat-k-plant</td>
+    <td><a href="00-cross-e.html#estr-coat-k-plant"><small>X</small></a></td>
+    <td>Coater Plant</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>860</td>
+    <td>estr-coat-kconfig</td>
+    <td><a href="00-cross-e.html#estr-coat-kconfig"><small>X</small></a></td>
+    <td>Config</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Config</td>
+  </tr>
+  <tr class="evenrow">
+    <td>870</td>
+    <td>estr-coat-kdeptsn</td>
+    <td><a href="00-cross-e.html#estr-coat-kdeptsn"><small>X</small></a></td>
+    <td>Dept</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Department</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1281</td>
+    <td>estr-coat-kmatcode</td>
+    <td><a href="00-cross-e.html#estr-coat-kmatcode"><small>X</small></a></td>
+    <td>Coater plate material code</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coater plate material code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>890</td>
+    <td>estr-coat-kwcsn</td>
+    <td><a href="00-cross-e.html#estr-coat-kwcsn"><small>X</small></a></td>
+    <td>Work Centre Short name</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Work Centre Short name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>920</td>
+    <td>estr-coat-labour</td>
+    <td><a href="00-cross-e.html#estr-coat-labour"><small>X</small></a></td>
+    <td>Coater labour</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coater labour</td>
+  </tr>
+  <tr class="evenrow">
+    <td>930</td>
+    <td>estr-coat-material</td>
+    <td><a href="00-cross-e.html#estr-coat-material"><small>X</small></a></td>
+    <td>Coater plate material</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coater plate material</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1070</td>
+    <td>estr-coat-replace</td>
+    <td><a href="00-cross-e.html#estr-coat-replace"><small>X</small></a></td>
+    <td>Coat replace</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Replace coat plates</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1080</td>
+    <td>estr-coat-replace-at</td>
+    <td><a href="00-cross-e.html#estr-coat-replace-at"><small>X</small></a></td>
+    <td>Coat replace at</td>
+    <td>integer</td>
+    <td>zzz,zzz,zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coat plate replace at</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1090</td>
+    <td>estr-coat-sets</td>
+    <td><a href="00-cross-e.html#estr-coat-sets"><small>X</small></a></td>
+    <td>Coate sets</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coater plate sets</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1550</td>
+    <td>estr-DeliverAs</td>
+    <td><a href="00-cross-e.html#estr-DeliverAs"><small>X</small></a></td>
+    <td>Deliver as</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Deliver as, 1=Full roll, 2=Slit roll, 3=Fanfold pack, 4=Cut forms</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1340</td>
+    <td>estr-DesensChange</td>
+    <td><a href="00-cross-e.html#estr-DesensChange"><small>X</small></a></td>
+    <td>Desensitize changes</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Desensitize changes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1350</td>
+    <td>estr-DesensInSetUp</td>
+    <td><a href="00-cross-e.html#estr-DesensInSetUp"><small>X</small></a></td>
+    <td>Desensitize set-up units</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Desensitize set-up units</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1360</td>
+    <td>estr-DesensInUnits</td>
+    <td><a href="00-cross-e.html#estr-DesensInUnits"><small>X</small></a></td>
+    <td>Desensitize units</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Desensitize units</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1160</td>
+    <td>estr-die-cost-cat</td>
+    <td><a href="00-cross-e.html#estr-die-cost-cat"><small>X</small></a></td>
+    <td>Die making cost category</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Die making cost category - 0=Die formes,1=Counters,2=Separator tools</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1810</td>
+    <td>estr-DPB1ColourFace</td>
+    <td><a href="00-cross-e.html#estr-DPB1ColourFace"><small>X</small></a></td>
+    <td>Pages: 1-colour side 1</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pages: 1-colour side 1</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1870</td>
+    <td>estr-DPB1ColourRev</td>
+    <td><a href="00-cross-e.html#estr-DPB1ColourRev"><small>X</small></a></td>
+    <td>Pages: 1-colour reverse</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pages: 1-colour reverse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1820</td>
+    <td>estr-DPB4ColourFace</td>
+    <td><a href="00-cross-e.html#estr-DPB4ColourFace"><small>X</small></a></td>
+    <td>Pages: 4-colour side 1</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pages: 4-colour side 1</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1880</td>
+    <td>estr-DPB4ColourRev</td>
+    <td><a href="00-cross-e.html#estr-DPB4ColourRev"><small>X</small></a></td>
+    <td>Pages: 4-colour reverse</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pages: 4-colour reverse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1840</td>
+    <td>estr-DPBBindingStyle</td>
+    <td><a href="00-cross-e.html#estr-DPBBindingStyle"><small>X</small></a></td>
+    <td>Binding style</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Binding style</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1830</td>
+    <td>estr-DPBNonPrintTrays</td>
+    <td><a href="00-cross-e.html#estr-DPBNonPrintTrays"><small>X</small></a></td>
+    <td>Non-print trays</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Non-print trays</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1790</td>
+    <td>estr-DPBOperation</td>
+    <td><a href="00-cross-e.html#estr-DPBOperation"><small>X</small></a></td>
+    <td>Operation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Document and print binding operation, 1=Print+Bind, 2=Print</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1800</td>
+    <td>estr-DPBPrintTrays</td>
+    <td><a href="00-cross-e.html#estr-DPBPrintTrays"><small>X</small></a></td>
+    <td>Print trays</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print trays</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1850</td>
+    <td>estr-DPBTape</td>
+    <td><a href="00-cross-e.html#estr-DPBTape"><small>X</small></a></td>
+    <td>Tape</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Tape</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1860</td>
+    <td>estr-DPBTapeType</td>
+    <td><a href="00-cross-e.html#estr-DPBTapeType"><small>X</small></a></td>
+    <td>Tape type</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Tape type</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1291</td>
+    <td>estr-folder-feed-length</td>
+    <td><a href="00-cross-e.html#estr-folder-feed-length"><small>X</small></a></td>
+    <td>Folder feed length</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Calculated folder feed length</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>estr-g-assistants</td>
+    <td><a href="00-cross-e.html#estr-g-assistants"><small>X</small></a></td>
+    <td>Assistants</td>
+    <td>integer</td>
+    <td> &gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Assistants</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>estr-g-packing</td>
+    <td><a href="00-cross-e.html#estr-g-packing"><small>X</small></a></td>
+    <td>Packing</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Auto Packing</td>
+  </tr>
+  <tr class="evenrow">
+    <td>390</td>
+    <td>estr-input-qty</td>
+    <td><a href="00-cross-e.html#estr-input-qty"><small>X</small></a></td>
+    <td>Input Qty</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Input qty</td>
+  </tr>
+  <tr class="oddrow">
+    <td>620</td>
+    <td>estr-input-qty-or</td>
+    <td><a href="00-cross-e.html#estr-input-qty-or"><small>X</small></a></td>
+    <td>Input Qty</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Input Qty Override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1670</td>
+    <td>estr-MIRCNumberChange</td>
+    <td><a href="00-cross-e.html#estr-MIRCNumberChange"><small>X</small></a></td>
+    <td>MIRC Number changes</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MIRC Number changes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1680</td>
+    <td>estr-MIRCNumberPositions</td>
+    <td><a href="00-cross-e.html#estr-MIRCNumberPositions"><small>X</small></a></td>
+    <td>MIRC Number positions</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MIRC Number positions</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1690</td>
+    <td>estr-MIRCNumberResets</td>
+    <td><a href="00-cross-e.html#estr-MIRCNumberResets"><small>X</small></a></td>
+    <td>MIRC Number resets</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MIRC Number resets</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1700</td>
+    <td>estr-MIRCNumberSetUp</td>
+    <td><a href="00-cross-e.html#estr-MIRCNumberSetUp"><small>X</small></a></td>
+    <td>MIRC Number set-up units</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MIRC Number set-up units</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1190</td>
+    <td>estr-mr-assistant-calc</td>
+    <td><a href="00-cross-e.html#estr-mr-assistant-calc"><small>X</small></a></td>
+    <td>Number of MR assistants</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of make ready assistants calculated from a variable</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1200</td>
+    <td>estr-mr-assistant-or</td>
+    <td><a href="00-cross-e.html#estr-mr-assistant-or"><small>X</small></a></td>
+    <td>MR assistants overridden</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Calculated make ready assistants overridden</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>estr-mr-assistants</td>
+    <td><a href="00-cross-e.html#estr-mr-assistants"><small>X</small></a></td>
+    <td>MR Assistants</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MR Assistants</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1361</td>
+    <td>estr-mr-colour-time</td>
+    <td><a href="00-cross-e.html#estr-mr-colour-time"><small>X</small></a></td>
+    <td>M/R Colour Time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R colour change time</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1371</td>
+    <td>estr-mr-colour-time-or</td>
+    <td><a href="00-cross-e.html#estr-mr-colour-time-or"><small>X</small></a></td>
+    <td>M/R Colour Time O/R</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R plate colour time override</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1341</td>
+    <td>estr-mr-colour-waste</td>
+    <td><a href="00-cross-e.html#estr-mr-colour-waste"><small>X</small></a></td>
+    <td>M/R Colour Waste</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Make Ready Colour change waste</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1351</td>
+    <td>estr-mr-colour-waste-or</td>
+    <td><a href="00-cross-e.html#estr-mr-colour-waste-or"><small>X</small></a></td>
+    <td>M/R Colour Waste O/R</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Make Ready Colour change waste override</td>
+  </tr>
+  <tr class="oddrow">
+    <td>550</td>
+    <td>estr-mr-cost</td>
+    <td><a href="00-cross-e.html#estr-mr-cost"><small>X</small></a></td>
+    <td>M/R Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R Total Cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>790</td>
+    <td>estr-mr-cost-or</td>
+    <td><a href="00-cross-e.html#estr-mr-cost-or"><small>X</small></a></td>
+    <td>M/R Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R Cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>590</td>
+    <td>estr-mr-cost-or-date</td>
+    <td><a href="00-cross-e.html#estr-mr-cost-or-date"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R cost Override Date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1321</td>
+    <td>estr-mr-plate-time</td>
+    <td><a href="00-cross-e.html#estr-mr-plate-time"><small>X</small></a></td>
+    <td>M/R Plate Time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R plate change time</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1331</td>
+    <td>estr-mr-plate-time-or</td>
+    <td><a href="00-cross-e.html#estr-mr-plate-time-or"><small>X</small></a></td>
+    <td>M/R Plate Time O/R</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R plate change time override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1301</td>
+    <td>estr-mr-plate-waste</td>
+    <td><a href="00-cross-e.html#estr-mr-plate-waste"><small>X</small></a></td>
+    <td>M/R Plate Waste</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Make Ready Plate change waste</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1311</td>
+    <td>estr-mr-plate-waste-or</td>
+    <td><a href="00-cross-e.html#estr-mr-plate-waste-or"><small>X</small></a></td>
+    <td>M/R Plate Waste O/R</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Make Ready Plate change waste override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>520</td>
+    <td>estr-mr-rate</td>
+    <td><a href="00-cross-e.html#estr-mr-rate"><small>X</small></a></td>
+    <td>M/R Rate</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R Rate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>estr-mr-rate-or</td>
+    <td><a href="00-cross-e.html#estr-mr-rate-or"><small>X</small></a></td>
+    <td>M/R Rate</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R Rate Override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>540</td>
+    <td>estr-mr-rate-or-date</td>
+    <td><a href="00-cross-e.html#estr-mr-rate-or-date"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R Rate override date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>estr-mr-time</td>
+    <td><a href="00-cross-e.html#estr-mr-time"><small>X</small></a></td>
+    <td>M/R Time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R Time (seconds)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>estr-mr-time-or</td>
+    <td><a href="00-cross-e.html#estr-mr-time-or"><small>X</small></a></td>
+    <td>M/R Time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Overridden M/R Time (seconds)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>360</td>
+    <td>estr-mr-time-or-date</td>
+    <td><a href="00-cross-e.html#estr-mr-time-or-date"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R Time Override date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>estr-mr-waste</td>
+    <td><a href="00-cross-e.html#estr-mr-waste"><small>X</small></a></td>
+    <td>M/R Waste</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R Waste</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1130</td>
+    <td>estr-mr-waste-length</td>
+    <td><a href="00-cross-e.html#estr-mr-waste-length"><small>X</small></a></td>
+    <td>M/R Waste Length</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R Waste Length</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1140</td>
+    <td>estr-mr-waste-length-or</td>
+    <td><a href="00-cross-e.html#estr-mr-waste-length-or"><small>X</small></a></td>
+    <td>M/R Waste Length</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Overridden M/R waste Length</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>estr-mr-waste-or</td>
+    <td><a href="00-cross-e.html#estr-mr-waste-or"><small>X</small></a></td>
+    <td>M/R Waste</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Overridden M/R waste Qty</td>
+  </tr>
+  <tr class="evenrow">
+    <td>350</td>
+    <td>estr-mr-waste-or-date</td>
+    <td><a href="00-cross-e.html#estr-mr-waste-or-date"><small>X</small></a></td>
+    <td>Override Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R waste override date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>980</td>
+    <td>estr-number-out</td>
+    <td><a href="00-cross-e.html#estr-number-out"><small>X</small></a></td>
+    <td>Number out</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number out</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1400</td>
+    <td>estr-NumberChange</td>
+    <td><a href="00-cross-e.html#estr-NumberChange"><small>X</small></a></td>
+    <td>Number changes</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number changes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1440</td>
+    <td>estr-NumberNSCol</td>
+    <td><a href="00-cross-e.html#estr-NumberNSCol"><small>X</small></a></td>
+    <td>Number non-standard color</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number non-standard color</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1420</td>
+    <td>estr-NumberPositions</td>
+    <td><a href="00-cross-e.html#estr-NumberPositions"><small>X</small></a></td>
+    <td>Number positions</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number positions</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1430</td>
+    <td>estr-NumberResets</td>
+    <td><a href="00-cross-e.html#estr-NumberResets"><small>X</small></a></td>
+    <td>Number resets</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number resets</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1410</td>
+    <td>estr-NumberSetUp</td>
+    <td><a href="00-cross-e.html#estr-NumberSetUp"><small>X</small></a></td>
+    <td>Number set-up units</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number set-up units</td>
+  </tr>
+  <tr class="oddrow">
+    <td>400</td>
+    <td>estr-output-qty</td>
+    <td><a href="00-cross-e.html#estr-output-qty"><small>X</small></a></td>
+    <td>Output qty</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Output Qty</td>
+  </tr>
+  <tr class="evenrow">
+    <td>610</td>
+    <td>estr-output-qty-or</td>
+    <td><a href="00-cross-e.html#estr-output-qty-or"><small>X</small></a></td>
+    <td>Output Qty</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Output Qty Override</td>
+  </tr>
+  <tr class="oddrow">
+    <td>560</td>
+    <td>estr-override</td>
+    <td><a href="00-cross-e.html#estr-override"><small>X</small></a></td>
+    <td>Override</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Are Override field available</td>
+  </tr>
+  <tr class="evenrow">
+    <td>850</td>
+    <td>estr-p-coat-plates</td>
+    <td><a href="00-cross-e.html#estr-p-coat-plates"><small>X</small></a></td>
+    <td>New Plates</td>
+    <td>integer</td>
+    <td> &gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: New Plates</td>
+  </tr>
+  <tr class="oddrow">
+    <td>940</td>
+    <td>estr-p-coatf</td>
+    <td><a href="00-cross-e.html#estr-p-coatf"><small>X</small></a></td>
+    <td>Coating front</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating front</td>
+  </tr>
+  <tr class="evenrow">
+    <td>950</td>
+    <td>estr-p-coatr</td>
+    <td><a href="00-cross-e.html#estr-p-coatr"><small>X</small></a></td>
+    <td>Coating reverse</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating reverse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>estr-p-col-changes</td>
+    <td><a href="00-cross-e.html#estr-p-col-changes"><small>X</small></a></td>
+    <td>Colour Changes</td>
+    <td>integer</td>
+    <td> &gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Colour Changes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>960</td>
+    <td>estr-p-cunitsf</td>
+    <td><a href="00-cross-e.html#estr-p-cunitsf"><small>X</small></a></td>
+    <td>Coating units front</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating units front</td>
+  </tr>
+  <tr class="oddrow">
+    <td>970</td>
+    <td>estr-p-cunitsr</td>
+    <td><a href="00-cross-e.html#estr-p-cunitsr"><small>X</small></a></td>
+    <td>Coating units reverse</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating units reverse</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1401</td>
+    <td>estr-p-edition-colours</td>
+    <td><a href="00-cross-e.html#estr-p-edition-colours"><small>X</small></a></td>
+    <td>Edition colour changes</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Edition colour changes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1240</td>
+    <td>estr-p-edition-plates</td>
+    <td><a href="00-cross-e.html#estr-p-edition-plates"><small>X</small></a></td>
+    <td>Edition plate changes</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Edition plate changes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>estr-p-new-plates</td>
+    <td><a href="00-cross-e.html#estr-p-new-plates"><small>X</small></a></td>
+    <td>New Plates</td>
+    <td>integer</td>
+    <td> &gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: New Plates</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1290</td>
+    <td>estr-p-pchangef</td>
+    <td><a href="00-cross-e.html#estr-p-pchangef"><small>X</small></a></td>
+    <td>Print changes front</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print changes front</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1300</td>
+    <td>estr-p-pchanger</td>
+    <td><a href="00-cross-e.html#estr-p-pchanger"><small>X</small></a></td>
+    <td>Print changes reverse</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print changes reverse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>estr-p-plate-changes</td>
+    <td><a href="00-cross-e.html#estr-p-plate-changes"><small>X</small></a></td>
+    <td>Plate Changes</td>
+    <td>integer</td>
+    <td>-&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plate Changes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>161</td>
+    <td>estr-p-printf</td>
+    <td><a href="00-cross-e.html#estr-p-printf"><small>X</small></a></td>
+    <td>Print front</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print front</td>
+  </tr>
+  <tr class="oddrow">
+    <td>162</td>
+    <td>estr-p-printr</td>
+    <td><a href="00-cross-e.html#estr-p-printr"><small>X</small></a></td>
+    <td>Print reverse</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print reverse</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1270</td>
+    <td>estr-p-psetupf</td>
+    <td><a href="00-cross-e.html#estr-p-psetupf"><small>X</small></a></td>
+    <td>Print set-up units front</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print set-up units front</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1280</td>
+    <td>estr-p-psetupr</td>
+    <td><a href="00-cross-e.html#estr-p-psetupr"><small>X</small></a></td>
+    <td>Print set-up units reverse</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print set-up units reverse</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>estr-p-punits</td>
+    <td><a href="00-cross-e.html#estr-p-punits"><small>X</small></a></td>
+    <td>Print Units</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print Units</td>
+  </tr>
+  <tr class="oddrow">
+    <td>121</td>
+    <td>estr-p-punitsf</td>
+    <td><a href="00-cross-e.html#estr-p-punitsf"><small>X</small></a></td>
+    <td>Print Units Front</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print Units Front</td>
+  </tr>
+  <tr class="evenrow">
+    <td>122</td>
+    <td>estr-p-punitsr</td>
+    <td><a href="00-cross-e.html#estr-p-punitsr"><small>X</small></a></td>
+    <td>Print Units Reverse</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print Units Reverse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1230</td>
+    <td>estr-p-section-plates</td>
+    <td><a href="00-cross-e.html#estr-p-section-plates"><small>X</small></a></td>
+    <td>Section plate changes</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Section plate changes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>estr-p-uv</td>
+    <td><a href="00-cross-e.html#estr-p-uv"><small>X</small></a></td>
+    <td>U.V</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: U.V  indicator</td>
+  </tr>
+  <tr class="oddrow">
+    <td>163</td>
+    <td>estr-p-varnf</td>
+    <td><a href="00-cross-e.html#estr-p-varnf"><small>X</small></a></td>
+    <td>Varnish front</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Varnish front</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>estr-p-varnish</td>
+    <td><a href="00-cross-e.html#estr-p-varnish"><small>X</small></a></td>
+    <td>Varnish</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td>N</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Varnish type N = None P = Print Unit C = Coater</td>
+  </tr>
+  <tr class="oddrow">
+    <td>164</td>
+    <td>estr-p-varnr</td>
+    <td><a href="00-cross-e.html#estr-p-varnr"><small>X</small></a></td>
+    <td>Varnish reverse</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Varnish reverse</td>
+  </tr>
+  <tr class="evenrow">
+    <td>123</td>
+    <td>estr-p-vunitsf</td>
+    <td><a href="00-cross-e.html#estr-p-vunitsf"><small>X</small></a></td>
+    <td>Varnish units front</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Varnish units front</td>
+  </tr>
+  <tr class="oddrow">
+    <td>124</td>
+    <td>estr-p-vunitsr</td>
+    <td><a href="00-cross-e.html#estr-p-vunitsr"><small>X</small></a></td>
+    <td>Varnish units reverse</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Varnish units reverse</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1710</td>
+    <td>estr-PartPunch</td>
+    <td><a href="00-cross-e.html#estr-PartPunch"><small>X</small></a></td>
+    <td>Part punch</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Part punch</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1620</td>
+    <td>estr-PCNumberChange</td>
+    <td><a href="00-cross-e.html#estr-PCNumberChange"><small>X</small></a></td>
+    <td>P/C Number changes</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: P/C Number changes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1630</td>
+    <td>estr-PCNumberPenetrating</td>
+    <td><a href="00-cross-e.html#estr-PCNumberPenetrating"><small>X</small></a></td>
+    <td>P/C Number penetrating</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: P/C Number penetrating</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1640</td>
+    <td>estr-PCNumberPositions</td>
+    <td><a href="00-cross-e.html#estr-PCNumberPositions"><small>X</small></a></td>
+    <td>P/C Number positions</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: P/C Number positions</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1650</td>
+    <td>estr-PCNumberResets</td>
+    <td><a href="00-cross-e.html#estr-PCNumberResets"><small>X</small></a></td>
+    <td>P/C Number resets</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: P/C Number resets</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1660</td>
+    <td>estr-PCNumberSetUp</td>
+    <td><a href="00-cross-e.html#estr-PCNumberSetUp"><small>X</small></a></td>
+    <td>P/C Number set-up units</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: P/C Number set-up units</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1150</td>
+    <td>estr-percentage-processed</td>
+    <td><a href="00-cross-e.html#estr-percentage-processed"><small>X</small></a></td>
+    <td>Percentage Processed</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;9.99%</td>
+    <td>100</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>1470</td>
+    <td>estr-PerfAWFPositions</td>
+    <td><a href="00-cross-e.html#estr-PerfAWFPositions"><small>X</small></a></td>
+    <td>Across web perf full positions</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Across web perferation full positions</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1480</td>
+    <td>estr-PerfAWFSetUp</td>
+    <td><a href="00-cross-e.html#estr-PerfAWFSetUp"><small>X</small></a></td>
+    <td>Across web perf full set-up</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Across web perforation full set-up</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1490</td>
+    <td>estr-PerfAWPPositions</td>
+    <td><a href="00-cross-e.html#estr-PerfAWPPositions"><small>X</small></a></td>
+    <td>Across web perf part positions</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Across web perferation part positions</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1500</td>
+    <td>estr-PerfAWPSetUp</td>
+    <td><a href="00-cross-e.html#estr-PerfAWPSetUp"><small>X</small></a></td>
+    <td>Across web perf part set-up</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Across web perforation part set-up</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1450</td>
+    <td>estr-PerfPWFPositions</td>
+    <td><a href="00-cross-e.html#estr-PerfPWFPositions"><small>X</small></a></td>
+    <td>Parallel web perf full pos.</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Parallel web perferation full positions</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1460</td>
+    <td>estr-PerfPWFSetUp</td>
+    <td><a href="00-cross-e.html#estr-PerfPWFSetUp"><small>X</small></a></td>
+    <td>Parallel web perf full set-up</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Parallel web perforation full set-up</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1510</td>
+    <td>estr-PerfPWPPositions</td>
+    <td><a href="00-cross-e.html#estr-PerfPWPPositions"><small>X</small></a></td>
+    <td>Parallel web perf part pos.</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Parallel web perferation part positions</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1520</td>
+    <td>estr-PerfPWPSetUp</td>
+    <td><a href="00-cross-e.html#estr-PerfPWPSetUp"><small>X</small></a></td>
+    <td>Parallel web perf part set-up</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Parallel web perforation part set-up</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1110</td>
+    <td>estr-plate-k-plant</td>
+    <td><a href="00-cross-e.html#estr-plate-k-plant"><small>X</small></a></td>
+    <td>Plate Making Plant</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>810</td>
+    <td>estr-plate-kconfig</td>
+    <td><a href="00-cross-e.html#estr-plate-kconfig"><small>X</small></a></td>
+    <td>Config</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Config</td>
+  </tr>
+  <tr class="oddrow">
+    <td>820</td>
+    <td>estr-plate-kdeptsn</td>
+    <td><a href="00-cross-e.html#estr-plate-kdeptsn"><small>X</small></a></td>
+    <td>Dept</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Department</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1271</td>
+    <td>estr-plate-kmatcode</td>
+    <td><a href="00-cross-e.html#estr-plate-kmatcode"><small>X</small></a></td>
+    <td>Plate material code</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plate material code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>830</td>
+    <td>estr-plate-kwcsn</td>
+    <td><a href="00-cross-e.html#estr-plate-kwcsn"><small>X</small></a></td>
+    <td>Work Centre Short name</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Work Centre Short name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>910</td>
+    <td>estr-plate-labour</td>
+    <td><a href="00-cross-e.html#estr-plate-labour"><small>X</small></a></td>
+    <td>Plate labour</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plate labour</td>
+  </tr>
+  <tr class="oddrow">
+    <td>900</td>
+    <td>estr-plate-material</td>
+    <td><a href="00-cross-e.html#estr-plate-material"><small>X</small></a></td>
+    <td>Plate material</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plate material</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1040</td>
+    <td>estr-plate-replace</td>
+    <td><a href="00-cross-e.html#estr-plate-replace"><small>X</small></a></td>
+    <td>Replace plate</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Replace plates</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1050</td>
+    <td>estr-plate-replace-at</td>
+    <td><a href="00-cross-e.html#estr-plate-replace-at"><small>X</small></a></td>
+    <td>Replace plates at</td>
+    <td>integer</td>
+    <td>zz,zzz,zzz,zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Replace plates at</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1060</td>
+    <td>estr-plate-sets</td>
+    <td><a href="00-cross-e.html#estr-plate-sets"><small>X</small></a></td>
+    <td>Plate sets</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plate sets</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1580</td>
+    <td>estr-PocketChange</td>
+    <td><a href="00-cross-e.html#estr-PocketChange"><small>X</small></a></td>
+    <td>Pocket changes</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pocket changes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1590</td>
+    <td>estr-PocketPositions</td>
+    <td><a href="00-cross-e.html#estr-PocketPositions"><small>X</small></a></td>
+    <td>Pocket positions</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pocket positions</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1600</td>
+    <td>estr-PocketResets</td>
+    <td><a href="00-cross-e.html#estr-PocketResets"><small>X</small></a></td>
+    <td>Pocket resets</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pocket resets</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1610</td>
+    <td>estr-PocketSetUp</td>
+    <td><a href="00-cross-e.html#estr-PocketSetUp"><small>X</small></a></td>
+    <td>Pocket set-up units</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pocket set-up units</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1100</td>
+    <td>estr-print-side</td>
+    <td><a href="00-cross-e.html#estr-print-side"><small>X</small></a></td>
+    <td>Print side</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print side 0 = both 1 = face 2 = reverse</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1530</td>
+    <td>estr-Punch</td>
+    <td><a href="00-cross-e.html#estr-Punch"><small>X</small></a></td>
+    <td>Punch</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Punch</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1540</td>
+    <td>estr-RedStripe</td>
+    <td><a href="00-cross-e.html#estr-RedStripe"><small>X</small></a></td>
+    <td>Red end stripe</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Red end stripe</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1030</td>
+    <td>estr-route-narrative</td>
+    <td><a href="00-cross-e.html#estr-route-narrative"><small>X</small></a></td>
+    <td>Narrative</td>
+    <td>character</td>
+    <td>x(200)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Route narrative</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1210</td>
+    <td>estr-run-assistant-calc</td>
+    <td><a href="00-cross-e.html#estr-run-assistant-calc"><small>X</small></a></td>
+    <td>Number of run assistants</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of run assistants calculated from a variable</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1220</td>
+    <td>estr-run-assistant-or</td>
+    <td><a href="00-cross-e.html#estr-run-assistant-or"><small>X</small></a></td>
+    <td>Run assistants overridden</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Calculated run assistants overridden</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>estr-run-assistants</td>
+    <td><a href="00-cross-e.html#estr-run-assistants"><small>X</small></a></td>
+    <td>Run Assistants</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Assistants</td>
+  </tr>
+  <tr class="evenrow">
+    <td>510</td>
+    <td>estr-run-cost</td>
+    <td><a href="00-cross-e.html#estr-run-cost"><small>X</small></a></td>
+    <td>Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>570</td>
+    <td>estr-run-cost-or</td>
+    <td><a href="00-cross-e.html#estr-run-cost-or"><small>X</small></a></td>
+    <td>Run Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Cost Override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>580</td>
+    <td>estr-run-cost-or-date</td>
+    <td><a href="00-cross-e.html#estr-run-cost-or-date"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run cost override date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>420</td>
+    <td>estr-run-percent</td>
+    <td><a href="00-cross-e.html#estr-run-percent"><small>X</small></a></td>
+    <td>Run Percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Percaentage</td>
+  </tr>
+  <tr class="evenrow">
+    <td>410</td>
+    <td>estr-run-qty</td>
+    <td><a href="00-cross-e.html#estr-run-qty"><small>X</small></a></td>
+    <td>Run Qty</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Qty</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>estr-run-qty-or</td>
+    <td><a href="00-cross-e.html#estr-run-qty-or"><small>X</small></a></td>
+    <td>Run Qty</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Qty Override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>estr-run-qty-or-date</td>
+    <td><a href="00-cross-e.html#estr-run-qty-or-date"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run qty Override date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>480</td>
+    <td>estr-run-rate</td>
+    <td><a href="00-cross-e.html#estr-run-rate"><small>X</small></a></td>
+    <td>Run Rate</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Rate</td>
+  </tr>
+  <tr class="evenrow">
+    <td>490</td>
+    <td>estr-run-rate-or</td>
+    <td><a href="00-cross-e.html#estr-run-rate-or"><small>X</small></a></td>
+    <td>Run Rate</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Rate override</td>
+  </tr>
+  <tr class="oddrow">
+    <td>500</td>
+    <td>estr-run-rate-or-date</td>
+    <td><a href="00-cross-e.html#estr-run-rate-or-date"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run rate override date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>450</td>
+    <td>estr-run-speed</td>
+    <td><a href="00-cross-e.html#estr-run-speed"><small>X</small></a></td>
+    <td>Run Speed</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: un speed</td>
+  </tr>
+  <tr class="oddrow">
+    <td>460</td>
+    <td>estr-run-speed-or</td>
+    <td><a href="00-cross-e.html#estr-run-speed-or"><small>X</small></a></td>
+    <td>Run Speed</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Speed Override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>470</td>
+    <td>estr-run-speed-or-date</td>
+    <td><a href="00-cross-e.html#estr-run-speed-or-date"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Speed Override Date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>estr-run-time</td>
+    <td><a href="00-cross-e.html#estr-run-time"><small>X</small></a></td>
+    <td>Run Time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Time</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>estr-run-time-or</td>
+    <td><a href="00-cross-e.html#estr-run-time-or"><small>X</small></a></td>
+    <td>Run Time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Overriden Run time</td>
+  </tr>
+  <tr class="oddrow">
+    <td>380</td>
+    <td>estr-run-time-or-date</td>
+    <td><a href="00-cross-e.html#estr-run-time-or-date"><small>X</small></a></td>
+    <td>Datre</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Time Override Date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>310</td>
+    <td>estr-run-waste</td>
+    <td><a href="00-cross-e.html#estr-run-waste"><small>X</small></a></td>
+    <td>Run Waste</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Waste Percentage</td>
+  </tr>
+  <tr class="oddrow">
+    <td>320</td>
+    <td>estr-run-waste-or</td>
+    <td><a href="00-cross-e.html#estr-run-waste-or"><small>X</small></a></td>
+    <td>Run Waste</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Overriden Run waste percentage</td>
+  </tr>
+  <tr class="evenrow">
+    <td>370</td>
+    <td>estr-run-waste-or-date</td>
+    <td><a href="00-cross-e.html#estr-run-waste-or-date"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Waste Override date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1260</td>
+    <td>estr-side</td>
+    <td><a href="00-cross-e.html#estr-side"><small>X</small></a></td>
+    <td>Side</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Side of component being printed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>990</td>
+    <td>estr-speed-per-min</td>
+    <td><a href="00-cross-e.html#estr-speed-per-min"><small>X</small></a></td>
+    <td>Speed per min</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Speed per min</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1330</td>
+    <td>estr-StrikeInChange</td>
+    <td><a href="00-cross-e.html#estr-StrikeInChange"><small>X</small></a></td>
+    <td>Strike-in changes</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Strike-in changes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1320</td>
+    <td>estr-StrikeInSetUp</td>
+    <td><a href="00-cross-e.html#estr-StrikeInSetUp"><small>X</small></a></td>
+    <td>Strike-in set-up units</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Strike-in set-up units</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1310</td>
+    <td>estr-StrikeInUnits</td>
+    <td><a href="00-cross-e.html#estr-StrikeInUnits"><small>X</small></a></td>
+    <td>Strike-in units</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Stike-in units</td>
+  </tr>
+  <tr class="evenrow">
+    <td>680</td>
+    <td>estr-table-mr-cost</td>
+    <td><a href="00-cross-e.html#estr-table-mr-cost"><small>X</small></a></td>
+    <td>M/R Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R Cost without options</td>
+  </tr>
+  <tr class="oddrow">
+    <td>700</td>
+    <td>estr-table-mr-cost-or</td>
+    <td><a href="00-cross-e.html#estr-table-mr-cost-or"><small>X</small></a></td>
+    <td>M/R Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R Cost without options overridden</td>
+  </tr>
+  <tr class="evenrow">
+    <td>770</td>
+    <td>estr-table-mr-cost-or-oh</td>
+    <td><a href="00-cross-e.html#estr-table-mr-cost-or-oh"><small>X</small></a></td>
+    <td>M/R Cost Overhead</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R overhead cost for overridden cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>650</td>
+    <td>estr-table-mr-time</td>
+    <td><a href="00-cross-e.html#estr-table-mr-time"><small>X</small></a></td>
+    <td>M/R Time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R time without options</td>
+  </tr>
+  <tr class="evenrow">
+    <td>660</td>
+    <td>estr-table-mr-time-or</td>
+    <td><a href="00-cross-e.html#estr-table-mr-time-or"><small>X</small></a></td>
+    <td>M/R Time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R time without options overridden</td>
+  </tr>
+  <tr class="oddrow">
+    <td>670</td>
+    <td>estr-table-run-cost</td>
+    <td><a href="00-cross-e.html#estr-table-run-cost"><small>X</small></a></td>
+    <td>Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Cost without options</td>
+  </tr>
+  <tr class="evenrow">
+    <td>690</td>
+    <td>estr-table-run-cost-or</td>
+    <td><a href="00-cross-e.html#estr-table-run-cost-or"><small>X</small></a></td>
+    <td>Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Cost without options overridden</td>
+  </tr>
+  <tr class="oddrow">
+    <td>780</td>
+    <td>estr-table-run-cost-or-oh</td>
+    <td><a href="00-cross-e.html#estr-table-run-cost-or-oh"><small>X</small></a></td>
+    <td>Overhead Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Cost Overhead options overridden</td>
+  </tr>
+  <tr class="evenrow">
+    <td>630</td>
+    <td>estr-table-run-time</td>
+    <td><a href="00-cross-e.html#estr-table-run-time"><small>X</small></a></td>
+    <td>Run Time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run time without options</td>
+  </tr>
+  <tr class="oddrow">
+    <td>640</td>
+    <td>estr-table-run-time-or</td>
+    <td><a href="00-cross-e.html#estr-table-run-time-or"><small>X</small></a></td>
+    <td>Run Time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run time without options overridden</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1381</td>
+    <td>estr-table-run-waste</td>
+    <td><a href="00-cross-e.html#estr-table-run-waste"><small>X</small></a></td>
+    <td>Run Waste</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Waste</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1391</td>
+    <td>estr-table-run-waste-or</td>
+    <td><a href="00-cross-e.html#estr-table-run-waste-or"><small>X</small></a></td>
+    <td>Run Waste</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Waste override percent</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1720</td>
+    <td>estr-Tape</td>
+    <td><a href="00-cross-e.html#estr-Tape"><small>X</small></a></td>
+    <td>Tape</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Tape</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>estr-type</td>
+    <td><a href="00-cross-e.html#estr-type"><small>X</small></a></td>
+    <td>Machine Type</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Old Machine type (not used)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>estr-var</td>
+    <td><a href="00-cross-e.html#estr-var"><small>X</small></a></td>
+    <td>Variable</td>
+    <td>decimal-4 [6]</td>
+    <td>-&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Variable</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>estr-var-2</td>
+    <td><a href="00-cross-e.html#estr-var-2"><small>X</small></a></td>
+    <td>Variable</td>
+    <td>decimal-4 [6]</td>
+    <td>-&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Variable</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1170</td>
+    <td>estr-var-guide</td>
+    <td><a href="00-cross-e.html#estr-var-guide"><small>X</small></a></td>
+    <td>Calculated guide value</td>
+    <td>decimal-4 [6]</td>
+    <td>&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Calculated guide value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1180</td>
+    <td>estr-var2-guide</td>
+    <td><a href="00-cross-e.html#estr-var2-guide"><small>X</small></a></td>
+    <td>Calculated guide value</td>
+    <td>decimal-4 [6]</td>
+    <td>&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Calculated guide value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1570</td>
+    <td>estr-WidthTrim</td>
+    <td><a href="00-cross-e.html#estr-WidthTrim"><small>X</small></a></td>
+    <td>Width trimming round cylinder</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Width trimming round cylinder</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1250</td>
+    <td>estr-work-turn</td>
+    <td><a href="00-cross-e.html#estr-work-turn"><small>X</small></a></td>
+    <td>Work and turn</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Work and turn</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1010</td>
+    <td>estr-workcentre-kco</td>
+    <td><a href="00-cross-e.html#estr-workcentre-kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Workcentre company number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>2070</td>
+    <td>EstrBatch</td>
+    <td><a href="00-cross-e.html#EstrBatch"><small>X</small></a></td>
+    <td>Enter batch quantity</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>2080</td>
+    <td>EstrBatchQuantity</td>
+    <td><a href="00-cross-e.html#EstrBatchQuantity"><small>X</small></a></td>
+    <td>Entered batch quantity</td>
+    <td>integer</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>2030</td>
+    <td>EstRunSpeedWeight</td>
+    <td><a href="00-cross-e.html#EstRunSpeedWeight"><small>X</small></a></td>
+    <td>Run speed weight</td>
+    <td>decimal-3</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>2040</td>
+    <td>EstRunSpeedWeightOr</td>
+    <td><a href="00-cross-e.html#EstRunSpeedWeightOr"><small>X</small></a></td>
+    <td>Run speed weight override</td>
+    <td>decimal-3</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>2010</td>
+    <td>EstRunWeight</td>
+    <td><a href="00-cross-e.html#EstRunWeight"><small>X</small></a></td>
+    <td>Run weight</td>
+    <td>decimal-3</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>2020</td>
+    <td>EstRunWeightOr</td>
+    <td><a href="00-cross-e.html#EstRunWeightOr"><small>X</small></a></td>
+    <td>Run weight override</td>
+    <td>decimal-3</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>k-cmp-no</td>
+    <td><a href="00-cross-k.html#k-cmp-no"><small>X</small></a></td>
+    <td>Component No</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Component No</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>k-est-code</td>
+    <td><a href="00-cross-k.html#k-est-code"><small>X</small></a></td>
+    <td>Estimate code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: estimate code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1000</td>
+    <td>k-plant</td>
+    <td><a href="00-cross-k.html#k-plant"><small>X</small></a></td>
+    <td>Plant Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plant Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>k-profile</td>
+    <td><a href="00-cross-k.html#k-profile"><small>X</small></a></td>
+    <td>Profile</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: estimate profile</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>k-route-seq</td>
+    <td><a href="00-cross-k.html#k-route-seq"><small>X</small></a></td>
+    <td>Seq in Route</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Seq in Route</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1020</td>
+    <td>k-route-sub-seq</td>
+    <td><a href="00-cross-k.html#k-route-sub-seq"><small>X</small></a></td>
+    <td>Route sub sequence</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sub sequence used to attach extra processes to the main route process</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>k-seq</td>
+    <td><a href="00-cross-k.html#k-seq"><small>X</small></a></td>
+    <td>sequence</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: sequence</td>
+  </tr>
+  <tr class="evenrow">
+    <td>800</td>
+    <td>k-type</td>
+    <td><a href="00-cross-k.html#k-type"><small>X</small></a></td>
+    <td>GUI Type</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: GUI Type</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Company</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>kconfig</td>
+    <td><a href="00-cross-k.html#kconfig"><small>X</small></a></td>
+    <td>Config</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Config</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>kdeptsn</td>
+    <td><a href="00-cross-k.html#kdeptsn"><small>X</small></a></td>
+    <td>Dept</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Department</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>kdie</td>
+    <td><a href="00-cross-k.html#kdie"><small>X</small></a></td>
+    <td>Die</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Die cde</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>kwcsn</td>
+    <td><a href="00-cross-k.html#kwcsn"><small>X</small></a></td>
+    <td>Work Centre Short name</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Work Centre Short name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1930</td>
+    <td>MRAsstCostGroupCode</td>
+    <td><a href="00-cross-m.html#MRAsstCostGroupCode"><small>X</small></a></td>
+    <td>MR asst cost group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MR assistant cost group code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1940</td>
+    <td>MRAsstCostGroupLineCode</td>
+    <td><a href="00-cross-m.html#MRAsstCostGroupLineCode"><small>X</small></a></td>
+    <td>MR asst cost group line code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MR assistant cost group line code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1950</td>
+    <td>MRAsstSummarySubTotal</td>
+    <td><a href="00-cross-m.html#MRAsstSummarySubTotal"><small>X</small></a></td>
+    <td>MR asst summary sub total</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MR assistant summary sub total line</td>
+  </tr>
+  <tr class="oddrow">
+    <td>2210</td>
+    <td>NumClicks</td>
+    <td><a href="00-cross-n.html#NumClicks"><small>X</small></a></td>
+    <td>Number of Clicks</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Calculated number of clicks for this task.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>2090</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>2200</td>
+    <td>PreDefTaskSeq</td>
+    <td><a href="00-cross-p.html#PreDefTaskSeq"><small>X</small></a></td>
+    <td>TaskSeq</td>
+    <td>integer</td>
+    <td>zzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Task Sequence For use in Streamlined Estimating</td>
+  </tr>
+  <tr class="evenrow">
+    <td>2140</td>
+    <td>ReceiptPlantCode</td>
+    <td><a href="00-cross-r.html#ReceiptPlantCode"><small>X</small></a></td>
+    <td>Receipt from plant</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plant from which transfer has been done</td>
+  </tr>
+  <tr class="oddrow">
+    <td>2150</td>
+    <td>ReturnRouteSeq</td>
+    <td><a href="00-cross-r.html#ReturnRouteSeq"><small>X</small></a></td>
+    <td>Return route seqeunce number</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Route sequence number of return record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1960</td>
+    <td>RunAsstCostGroupCode</td>
+    <td><a href="00-cross-r.html#RunAsstCostGroupCode"><small>X</small></a></td>
+    <td>Run asst cost group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run assistant cost group code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1970</td>
+    <td>RunAsstCostGroupLineCode</td>
+    <td><a href="00-cross-r.html#RunAsstCostGroupLineCode"><small>X</small></a></td>
+    <td>Run asst cost group line code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run assistant cost group line code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1980</td>
+    <td>RunAsstSummarySubTotal</td>
+    <td><a href="00-cross-r.html#RunAsstSummarySubTotal"><small>X</small></a></td>
+    <td>Run asst summary sub total</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run assistant summary sub total line</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1910</td>
+    <td>SummarySubTotalMR</td>
+    <td><a href="00-cross-s.html#SummarySubTotalMR"><small>X</small></a></td>
+    <td>MR sub total line</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MR sub total line</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1920</td>
+    <td>SummarySubTotalRun</td>
+    <td><a href="00-cross-s.html#SummarySubTotalRun"><small>X</small></a></td>
+    <td>Run sub total line</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run sub total line</td>
+  </tr>
+  <tr class="oddrow">
+    <td>2180</td>
+    <td>TransferBreakUnitCode</td>
+    <td><a href="00-cross-t.html#TransferBreakUnitCode"><small>X</small></a></td>
+    <td>Transfer break unit</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Transfer break unit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>2100</td>
+    <td>TransferComplete</td>
+    <td><a href="00-cross-t.html#TransferComplete"><small>X</small></a></td>
+    <td>Complete transfer</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Yes=Complete transfer No=Partial transfer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>2130</td>
+    <td>TransferCost</td>
+    <td><a href="00-cross-t.html#TransferCost"><small>X</small></a></td>
+    <td>Transfer cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Transfer cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>2120</td>
+    <td>TransferPer</td>
+    <td><a href="00-cross-t.html#TransferPer"><small>X</small></a></td>
+    <td>Transfer per</td>
+    <td>integer</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Trasnsfer cost per</td>
+  </tr>
+  <tr class="oddrow">
+    <td>2110</td>
+    <td>TransferPrice</td>
+    <td><a href="00-cross-t.html#TransferPrice"><small>X</small></a></td>
+    <td>Transfer price</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Transfer price</td>
+  </tr>
+  <tr class="evenrow">
+    <td>2170</td>
+    <td>TransferPriceCode</td>
+    <td><a href="00-cross-t.html#TransferPriceCode"><small>X</small></a></td>
+    <td>Price code</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Price Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>2190</td>
+    <td>TransferPriceUnitCode</td>
+    <td><a href="00-cross-t.html#TransferPriceUnitCode"><small>X</small></a></td>
+    <td>Transfer price unit</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Transfer price unit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>2160</td>
+    <td>TransferUnits</td>
+    <td><a href="00-cross-t.html#TransferUnits"><small>X</small></a></td>
+    <td>Transfer units</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transfer Units":T99<br>D: Transfer units</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Company</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>k-est-code</td>
+    <td><a href="00-cross-k.html#k-est-code"><small>X</small></a></td>
+    <td>Estimate code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: estimate code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>k-seq</td>
+    <td><a href="00-cross-k.html#k-seq"><small>X</small></a></td>
+    <td>sequence</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: sequence</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>kdie</td>
+    <td><a href="00-cross-k.html#kdie"><small>X</small></a></td>
+    <td>Die</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Die cde</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>k-profile</td>
+    <td><a href="00-cross-k.html#k-profile"><small>X</small></a></td>
+    <td>Profile</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: estimate profile</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>k-route-seq</td>
+    <td><a href="00-cross-k.html#k-route-seq"><small>X</small></a></td>
+    <td>Seq in Route</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Seq in Route</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>k-cmp-no</td>
+    <td><a href="00-cross-k.html#k-cmp-no"><small>X</small></a></td>
+    <td>Component No</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Component No</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>kdeptsn</td>
+    <td><a href="00-cross-k.html#kdeptsn"><small>X</small></a></td>
+    <td>Dept</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Department</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>kwcsn</td>
+    <td><a href="00-cross-k.html#kwcsn"><small>X</small></a></td>
+    <td>Work Centre Short name</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Work Centre Short name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>kconfig</td>
+    <td><a href="00-cross-k.html#kconfig"><small>X</small></a></td>
+    <td>Config</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Config</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>estr-type</td>
+    <td><a href="00-cross-e.html#estr-type"><small>X</small></a></td>
+    <td>Machine Type</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Old Machine type (not used)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>estr-p-punits</td>
+    <td><a href="00-cross-e.html#estr-p-punits"><small>X</small></a></td>
+    <td>Print Units</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print Units</td>
+  </tr>
+  <tr class="oddrow">
+    <td>121</td>
+    <td>estr-p-punitsf</td>
+    <td><a href="00-cross-e.html#estr-p-punitsf"><small>X</small></a></td>
+    <td>Print Units Front</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print Units Front</td>
+  </tr>
+  <tr class="evenrow">
+    <td>122</td>
+    <td>estr-p-punitsr</td>
+    <td><a href="00-cross-e.html#estr-p-punitsr"><small>X</small></a></td>
+    <td>Print Units Reverse</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print Units Reverse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>123</td>
+    <td>estr-p-vunitsf</td>
+    <td><a href="00-cross-e.html#estr-p-vunitsf"><small>X</small></a></td>
+    <td>Varnish units front</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Varnish units front</td>
+  </tr>
+  <tr class="evenrow">
+    <td>124</td>
+    <td>estr-p-vunitsr</td>
+    <td><a href="00-cross-e.html#estr-p-vunitsr"><small>X</small></a></td>
+    <td>Varnish units reverse</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Varnish units reverse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>estr-p-plate-changes</td>
+    <td><a href="00-cross-e.html#estr-p-plate-changes"><small>X</small></a></td>
+    <td>Plate Changes</td>
+    <td>integer</td>
+    <td>-&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plate Changes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>estr-p-col-changes</td>
+    <td><a href="00-cross-e.html#estr-p-col-changes"><small>X</small></a></td>
+    <td>Colour Changes</td>
+    <td>integer</td>
+    <td> &gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Colour Changes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>estr-p-new-plates</td>
+    <td><a href="00-cross-e.html#estr-p-new-plates"><small>X</small></a></td>
+    <td>New Plates</td>
+    <td>integer</td>
+    <td> &gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: New Plates</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>estr-p-uv</td>
+    <td><a href="00-cross-e.html#estr-p-uv"><small>X</small></a></td>
+    <td>U.V</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: U.V  indicator</td>
+  </tr>
+  <tr class="oddrow">
+    <td>161</td>
+    <td>estr-p-printf</td>
+    <td><a href="00-cross-e.html#estr-p-printf"><small>X</small></a></td>
+    <td>Print front</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print front</td>
+  </tr>
+  <tr class="evenrow">
+    <td>162</td>
+    <td>estr-p-printr</td>
+    <td><a href="00-cross-e.html#estr-p-printr"><small>X</small></a></td>
+    <td>Print reverse</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print reverse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>163</td>
+    <td>estr-p-varnf</td>
+    <td><a href="00-cross-e.html#estr-p-varnf"><small>X</small></a></td>
+    <td>Varnish front</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Varnish front</td>
+  </tr>
+  <tr class="evenrow">
+    <td>164</td>
+    <td>estr-p-varnr</td>
+    <td><a href="00-cross-e.html#estr-p-varnr"><small>X</small></a></td>
+    <td>Varnish reverse</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Varnish reverse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>estr-p-varnish</td>
+    <td><a href="00-cross-e.html#estr-p-varnish"><small>X</small></a></td>
+    <td>Varnish</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td>N</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Varnish type N = None P = Print Unit C = Coater</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>estr-c-sheet-changes</td>
+    <td><a href="00-cross-e.html#estr-c-sheet-changes"><small>X</small></a></td>
+    <td>Sheet Changes</td>
+    <td>integer</td>
+    <td> &gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sheet Changes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>estr-c-emboss-dies</td>
+    <td><a href="00-cross-e.html#estr-c-emboss-dies"><small>X</small></a></td>
+    <td>Embossing Dies</td>
+    <td>integer</td>
+    <td> &gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Embossing Dies</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>estr-c-strip</td>
+    <td><a href="00-cross-e.html#estr-c-strip"><small>X</small></a></td>
+    <td>Auto Strip</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td>A</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Stripping "A" = Auto Strip    "H" = Hand Strip</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>estr-g-assistants</td>
+    <td><a href="00-cross-e.html#estr-g-assistants"><small>X</small></a></td>
+    <td>Assistants</td>
+    <td>integer</td>
+    <td> &gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Assistants</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>estr-g-packing</td>
+    <td><a href="00-cross-e.html#estr-g-packing"><small>X</small></a></td>
+    <td>Packing</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Auto Packing</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>estr-mr-assistants</td>
+    <td><a href="00-cross-e.html#estr-mr-assistants"><small>X</small></a></td>
+    <td>MR Assistants</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MR Assistants</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>estr-run-assistants</td>
+    <td><a href="00-cross-e.html#estr-run-assistants"><small>X</small></a></td>
+    <td>Run Assistants</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Assistants</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>estr-var</td>
+    <td><a href="00-cross-e.html#estr-var"><small>X</small></a></td>
+    <td>Variable</td>
+    <td>decimal-4 [6]</td>
+    <td>-&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Variable</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>estr-var-2</td>
+    <td><a href="00-cross-e.html#estr-var-2"><small>X</small></a></td>
+    <td>Variable</td>
+    <td>decimal-4 [6]</td>
+    <td>-&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Variable</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>estr-mr-waste</td>
+    <td><a href="00-cross-e.html#estr-mr-waste"><small>X</small></a></td>
+    <td>M/R Waste</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R Waste</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>estr-mr-waste-or</td>
+    <td><a href="00-cross-e.html#estr-mr-waste-or"><small>X</small></a></td>
+    <td>M/R Waste</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Overridden M/R waste Qty</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>estr-mr-time</td>
+    <td><a href="00-cross-e.html#estr-mr-time"><small>X</small></a></td>
+    <td>M/R Time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R Time (seconds)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>estr-mr-time-or</td>
+    <td><a href="00-cross-e.html#estr-mr-time-or"><small>X</small></a></td>
+    <td>M/R Time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Overridden M/R Time (seconds)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>estr-run-waste</td>
+    <td><a href="00-cross-e.html#estr-run-waste"><small>X</small></a></td>
+    <td>Run Waste</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Waste Percentage</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>estr-run-waste-or</td>
+    <td><a href="00-cross-e.html#estr-run-waste-or"><small>X</small></a></td>
+    <td>Run Waste</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Overriden Run waste percentage</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>estr-run-time</td>
+    <td><a href="00-cross-e.html#estr-run-time"><small>X</small></a></td>
+    <td>Run Time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Time</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>estr-run-time-or</td>
+    <td><a href="00-cross-e.html#estr-run-time-or"><small>X</small></a></td>
+    <td>Run Time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Overriden Run time</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>estr-mr-waste-or-date</td>
+    <td><a href="00-cross-e.html#estr-mr-waste-or-date"><small>X</small></a></td>
+    <td>Override Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R waste override date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>estr-mr-time-or-date</td>
+    <td><a href="00-cross-e.html#estr-mr-time-or-date"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R Time Override date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>estr-run-waste-or-date</td>
+    <td><a href="00-cross-e.html#estr-run-waste-or-date"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Waste Override date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>estr-run-time-or-date</td>
+    <td><a href="00-cross-e.html#estr-run-time-or-date"><small>X</small></a></td>
+    <td>Datre</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Time Override Date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>estr-input-qty</td>
+    <td><a href="00-cross-e.html#estr-input-qty"><small>X</small></a></td>
+    <td>Input Qty</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Input qty</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>estr-output-qty</td>
+    <td><a href="00-cross-e.html#estr-output-qty"><small>X</small></a></td>
+    <td>Output qty</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Output Qty</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>estr-run-qty</td>
+    <td><a href="00-cross-e.html#estr-run-qty"><small>X</small></a></td>
+    <td>Run Qty</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Qty</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>estr-run-percent</td>
+    <td><a href="00-cross-e.html#estr-run-percent"><small>X</small></a></td>
+    <td>Run Percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Percaentage</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>estr-run-qty-or</td>
+    <td><a href="00-cross-e.html#estr-run-qty-or"><small>X</small></a></td>
+    <td>Run Qty</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Qty Override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>estr-run-qty-or-date</td>
+    <td><a href="00-cross-e.html#estr-run-qty-or-date"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run qty Override date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>estr-run-speed</td>
+    <td><a href="00-cross-e.html#estr-run-speed"><small>X</small></a></td>
+    <td>Run Speed</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: un speed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>estr-run-speed-or</td>
+    <td><a href="00-cross-e.html#estr-run-speed-or"><small>X</small></a></td>
+    <td>Run Speed</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Speed Override</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>estr-run-speed-or-date</td>
+    <td><a href="00-cross-e.html#estr-run-speed-or-date"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Speed Override Date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>estr-run-rate</td>
+    <td><a href="00-cross-e.html#estr-run-rate"><small>X</small></a></td>
+    <td>Run Rate</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Rate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>estr-run-rate-or</td>
+    <td><a href="00-cross-e.html#estr-run-rate-or"><small>X</small></a></td>
+    <td>Run Rate</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Rate override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>500</td>
+    <td>estr-run-rate-or-date</td>
+    <td><a href="00-cross-e.html#estr-run-rate-or-date"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run rate override date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>510</td>
+    <td>estr-run-cost</td>
+    <td><a href="00-cross-e.html#estr-run-cost"><small>X</small></a></td>
+    <td>Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>520</td>
+    <td>estr-mr-rate</td>
+    <td><a href="00-cross-e.html#estr-mr-rate"><small>X</small></a></td>
+    <td>M/R Rate</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R Rate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>estr-mr-rate-or</td>
+    <td><a href="00-cross-e.html#estr-mr-rate-or"><small>X</small></a></td>
+    <td>M/R Rate</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R Rate Override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>540</td>
+    <td>estr-mr-rate-or-date</td>
+    <td><a href="00-cross-e.html#estr-mr-rate-or-date"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R Rate override date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>550</td>
+    <td>estr-mr-cost</td>
+    <td><a href="00-cross-e.html#estr-mr-cost"><small>X</small></a></td>
+    <td>M/R Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R Total Cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>560</td>
+    <td>estr-override</td>
+    <td><a href="00-cross-e.html#estr-override"><small>X</small></a></td>
+    <td>Override</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Are Override field available</td>
+  </tr>
+  <tr class="oddrow">
+    <td>570</td>
+    <td>estr-run-cost-or</td>
+    <td><a href="00-cross-e.html#estr-run-cost-or"><small>X</small></a></td>
+    <td>Run Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Cost Override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>580</td>
+    <td>estr-run-cost-or-date</td>
+    <td><a href="00-cross-e.html#estr-run-cost-or-date"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run cost override date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>590</td>
+    <td>estr-mr-cost-or-date</td>
+    <td><a href="00-cross-e.html#estr-mr-cost-or-date"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R cost Override Date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>610</td>
+    <td>estr-output-qty-or</td>
+    <td><a href="00-cross-e.html#estr-output-qty-or"><small>X</small></a></td>
+    <td>Output Qty</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Output Qty Override</td>
+  </tr>
+  <tr class="oddrow">
+    <td>620</td>
+    <td>estr-input-qty-or</td>
+    <td><a href="00-cross-e.html#estr-input-qty-or"><small>X</small></a></td>
+    <td>Input Qty</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Input Qty Override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>630</td>
+    <td>estr-table-run-time</td>
+    <td><a href="00-cross-e.html#estr-table-run-time"><small>X</small></a></td>
+    <td>Run Time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run time without options</td>
+  </tr>
+  <tr class="oddrow">
+    <td>640</td>
+    <td>estr-table-run-time-or</td>
+    <td><a href="00-cross-e.html#estr-table-run-time-or"><small>X</small></a></td>
+    <td>Run Time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run time without options overridden</td>
+  </tr>
+  <tr class="evenrow">
+    <td>650</td>
+    <td>estr-table-mr-time</td>
+    <td><a href="00-cross-e.html#estr-table-mr-time"><small>X</small></a></td>
+    <td>M/R Time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R time without options</td>
+  </tr>
+  <tr class="oddrow">
+    <td>660</td>
+    <td>estr-table-mr-time-or</td>
+    <td><a href="00-cross-e.html#estr-table-mr-time-or"><small>X</small></a></td>
+    <td>M/R Time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R time without options overridden</td>
+  </tr>
+  <tr class="evenrow">
+    <td>670</td>
+    <td>estr-table-run-cost</td>
+    <td><a href="00-cross-e.html#estr-table-run-cost"><small>X</small></a></td>
+    <td>Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Cost without options</td>
+  </tr>
+  <tr class="oddrow">
+    <td>680</td>
+    <td>estr-table-mr-cost</td>
+    <td><a href="00-cross-e.html#estr-table-mr-cost"><small>X</small></a></td>
+    <td>M/R Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R Cost without options</td>
+  </tr>
+  <tr class="evenrow">
+    <td>690</td>
+    <td>estr-table-run-cost-or</td>
+    <td><a href="00-cross-e.html#estr-table-run-cost-or"><small>X</small></a></td>
+    <td>Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Cost without options overridden</td>
+  </tr>
+  <tr class="oddrow">
+    <td>700</td>
+    <td>estr-table-mr-cost-or</td>
+    <td><a href="00-cross-e.html#estr-table-mr-cost-or"><small>X</small></a></td>
+    <td>M/R Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R Cost without options overridden</td>
+  </tr>
+  <tr class="evenrow">
+    <td>710</td>
+    <td>estr-assist-table-run-cost</td>
+    <td><a href="00-cross-e.html#estr-assist-table-run-cost"><small>X</small></a></td>
+    <td>Assist Run Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Assistant run cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>720</td>
+    <td>estr-assist-table-mr-cost</td>
+    <td><a href="00-cross-e.html#estr-assist-table-mr-cost"><small>X</small></a></td>
+    <td>Assist M/R cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Assistant M/R cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>730</td>
+    <td>estr-assist-table-run-cost-or</td>
+    <td><a href="00-cross-e.html#estr-assist-table-run-cost-or"><small>X</small></a></td>
+    <td>Assist Run Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Assistant run cost override</td>
+  </tr>
+  <tr class="oddrow">
+    <td>740</td>
+    <td>estr-assist-table-mr-cost-or</td>
+    <td><a href="00-cross-e.html#estr-assist-table-mr-cost-or"><small>X</small></a></td>
+    <td>Assist M/R cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Assistant mr cost overridden</td>
+  </tr>
+  <tr class="evenrow">
+    <td>750</td>
+    <td>estr-assist-table-mr-cost-or-oh</td>
+    <td><a href="00-cross-e.html#estr-assist-table-mr-cost-or-oh"><small>X</small></a></td>
+    <td>Assist M/R Overhead cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Assistant mr cost Overhead overridden</td>
+  </tr>
+  <tr class="oddrow">
+    <td>760</td>
+    <td>estr-assist-table-run-cost-or-oh</td>
+    <td><a href="00-cross-e.html#estr-assist-table-run-cost-or-oh"><small>X</small></a></td>
+    <td>Assist run cost overhead</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Assistant run cost override Overhead</td>
+  </tr>
+  <tr class="evenrow">
+    <td>770</td>
+    <td>estr-table-mr-cost-or-oh</td>
+    <td><a href="00-cross-e.html#estr-table-mr-cost-or-oh"><small>X</small></a></td>
+    <td>M/R Cost Overhead</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R overhead cost for overridden cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>780</td>
+    <td>estr-table-run-cost-or-oh</td>
+    <td><a href="00-cross-e.html#estr-table-run-cost-or-oh"><small>X</small></a></td>
+    <td>Overhead Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Cost Overhead options overridden</td>
+  </tr>
+  <tr class="evenrow">
+    <td>790</td>
+    <td>estr-mr-cost-or</td>
+    <td><a href="00-cross-e.html#estr-mr-cost-or"><small>X</small></a></td>
+    <td>M/R Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R Cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>800</td>
+    <td>k-type</td>
+    <td><a href="00-cross-k.html#k-type"><small>X</small></a></td>
+    <td>GUI Type</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: GUI Type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>810</td>
+    <td>estr-plate-kconfig</td>
+    <td><a href="00-cross-e.html#estr-plate-kconfig"><small>X</small></a></td>
+    <td>Config</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Config</td>
+  </tr>
+  <tr class="oddrow">
+    <td>820</td>
+    <td>estr-plate-kdeptsn</td>
+    <td><a href="00-cross-e.html#estr-plate-kdeptsn"><small>X</small></a></td>
+    <td>Dept</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Department</td>
+  </tr>
+  <tr class="evenrow">
+    <td>830</td>
+    <td>estr-plate-kwcsn</td>
+    <td><a href="00-cross-e.html#estr-plate-kwcsn"><small>X</small></a></td>
+    <td>Work Centre Short name</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Work Centre Short name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>850</td>
+    <td>estr-p-coat-plates</td>
+    <td><a href="00-cross-e.html#estr-p-coat-plates"><small>X</small></a></td>
+    <td>New Plates</td>
+    <td>integer</td>
+    <td> &gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: New Plates</td>
+  </tr>
+  <tr class="evenrow">
+    <td>860</td>
+    <td>estr-coat-kconfig</td>
+    <td><a href="00-cross-e.html#estr-coat-kconfig"><small>X</small></a></td>
+    <td>Config</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Config</td>
+  </tr>
+  <tr class="oddrow">
+    <td>870</td>
+    <td>estr-coat-kdeptsn</td>
+    <td><a href="00-cross-e.html#estr-coat-kdeptsn"><small>X</small></a></td>
+    <td>Dept</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Department</td>
+  </tr>
+  <tr class="evenrow">
+    <td>890</td>
+    <td>estr-coat-kwcsn</td>
+    <td><a href="00-cross-e.html#estr-coat-kwcsn"><small>X</small></a></td>
+    <td>Work Centre Short name</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Work Centre Short name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>900</td>
+    <td>estr-plate-material</td>
+    <td><a href="00-cross-e.html#estr-plate-material"><small>X</small></a></td>
+    <td>Plate material</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plate material</td>
+  </tr>
+  <tr class="evenrow">
+    <td>910</td>
+    <td>estr-plate-labour</td>
+    <td><a href="00-cross-e.html#estr-plate-labour"><small>X</small></a></td>
+    <td>Plate labour</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plate labour</td>
+  </tr>
+  <tr class="oddrow">
+    <td>920</td>
+    <td>estr-coat-labour</td>
+    <td><a href="00-cross-e.html#estr-coat-labour"><small>X</small></a></td>
+    <td>Coater labour</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coater labour</td>
+  </tr>
+  <tr class="evenrow">
+    <td>930</td>
+    <td>estr-coat-material</td>
+    <td><a href="00-cross-e.html#estr-coat-material"><small>X</small></a></td>
+    <td>Coater plate material</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coater plate material</td>
+  </tr>
+  <tr class="oddrow">
+    <td>940</td>
+    <td>estr-p-coatf</td>
+    <td><a href="00-cross-e.html#estr-p-coatf"><small>X</small></a></td>
+    <td>Coating front</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating front</td>
+  </tr>
+  <tr class="evenrow">
+    <td>950</td>
+    <td>estr-p-coatr</td>
+    <td><a href="00-cross-e.html#estr-p-coatr"><small>X</small></a></td>
+    <td>Coating reverse</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating reverse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>960</td>
+    <td>estr-p-cunitsf</td>
+    <td><a href="00-cross-e.html#estr-p-cunitsf"><small>X</small></a></td>
+    <td>Coating units front</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating units front</td>
+  </tr>
+  <tr class="evenrow">
+    <td>970</td>
+    <td>estr-p-cunitsr</td>
+    <td><a href="00-cross-e.html#estr-p-cunitsr"><small>X</small></a></td>
+    <td>Coating units reverse</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating units reverse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>980</td>
+    <td>estr-number-out</td>
+    <td><a href="00-cross-e.html#estr-number-out"><small>X</small></a></td>
+    <td>Number out</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number out</td>
+  </tr>
+  <tr class="evenrow">
+    <td>990</td>
+    <td>estr-speed-per-min</td>
+    <td><a href="00-cross-e.html#estr-speed-per-min"><small>X</small></a></td>
+    <td>Speed per min</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Speed per min</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1000</td>
+    <td>k-plant</td>
+    <td><a href="00-cross-k.html#k-plant"><small>X</small></a></td>
+    <td>Plant Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plant Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1010</td>
+    <td>estr-workcentre-kco</td>
+    <td><a href="00-cross-e.html#estr-workcentre-kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Workcentre company number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1020</td>
+    <td>k-route-sub-seq</td>
+    <td><a href="00-cross-k.html#k-route-sub-seq"><small>X</small></a></td>
+    <td>Route sub sequence</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sub sequence used to attach extra processes to the main route process</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1030</td>
+    <td>estr-route-narrative</td>
+    <td><a href="00-cross-e.html#estr-route-narrative"><small>X</small></a></td>
+    <td>Narrative</td>
+    <td>character</td>
+    <td>x(200)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Route narrative</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1040</td>
+    <td>estr-plate-replace</td>
+    <td><a href="00-cross-e.html#estr-plate-replace"><small>X</small></a></td>
+    <td>Replace plate</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Replace plates</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1050</td>
+    <td>estr-plate-replace-at</td>
+    <td><a href="00-cross-e.html#estr-plate-replace-at"><small>X</small></a></td>
+    <td>Replace plates at</td>
+    <td>integer</td>
+    <td>zz,zzz,zzz,zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Replace plates at</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1060</td>
+    <td>estr-plate-sets</td>
+    <td><a href="00-cross-e.html#estr-plate-sets"><small>X</small></a></td>
+    <td>Plate sets</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plate sets</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1070</td>
+    <td>estr-coat-replace</td>
+    <td><a href="00-cross-e.html#estr-coat-replace"><small>X</small></a></td>
+    <td>Coat replace</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Replace coat plates</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1080</td>
+    <td>estr-coat-replace-at</td>
+    <td><a href="00-cross-e.html#estr-coat-replace-at"><small>X</small></a></td>
+    <td>Coat replace at</td>
+    <td>integer</td>
+    <td>zzz,zzz,zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coat plate replace at</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1090</td>
+    <td>estr-coat-sets</td>
+    <td><a href="00-cross-e.html#estr-coat-sets"><small>X</small></a></td>
+    <td>Coate sets</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coater plate sets</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1100</td>
+    <td>estr-print-side</td>
+    <td><a href="00-cross-e.html#estr-print-side"><small>X</small></a></td>
+    <td>Print side</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print side 0 = both 1 = face 2 = reverse</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1110</td>
+    <td>estr-plate-k-plant</td>
+    <td><a href="00-cross-e.html#estr-plate-k-plant"><small>X</small></a></td>
+    <td>Plate Making Plant</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>1120</td>
+    <td>estr-coat-k-plant</td>
+    <td><a href="00-cross-e.html#estr-coat-k-plant"><small>X</small></a></td>
+    <td>Coater Plant</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>1130</td>
+    <td>estr-mr-waste-length</td>
+    <td><a href="00-cross-e.html#estr-mr-waste-length"><small>X</small></a></td>
+    <td>M/R Waste Length</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R Waste Length</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1140</td>
+    <td>estr-mr-waste-length-or</td>
+    <td><a href="00-cross-e.html#estr-mr-waste-length-or"><small>X</small></a></td>
+    <td>M/R Waste Length</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Overridden M/R waste Length</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1150</td>
+    <td>estr-percentage-processed</td>
+    <td><a href="00-cross-e.html#estr-percentage-processed"><small>X</small></a></td>
+    <td>Percentage Processed</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;9.99%</td>
+    <td>100</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>1160</td>
+    <td>estr-die-cost-cat</td>
+    <td><a href="00-cross-e.html#estr-die-cost-cat"><small>X</small></a></td>
+    <td>Die making cost category</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Die making cost category - 0=Die formes,1=Counters,2=Separator tools</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1170</td>
+    <td>estr-var-guide</td>
+    <td><a href="00-cross-e.html#estr-var-guide"><small>X</small></a></td>
+    <td>Calculated guide value</td>
+    <td>decimal-4 [6]</td>
+    <td>&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Calculated guide value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1180</td>
+    <td>estr-var2-guide</td>
+    <td><a href="00-cross-e.html#estr-var2-guide"><small>X</small></a></td>
+    <td>Calculated guide value</td>
+    <td>decimal-4 [6]</td>
+    <td>&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Calculated guide value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1190</td>
+    <td>estr-mr-assistant-calc</td>
+    <td><a href="00-cross-e.html#estr-mr-assistant-calc"><small>X</small></a></td>
+    <td>Number of MR assistants</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of make ready assistants calculated from a variable</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1200</td>
+    <td>estr-mr-assistant-or</td>
+    <td><a href="00-cross-e.html#estr-mr-assistant-or"><small>X</small></a></td>
+    <td>MR assistants overridden</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Calculated make ready assistants overridden</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1210</td>
+    <td>estr-run-assistant-calc</td>
+    <td><a href="00-cross-e.html#estr-run-assistant-calc"><small>X</small></a></td>
+    <td>Number of run assistants</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of run assistants calculated from a variable</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1220</td>
+    <td>estr-run-assistant-or</td>
+    <td><a href="00-cross-e.html#estr-run-assistant-or"><small>X</small></a></td>
+    <td>Run assistants overridden</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Calculated run assistants overridden</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1230</td>
+    <td>estr-p-section-plates</td>
+    <td><a href="00-cross-e.html#estr-p-section-plates"><small>X</small></a></td>
+    <td>Section plate changes</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Section plate changes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1240</td>
+    <td>estr-p-edition-plates</td>
+    <td><a href="00-cross-e.html#estr-p-edition-plates"><small>X</small></a></td>
+    <td>Edition plate changes</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Edition plate changes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1250</td>
+    <td>estr-work-turn</td>
+    <td><a href="00-cross-e.html#estr-work-turn"><small>X</small></a></td>
+    <td>Work and turn</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Work and turn</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1260</td>
+    <td>estr-side</td>
+    <td><a href="00-cross-e.html#estr-side"><small>X</small></a></td>
+    <td>Side</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Side of component being printed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1270</td>
+    <td>estr-p-psetupf</td>
+    <td><a href="00-cross-e.html#estr-p-psetupf"><small>X</small></a></td>
+    <td>Print set-up units front</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print set-up units front</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1271</td>
+    <td>estr-plate-kmatcode</td>
+    <td><a href="00-cross-e.html#estr-plate-kmatcode"><small>X</small></a></td>
+    <td>Plate material code</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plate material code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1280</td>
+    <td>estr-p-psetupr</td>
+    <td><a href="00-cross-e.html#estr-p-psetupr"><small>X</small></a></td>
+    <td>Print set-up units reverse</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print set-up units reverse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1281</td>
+    <td>estr-coat-kmatcode</td>
+    <td><a href="00-cross-e.html#estr-coat-kmatcode"><small>X</small></a></td>
+    <td>Coater plate material code</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coater plate material code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1290</td>
+    <td>estr-p-pchangef</td>
+    <td><a href="00-cross-e.html#estr-p-pchangef"><small>X</small></a></td>
+    <td>Print changes front</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print changes front</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1291</td>
+    <td>estr-folder-feed-length</td>
+    <td><a href="00-cross-e.html#estr-folder-feed-length"><small>X</small></a></td>
+    <td>Folder feed length</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Calculated folder feed length</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1300</td>
+    <td>estr-p-pchanger</td>
+    <td><a href="00-cross-e.html#estr-p-pchanger"><small>X</small></a></td>
+    <td>Print changes reverse</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print changes reverse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1301</td>
+    <td>estr-mr-plate-waste</td>
+    <td><a href="00-cross-e.html#estr-mr-plate-waste"><small>X</small></a></td>
+    <td>M/R Plate Waste</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Make Ready Plate change waste</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1310</td>
+    <td>estr-StrikeInUnits</td>
+    <td><a href="00-cross-e.html#estr-StrikeInUnits"><small>X</small></a></td>
+    <td>Strike-in units</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Stike-in units</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1311</td>
+    <td>estr-mr-plate-waste-or</td>
+    <td><a href="00-cross-e.html#estr-mr-plate-waste-or"><small>X</small></a></td>
+    <td>M/R Plate Waste O/R</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Make Ready Plate change waste override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1320</td>
+    <td>estr-StrikeInSetUp</td>
+    <td><a href="00-cross-e.html#estr-StrikeInSetUp"><small>X</small></a></td>
+    <td>Strike-in set-up units</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Strike-in set-up units</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1321</td>
+    <td>estr-mr-plate-time</td>
+    <td><a href="00-cross-e.html#estr-mr-plate-time"><small>X</small></a></td>
+    <td>M/R Plate Time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R plate change time</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1330</td>
+    <td>estr-StrikeInChange</td>
+    <td><a href="00-cross-e.html#estr-StrikeInChange"><small>X</small></a></td>
+    <td>Strike-in changes</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Strike-in changes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1331</td>
+    <td>estr-mr-plate-time-or</td>
+    <td><a href="00-cross-e.html#estr-mr-plate-time-or"><small>X</small></a></td>
+    <td>M/R Plate Time O/R</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R plate change time override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1340</td>
+    <td>estr-DesensChange</td>
+    <td><a href="00-cross-e.html#estr-DesensChange"><small>X</small></a></td>
+    <td>Desensitize changes</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Desensitize changes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1341</td>
+    <td>estr-mr-colour-waste</td>
+    <td><a href="00-cross-e.html#estr-mr-colour-waste"><small>X</small></a></td>
+    <td>M/R Colour Waste</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Make Ready Colour change waste</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1350</td>
+    <td>estr-DesensInSetUp</td>
+    <td><a href="00-cross-e.html#estr-DesensInSetUp"><small>X</small></a></td>
+    <td>Desensitize set-up units</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Desensitize set-up units</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1351</td>
+    <td>estr-mr-colour-waste-or</td>
+    <td><a href="00-cross-e.html#estr-mr-colour-waste-or"><small>X</small></a></td>
+    <td>M/R Colour Waste O/R</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Make Ready Colour change waste override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1360</td>
+    <td>estr-DesensInUnits</td>
+    <td><a href="00-cross-e.html#estr-DesensInUnits"><small>X</small></a></td>
+    <td>Desensitize units</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Desensitize units</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1361</td>
+    <td>estr-mr-colour-time</td>
+    <td><a href="00-cross-e.html#estr-mr-colour-time"><small>X</small></a></td>
+    <td>M/R Colour Time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R colour change time</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1370</td>
+    <td>estr-CarbonChange</td>
+    <td><a href="00-cross-e.html#estr-CarbonChange"><small>X</small></a></td>
+    <td>Carbonize changes</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Carbonize changes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1371</td>
+    <td>estr-mr-colour-time-or</td>
+    <td><a href="00-cross-e.html#estr-mr-colour-time-or"><small>X</small></a></td>
+    <td>M/R Colour Time O/R</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R plate colour time override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1380</td>
+    <td>estr-CarbonSetUp</td>
+    <td><a href="00-cross-e.html#estr-CarbonSetUp"><small>X</small></a></td>
+    <td>Carbonize set-up units</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Carbonize set-up units</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1381</td>
+    <td>estr-table-run-waste</td>
+    <td><a href="00-cross-e.html#estr-table-run-waste"><small>X</small></a></td>
+    <td>Run Waste</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Waste</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1390</td>
+    <td>estr-CarbonUnits</td>
+    <td><a href="00-cross-e.html#estr-CarbonUnits"><small>X</small></a></td>
+    <td>Carbonize units</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Carbonize units</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1391</td>
+    <td>estr-table-run-waste-or</td>
+    <td><a href="00-cross-e.html#estr-table-run-waste-or"><small>X</small></a></td>
+    <td>Run Waste</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Waste override percent</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1400</td>
+    <td>estr-NumberChange</td>
+    <td><a href="00-cross-e.html#estr-NumberChange"><small>X</small></a></td>
+    <td>Number changes</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number changes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1401</td>
+    <td>estr-p-edition-colours</td>
+    <td><a href="00-cross-e.html#estr-p-edition-colours"><small>X</small></a></td>
+    <td>Edition colour changes</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Edition colour changes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1410</td>
+    <td>estr-NumberSetUp</td>
+    <td><a href="00-cross-e.html#estr-NumberSetUp"><small>X</small></a></td>
+    <td>Number set-up units</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number set-up units</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1420</td>
+    <td>estr-NumberPositions</td>
+    <td><a href="00-cross-e.html#estr-NumberPositions"><small>X</small></a></td>
+    <td>Number positions</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number positions</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1430</td>
+    <td>estr-NumberResets</td>
+    <td><a href="00-cross-e.html#estr-NumberResets"><small>X</small></a></td>
+    <td>Number resets</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number resets</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1440</td>
+    <td>estr-NumberNSCol</td>
+    <td><a href="00-cross-e.html#estr-NumberNSCol"><small>X</small></a></td>
+    <td>Number non-standard color</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number non-standard color</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1450</td>
+    <td>estr-PerfPWFPositions</td>
+    <td><a href="00-cross-e.html#estr-PerfPWFPositions"><small>X</small></a></td>
+    <td>Parallel web perf full pos.</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Parallel web perferation full positions</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1460</td>
+    <td>estr-PerfPWFSetUp</td>
+    <td><a href="00-cross-e.html#estr-PerfPWFSetUp"><small>X</small></a></td>
+    <td>Parallel web perf full set-up</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Parallel web perforation full set-up</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1470</td>
+    <td>estr-PerfAWFPositions</td>
+    <td><a href="00-cross-e.html#estr-PerfAWFPositions"><small>X</small></a></td>
+    <td>Across web perf full positions</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Across web perferation full positions</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1480</td>
+    <td>estr-PerfAWFSetUp</td>
+    <td><a href="00-cross-e.html#estr-PerfAWFSetUp"><small>X</small></a></td>
+    <td>Across web perf full set-up</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Across web perforation full set-up</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1490</td>
+    <td>estr-PerfAWPPositions</td>
+    <td><a href="00-cross-e.html#estr-PerfAWPPositions"><small>X</small></a></td>
+    <td>Across web perf part positions</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Across web perferation part positions</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1500</td>
+    <td>estr-PerfAWPSetUp</td>
+    <td><a href="00-cross-e.html#estr-PerfAWPSetUp"><small>X</small></a></td>
+    <td>Across web perf part set-up</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Across web perforation part set-up</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1510</td>
+    <td>estr-PerfPWPPositions</td>
+    <td><a href="00-cross-e.html#estr-PerfPWPPositions"><small>X</small></a></td>
+    <td>Parallel web perf part pos.</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Parallel web perferation part positions</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1520</td>
+    <td>estr-PerfPWPSetUp</td>
+    <td><a href="00-cross-e.html#estr-PerfPWPSetUp"><small>X</small></a></td>
+    <td>Parallel web perf part set-up</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Parallel web perforation part set-up</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1530</td>
+    <td>estr-Punch</td>
+    <td><a href="00-cross-e.html#estr-Punch"><small>X</small></a></td>
+    <td>Punch</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Punch</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1540</td>
+    <td>estr-RedStripe</td>
+    <td><a href="00-cross-e.html#estr-RedStripe"><small>X</small></a></td>
+    <td>Red end stripe</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Red end stripe</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1550</td>
+    <td>estr-DeliverAs</td>
+    <td><a href="00-cross-e.html#estr-DeliverAs"><small>X</small></a></td>
+    <td>Deliver as</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Deliver as, 1=Full roll, 2=Slit roll, 3=Fanfold pack, 4=Cut forms</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1560</td>
+    <td>estr-CassetteRepeat</td>
+    <td><a href="00-cross-e.html#estr-CassetteRepeat"><small>X</small></a></td>
+    <td>Print cassette repeat length</td>
+    <td>decimal-4</td>
+    <td>9999.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print cassette repeat length</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1570</td>
+    <td>estr-WidthTrim</td>
+    <td><a href="00-cross-e.html#estr-WidthTrim"><small>X</small></a></td>
+    <td>Width trimming round cylinder</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Width trimming round cylinder</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1580</td>
+    <td>estr-PocketChange</td>
+    <td><a href="00-cross-e.html#estr-PocketChange"><small>X</small></a></td>
+    <td>Pocket changes</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pocket changes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1590</td>
+    <td>estr-PocketPositions</td>
+    <td><a href="00-cross-e.html#estr-PocketPositions"><small>X</small></a></td>
+    <td>Pocket positions</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pocket positions</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1600</td>
+    <td>estr-PocketResets</td>
+    <td><a href="00-cross-e.html#estr-PocketResets"><small>X</small></a></td>
+    <td>Pocket resets</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pocket resets</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1610</td>
+    <td>estr-PocketSetUp</td>
+    <td><a href="00-cross-e.html#estr-PocketSetUp"><small>X</small></a></td>
+    <td>Pocket set-up units</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pocket set-up units</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1620</td>
+    <td>estr-PCNumberChange</td>
+    <td><a href="00-cross-e.html#estr-PCNumberChange"><small>X</small></a></td>
+    <td>P/C Number changes</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: P/C Number changes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1630</td>
+    <td>estr-PCNumberPenetrating</td>
+    <td><a href="00-cross-e.html#estr-PCNumberPenetrating"><small>X</small></a></td>
+    <td>P/C Number penetrating</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: P/C Number penetrating</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1640</td>
+    <td>estr-PCNumberPositions</td>
+    <td><a href="00-cross-e.html#estr-PCNumberPositions"><small>X</small></a></td>
+    <td>P/C Number positions</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: P/C Number positions</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1650</td>
+    <td>estr-PCNumberResets</td>
+    <td><a href="00-cross-e.html#estr-PCNumberResets"><small>X</small></a></td>
+    <td>P/C Number resets</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: P/C Number resets</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1660</td>
+    <td>estr-PCNumberSetUp</td>
+    <td><a href="00-cross-e.html#estr-PCNumberSetUp"><small>X</small></a></td>
+    <td>P/C Number set-up units</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: P/C Number set-up units</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1670</td>
+    <td>estr-MIRCNumberChange</td>
+    <td><a href="00-cross-e.html#estr-MIRCNumberChange"><small>X</small></a></td>
+    <td>MIRC Number changes</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MIRC Number changes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1680</td>
+    <td>estr-MIRCNumberPositions</td>
+    <td><a href="00-cross-e.html#estr-MIRCNumberPositions"><small>X</small></a></td>
+    <td>MIRC Number positions</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MIRC Number positions</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1690</td>
+    <td>estr-MIRCNumberResets</td>
+    <td><a href="00-cross-e.html#estr-MIRCNumberResets"><small>X</small></a></td>
+    <td>MIRC Number resets</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MIRC Number resets</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1700</td>
+    <td>estr-MIRCNumberSetUp</td>
+    <td><a href="00-cross-e.html#estr-MIRCNumberSetUp"><small>X</small></a></td>
+    <td>MIRC Number set-up units</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MIRC Number set-up units</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1710</td>
+    <td>estr-PartPunch</td>
+    <td><a href="00-cross-e.html#estr-PartPunch"><small>X</small></a></td>
+    <td>Part punch</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Part punch</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1720</td>
+    <td>estr-Tape</td>
+    <td><a href="00-cross-e.html#estr-Tape"><small>X</small></a></td>
+    <td>Tape</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Tape</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1730</td>
+    <td>estr-BFLamSeq</td>
+    <td><a href="00-cross-e.html#estr-BFLamSeq"><small>X</small></a></td>
+    <td>BF finishing material sequence</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Business form finishing mat. that linked work centre is attached to</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1740</td>
+    <td>estr-BFLamSubSeq</td>
+    <td><a href="00-cross-e.html#estr-BFLamSubSeq"><small>X</small></a></td>
+    <td>BF finishing material sub seq.</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Business form finishing mat. that linked work centre is attached to</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1790</td>
+    <td>estr-DPBOperation</td>
+    <td><a href="00-cross-e.html#estr-DPBOperation"><small>X</small></a></td>
+    <td>Operation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Document and print binding operation, 1=Print+Bind, 2=Print</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1800</td>
+    <td>estr-DPBPrintTrays</td>
+    <td><a href="00-cross-e.html#estr-DPBPrintTrays"><small>X</small></a></td>
+    <td>Print trays</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print trays</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1810</td>
+    <td>estr-DPB1ColourFace</td>
+    <td><a href="00-cross-e.html#estr-DPB1ColourFace"><small>X</small></a></td>
+    <td>Pages: 1-colour side 1</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pages: 1-colour side 1</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1820</td>
+    <td>estr-DPB4ColourFace</td>
+    <td><a href="00-cross-e.html#estr-DPB4ColourFace"><small>X</small></a></td>
+    <td>Pages: 4-colour side 1</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pages: 4-colour side 1</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1830</td>
+    <td>estr-DPBNonPrintTrays</td>
+    <td><a href="00-cross-e.html#estr-DPBNonPrintTrays"><small>X</small></a></td>
+    <td>Non-print trays</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Non-print trays</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1840</td>
+    <td>estr-DPBBindingStyle</td>
+    <td><a href="00-cross-e.html#estr-DPBBindingStyle"><small>X</small></a></td>
+    <td>Binding style</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Binding style</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1850</td>
+    <td>estr-DPBTape</td>
+    <td><a href="00-cross-e.html#estr-DPBTape"><small>X</small></a></td>
+    <td>Tape</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Tape</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1860</td>
+    <td>estr-DPBTapeType</td>
+    <td><a href="00-cross-e.html#estr-DPBTapeType"><small>X</small></a></td>
+    <td>Tape type</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Tape type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1870</td>
+    <td>estr-DPB1ColourRev</td>
+    <td><a href="00-cross-e.html#estr-DPB1ColourRev"><small>X</small></a></td>
+    <td>Pages: 1-colour reverse</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pages: 1-colour reverse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1880</td>
+    <td>estr-DPB4ColourRev</td>
+    <td><a href="00-cross-e.html#estr-DPB4ColourRev"><small>X</small></a></td>
+    <td>Pages: 4-colour reverse</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pages: 4-colour reverse</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1890</td>
+    <td>CostGroupCode</td>
+    <td><a href="00-cross-c.html#CostGroupCode"><small>X</small></a></td>
+    <td>Cost group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cost group code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1900</td>
+    <td>CostGroupLineCode</td>
+    <td><a href="00-cross-c.html#CostGroupLineCode"><small>X</small></a></td>
+    <td>Cost group line code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cost group line code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1910</td>
+    <td>SummarySubTotalMR</td>
+    <td><a href="00-cross-s.html#SummarySubTotalMR"><small>X</small></a></td>
+    <td>MR sub total line</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MR sub total line</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1920</td>
+    <td>SummarySubTotalRun</td>
+    <td><a href="00-cross-s.html#SummarySubTotalRun"><small>X</small></a></td>
+    <td>Run sub total line</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run sub total line</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1930</td>
+    <td>MRAsstCostGroupCode</td>
+    <td><a href="00-cross-m.html#MRAsstCostGroupCode"><small>X</small></a></td>
+    <td>MR asst cost group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MR assistant cost group code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1940</td>
+    <td>MRAsstCostGroupLineCode</td>
+    <td><a href="00-cross-m.html#MRAsstCostGroupLineCode"><small>X</small></a></td>
+    <td>MR asst cost group line code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MR assistant cost group line code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1950</td>
+    <td>MRAsstSummarySubTotal</td>
+    <td><a href="00-cross-m.html#MRAsstSummarySubTotal"><small>X</small></a></td>
+    <td>MR asst summary sub total</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MR assistant summary sub total line</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1960</td>
+    <td>RunAsstCostGroupCode</td>
+    <td><a href="00-cross-r.html#RunAsstCostGroupCode"><small>X</small></a></td>
+    <td>Run asst cost group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run assistant cost group code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1970</td>
+    <td>RunAsstCostGroupLineCode</td>
+    <td><a href="00-cross-r.html#RunAsstCostGroupLineCode"><small>X</small></a></td>
+    <td>Run asst cost group line code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run assistant cost group line code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1980</td>
+    <td>RunAsstSummarySubTotal</td>
+    <td><a href="00-cross-r.html#RunAsstSummarySubTotal"><small>X</small></a></td>
+    <td>Run asst summary sub total</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run assistant summary sub total line</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1990</td>
+    <td>EstMrWasteWeight</td>
+    <td><a href="00-cross-e.html#EstMrWasteWeight"><small>X</small></a></td>
+    <td>MR waste</td>
+    <td>integer</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>2000</td>
+    <td>EstMrWasteWeightOr</td>
+    <td><a href="00-cross-e.html#EstMrWasteWeightOr"><small>X</small></a></td>
+    <td>MR waste override</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>2010</td>
+    <td>EstRunWeight</td>
+    <td><a href="00-cross-e.html#EstRunWeight"><small>X</small></a></td>
+    <td>Run weight</td>
+    <td>decimal-3</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>2020</td>
+    <td>EstRunWeightOr</td>
+    <td><a href="00-cross-e.html#EstRunWeightOr"><small>X</small></a></td>
+    <td>Run weight override</td>
+    <td>decimal-3</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>2030</td>
+    <td>EstRunSpeedWeight</td>
+    <td><a href="00-cross-e.html#EstRunSpeedWeight"><small>X</small></a></td>
+    <td>Run speed weight</td>
+    <td>decimal-3</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>2040</td>
+    <td>EstRunSpeedWeightOr</td>
+    <td><a href="00-cross-e.html#EstRunSpeedWeightOr"><small>X</small></a></td>
+    <td>Run speed weight override</td>
+    <td>decimal-3</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>2050</td>
+    <td>EstOutputWeight</td>
+    <td><a href="00-cross-e.html#EstOutputWeight"><small>X</small></a></td>
+    <td>Output weight</td>
+    <td>decimal-3</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>2060</td>
+    <td>EstOutputWeightOr</td>
+    <td><a href="00-cross-e.html#EstOutputWeightOr"><small>X</small></a></td>
+    <td>Output weight override</td>
+    <td>decimal-3</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>2070</td>
+    <td>EstrBatch</td>
+    <td><a href="00-cross-e.html#EstrBatch"><small>X</small></a></td>
+    <td>Enter batch quantity</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>2080</td>
+    <td>EstrBatchQuantity</td>
+    <td><a href="00-cross-e.html#EstrBatchQuantity"><small>X</small></a></td>
+    <td>Entered batch quantity</td>
+    <td>integer</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>2090</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>2100</td>
+    <td>TransferComplete</td>
+    <td><a href="00-cross-t.html#TransferComplete"><small>X</small></a></td>
+    <td>Complete transfer</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Yes=Complete transfer No=Partial transfer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>2110</td>
+    <td>TransferPrice</td>
+    <td><a href="00-cross-t.html#TransferPrice"><small>X</small></a></td>
+    <td>Transfer price</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Transfer price</td>
+  </tr>
+  <tr class="oddrow">
+    <td>2120</td>
+    <td>TransferPer</td>
+    <td><a href="00-cross-t.html#TransferPer"><small>X</small></a></td>
+    <td>Transfer per</td>
+    <td>integer</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Trasnsfer cost per</td>
+  </tr>
+  <tr class="evenrow">
+    <td>2130</td>
+    <td>TransferCost</td>
+    <td><a href="00-cross-t.html#TransferCost"><small>X</small></a></td>
+    <td>Transfer cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Transfer cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>2140</td>
+    <td>ReceiptPlantCode</td>
+    <td><a href="00-cross-r.html#ReceiptPlantCode"><small>X</small></a></td>
+    <td>Receipt from plant</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plant from which transfer has been done</td>
+  </tr>
+  <tr class="evenrow">
+    <td>2150</td>
+    <td>ReturnRouteSeq</td>
+    <td><a href="00-cross-r.html#ReturnRouteSeq"><small>X</small></a></td>
+    <td>Return route seqeunce number</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Route sequence number of return record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>2160</td>
+    <td>TransferUnits</td>
+    <td><a href="00-cross-t.html#TransferUnits"><small>X</small></a></td>
+    <td>Transfer units</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transfer Units":T99<br>D: Transfer units</td>
+  </tr>
+  <tr class="evenrow">
+    <td>2170</td>
+    <td>TransferPriceCode</td>
+    <td><a href="00-cross-t.html#TransferPriceCode"><small>X</small></a></td>
+    <td>Price code</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Price Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>2180</td>
+    <td>TransferBreakUnitCode</td>
+    <td><a href="00-cross-t.html#TransferBreakUnitCode"><small>X</small></a></td>
+    <td>Transfer break unit</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Transfer break unit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>2190</td>
+    <td>TransferPriceUnitCode</td>
+    <td><a href="00-cross-t.html#TransferPriceUnitCode"><small>X</small></a></td>
+    <td>Transfer price unit</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Transfer price unit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>2200</td>
+    <td>PreDefTaskSeq</td>
+    <td><a href="00-cross-p.html#PreDefTaskSeq"><small>X</small></a></td>
+    <td>TaskSeq</td>
+    <td>integer</td>
+    <td>zzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Task Sequence For use in Streamlined Estimating</td>
+  </tr>
+  <tr class="evenrow">
+    <td>2210</td>
+    <td>NumClicks</td>
+    <td><a href="00-cross-n.html#NumClicks"><small>X</small></a></td>
+    <td>Number of Clicks</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Calculated number of clicks for this task.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>2220</td>
+    <td>ClickCharge</td>
+    <td><a href="00-cross-c.html#ClickCharge"><small>X</small></a></td>
+    <td>Rate</td>
+    <td>decimal-6</td>
+    <td>&gt;&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Total charge per click (inclusive of options)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>2230</td>
+    <td>ClickMethodCode</td>
+    <td><a href="00-cross-c.html#ClickMethodCode"><small>X</small></a></td>
+    <td>Click Method</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Click method to be used to calculate the click charges for this task</td>
+  </tr>
+  <tr class="oddrow">
+    <td>2240</td>
+    <td>ClickColours</td>
+    <td><a href="00-cross-c.html#ClickColours"><small>X</small></a></td>
+    <td>Click Colours</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The number of colour hits used in the click charge calculation for this task</td>
+  </tr>
+  <tr class="evenrow">
+    <td>2250</td>
+    <td>ClickChargeCostInd</td>
+    <td><a href="00-cross-c.html#ClickChargeCostInd"><small>X</small></a></td>
+    <td>Click Cost Ind</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Indicates if the click charge cost is to be included in the task labour cost or as a separate non labour cost.
+0 = Include in labour cost
+1 = Separate Non Labour cost</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>estr-index1</td>
+    <td>P       </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-est-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-seq (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cmp-no (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-route-seq (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-route-sub-seq (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>estr-index2</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-est-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>estr-index3</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kwcsn (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kconfig (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 11-4-2016 13:05</small></i></td></tr>
+</table>
+</body>
+</html>

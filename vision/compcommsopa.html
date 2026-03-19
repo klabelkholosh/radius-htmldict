@@ -1,0 +1,918 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_CommSOPack</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="compcolprof.html">PV_ColorProfile</a></td>
+    <td class="navbar" style="width:20%;">  <a href="compcsopage.html">PV_CommSOPage</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_CommSOPack</h1>
+<p>Commercial sales order packing details</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> compcommsopa      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>BindBundleQty</td>
+    <td><a href="00-cross-b.html#BindBundleQty"><small>X</small></a></td>
+    <td>Bindery bundle</td>
+    <td>integer</td>
+    <td>z,zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Bindery Bundle":T99<br>D: Bindery Bundle Quantity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>BundleLayerQty</td>
+    <td><a href="00-cross-b.html#BundleLayerQty"><small>X</small></a></td>
+    <td>Bundles/Layer</td>
+    <td>integer</td>
+    <td>z,zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of bundles per layer":T99<br>D: Number of bundles per layer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>BundleSkidQty</td>
+    <td><a href="00-cross-b.html#BundleSkidQty"><small>X</small></a></td>
+    <td>Bundles/Skid</td>
+    <td>integer</td>
+    <td>z,zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of bundles per skid":T99<br>D: Number of bundles per skid</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>CartonItemCode</td>
+    <td><a href="00-cross-c.html#CartonItemCode"><small>X</small></a></td>
+    <td>Carton</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Carton item code":T99<br>D: Carton item code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>ContractNum</td>
+    <td><a href="00-cross-c.html#ContractNum"><small>X</small></a></td>
+    <td>Contract</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Contract number":T99<br>D: Contract number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>CopiesCartonQty</td>
+    <td><a href="00-cross-c.html#CopiesCartonQty"><small>X</small></a></td>
+    <td>Copies/Carton</td>
+    <td>integer</td>
+    <td>z,zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of copies per carton":T99<br>D: Number of copies per carton</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>CopiesKickQty</td>
+    <td><a href="00-cross-c.html#CopiesKickQty"><small>X</small></a></td>
+    <td>Copies/Kick</td>
+    <td>integer</td>
+    <td>z,zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of copies per kick":T99<br>D: Number of copies per kick</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>CrossTied</td>
+    <td><a href="00-cross-c.html#CrossTied"><small>X</small></a></td>
+    <td>Cross tied/strapped</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cross Tied/Strapped":T99<br>D: Indicates the orders which require that press delivered bundles be 'tied or strapped' with 2 'ties'  or straps in different directions (in a cross type manner).</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>FoldMethod</td>
+    <td><a href="00-cross-f.html#FoldMethod"><small>X</small></a></td>
+    <td>Fold</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Fold Method":T99<br>D: Fold method</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>IssueNum</td>
+    <td><a href="00-cross-i.html#IssueNum"><small>X</small></a></td>
+    <td>Issue</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Issue number":T99<br>D: Issue number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>KickBundleQty</td>
+    <td><a href="00-cross-k.html#KickBundleQty"><small>X</small></a></td>
+    <td>Kicks/Bundle</td>
+    <td>integer</td>
+    <td>z,zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of kicks per bundle":T99<br>D: Number of kicks per bundle</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>LayersSkidQty</td>
+    <td><a href="00-cross-l.html#LayersSkidQty"><small>X</small></a></td>
+    <td>Layers/Skid</td>
+    <td>integer</td>
+    <td>z,zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of layers per skid":T99<br>D: Number of layers per skid</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>PackLevel</td>
+    <td><a href="00-cross-p.html#PackLevel"><small>X</small></a></td>
+    <td>Level</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Packing data level":T99<br>D: Packing data level
+10 = Contract
+20 = Contract Issue
+30 = Sales Order header
+40 = Sales Order Line
+50 = Shipping request line
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>PackOverridden</td>
+    <td><a href="00-cross-p.html#PackOverridden"><small>X</small></a></td>
+    <td>Overridden</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Packing Details Overriden":T99<br>D: Set to yes if packing data overridden from the default</td>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>PackType</td>
+    <td><a href="00-cross-p.html#PackType"><small>X</small></a></td>
+    <td>Packaging type</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Packaging Type":T99<br>D: Packaging Type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>Product</td>
+    <td><a href="00-cross-p.html#Product"><small>X</small></a></td>
+    <td>Product</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Product":T99<br>D: Product</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>QFoldOffLine</td>
+    <td><a href="00-cross-q.html#QFoldOffLine"><small>X</small></a></td>
+    <td>1/4 fold off line</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Quarter Fold (Off Line)":T99<br>D: Indicates orders throughout the job which require '1/4 fold' copies. These are orders throughout the job that need to be folded to a smaller size 'off line' (eg. in bindery dept, not on press).</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>QFoldOnLine</td>
+    <td><a href="00-cross-q.html#QFoldOnLine"><small>X</small></a></td>
+    <td>1/4 fold on line</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Quarter Fold (On Line)":T99<br>D: Indicates orders throughout the job which require '1/4 fold' copies. These are orders throughout the job that need to be folded to a smaller size 'on line', these CAN be folded on press.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>ShipReqLineNum</td>
+    <td><a href="00-cross-s.html#ShipReqLineNum"><small>X</small></a></td>
+    <td>Shipping request line</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shipping Request Line":T99<br>D: Shipping request line number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>ShipReqNum</td>
+    <td><a href="00-cross-s.html#ShipReqNum"><small>X</small></a></td>
+    <td>Shipping request number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shipping Request Number":T99<br>D: Shipping request number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>145</td>
+    <td>SkidItemCode</td>
+    <td><a href="00-cross-s.html#SkidItemCode"><small>X</small></a></td>
+    <td>Skid</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Skid item code":T99<br>D: Skid item code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>SOPlantCode</td>
+    <td><a href="00-cross-s.html#SOPlantCode"><small>X</small></a></td>
+    <td>Sales order plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: The plant which "owns" the sales order for which this shipping request is for.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>SOrderLineNum</td>
+    <td><a href="00-cross-s.html#SOrderLineNum"><small>X</small></a></td>
+    <td>Sales order line</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Ship Req Sales Order Line":T99<br>D: Sales order line number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>SOrderNum</td>
+    <td><a href="00-cross-s.html#SOrderNum"><small>X</small></a></td>
+    <td>Sales order</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Sales Order Number":T99<br>D: Sales order number relating to this shipping request line.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>Tied</td>
+    <td><a href="00-cross-t.html#Tied"><small>X</small></a></td>
+    <td>Tied/strapped</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tied/Strapped":T99<br>D: Indicates the orders which require that press delivered bundles be 'tied or strapped' (not loose as they originally deliver off press).</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>ShipReqNum</td>
+    <td><a href="00-cross-s.html#ShipReqNum"><small>X</small></a></td>
+    <td>Shipping request number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shipping Request Number":T99<br>D: Shipping request number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>ShipReqLineNum</td>
+    <td><a href="00-cross-s.html#ShipReqLineNum"><small>X</small></a></td>
+    <td>Shipping request line</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shipping Request Line":T99<br>D: Shipping request line number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>SOPlantCode</td>
+    <td><a href="00-cross-s.html#SOPlantCode"><small>X</small></a></td>
+    <td>Sales order plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: The plant which "owns" the sales order for which this shipping request is for.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>SOrderNum</td>
+    <td><a href="00-cross-s.html#SOrderNum"><small>X</small></a></td>
+    <td>Sales order</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Sales Order Number":T99<br>D: Sales order number relating to this shipping request line.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>SOrderLineNum</td>
+    <td><a href="00-cross-s.html#SOrderLineNum"><small>X</small></a></td>
+    <td>Sales order line</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Ship Req Sales Order Line":T99<br>D: Sales order line number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>PackLevel</td>
+    <td><a href="00-cross-p.html#PackLevel"><small>X</small></a></td>
+    <td>Level</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Packing data level":T99<br>D: Packing data level
+10 = Contract
+20 = Contract Issue
+30 = Sales Order header
+40 = Sales Order Line
+50 = Shipping request line
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>CopiesKickQty</td>
+    <td><a href="00-cross-c.html#CopiesKickQty"><small>X</small></a></td>
+    <td>Copies/Kick</td>
+    <td>integer</td>
+    <td>z,zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of copies per kick":T99<br>D: Number of copies per kick</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>KickBundleQty</td>
+    <td><a href="00-cross-k.html#KickBundleQty"><small>X</small></a></td>
+    <td>Kicks/Bundle</td>
+    <td>integer</td>
+    <td>z,zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of kicks per bundle":T99<br>D: Number of kicks per bundle</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>BundleSkidQty</td>
+    <td><a href="00-cross-b.html#BundleSkidQty"><small>X</small></a></td>
+    <td>Bundles/Skid</td>
+    <td>integer</td>
+    <td>z,zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of bundles per skid":T99<br>D: Number of bundles per skid</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>BundleLayerQty</td>
+    <td><a href="00-cross-b.html#BundleLayerQty"><small>X</small></a></td>
+    <td>Bundles/Layer</td>
+    <td>integer</td>
+    <td>z,zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of bundles per layer":T99<br>D: Number of bundles per layer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>LayersSkidQty</td>
+    <td><a href="00-cross-l.html#LayersSkidQty"><small>X</small></a></td>
+    <td>Layers/Skid</td>
+    <td>integer</td>
+    <td>z,zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of layers per skid":T99<br>D: Number of layers per skid</td>
+  </tr>
+  <tr class="evenrow">
+    <td>145</td>
+    <td>SkidItemCode</td>
+    <td><a href="00-cross-s.html#SkidItemCode"><small>X</small></a></td>
+    <td>Skid</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Skid item code":T99<br>D: Skid item code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>CopiesCartonQty</td>
+    <td><a href="00-cross-c.html#CopiesCartonQty"><small>X</small></a></td>
+    <td>Copies/Carton</td>
+    <td>integer</td>
+    <td>z,zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of copies per carton":T99<br>D: Number of copies per carton</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>CartonItemCode</td>
+    <td><a href="00-cross-c.html#CartonItemCode"><small>X</small></a></td>
+    <td>Carton</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Carton item code":T99<br>D: Carton item code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>FoldMethod</td>
+    <td><a href="00-cross-f.html#FoldMethod"><small>X</small></a></td>
+    <td>Fold</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Fold Method":T99<br>D: Fold method</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>PackOverridden</td>
+    <td><a href="00-cross-p.html#PackOverridden"><small>X</small></a></td>
+    <td>Overridden</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Packing Details Overriden":T99<br>D: Set to yes if packing data overridden from the default</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>ContractNum</td>
+    <td><a href="00-cross-c.html#ContractNum"><small>X</small></a></td>
+    <td>Contract</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Contract number":T99<br>D: Contract number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>IssueNum</td>
+    <td><a href="00-cross-i.html#IssueNum"><small>X</small></a></td>
+    <td>Issue</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Issue number":T99<br>D: Issue number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>QFoldOffLine</td>
+    <td><a href="00-cross-q.html#QFoldOffLine"><small>X</small></a></td>
+    <td>1/4 fold off line</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Quarter Fold (Off Line)":T99<br>D: Indicates orders throughout the job which require '1/4 fold' copies. These are orders throughout the job that need to be folded to a smaller size 'off line' (eg. in bindery dept, not on press).</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>QFoldOnLine</td>
+    <td><a href="00-cross-q.html#QFoldOnLine"><small>X</small></a></td>
+    <td>1/4 fold on line</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Quarter Fold (On Line)":T99<br>D: Indicates orders throughout the job which require '1/4 fold' copies. These are orders throughout the job that need to be folded to a smaller size 'on line', these CAN be folded on press.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>Tied</td>
+    <td><a href="00-cross-t.html#Tied"><small>X</small></a></td>
+    <td>Tied/strapped</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tied/Strapped":T99<br>D: Indicates the orders which require that press delivered bundles be 'tied or strapped' (not loose as they originally deliver off press).</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>CrossTied</td>
+    <td><a href="00-cross-c.html#CrossTied"><small>X</small></a></td>
+    <td>Cross tied/strapped</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cross Tied/Strapped":T99<br>D: Indicates the orders which require that press delivered bundles be 'tied or strapped' with 2 'ties'  or straps in different directions (in a cross type manner).</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>Product</td>
+    <td><a href="00-cross-p.html#Product"><small>X</small></a></td>
+    <td>Product</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Product":T99<br>D: Product</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>BindBundleQty</td>
+    <td><a href="00-cross-b.html#BindBundleQty"><small>X</small></a></td>
+    <td>Bindery bundle</td>
+    <td>integer</td>
+    <td>z,zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Bindery Bundle":T99<br>D: Bindery Bundle Quantity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>PackType</td>
+    <td><a href="00-cross-p.html#PackType"><small>X</small></a></td>
+    <td>Packaging type</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Packaging Type":T99<br>D: Packaging Type</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>SOrderLine</td>
+    <td>P       </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>SOrderNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>SOrderLineNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PackLevel (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>Contract</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ContractNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PackLevel (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>ContractIssue</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ContractNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>IssueNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PackLevel (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>ShipReqLine</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ShipReqNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ShipReqLineNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PackLevel (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>SOrder</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>SOrderNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PackLevel (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 11-4-2016 13:05</small></i></td></tr>
+</table>
+</body>
+</html>

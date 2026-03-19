@@ -1,0 +1,1458 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.estrplate</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="pestestroutw.html">estroutw</a></td>
+    <td class="navbar" style="width:20%;">  <a href="pestestrplas.html">EstrPlateSubRates</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.estrplate</h1>
+<p>Holds the plate costs details</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Estimating</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> pestestrplat      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> estimate plate costs      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>AmountMarkup</td>
+    <td><a href="00-cross-a.html#AmountMarkup"><small>X</small></a></td>
+    <td>Mark up amount</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Mark up amount per unit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>estrp-cost</td>
+    <td><a href="00-cross-e.html#estrp-cost"><small>X</small></a></td>
+    <td>Cost</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>estrp-cost-or</td>
+    <td><a href="00-cross-e.html#estrp-cost-or"><small>X</small></a></td>
+    <td>Cost</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>estrp-cost-or-oh</td>
+    <td><a href="00-cross-e.html#estrp-cost-or-oh"><small>X</small></a></td>
+    <td>Overhead Cost</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Overhead Cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>720</td>
+    <td>estrp-hand-anal</td>
+    <td><a href="00-cross-e.html#estrp-hand-anal"><small>X</small></a></td>
+    <td>Handling analysis</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Handling analysis code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>730</td>
+    <td>estrp-hand-cat</td>
+    <td><a href="00-cross-e.html#estrp-hand-cat"><small>X</small></a></td>
+    <td>Handling category</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Handling category</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>estrp-handle</td>
+    <td><a href="00-cross-e.html#estrp-handle"><small>X</small></a></td>
+    <td>Handling</td>
+    <td>decimal-6</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material Handling charge</td>
+  </tr>
+  <tr class="evenrow">
+    <td>551</td>
+    <td>estrp-labour-cost</td>
+    <td><a href="00-cross-e.html#estrp-labour-cost"><small>X</small></a></td>
+    <td>Plate labour cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plate labour cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>790</td>
+    <td>estrp-labour-cost-or</td>
+    <td><a href="00-cross-e.html#estrp-labour-cost-or"><small>X</small></a></td>
+    <td>Labour cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Labour cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>591</td>
+    <td>estrp-labour-cost-or-date</td>
+    <td><a href="00-cross-e.html#estrp-labour-cost-or-date"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Labour cost or date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>770</td>
+    <td>estrp-labour-cost-or-oh</td>
+    <td><a href="00-cross-e.html#estrp-labour-cost-or-oh"><small>X</small></a></td>
+    <td>Lab Cost Overhead</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Lab overhead cost for overridden cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>521</td>
+    <td>estrp-labour-rate</td>
+    <td><a href="00-cross-e.html#estrp-labour-rate"><small>X</small></a></td>
+    <td>Labour rate</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Labour rate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>531</td>
+    <td>estrp-labour-rate-or</td>
+    <td><a href="00-cross-e.html#estrp-labour-rate-or"><small>X</small></a></td>
+    <td>Labour rate</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Labour rate</td>
+  </tr>
+  <tr class="evenrow">
+    <td>541</td>
+    <td>estrp-labour-rate-or-date</td>
+    <td><a href="00-cross-e.html#estrp-labour-rate-or-date"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Labour rate or date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>estrp-labour-time</td>
+    <td><a href="00-cross-e.html#estrp-labour-time"><small>X</small></a></td>
+    <td>Total time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Total time</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>estrp-labour-time-or</td>
+    <td><a href="00-cross-e.html#estrp-labour-time-or"><small>X</small></a></td>
+    <td>Total time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Total time</td>
+  </tr>
+  <tr class="oddrow">
+    <td>360</td>
+    <td>estrp-labour-time-or-date</td>
+    <td><a href="00-cross-e.html#estrp-labour-time-or-date"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Labour Time Override date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>estrp-override</td>
+    <td><a href="00-cross-e.html#estrp-override"><small>X</small></a></td>
+    <td>Overridden</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Overridden</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>estrp-plate-qty</td>
+    <td><a href="00-cross-e.html#estrp-plate-qty"><small>X</small></a></td>
+    <td>Weight</td>
+    <td>decimal-0</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Weight</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>estrp-price</td>
+    <td><a href="00-cross-e.html#estrp-price"><small>X</small></a></td>
+    <td>Price</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Price per unit stored on the material table</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>estrp-price-or</td>
+    <td><a href="00-cross-e.html#estrp-price-or"><small>X</small></a></td>
+    <td>Price</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Price override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>estrp-price-or-date</td>
+    <td><a href="00-cross-e.html#estrp-price-or-date"><small>X</small></a></td>
+    <td>Override Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Override Date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>680</td>
+    <td>estrp-table-cost</td>
+    <td><a href="00-cross-e.html#estrp-table-cost"><small>X</small></a></td>
+    <td>Table cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Table cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>700</td>
+    <td>estrp-table-cost-or</td>
+    <td><a href="00-cross-e.html#estrp-table-cost-or"><small>X</small></a></td>
+    <td>Table cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Table cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>650</td>
+    <td>estrp-table-time</td>
+    <td><a href="00-cross-e.html#estrp-table-time"><small>X</small></a></td>
+    <td>Table time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Table time</td>
+  </tr>
+  <tr class="evenrow">
+    <td>660</td>
+    <td>estrp-table-time-or</td>
+    <td><a href="00-cross-e.html#estrp-table-time-or"><small>X</small></a></td>
+    <td>Table time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Table time</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>k-cmp-no</td>
+    <td><a href="00-cross-k.html#k-cmp-no"><small>X</small></a></td>
+    <td>Component No</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Component No</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>k-est-code</td>
+    <td><a href="00-cross-k.html#k-est-code"><small>X</small></a></td>
+    <td>Estimate code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: estimate code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>k-plate-type</td>
+    <td><a href="00-cross-k.html#k-plate-type"><small>X</small></a></td>
+    <td>plate type</td>
+    <td>character</td>
+    <td>x(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plate type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>k-route-seq</td>
+    <td><a href="00-cross-k.html#k-route-seq"><small>X</small></a></td>
+    <td>Seq in Route</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Seq in Route</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>k-seq</td>
+    <td><a href="00-cross-k.html#k-seq"><small>X</small></a></td>
+    <td>sequence</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: sequence</td>
+  </tr>
+  <tr class="evenrow">
+    <td>10</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Company</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>kconfig</td>
+    <td><a href="00-cross-k.html#kconfig"><small>X</small></a></td>
+    <td>Config</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Config</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>kdeptsn</td>
+    <td><a href="00-cross-k.html#kdeptsn"><small>X</small></a></td>
+    <td>Dept</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Department</td>
+  </tr>
+  <tr class="oddrow">
+    <td>800</td>
+    <td>kmatcode</td>
+    <td><a href="00-cross-k.html#kmatcode"><small>X</small></a></td>
+    <td>Material code</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Plate making material code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>kwcsn</td>
+    <td><a href="00-cross-k.html#kwcsn"><small>X</small></a></td>
+    <td>Work Centre Short name</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Work Centre Short name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>520</td>
+    <td>LabCostGroupCode</td>
+    <td><a href="00-cross-l.html#LabCostGroupCode"><small>X</small></a></td>
+    <td>Labour cost group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Labour cost group code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>530</td>
+    <td>LabCostGroupLineCode</td>
+    <td><a href="00-cross-l.html#LabCostGroupLineCode"><small>X</small></a></td>
+    <td>Labour cost group line code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Labour cost group line code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>500</td>
+    <td>MarkupMR</td>
+    <td><a href="00-cross-m.html#MarkupMR"><small>X</small></a></td>
+    <td>M/R mark up</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R mark up amount</td>
+  </tr>
+  <tr class="evenrow">
+    <td>510</td>
+    <td>MarkupRun</td>
+    <td><a href="00-cross-m.html#MarkupRun"><small>X</small></a></td>
+    <td>Run mark up</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run mark up amount</td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>MarkupTotal</td>
+    <td><a href="00-cross-m.html#MarkupTotal"><small>X</small></a></td>
+    <td>Total mark up</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Total mark up amount</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>MarkupUnit</td>
+    <td><a href="00-cross-m.html#MarkupUnit"><small>X</small></a></td>
+    <td>Mark up unit</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Mark up unit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>420</td>
+    <td>MatCostGroupCode</td>
+    <td><a href="00-cross-m.html#MatCostGroupCode"><small>X</small></a></td>
+    <td>Mat cost group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material cost group code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>430</td>
+    <td>MatCostGroupLineCode</td>
+    <td><a href="00-cross-m.html#MatCostGroupLineCode"><small>X</small></a></td>
+    <td>Mat cost group line code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material cost group line code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>MatMarkup</td>
+    <td><a href="00-cross-m.html#MatMarkup"><small>X</small></a></td>
+    <td>Material mark up</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = None, 1 = Percentage, 2 = Amount per unit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>560</td>
+    <td>MRAsstCostGroupCode</td>
+    <td><a href="00-cross-m.html#MRAsstCostGroupCode"><small>X</small></a></td>
+    <td>MR asst cost group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MR assistant cost group code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>570</td>
+    <td>MRAsstCostGroupLineCode</td>
+    <td><a href="00-cross-m.html#MRAsstCostGroupLineCode"><small>X</small></a></td>
+    <td>MR asst cost group line code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MR assistant cost group line code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>580</td>
+    <td>MRAsstSummarySubTotal</td>
+    <td><a href="00-cross-m.html#MRAsstSummarySubTotal"><small>X</small></a></td>
+    <td>MR asst summary sub total</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MR assistant summary sub total line</td>
+  </tr>
+  <tr class="oddrow">
+    <td>460</td>
+    <td>PercentageMarkup</td>
+    <td><a href="00-cross-p.html#PercentageMarkup"><small>X</small></a></td>
+    <td>Mark up percentage</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Mark up percentage</td>
+  </tr>
+  <tr class="evenrow">
+    <td>810</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>590</td>
+    <td>RunAsstCostGroupCode</td>
+    <td><a href="00-cross-r.html#RunAsstCostGroupCode"><small>X</small></a></td>
+    <td>Run asst cost group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run assistant cost group code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>600</td>
+    <td>RunAsstCostGroupLineCode</td>
+    <td><a href="00-cross-r.html#RunAsstCostGroupLineCode"><small>X</small></a></td>
+    <td>Run asst cost group line code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run assistant cost group line code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>610</td>
+    <td>RunAsstSummarySubTotal</td>
+    <td><a href="00-cross-r.html#RunAsstSummarySubTotal"><small>X</small></a></td>
+    <td>Run asst summary sub total</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run assistant summary sub total line</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>SummarySubTotal</td>
+    <td><a href="00-cross-s.html#SummarySubTotal"><small>X</small></a></td>
+    <td>Summary sub total</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Summary sub total</td>
+  </tr>
+  <tr class="oddrow">
+    <td>540</td>
+    <td>SummarySubTotalMR</td>
+    <td><a href="00-cross-s.html#SummarySubTotalMR"><small>X</small></a></td>
+    <td>MR sub total line</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MR sub total line</td>
+  </tr>
+  <tr class="evenrow">
+    <td>550</td>
+    <td>SummarySubTotalRun</td>
+    <td><a href="00-cross-s.html#SummarySubTotalRun"><small>X</small></a></td>
+    <td>Run sub total line</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run sub total line</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Company</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>k-est-code</td>
+    <td><a href="00-cross-k.html#k-est-code"><small>X</small></a></td>
+    <td>Estimate code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: estimate code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>k-seq</td>
+    <td><a href="00-cross-k.html#k-seq"><small>X</small></a></td>
+    <td>sequence</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: sequence</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>k-route-seq</td>
+    <td><a href="00-cross-k.html#k-route-seq"><small>X</small></a></td>
+    <td>Seq in Route</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Seq in Route</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>k-cmp-no</td>
+    <td><a href="00-cross-k.html#k-cmp-no"><small>X</small></a></td>
+    <td>Component No</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Component No</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>estrp-price</td>
+    <td><a href="00-cross-e.html#estrp-price"><small>X</small></a></td>
+    <td>Price</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Price per unit stored on the material table</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>kdeptsn</td>
+    <td><a href="00-cross-k.html#kdeptsn"><small>X</small></a></td>
+    <td>Dept</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Department</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>kwcsn</td>
+    <td><a href="00-cross-k.html#kwcsn"><small>X</small></a></td>
+    <td>Work Centre Short name</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Work Centre Short name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>kconfig</td>
+    <td><a href="00-cross-k.html#kconfig"><small>X</small></a></td>
+    <td>Config</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Config</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>estrp-price-or</td>
+    <td><a href="00-cross-e.html#estrp-price-or"><small>X</small></a></td>
+    <td>Price</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Price override</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>estrp-cost</td>
+    <td><a href="00-cross-e.html#estrp-cost"><small>X</small></a></td>
+    <td>Cost</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>estrp-cost-or</td>
+    <td><a href="00-cross-e.html#estrp-cost-or"><small>X</small></a></td>
+    <td>Cost</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>estrp-override</td>
+    <td><a href="00-cross-e.html#estrp-override"><small>X</small></a></td>
+    <td>Overridden</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Overridden</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>estrp-price-or-date</td>
+    <td><a href="00-cross-e.html#estrp-price-or-date"><small>X</small></a></td>
+    <td>Override Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Override Date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>estrp-cost-or-oh</td>
+    <td><a href="00-cross-e.html#estrp-cost-or-oh"><small>X</small></a></td>
+    <td>Overhead Cost</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Overhead Cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>estrp-plate-qty</td>
+    <td><a href="00-cross-e.html#estrp-plate-qty"><small>X</small></a></td>
+    <td>Weight</td>
+    <td>decimal-0</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Weight</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>estrp-handle</td>
+    <td><a href="00-cross-e.html#estrp-handle"><small>X</small></a></td>
+    <td>Handling</td>
+    <td>decimal-6</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material Handling charge</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>k-plate-type</td>
+    <td><a href="00-cross-k.html#k-plate-type"><small>X</small></a></td>
+    <td>plate type</td>
+    <td>character</td>
+    <td>x(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plate type</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>estrp-labour-time</td>
+    <td><a href="00-cross-e.html#estrp-labour-time"><small>X</small></a></td>
+    <td>Total time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Total time</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>estrp-labour-time-or</td>
+    <td><a href="00-cross-e.html#estrp-labour-time-or"><small>X</small></a></td>
+    <td>Total time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Total time</td>
+  </tr>
+  <tr class="oddrow">
+    <td>360</td>
+    <td>estrp-labour-time-or-date</td>
+    <td><a href="00-cross-e.html#estrp-labour-time-or-date"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Labour Time Override date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>MatCostGroupCode</td>
+    <td><a href="00-cross-m.html#MatCostGroupCode"><small>X</small></a></td>
+    <td>Mat cost group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material cost group code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>MatCostGroupLineCode</td>
+    <td><a href="00-cross-m.html#MatCostGroupLineCode"><small>X</small></a></td>
+    <td>Mat cost group line code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material cost group line code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>SummarySubTotal</td>
+    <td><a href="00-cross-s.html#SummarySubTotal"><small>X</small></a></td>
+    <td>Summary sub total</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Summary sub total</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>MatMarkup</td>
+    <td><a href="00-cross-m.html#MatMarkup"><small>X</small></a></td>
+    <td>Material mark up</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = None, 1 = Percentage, 2 = Amount per unit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>PercentageMarkup</td>
+    <td><a href="00-cross-p.html#PercentageMarkup"><small>X</small></a></td>
+    <td>Mark up percentage</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Mark up percentage</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>AmountMarkup</td>
+    <td><a href="00-cross-a.html#AmountMarkup"><small>X</small></a></td>
+    <td>Mark up amount</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Mark up amount per unit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>MarkupUnit</td>
+    <td><a href="00-cross-m.html#MarkupUnit"><small>X</small></a></td>
+    <td>Mark up unit</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Mark up unit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>MarkupTotal</td>
+    <td><a href="00-cross-m.html#MarkupTotal"><small>X</small></a></td>
+    <td>Total mark up</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Total mark up amount</td>
+  </tr>
+  <tr class="evenrow">
+    <td>500</td>
+    <td>MarkupMR</td>
+    <td><a href="00-cross-m.html#MarkupMR"><small>X</small></a></td>
+    <td>M/R mark up</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: M/R mark up amount</td>
+  </tr>
+  <tr class="oddrow">
+    <td>510</td>
+    <td>MarkupRun</td>
+    <td><a href="00-cross-m.html#MarkupRun"><small>X</small></a></td>
+    <td>Run mark up</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run mark up amount</td>
+  </tr>
+  <tr class="evenrow">
+    <td>520</td>
+    <td>LabCostGroupCode</td>
+    <td><a href="00-cross-l.html#LabCostGroupCode"><small>X</small></a></td>
+    <td>Labour cost group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Labour cost group code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>521</td>
+    <td>estrp-labour-rate</td>
+    <td><a href="00-cross-e.html#estrp-labour-rate"><small>X</small></a></td>
+    <td>Labour rate</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Labour rate</td>
+  </tr>
+  <tr class="evenrow">
+    <td>530</td>
+    <td>LabCostGroupLineCode</td>
+    <td><a href="00-cross-l.html#LabCostGroupLineCode"><small>X</small></a></td>
+    <td>Labour cost group line code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Labour cost group line code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>531</td>
+    <td>estrp-labour-rate-or</td>
+    <td><a href="00-cross-e.html#estrp-labour-rate-or"><small>X</small></a></td>
+    <td>Labour rate</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Labour rate</td>
+  </tr>
+  <tr class="evenrow">
+    <td>540</td>
+    <td>SummarySubTotalMR</td>
+    <td><a href="00-cross-s.html#SummarySubTotalMR"><small>X</small></a></td>
+    <td>MR sub total line</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MR sub total line</td>
+  </tr>
+  <tr class="oddrow">
+    <td>541</td>
+    <td>estrp-labour-rate-or-date</td>
+    <td><a href="00-cross-e.html#estrp-labour-rate-or-date"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Labour rate or date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>550</td>
+    <td>SummarySubTotalRun</td>
+    <td><a href="00-cross-s.html#SummarySubTotalRun"><small>X</small></a></td>
+    <td>Run sub total line</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run sub total line</td>
+  </tr>
+  <tr class="oddrow">
+    <td>551</td>
+    <td>estrp-labour-cost</td>
+    <td><a href="00-cross-e.html#estrp-labour-cost"><small>X</small></a></td>
+    <td>Plate labour cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plate labour cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>560</td>
+    <td>MRAsstCostGroupCode</td>
+    <td><a href="00-cross-m.html#MRAsstCostGroupCode"><small>X</small></a></td>
+    <td>MR asst cost group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MR assistant cost group code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>570</td>
+    <td>MRAsstCostGroupLineCode</td>
+    <td><a href="00-cross-m.html#MRAsstCostGroupLineCode"><small>X</small></a></td>
+    <td>MR asst cost group line code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MR assistant cost group line code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>580</td>
+    <td>MRAsstSummarySubTotal</td>
+    <td><a href="00-cross-m.html#MRAsstSummarySubTotal"><small>X</small></a></td>
+    <td>MR asst summary sub total</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MR assistant summary sub total line</td>
+  </tr>
+  <tr class="oddrow">
+    <td>590</td>
+    <td>RunAsstCostGroupCode</td>
+    <td><a href="00-cross-r.html#RunAsstCostGroupCode"><small>X</small></a></td>
+    <td>Run asst cost group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run assistant cost group code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>591</td>
+    <td>estrp-labour-cost-or-date</td>
+    <td><a href="00-cross-e.html#estrp-labour-cost-or-date"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Labour cost or date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>600</td>
+    <td>RunAsstCostGroupLineCode</td>
+    <td><a href="00-cross-r.html#RunAsstCostGroupLineCode"><small>X</small></a></td>
+    <td>Run asst cost group line code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run assistant cost group line code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>610</td>
+    <td>RunAsstSummarySubTotal</td>
+    <td><a href="00-cross-r.html#RunAsstSummarySubTotal"><small>X</small></a></td>
+    <td>Run asst summary sub total</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run assistant summary sub total line</td>
+  </tr>
+  <tr class="oddrow">
+    <td>650</td>
+    <td>estrp-table-time</td>
+    <td><a href="00-cross-e.html#estrp-table-time"><small>X</small></a></td>
+    <td>Table time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Table time</td>
+  </tr>
+  <tr class="evenrow">
+    <td>660</td>
+    <td>estrp-table-time-or</td>
+    <td><a href="00-cross-e.html#estrp-table-time-or"><small>X</small></a></td>
+    <td>Table time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Table time</td>
+  </tr>
+  <tr class="oddrow">
+    <td>680</td>
+    <td>estrp-table-cost</td>
+    <td><a href="00-cross-e.html#estrp-table-cost"><small>X</small></a></td>
+    <td>Table cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Table cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>700</td>
+    <td>estrp-table-cost-or</td>
+    <td><a href="00-cross-e.html#estrp-table-cost-or"><small>X</small></a></td>
+    <td>Table cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Table cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>720</td>
+    <td>estrp-hand-anal</td>
+    <td><a href="00-cross-e.html#estrp-hand-anal"><small>X</small></a></td>
+    <td>Handling analysis</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Handling analysis code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>730</td>
+    <td>estrp-hand-cat</td>
+    <td><a href="00-cross-e.html#estrp-hand-cat"><small>X</small></a></td>
+    <td>Handling category</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Handling category</td>
+  </tr>
+  <tr class="oddrow">
+    <td>770</td>
+    <td>estrp-labour-cost-or-oh</td>
+    <td><a href="00-cross-e.html#estrp-labour-cost-or-oh"><small>X</small></a></td>
+    <td>Lab Cost Overhead</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Lab overhead cost for overridden cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>790</td>
+    <td>estrp-labour-cost-or</td>
+    <td><a href="00-cross-e.html#estrp-labour-cost-or"><small>X</small></a></td>
+    <td>Labour cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Labour cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>800</td>
+    <td>kmatcode</td>
+    <td><a href="00-cross-k.html#kmatcode"><small>X</small></a></td>
+    <td>Material code</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Plate making material code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>810</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant Code</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>index1</td>
+    <td>P       </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-est-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-seq (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cmp-no (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-route-seq (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kdeptsn (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kwcsn (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kconfig (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-plate-type (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>platetype</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-est-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-seq (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cmp-no (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-plate-type (+)</td>
+    <td>character</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 11-4-2016 13:05</small></i></td></tr>
+</table>
+</body>
+</html>

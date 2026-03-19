@@ -1,0 +1,667 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_JobLink</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="pv_jlucp.html">PV_JobLineUCP</a></td>
+    <td class="navbar" style="width:20%;">  <a href="pv_jobmrplink.html">PV_JobMRPLink</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_JobLink</h1>
+<p>Provides a link between Pre-Press and Production Jobs
+</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Medium</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> costjoblink      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>CostRatio</td>
+    <td><a href="00-cross-c.html#CostRatio"><small>X</small></a></td>
+    <td>Cost ratio</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Ratio of set component job costs to this job":T99<br>D: Ratio of set component job costs to this job</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>JobCode</td>
+    <td><a href="00-cross-j.html#JobCode"><small>X</small></a></td>
+    <td>Job code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Production Job Code":T99<br>D: Production Job code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>20</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Production Plant Code":T99<br>D: Production Plant code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>PrePressJobCode</td>
+    <td><a href="00-cross-p.html#PrePressJobCode"><small>X</small></a></td>
+    <td>Linked job</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Pre-Press Job Code":T99<br>D: Pre-Press Job code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>PrePressPlantCode</td>
+    <td><a href="00-cross-p.html#PrePressPlantCode"><small>X</small></a></td>
+    <td>Linked plant</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Pre-Press Plant Code":T99<br>D: Pre-Press Plant code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>PrePressStepNum</td>
+    <td><a href="00-cross-p.html#PrePressStepNum"><small>X</small></a></td>
+    <td>Linked step number</td>
+    <td>integer</td>
+    <td>zzzzzz</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Production Route Pre Press Step Number":T99<br>D: Production route pre press step number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>PSAJobEnd</td>
+    <td><a href="00-cross-p.html#PSAJobEnd"><small>X</small></a></td>
+    <td>Job end</td>
+    <td>integer</td>
+    <td>zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PSA Job end time</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>PSAJobOffset</td>
+    <td><a href="00-cross-p.html#PSAJobOffset"><small>X</small></a></td>
+    <td>Job offset</td>
+    <td>integer</td>
+    <td>zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PSA Job Offset time</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>PSAJobRunStat</td>
+    <td><a href="00-cross-p.html#PSAJobRunStat"><small>X</small></a></td>
+    <td>PSA Run status</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PSA Job Run Status</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>PSAJobStart</td>
+    <td><a href="00-cross-p.html#PSAJobStart"><small>X</small></a></td>
+    <td>Job start</td>
+    <td>integer</td>
+    <td>zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PSA Job Start Time</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>PSAJobStat</td>
+    <td><a href="00-cross-p.html#PSAJobStat"><small>X</small></a></td>
+    <td>PSA Job Status</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PSA Job Status</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>PSAPrePressJobEnd</td>
+    <td><a href="00-cross-p.html#PSAPrePressJobEnd"><small>X</small></a></td>
+    <td>Linked Job end</td>
+    <td>integer</td>
+    <td>zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PSA Pre Press Job End Time</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>PSAPrePressJobOffset</td>
+    <td><a href="00-cross-p.html#PSAPrePressJobOffset"><small>X</small></a></td>
+    <td>Linked Job offset</td>
+    <td>integer</td>
+    <td>zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PSA Pre Press Job Offset Time</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>PSAPrePressJobRunStat</td>
+    <td><a href="00-cross-p.html#PSAPrePressJobRunStat"><small>X</small></a></td>
+    <td>PSA Linked Run Status</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PSA Pre Press Job Run Status</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>PSAPrePressJobStart</td>
+    <td><a href="00-cross-p.html#PSAPrePressJobStart"><small>X</small></a></td>
+    <td>Linked Job start</td>
+    <td>integer</td>
+    <td>zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PSA Pre press job start time</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>PSAPrePressJobStat</td>
+    <td><a href="00-cross-p.html#PSAPrePressJobStat"><small>X</small></a></td>
+    <td>PSA Linked Job Status</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PSA Pre Press Job Status</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>StepNum</td>
+    <td><a href="00-cross-s.html#StepNum"><small>X</small></a></td>
+    <td>Step number</td>
+    <td>integer</td>
+    <td>zzzzzz</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Production Route Step Number":T99<br>D: Production route step number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Production Plant Code":T99<br>D: Production Plant code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>JobCode</td>
+    <td><a href="00-cross-j.html#JobCode"><small>X</small></a></td>
+    <td>Job code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Production Job Code":T99<br>D: Production Job code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>PrePressPlantCode</td>
+    <td><a href="00-cross-p.html#PrePressPlantCode"><small>X</small></a></td>
+    <td>Linked plant</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Pre-Press Plant Code":T99<br>D: Pre-Press Plant code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>PrePressJobCode</td>
+    <td><a href="00-cross-p.html#PrePressJobCode"><small>X</small></a></td>
+    <td>Linked job</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Pre-Press Job Code":T99<br>D: Pre-Press Job code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>PSAJobStart</td>
+    <td><a href="00-cross-p.html#PSAJobStart"><small>X</small></a></td>
+    <td>Job start</td>
+    <td>integer</td>
+    <td>zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PSA Job Start Time</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>PSAJobEnd</td>
+    <td><a href="00-cross-p.html#PSAJobEnd"><small>X</small></a></td>
+    <td>Job end</td>
+    <td>integer</td>
+    <td>zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PSA Job end time</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>PSAJobOffset</td>
+    <td><a href="00-cross-p.html#PSAJobOffset"><small>X</small></a></td>
+    <td>Job offset</td>
+    <td>integer</td>
+    <td>zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PSA Job Offset time</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>PSAPrePressJobStart</td>
+    <td><a href="00-cross-p.html#PSAPrePressJobStart"><small>X</small></a></td>
+    <td>Linked Job start</td>
+    <td>integer</td>
+    <td>zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PSA Pre press job start time</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>PSAPrePressJobEnd</td>
+    <td><a href="00-cross-p.html#PSAPrePressJobEnd"><small>X</small></a></td>
+    <td>Linked Job end</td>
+    <td>integer</td>
+    <td>zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PSA Pre Press Job End Time</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>PSAPrePressJobOffset</td>
+    <td><a href="00-cross-p.html#PSAPrePressJobOffset"><small>X</small></a></td>
+    <td>Linked Job offset</td>
+    <td>integer</td>
+    <td>zzz,zzz,zz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PSA Pre Press Job Offset Time</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>PSAJobStat</td>
+    <td><a href="00-cross-p.html#PSAJobStat"><small>X</small></a></td>
+    <td>PSA Job Status</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PSA Job Status</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>PSAJobRunStat</td>
+    <td><a href="00-cross-p.html#PSAJobRunStat"><small>X</small></a></td>
+    <td>PSA Run status</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PSA Job Run Status</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>PSAPrePressJobStat</td>
+    <td><a href="00-cross-p.html#PSAPrePressJobStat"><small>X</small></a></td>
+    <td>PSA Linked Job Status</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PSA Pre Press Job Status</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>PSAPrePressJobRunStat</td>
+    <td><a href="00-cross-p.html#PSAPrePressJobRunStat"><small>X</small></a></td>
+    <td>PSA Linked Run Status</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PSA Pre Press Job Run Status</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>StepNum</td>
+    <td><a href="00-cross-s.html#StepNum"><small>X</small></a></td>
+    <td>Step number</td>
+    <td>integer</td>
+    <td>zzzzzz</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Production Route Step Number":T99<br>D: Production route step number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>PrePressStepNum</td>
+    <td><a href="00-cross-p.html#PrePressStepNum"><small>X</small></a></td>
+    <td>Linked step number</td>
+    <td>integer</td>
+    <td>zzzzzz</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Production Route Pre Press Step Number":T99<br>D: Production route pre press step number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>CostRatio</td>
+    <td><a href="00-cross-c.html#CostRatio"><small>X</small></a></td>
+    <td>Cost ratio</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Ratio of set component job costs to this job":T99<br>D: Ratio of set component job costs to this job</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>MainIdx</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>StepNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PrePressPlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PrePressJobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PrePressStepNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>PrePressJob</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PrePressPlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PrePressJobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>ProdJob</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 11-4-2016 13:05</small></i></td></tr>
+</table>
+</body>
+</html>

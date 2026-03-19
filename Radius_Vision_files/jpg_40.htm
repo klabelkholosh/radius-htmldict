@@ -1,0 +1,155 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<link rel="stylesheet" type="text/css" href="visio.css"/>
+<title>
+Radius 16.1
+</title>
+<script type="text/javascript" language="javascript">
+function UpdateTooltip(){};
+function OnShapeClick(){};
+</script>
+
+<script src="jpg_1.js" type="text/javascript" language="javascript"></script>
+<script type="text/javascript" language="javascript">
+	if( (parent.isSVG) || 
+		(parent.isVML && parent.vmlSupported) || 
+		(parent.isXAML && parent.isUpLevel)) 
+	{
+		location.replace(parent.g_FileList[parent.g_CurPageIndex].PriImage);
+	}
+</script>
+
+
+<script type="text/javascript" language="javascript">
+var pageID = 40;
+var isUpLevel = parent.isUpLevel;
+var OnShapeClick = null;
+if (!parent.isMac)
+{
+	OnShapeClick = parent.OnShapeClick;
+}
+
+var OnShapeKey = parent.OnShapeKey;
+var UpdateTooltip = parent.UpdateTooltip;
+var clickMenu = parent.clickMenu;
+var toggleMenuDiv = parent.toggleMenuDiv;
+var toggleMenuLink = parent.toggleMenuLink;
+var GoToPage = parent.GoToPage;
+
+
+if (parent.isUpLevel)
+{
+
+	if (parent.g_FirstPageToLoad != null && parent.g_FirstPageToLoad.length > 0)
+	{
+		if (parent.g_FileList[parent.g_CurPageIndex].PageID != pageID)
+		{
+			var fileEntry = parent.g_FileList[parent.g_CurPageIndex];
+			var fileToLoad = fileToLoad = fileEntry.PriImage;
+			if (fileEntry.SecImage.length > 0)
+			{
+				fileToLoad = fileEntry.SecImage;
+			}
+
+			location.replace(fileToLoad);
+		}
+
+		parent.g_FirstPageToLoad = null;
+	}
+
+
+	var viewMgr = new parent.CViewMgr();
+	parent.viewMgr = viewMgr;
+
+	viewMgr.SupportsDetails = true;
+	viewMgr.SupportsSearch = true;
+
+	viewMgr.put_Location = ViewMgrSetRasterLocation;
+	viewMgr.visBBoxLeft = 1.827040;
+	viewMgr.visBBoxRight = 6.440676;
+	viewMgr.visBBoxBottom = 4.391889;
+	viewMgr.visBBoxTop = 7.301024;
+	viewMgr.highlightDiv = null;
+}
+
+function load ()
+{
+	if(isUpLevel)
+	{
+		arrowdiv.innerHTML = '<img id="arrowgif" alt="Shows the location of the selected shape" src="arrow.gif"/>';
+
+		var pageIndex = parent.PageIndexFromID (pageID);
+		parent.CurPageUpdate (pageIndex);
+	}
+}
+
+function unload()
+{
+	if(isUpLevel)
+	{
+		viewMgr = null;
+		parent.viewMgr = null;
+	}
+}
+
+window.onload = load;
+window.onunload = unload;
+document.onclick = clickMenu;
+
+</script>
+<style type="text/css"> 
+body {
+	background:url(foo) fixed;
+	padding: 10px;
+}
+div.banner {
+	position: fixed;
+	_position: absolute;
+	top: 0;
+	left: 0;
+	_top: expression(eval(document.body.scrollTop));
+	_left: expression(eval(document.body.scrollLeft));
+	width: 100%;
+	_width: expression(eval(document.body.clientWidth));
+	margin: 0;
+	padding: 3px;
+	padding-left: 6px;
+	background:lime;
+	background-color: #FFFFC6;
+	font: 11px tahoma,arial,serif;
+	border-bottom: 2px ridge #FFFFC6;
+}
+</style>
+</head>
+
+<body class="pageView" bgcolor="#FFFFFF" style="margin: 0px">
+
+
+
+<div id="arrowdiv" style="position:absolute;top:0;left:0;visibility:hidden;z-index:5">
+</div>
+
+<div id="menu1" onclick="clickMenu()" class="hlMenu">
+</div>
+<DIV id="RasterDiv" style="margin:10px">
+
+<center>
+  <IMG id="ConvertedImage" SRC="jpg_40.jpg" ALT="Intrastat" name=RasterImage BORDER="0" USEMAP="#visImageMap">
+</center>
+
+<MAP NAME="visImageMap">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/intsistran.html" target="_blank" COORDS="256,156,256,279,264,279,264,156,256,156" onmouseover="UpdateTooltip(this,40,10,event)" onfocus="UpdateTooltip(this,40,10,event)" onclick="return OnShapeClick(40,10,event);" onkeyup="OnShapeKey(40,10,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/intsistran.html" target="_blank" COORDS="355,156,355,130,206,130,206,156,206,279,355,279,355,156" onmouseover="UpdateTooltip(this,40,10,event)" onfocus="UpdateTooltip(this,40,10,event)" onclick="return OnShapeClick(40,10,event);" onkeyup="OnShapeKey(40,10,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/intsisnatt.html" target="_blank" COORDS="330,27,330,54,338,54,338,27,330,27" onmouseover="UpdateTooltip(this,40,7,event)" onfocus="UpdateTooltip(this,40,7,event)" onclick="return OnShapeClick(40,7,event);" onkeyup="OnShapeKey(40,7,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/intsisnatt.html" target="_blank" COORDS="443,27,443,1,319,1,319,27,319,54,443,54,443,27" onmouseover="UpdateTooltip(this,40,7,event)" onfocus="UpdateTooltip(this,40,7,event)" onclick="return OnShapeClick(40,7,event);" onkeyup="OnShapeKey(40,7,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/intsiscomc.html" target="_blank" COORDS="125,27,125,54,133,54,133,27,125,27" onmouseover="UpdateTooltip(this,40,4,event)" onfocus="UpdateTooltip(this,40,4,event)" onclick="return OnShapeClick(40,4,event);" onkeyup="OnShapeKey(40,4,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/intsiscomc.html" target="_blank" COORDS="222,27,222,1,114,1,114,27,114,54,222,54,222,27" onmouseover="UpdateTooltip(this,40,4,event)" onfocus="UpdateTooltip(this,40,4,event)" onclick="return OnShapeClick(40,4,event);" onkeyup="OnShapeKey(40,4,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/intsisoptn.html" target="_blank" COORDS="27,140,27,167,35,167,35,140,27,140" onmouseover="UpdateTooltip(this,40,1,event)" onfocus="UpdateTooltip(this,40,1,event)" onclick="return OnShapeClick(40,1,event);" onkeyup="OnShapeKey(40,1,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/intsisoptn.html" target="_blank" COORDS="103,140,103,113,1,113,1,140,1,167,103,167,103,140" onmouseover="UpdateTooltip(this,40,1,event)" onfocus="UpdateTooltip(this,40,1,event)" onclick="return OnShapeClick(40,1,event);" onkeyup="OnShapeKey(40,1,event);">
+</MAP>
+
+
+</DIV>
+</body>
+</html>

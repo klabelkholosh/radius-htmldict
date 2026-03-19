@@ -1,0 +1,1208 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema estimate.est-pack</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="est-made.html">est-made-materials</a></td>
+    <td class="navbar" style="width:20%;">  <a href="est-pkmt.html">est-pack-mat</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>estimate.est-pack</h1>
+<p>Packing details at base level.
+
+Replaces fields on estprofile & estdie-pack </p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Schema Area</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> est-pack      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>est-pack-area</td>
+    <td><a href="00-cross-e.html#est-pack-area"><small>X</small></a></td>
+    <td>Roll area</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>est-pack-calc-method</td>
+    <td><a href="00-cross-e.html#est-pack-calc-method"><small>X</small></a></td>
+    <td>Calculation method</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 1=repeats,2=length,3=area,4=weight</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>est-pack-diameter</td>
+    <td><a href="00-cross-e.html#est-pack-diameter"><small>X</small></a></td>
+    <td>Roll outside diameter</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>est-pack-fold-across</td>
+    <td><a href="00-cross-e.html#est-pack-fold-across"><small>X</small></a></td>
+    <td>Labels across fold</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>est-pack-fold-down</td>
+    <td><a href="00-cross-e.html#est-pack-fold-down"><small>X</small></a></td>
+    <td>Labels down fold</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>est-pack-fold-per-lift</td>
+    <td><a href="00-cross-e.html#est-pack-fold-per-lift"><small>X</small></a></td>
+    <td>Folds per lift</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>est-pack-items-roll</td>
+    <td><a href="00-cross-e.html#est-pack-items-roll"><small>X</small></a></td>
+    <td>Items per roll</td>
+    <td>decimal-0</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Calculated items per roll (no up * repeats * no across)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>est-pack-labels-stack</td>
+    <td><a href="00-cross-e.html#est-pack-labels-stack"><small>X</small></a></td>
+    <td>Labels per stack</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of labels per stack</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>est-pack-layers-pallet</td>
+    <td><a href="00-cross-e.html#est-pack-layers-pallet"><small>X</small></a></td>
+    <td>Layers/Pallet</td>
+    <td>integer</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of layers on a pallet</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>est-pack-length</td>
+    <td><a href="00-cross-e.html#est-pack-length"><small>X</small></a></td>
+    <td>Roll length</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>est-pack-max-splice</td>
+    <td><a href="00-cross-e.html#est-pack-max-splice"><small>X</small></a></td>
+    <td>Maximum splices per roll</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>est-pack-maxdiam</td>
+    <td><a href="00-cross-e.html#est-pack-maxdiam"><small>X</small></a></td>
+    <td>Maximum roll diameter</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>320</td>
+    <td>est-pack-no-across</td>
+    <td><a href="00-cross-e.html#est-pack-no-across"><small>X</small></a></td>
+    <td>Number across</td>
+    <td>integer</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>est-pack-outer-method</td>
+    <td><a href="00-cross-e.html#est-pack-outer-method"><small>X</small></a></td>
+    <td>One outer per</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=variable,1=products,4=wickets</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>est-pack-outer-qty</td>
+    <td><a href="00-cross-e.html#est-pack-outer-qty"><small>X</small></a></td>
+    <td>Qty per pallet</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Qty of packing units per pallet</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>est-pack-outer-var</td>
+    <td><a href="00-cross-e.html#est-pack-outer-var"><small>X</small></a></td>
+    <td>Variable no</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>est-pack-outers</td>
+    <td><a href="00-cross-e.html#est-pack-outers"><small>X</small></a></td>
+    <td>Outers required</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>500</td>
+    <td>est-pack-outers-unit</td>
+    <td><a href="00-cross-e.html#est-pack-outers-unit"><small>X</small></a></td>
+    <td>Outers unit</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The qty unit of the outers produced (for use by label prints)
+1=Product, 2=Feet,3=Sq. Feet, 4=Lbs</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>est-pack-pallet-method</td>
+    <td><a href="00-cross-e.html#est-pack-pallet-method"><small>X</small></a></td>
+    <td>One pallet per</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=none,1=varble,2=products,3=outers,4=rolls,5=wickets,6=sheets,7=folds</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>est-pack-pallet-qty</td>
+    <td><a href="00-cross-e.html#est-pack-pallet-qty"><small>X</small></a></td>
+    <td>Qty per pallet</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Qty of packing units per pallet</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>est-pack-pallet-var</td>
+    <td><a href="00-cross-e.html#est-pack-pallet-var"><small>X</small></a></td>
+    <td>Variable no</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Variable number to calculate qty per pallet</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>est-pack-pallets</td>
+    <td><a href="00-cross-e.html#est-pack-pallets"><small>X</small></a></td>
+    <td>Pallets required</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>est-pack-repeat</td>
+    <td><a href="00-cross-e.html#est-pack-repeat"><small>X</small></a></td>
+    <td>Repeats per roll</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>est-pack-rolls-layer</td>
+    <td><a href="00-cross-e.html#est-pack-rolls-layer"><small>X</small></a></td>
+    <td>Rolls/Layer</td>
+    <td>integer</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of rolls in a layer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>est-pack-sheet-across</td>
+    <td><a href="00-cross-e.html#est-pack-sheet-across"><small>X</small></a></td>
+    <td>Labels across sheet</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>est-pack-sheet-down</td>
+    <td><a href="00-cross-e.html#est-pack-sheet-down"><small>X</small></a></td>
+    <td>Labels down sheet</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>est-pack-sheet-per-stack</td>
+    <td><a href="00-cross-e.html#est-pack-sheet-per-stack"><small>X</small></a></td>
+    <td>Sheets per stack</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>est-pack-splice</td>
+    <td><a href="00-cross-e.html#est-pack-splice"><small>X</small></a></td>
+    <td>Splice text</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>est-pack-type</td>
+    <td><a href="00-cross-e.html#est-pack-type"><small>X</small></a></td>
+    <td>Type of packing</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 1=products,2=rolls,3=sheets,4=folds</td>
+  </tr>
+  <tr class="evenrow">
+    <td>310</td>
+    <td>est-pack-weight</td>
+    <td><a href="00-cross-e.html#est-pack-weight"><small>X</small></a></td>
+    <td>Roll weight</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>est-pack-wicket-hole</td>
+    <td><a href="00-cross-e.html#est-pack-wicket-hole"><small>X</small></a></td>
+    <td>Wicket hole diameter</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>est-pack-wicket-method</td>
+    <td><a href="00-cross-e.html#est-pack-wicket-method"><small>X</small></a></td>
+    <td>One wicket per</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=products,5=variable</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>est-pack-wicket-qty</td>
+    <td><a href="00-cross-e.html#est-pack-wicket-qty"><small>X</small></a></td>
+    <td>Qty per pallet</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Qty of packing units per pallet</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>est-pack-wicket-var</td>
+    <td><a href="00-cross-e.html#est-pack-wicket-var"><small>X</small></a></td>
+    <td>Variable no</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>est-pack-wickets</td>
+    <td><a href="00-cross-e.html#est-pack-wickets"><small>X</small></a></td>
+    <td>Wickets required</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>350</td>
+    <td>est-pack-wind-back</td>
+    <td><a href="00-cross-e.html#est-pack-wind-back"><small>X</small></a></td>
+    <td>Final winding - back</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>340</td>
+    <td>est-pack-wind-front</td>
+    <td><a href="00-cross-e.html#est-pack-wind-front"><small>X</small></a></td>
+    <td>Final winding - front</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>est-pack-wkt-position</td>
+    <td><a href="00-cross-e.html#est-pack-wkt-position"><small>X</small></a></td>
+    <td>Wicket position</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>InputRollYieldPerc</td>
+    <td><a href="00-cross-i.html#InputRollYieldPerc"><small>X</small></a></td>
+    <td>Yield %</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Expected input roll yield percentage</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>InvBreakDownControl</td>
+    <td><a href="00-cross-i.html#InvBreakDownControl"><small>X</small></a></td>
+    <td>Inv Breakdown Control</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: To restrict inventory breakdown or not
+0 - Allow breakdown,
+1 - Restrict breakdown
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>item-code</td>
+    <td><a href="00-cross-i.html#item-code"><small>X</small></a></td>
+    <td>Item Code</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Set to '' - Not used PFD</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>k-cmp-no</td>
+    <td><a href="00-cross-k.html#k-cmp-no"><small>X</small></a></td>
+    <td>Component No</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Component No</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>k-edition</td>
+    <td><a href="00-cross-k.html#k-edition"><small>X</small></a></td>
+    <td>Edition</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Set to 1 when est-pack created from estset - PFD</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>k-est-code</td>
+    <td><a href="00-cross-k.html#k-est-code"><small>X</small></a></td>
+    <td>Estimate code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Estimate code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>k-est-pack-rec-no</td>
+    <td><a href="00-cross-k.html#k-est-pack-rec-no"><small>X</small></a></td>
+    <td>Record number</td>
+    <td>integer</td>
+    <td>zzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Set to 1 PFD</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>k-seq</td>
+    <td><a href="00-cross-k.html#k-seq"><small>X</small></a></td>
+    <td>seq</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: estimate version sequence</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>kco</td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Company</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>kco</td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Company</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>k-est-code</td>
+    <td><a href="00-cross-k.html#k-est-code"><small>X</small></a></td>
+    <td>Estimate code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Estimate code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>k-seq</td>
+    <td><a href="00-cross-k.html#k-seq"><small>X</small></a></td>
+    <td>seq</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: estimate version sequence</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>k-est-pack-rec-no</td>
+    <td><a href="00-cross-k.html#k-est-pack-rec-no"><small>X</small></a></td>
+    <td>Record number</td>
+    <td>integer</td>
+    <td>zzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Set to 1 PFD</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>k-cmp-no</td>
+    <td><a href="00-cross-k.html#k-cmp-no"><small>X</small></a></td>
+    <td>Component No</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Component No</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>item-code</td>
+    <td><a href="00-cross-i.html#item-code"><small>X</small></a></td>
+    <td>Item Code</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Set to '' - Not used PFD</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>k-edition</td>
+    <td><a href="00-cross-k.html#k-edition"><small>X</small></a></td>
+    <td>Edition</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Set to 1 when est-pack created from estset - PFD</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>est-pack-type</td>
+    <td><a href="00-cross-e.html#est-pack-type"><small>X</small></a></td>
+    <td>Type of packing</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 1=products,2=rolls,3=sheets,4=folds</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>est-pack-pallets</td>
+    <td><a href="00-cross-e.html#est-pack-pallets"><small>X</small></a></td>
+    <td>Pallets required</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>est-pack-pallet-method</td>
+    <td><a href="00-cross-e.html#est-pack-pallet-method"><small>X</small></a></td>
+    <td>One pallet per</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=none,1=varble,2=products,3=outers,4=rolls,5=wickets,6=sheets,7=folds</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>est-pack-pallet-qty</td>
+    <td><a href="00-cross-e.html#est-pack-pallet-qty"><small>X</small></a></td>
+    <td>Qty per pallet</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Qty of packing units per pallet</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>est-pack-pallet-var</td>
+    <td><a href="00-cross-e.html#est-pack-pallet-var"><small>X</small></a></td>
+    <td>Variable no</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Variable number to calculate qty per pallet</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>est-pack-outers</td>
+    <td><a href="00-cross-e.html#est-pack-outers"><small>X</small></a></td>
+    <td>Outers required</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>est-pack-outer-method</td>
+    <td><a href="00-cross-e.html#est-pack-outer-method"><small>X</small></a></td>
+    <td>One outer per</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=variable,1=products,4=wickets</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>est-pack-outer-qty</td>
+    <td><a href="00-cross-e.html#est-pack-outer-qty"><small>X</small></a></td>
+    <td>Qty per pallet</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Qty of packing units per pallet</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>est-pack-outer-var</td>
+    <td><a href="00-cross-e.html#est-pack-outer-var"><small>X</small></a></td>
+    <td>Variable no</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>est-pack-wickets</td>
+    <td><a href="00-cross-e.html#est-pack-wickets"><small>X</small></a></td>
+    <td>Wickets required</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>est-pack-wicket-method</td>
+    <td><a href="00-cross-e.html#est-pack-wicket-method"><small>X</small></a></td>
+    <td>One wicket per</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=products,5=variable</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>est-pack-wicket-qty</td>
+    <td><a href="00-cross-e.html#est-pack-wicket-qty"><small>X</small></a></td>
+    <td>Qty per pallet</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Qty of packing units per pallet</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>est-pack-wicket-var</td>
+    <td><a href="00-cross-e.html#est-pack-wicket-var"><small>X</small></a></td>
+    <td>Variable no</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>est-pack-wicket-hole</td>
+    <td><a href="00-cross-e.html#est-pack-wicket-hole"><small>X</small></a></td>
+    <td>Wicket hole diameter</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>est-pack-wkt-position</td>
+    <td><a href="00-cross-e.html#est-pack-wkt-position"><small>X</small></a></td>
+    <td>Wicket position</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>est-pack-maxdiam</td>
+    <td><a href="00-cross-e.html#est-pack-maxdiam"><small>X</small></a></td>
+    <td>Maximum roll diameter</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>est-pack-calc-method</td>
+    <td><a href="00-cross-e.html#est-pack-calc-method"><small>X</small></a></td>
+    <td>Calculation method</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 1=repeats,2=length,3=area,4=weight</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>est-pack-diameter</td>
+    <td><a href="00-cross-e.html#est-pack-diameter"><small>X</small></a></td>
+    <td>Roll outside diameter</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>est-pack-repeat</td>
+    <td><a href="00-cross-e.html#est-pack-repeat"><small>X</small></a></td>
+    <td>Repeats per roll</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>est-pack-length</td>
+    <td><a href="00-cross-e.html#est-pack-length"><small>X</small></a></td>
+    <td>Roll length</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>est-pack-area</td>
+    <td><a href="00-cross-e.html#est-pack-area"><small>X</small></a></td>
+    <td>Roll area</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>est-pack-weight</td>
+    <td><a href="00-cross-e.html#est-pack-weight"><small>X</small></a></td>
+    <td>Roll weight</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>est-pack-no-across</td>
+    <td><a href="00-cross-e.html#est-pack-no-across"><small>X</small></a></td>
+    <td>Number across</td>
+    <td>integer</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>est-pack-items-roll</td>
+    <td><a href="00-cross-e.html#est-pack-items-roll"><small>X</small></a></td>
+    <td>Items per roll</td>
+    <td>decimal-0</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Calculated items per roll (no up * repeats * no across)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>est-pack-wind-front</td>
+    <td><a href="00-cross-e.html#est-pack-wind-front"><small>X</small></a></td>
+    <td>Final winding - front</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>est-pack-wind-back</td>
+    <td><a href="00-cross-e.html#est-pack-wind-back"><small>X</small></a></td>
+    <td>Final winding - back</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>est-pack-splice</td>
+    <td><a href="00-cross-e.html#est-pack-splice"><small>X</small></a></td>
+    <td>Splice text</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>est-pack-max-splice</td>
+    <td><a href="00-cross-e.html#est-pack-max-splice"><small>X</small></a></td>
+    <td>Maximum splices per roll</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>est-pack-fold-across</td>
+    <td><a href="00-cross-e.html#est-pack-fold-across"><small>X</small></a></td>
+    <td>Labels across fold</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>est-pack-fold-down</td>
+    <td><a href="00-cross-e.html#est-pack-fold-down"><small>X</small></a></td>
+    <td>Labels down fold</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>est-pack-fold-per-lift</td>
+    <td><a href="00-cross-e.html#est-pack-fold-per-lift"><small>X</small></a></td>
+    <td>Folds per lift</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>est-pack-sheet-across</td>
+    <td><a href="00-cross-e.html#est-pack-sheet-across"><small>X</small></a></td>
+    <td>Labels across sheet</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>est-pack-sheet-down</td>
+    <td><a href="00-cross-e.html#est-pack-sheet-down"><small>X</small></a></td>
+    <td>Labels down sheet</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>est-pack-sheet-per-stack</td>
+    <td><a href="00-cross-e.html#est-pack-sheet-per-stack"><small>X</small></a></td>
+    <td>Sheets per stack</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>est-pack-rolls-layer</td>
+    <td><a href="00-cross-e.html#est-pack-rolls-layer"><small>X</small></a></td>
+    <td>Rolls/Layer</td>
+    <td>integer</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of rolls in a layer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>est-pack-layers-pallet</td>
+    <td><a href="00-cross-e.html#est-pack-layers-pallet"><small>X</small></a></td>
+    <td>Layers/Pallet</td>
+    <td>integer</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of layers on a pallet</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>est-pack-labels-stack</td>
+    <td><a href="00-cross-e.html#est-pack-labels-stack"><small>X</small></a></td>
+    <td>Labels per stack</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of labels per stack</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>InputRollYieldPerc</td>
+    <td><a href="00-cross-i.html#InputRollYieldPerc"><small>X</small></a></td>
+    <td>Yield %</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Expected input roll yield percentage</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>InvBreakDownControl</td>
+    <td><a href="00-cross-i.html#InvBreakDownControl"><small>X</small></a></td>
+    <td>Inv Breakdown Control</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: To restrict inventory breakdown or not
+0 - Allow breakdown,
+1 - Restrict breakdown
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>500</td>
+    <td>est-pack-outers-unit</td>
+    <td><a href="00-cross-e.html#est-pack-outers-unit"><small>X</small></a></td>
+    <td>Outers unit</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The qty unit of the outers produced (for use by label prints)
+1=Product, 2=Feet,3=Sq. Feet, 4=Lbs</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>main</td>
+    <td>P U     </td>
+    <td>k-seq (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cmp-no (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>item-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-edition (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-est-pack-rec-no (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 29-7-2020 12:15</small></i></td></tr>
+</table>
+</body>
+</html>

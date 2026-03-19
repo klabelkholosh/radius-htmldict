@@ -1,0 +1,842 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_PLPaymentBatch</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="pledpayment.html">PV_PLPayment</a></td>
+    <td class="navbar" style="width:20%;">  <a href="pledpaydet.html">PV_PLPaymentDetail</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_PLPaymentBatch</h1>
+<p>Purchase ledger payment batch file</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Medium</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> pledpaybatch      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>BacsAuditNum</td>
+    <td><a href="00-cross-b.html#BacsAuditNum"><small>X</small></a></td>
+    <td>Sample transaction frequency</td>
+    <td>integer</td>
+    <td>9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: BACS sample transaction frequency if auditing enabled</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>BacsBlockSize</td>
+    <td><a href="00-cross-b.html#BacsBlockSize"><small>X</small></a></td>
+    <td>Block size</td>
+    <td>integer</td>
+    <td>zzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: BACS output file block size</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>BacsFileName</td>
+    <td><a href="00-cross-b.html#BacsFileName"><small>X</small></a></td>
+    <td>File name</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: BACS output file name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>BacsProcDate</td>
+    <td><a href="00-cross-b.html#BacsProcDate"><small>X</small></a></td>
+    <td>Processing date</td>
+    <td>date</td>
+    <td>99/99/9999</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: BACS processing date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>BacsSerialNumber</td>
+    <td><a href="00-cross-b.html#BacsSerialNumber"><small>X</small></a></td>
+    <td>Serial number</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: BACS output file serial number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>CBCode</td>
+    <td><a href="00-cross-c.html#CBCode"><small>X</small></a></td>
+    <td>Cashbook code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cashbook code":T99<br>D: Cashbook code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>CBTransCode</td>
+    <td><a href="00-cross-c.html#CBTransCode"><small>X</small></a></td>
+    <td>Transaction code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transaction Code":T99<br>D: Transaction Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>ClieOpSeqNum</td>
+    <td><a href="00-cross-c.html#ClieOpSeqNum"><small>X</small></a></td>
+    <td>ClieOp Sequence Number</td>
+    <td>integer</td>
+    <td>9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: ClieOp sequence number allocated to this batch</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>CurrCode</td>
+    <td><a href="00-cross-c.html#CurrCode"><small>X</small></a></td>
+    <td>Currency code</td>
+    <td>character</td>
+    <td>X(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Currency Code":T99<br>D: Currency code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>Description</td>
+    <td><a href="00-cross-d.html#Description"><small>X</small></a></td>
+    <td>Description</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Description":T99<br>D: Description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>135</td>
+    <td>EndPaymentNum</td>
+    <td><a href="00-cross-e.html#EndPaymentNum"><small>X</small></a></td>
+    <td>End payment number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "End payment number (e.g. cheque number)":T99<br>D: End payment number (e.g. end cheque number)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>OutputBACS</td>
+    <td><a href="00-cross-o.html#OutputBACS"><small>X</small></a></td>
+    <td>Output BACS file</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Output payment batch to BACS
+(Can only set if TransType = 16)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>20</td>
+    <td>PayBatchNum</td>
+    <td><a href="00-cross-p.html#PayBatchNum"><small>X</small></a></td>
+    <td>Payment batch</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto Payment Batch Number":T99<br>D: Auto Payment Batch Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>PayBatchStatus</td>
+    <td><a href="00-cross-p.html#PayBatchStatus"><small>X</small></a></td>
+    <td>Payment batch status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> 
+"Active              ", 0, 
+"Completed           ", 1
+<i>tt</i> "Payment batch status":T99<br>D: 0 = Active
+1 = Completed </td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>PaymentDate</td>
+    <td><a href="00-cross-p.html#PaymentDate"><small>X</small></a></td>
+    <td>Payment date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Payment Date":T99<br>D: Payment Date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>PeriodNum</td>
+    <td><a href="00-cross-p.html#PeriodNum"><small>X</small></a></td>
+    <td>Period</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Period Number":T99<br>D: Period Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>PostingDate</td>
+    <td><a href="00-cross-p.html#PostingDate"><small>X</small></a></td>
+    <td>Posting date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Posting Date":T99<br>D: Posting Date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>ProcessBatch</td>
+    <td><a href="00-cross-p.html#ProcessBatch"><small>X</small></a></td>
+    <td>Process batch</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Process payment batch":T99<br>D: Process this payment batch</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>SpecificSuppCode</td>
+    <td><a href="00-cross-s.html#SpecificSuppCode"><small>X</small></a></td>
+    <td>Supplier code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Supplier Code":T99<br>D: Supplier code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>SpecificTransCode</td>
+    <td><a href="00-cross-s.html#SpecificTransCode"><small>X</small></a></td>
+    <td>Transaction code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transaction Code":T99<br>D: Transaction Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>StartPaymentNum</td>
+    <td><a href="00-cross-s.html#StartPaymentNum"><small>X</small></a></td>
+    <td>Start payment number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Start payment number (e.g. cheque number)":T99<br>D: Start payment number (e.g. start cheque number)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>SuppCodesToProcess</td>
+    <td><a href="00-cross-s.html#SuppCodesToProcess"><small>X</small></a></td>
+    <td>Suppliers</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>rs</i> <i>rb</i> 
+"All suppliers", 0,
+"Specific supplier", 1
+<i>tt</i> "Suppliers to include in payment batch":T99<br>D: Supplier codes to include in this batch : 
+0 = All suppliers ; 
+1 = Specific supplier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>TransCodesToProcess</td>
+    <td><a href="00-cross-t.html#TransCodesToProcess"><small>X</small></a></td>
+    <td>Transaction codes</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>rs</i> <i>rb</i> 
+"All transaction codes", 0, 
+"Specific transaction code", 1
+<i>tt</i> "Transaction codes to include in payment batch":T99<br>D: Transaction codes to include in this batch : 
+0 = All ; 1 = Specific Transaction Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>TransType</td>
+    <td><a href="00-cross-t.html#TransType"><small>X</small></a></td>
+    <td>Payment method</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>14</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i> <i>lip</i> 
+"Auto Cash                                                   ",13,
+"Auto Cheque                                                 ",14,
+"Auto Credit Transfer                                        ",15,
+"Auto BACS                                                   ",16,
+"Auto Direct Debit                                           ",16,
+"Bank Giro Credit                                            ",17
+<i>tt</i> "Payment Method":T99
+
+<br>D: Payment method (Type of transaction)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>YearNum</td>
+    <td><a href="00-cross-y.html#YearNum"><small>X</small></a></td>
+    <td>Year</td>
+    <td>integer</td>
+    <td>9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Year":T99<br>D: Year</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>PayBatchNum</td>
+    <td><a href="00-cross-p.html#PayBatchNum"><small>X</small></a></td>
+    <td>Payment batch</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto Payment Batch Number":T99<br>D: Auto Payment Batch Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>Description</td>
+    <td><a href="00-cross-d.html#Description"><small>X</small></a></td>
+    <td>Description</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Description":T99<br>D: Description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>TransType</td>
+    <td><a href="00-cross-t.html#TransType"><small>X</small></a></td>
+    <td>Payment method</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>14</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i> <i>lip</i> 
+"Auto Cash                                                   ",13,
+"Auto Cheque                                                 ",14,
+"Auto Credit Transfer                                        ",15,
+"Auto BACS                                                   ",16,
+"Auto Direct Debit                                           ",16,
+"Bank Giro Credit                                            ",17
+<i>tt</i> "Payment Method":T99
+
+<br>D: Payment method (Type of transaction)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>CurrCode</td>
+    <td><a href="00-cross-c.html#CurrCode"><small>X</small></a></td>
+    <td>Currency code</td>
+    <td>character</td>
+    <td>X(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Currency Code":T99<br>D: Currency code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>TransCodesToProcess</td>
+    <td><a href="00-cross-t.html#TransCodesToProcess"><small>X</small></a></td>
+    <td>Transaction codes</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>rs</i> <i>rb</i> 
+"All transaction codes", 0, 
+"Specific transaction code", 1
+<i>tt</i> "Transaction codes to include in payment batch":T99<br>D: Transaction codes to include in this batch : 
+0 = All ; 1 = Specific Transaction Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>SpecificTransCode</td>
+    <td><a href="00-cross-s.html#SpecificTransCode"><small>X</small></a></td>
+    <td>Transaction code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transaction Code":T99<br>D: Transaction Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>SuppCodesToProcess</td>
+    <td><a href="00-cross-s.html#SuppCodesToProcess"><small>X</small></a></td>
+    <td>Suppliers</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>rs</i> <i>rb</i> 
+"All suppliers", 0,
+"Specific supplier", 1
+<i>tt</i> "Suppliers to include in payment batch":T99<br>D: Supplier codes to include in this batch : 
+0 = All suppliers ; 
+1 = Specific supplier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>SpecificSuppCode</td>
+    <td><a href="00-cross-s.html#SpecificSuppCode"><small>X</small></a></td>
+    <td>Supplier code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Supplier Code":T99<br>D: Supplier code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>PaymentDate</td>
+    <td><a href="00-cross-p.html#PaymentDate"><small>X</small></a></td>
+    <td>Payment date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Payment Date":T99<br>D: Payment Date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>PayBatchStatus</td>
+    <td><a href="00-cross-p.html#PayBatchStatus"><small>X</small></a></td>
+    <td>Payment batch status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> 
+"Active              ", 0, 
+"Completed           ", 1
+<i>tt</i> "Payment batch status":T99<br>D: 0 = Active
+1 = Completed </td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>ProcessBatch</td>
+    <td><a href="00-cross-p.html#ProcessBatch"><small>X</small></a></td>
+    <td>Process batch</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Process payment batch":T99<br>D: Process this payment batch</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>StartPaymentNum</td>
+    <td><a href="00-cross-s.html#StartPaymentNum"><small>X</small></a></td>
+    <td>Start payment number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Start payment number (e.g. cheque number)":T99<br>D: Start payment number (e.g. start cheque number)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>135</td>
+    <td>EndPaymentNum</td>
+    <td><a href="00-cross-e.html#EndPaymentNum"><small>X</small></a></td>
+    <td>End payment number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "End payment number (e.g. cheque number)":T99<br>D: End payment number (e.g. end cheque number)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>PostingDate</td>
+    <td><a href="00-cross-p.html#PostingDate"><small>X</small></a></td>
+    <td>Posting date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Posting Date":T99<br>D: Posting Date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>YearNum</td>
+    <td><a href="00-cross-y.html#YearNum"><small>X</small></a></td>
+    <td>Year</td>
+    <td>integer</td>
+    <td>9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Year":T99<br>D: Year</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>PeriodNum</td>
+    <td><a href="00-cross-p.html#PeriodNum"><small>X</small></a></td>
+    <td>Period</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Period Number":T99<br>D: Period Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>OutputBACS</td>
+    <td><a href="00-cross-o.html#OutputBACS"><small>X</small></a></td>
+    <td>Output BACS file</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Output payment batch to BACS
+(Can only set if TransType = 16)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>BacsProcDate</td>
+    <td><a href="00-cross-b.html#BacsProcDate"><small>X</small></a></td>
+    <td>Processing date</td>
+    <td>date</td>
+    <td>99/99/9999</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: BACS processing date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>BacsBlockSize</td>
+    <td><a href="00-cross-b.html#BacsBlockSize"><small>X</small></a></td>
+    <td>Block size</td>
+    <td>integer</td>
+    <td>zzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: BACS output file block size</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>BacsSerialNumber</td>
+    <td><a href="00-cross-b.html#BacsSerialNumber"><small>X</small></a></td>
+    <td>Serial number</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: BACS output file serial number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>BacsFileName</td>
+    <td><a href="00-cross-b.html#BacsFileName"><small>X</small></a></td>
+    <td>File name</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: BACS output file name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>BacsAuditNum</td>
+    <td><a href="00-cross-b.html#BacsAuditNum"><small>X</small></a></td>
+    <td>Sample transaction frequency</td>
+    <td>integer</td>
+    <td>9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: BACS sample transaction frequency if auditing enabled</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>CBCode</td>
+    <td><a href="00-cross-c.html#CBCode"><small>X</small></a></td>
+    <td>Cashbook code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cashbook code":T99<br>D: Cashbook code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>CBTransCode</td>
+    <td><a href="00-cross-c.html#CBTransCode"><small>X</small></a></td>
+    <td>Transaction code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transaction Code":T99<br>D: Transaction Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>ClieOpSeqNum</td>
+    <td><a href="00-cross-c.html#ClieOpSeqNum"><small>X</small></a></td>
+    <td>ClieOp Sequence Number</td>
+    <td>integer</td>
+    <td>9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: ClieOp sequence number allocated to this batch</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>CompPaybatch</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PayBatchNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>CompStatusTypeBatch</td>
+    <td>  U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PayBatchStatus (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>TransType (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PayBatchNum (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 11-4-2016 13:05</small></i></td></tr>
+</table>
+</body>
+</html>

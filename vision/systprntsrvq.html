@@ -1,0 +1,1430 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PM_PrintQueue</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="compprinters.html">PM_Printers</a></td>
+    <td class="navbar" style="width:20%;">  <a href="userprgrmdtl.html">PM_Program</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PM_PrintQueue</h1>
+<p>Print requests awaiting processing by print server.</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Small</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> systprntsrvq      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>DailyFlag</td>
+    <td><a href="00-cross-d.html#DailyFlag"><small>X</small></a></td>
+    <td>Daily</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Daily":T99<br>D: 0 = Every X days
+1 = Every weekday</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>Date</td>
+    <td><a href="00-cross-d.html#Date"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Date":T99<br>D: Date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>DayofWeek</td>
+    <td><a href="00-cross-d.html#DayofWeek"><small>X</small></a></td>
+    <td>Day</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Day of week":T99<br>D: Day of Week</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>ErrorMessage</td>
+    <td><a href="00-cross-e.html#ErrorMessage"><small>X</small></a></td>
+    <td>Error message</td>
+    <td>character</td>
+    <td>X(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>e</i> <i>sz</i> 40 BY 8 <i>tt</i> "Error Message":T99<br>D: Reason for failure.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>ExportFormat</td>
+    <td><a href="00-cross-e.html#ExportFormat"><small>X</small></a></td>
+    <td>Format</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Crystal Reports export format":T99<br>D: Crystal Reports export format</td>
+  </tr>
+  <tr class="oddrow">
+    <td>201</td>
+    <td>ExtraParameters</td>
+    <td><a href="00-cross-e.html#ExtraParameters"><small>X</small></a></td>
+    <td>Extra Parameters</td>
+    <td>character</td>
+    <td>x(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Extra Parameters":T99<br>D: Extra Parameters being passed for procession (Copies ect.)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>Frequency</td>
+    <td><a href="00-cross-f.html#Frequency"><small>X</small></a></td>
+    <td>Frequency</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Frequency and time":T99<br>D: Scheduled frequency.
+0 = One off
+1 = Daily
+2 = Weekly
+3 = Monthly
+4 = Yearly</td>
+  </tr>
+  <tr class="oddrow">
+    <td>460</td>
+    <td>Friday</td>
+    <td><a href="00-cross-f.html#Friday"><small>X</small></a></td>
+    <td>Friday</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is report required on a Friday?":T99<br>D: Is report required on a Friday?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>420</td>
+    <td>Monday</td>
+    <td><a href="00-cross-m.html#Monday"><small>X</small></a></td>
+    <td>Monday</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is report required on a Monday?":T99<br>D: Is report required on a Monday?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>310</td>
+    <td>MonthDay</td>
+    <td><a href="00-cross-m.html#MonthDay"><small>X</small></a></td>
+    <td>Day</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Day of month":T99<br>D: Day of month</td>
+  </tr>
+  <tr class="oddrow">
+    <td>320</td>
+    <td>MonthFrequency</td>
+    <td><a href="00-cross-m.html#MonthFrequency"><small>X</small></a></td>
+    <td>Months</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Every X months":T99<br>D: Monthly frequency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>MonthFrequency2</td>
+    <td><a href="00-cross-m.html#MonthFrequency2"><small>X</small></a></td>
+    <td>Months</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Every X months":T99<br>D: Monthly frequency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>500</td>
+    <td>MonthFrequency3</td>
+    <td><a href="00-cross-m.html#MonthFrequency3"><small>X</small></a></td>
+    <td>Months</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Every X months":T99<br>D: Monthly frequency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>MonthlyFlag</td>
+    <td><a href="00-cross-m.html#MonthlyFlag"><small>X</small></a></td>
+    <td>Monthly</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Monthly":T99<br>D: 0 =Day X of every Y months
+1 = Combo</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>MonthOption1</td>
+    <td><a href="00-cross-m.html#MonthOption1"><small>X</small></a></td>
+    <td>Day</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "X day of every month":T99<br>D: X day of every month</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>MonthOption2</td>
+    <td><a href="00-cross-m.html#MonthOption2"><small>X</small></a></td>
+    <td>Day</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Day":T99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>NumDays</td>
+    <td><a href="00-cross-n.html#NumDays"><small>X</small></a></td>
+    <td>Days</td>
+    <td>integer</td>
+    <td>999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Daily frequency":T99<br>D: Number of days for specific daily frequency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>NumWeeks</td>
+    <td><a href="00-cross-n.html#NumWeeks"><small>X</small></a></td>
+    <td>Weeks</td>
+    <td>integer</td>
+    <td>999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Weekly frequency":T99<br>D: Number of weeks  for specific weekly frequency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>OneOffDate</td>
+    <td><a href="00-cross-o.html#OneOffDate"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Date of one off run":T99<br>D: One off date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>OutputFile</td>
+    <td><a href="00-cross-o.html#OutputFile"><small>X</small></a></td>
+    <td>File name</td>
+    <td>character</td>
+    <td>X(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Output file name":T99<br>D: Output file name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>Parameters</td>
+    <td><a href="00-cross-p.html#Parameters"><small>X</small></a></td>
+    <td>Parameters</td>
+    <td>character</td>
+    <td>x(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Report Parameters":T99<br>D: Parameters being passed to the report</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>PrinterCode</td>
+    <td><a href="00-cross-p.html#PrinterCode"><small>X</small></a></td>
+    <td>Printer code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Printer code":T99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>PrinterName</td>
+    <td><a href="00-cross-p.html#PrinterName"><small>X</small></a></td>
+    <td>Printer name</td>
+    <td>character</td>
+    <td>X(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Printer name":T99<br>D: Name of destination printer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="systcrysrpts.html">PrintId</a></td>
+    <td><a href="00-cross-p.html#PrintId"><small>X</small></a></td>
+    <td>Print id</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print Id":T99<br>D: Unique number for a print queue record.
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>PrintStatus</td>
+    <td><a href="00-cross-p.html#PrintStatus"><small>X</small></a></td>
+    <td>Status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Awaiting printing
+1 = Failed
+9 = Printed</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>PrintToFile</td>
+    <td><a href="00-cross-p.html#PrintToFile"><small>X</small></a></td>
+    <td>Print to file</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is the output to go to file?":T99<br>D: Set to yes if the output is to go to a file.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>Priority</td>
+    <td><a href="00-cross-p.html#Priority"><small>X</small></a></td>
+    <td>Priority</td>
+    <td>integer</td>
+    <td>999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Priority (0 = highest ; 999 = lowest)":T99<br>D: Priority</td>
+  </tr>
+  <tr class="oddrow">
+    <td>510</td>
+    <td>ProcFilename</td>
+    <td><a href="00-cross-p.html#ProcFilename"><small>X</small></a></td>
+    <td>Procedure filename</td>
+    <td>character</td>
+    <td>X(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Progress procedure filename":T99<br>D: Name of Progress procedure</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td><a href="userprgrmdtl.html">ProgCode</a></td>
+    <td><a href="00-cross-p.html#ProgCode"><small>X</small></a></td>
+    <td>Program code</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Program Code":T99<br>D: Program code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>ReportFilename</td>
+    <td><a href="00-cross-r.html#ReportFilename"><small>X</small></a></td>
+    <td>Report filename</td>
+    <td>character</td>
+    <td>X(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Report Filename":T99<br>D: Name of Crystal Report file</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>ReportTitle</td>
+    <td><a href="00-cross-r.html#ReportTitle"><small>X</small></a></td>
+    <td>Report title</td>
+    <td>character</td>
+    <td>X(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Report title":T99<br>D: Title of report</td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>RunTimeMins</td>
+    <td><a href="00-cross-r.html#RunTimeMins"><small>X</small></a></td>
+    <td>Run Time</td>
+    <td>decimal-2</td>
+    <td>999999999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Run time in minutes since 01/01/2000":T99<br>D: Run time in minutes since 01/01/2000</td>
+  </tr>
+  <tr class="evenrow">
+    <td>470</td>
+    <td>Saturday</td>
+    <td><a href="00-cross-s.html#Saturday"><small>X</small></a></td>
+    <td>Saturday</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is report required on a Saturday?":T99<br>D: Is report required on a Saturday?</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>ScheduleType</td>
+    <td><a href="00-cross-s.html#ScheduleType"><small>X</small></a></td>
+    <td>Schedule type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Schedule type. Report or Program":T99<br>D: 0 = Crystal Report
+1 = Program </td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>SelectClause</td>
+    <td><a href="00-cross-s.html#SelectClause"><small>X</small></a></td>
+    <td>Selection clause</td>
+    <td>character</td>
+    <td>X(1024)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>e</i> <i>sz</i> 40 BY 8 <i>tt</i> "SQL Record selection clause":T99<br>D: SQL record selction clause</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>SortClause</td>
+    <td><a href="00-cross-s.html#SortClause"><small>X</small></a></td>
+    <td>Sort clause</td>
+    <td>character</td>
+    <td>X(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>e</i> <i>sz</i> 40 BY 8 <i>tt</i> "SQL Record sort clause":T99<br>D: SQL record sort clause</td>
+  </tr>
+  <tr class="evenrow">
+    <td>410</td>
+    <td>Sunday</td>
+    <td><a href="00-cross-s.html#Sunday"><small>X</small></a></td>
+    <td>Sunday</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is report required on a Sunday?":T99<br>D: Is report required on a Sunday?</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>450</td>
+    <td>Thursday</td>
+    <td><a href="00-cross-t.html#Thursday"><small>X</small></a></td>
+    <td>Thursday</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is report required on a Thursday?":T99<br>D: Is report required on a Thursday?</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>TimeDisp</td>
+    <td><a href="00-cross-t.html#TimeDisp"><small>X</small></a></td>
+    <td>Time</td>
+    <td>character</td>
+    <td>x(5)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Time":T99<br>D: Time of day in HH:MM format</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>TimeSecs</td>
+    <td><a href="00-cross-t.html#TimeSecs"><small>X</small></a></td>
+    <td>Time seconds</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Time of day in seconds after midnight format</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>Tuesday</td>
+    <td><a href="00-cross-t.html#Tuesday"><small>X</small></a></td>
+    <td>Tuesday</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is report required on a Tuesday?":T99<br>D: Is report required on a Tuesday?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td><a href="userusertabl.html">UserCode</a></td>
+    <td><a href="00-cross-u.html#UserCode"><small>X</small></a></td>
+    <td>User code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: User code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>440</td>
+    <td>Wednesday</td>
+    <td><a href="00-cross-w.html#Wednesday"><small>X</small></a></td>
+    <td>Wednesday</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is report required on a Wednesday?":T99<br>D: Is report required on a Wednesday?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>350</td>
+    <td>YearlyFlag</td>
+    <td><a href="00-cross-y.html#YearlyFlag"><small>X</small></a></td>
+    <td>Yearly</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Yearly":T99<br>D: 0 =
+1 =</td>
+  </tr>
+  <tr class="oddrow">
+    <td>360</td>
+    <td>YearOption1</td>
+    <td><a href="00-cross-y.html#YearOption1"><small>X</small></a></td>
+    <td>Option</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> </td>
+  </tr>
+  <tr class="evenrow">
+    <td>370</td>
+    <td>YearOption2</td>
+    <td><a href="00-cross-y.html#YearOption2"><small>X</small></a></td>
+    <td>Option</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> </td>
+  </tr>
+  <tr class="oddrow">
+    <td>380</td>
+    <td>YearOption3</td>
+    <td><a href="00-cross-y.html#YearOption3"><small>X</small></a></td>
+    <td>Option</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> </td>
+  </tr>
+  <tr class="evenrow">
+    <td>390</td>
+    <td>YearOption4</td>
+    <td><a href="00-cross-y.html#YearOption4"><small>X</small></a></td>
+    <td>Option</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> </td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="systcrysrpts.html">PrintId</a></td>
+    <td><a href="00-cross-p.html#PrintId"><small>X</small></a></td>
+    <td>Print id</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print Id":T99<br>D: Unique number for a print queue record.
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>PrintStatus</td>
+    <td><a href="00-cross-p.html#PrintStatus"><small>X</small></a></td>
+    <td>Status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Awaiting printing
+1 = Failed
+9 = Printed</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>Priority</td>
+    <td><a href="00-cross-p.html#Priority"><small>X</small></a></td>
+    <td>Priority</td>
+    <td>integer</td>
+    <td>999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Priority (0 = highest ; 999 = lowest)":T99<br>D: Priority</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>Date</td>
+    <td><a href="00-cross-d.html#Date"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Date":T99<br>D: Date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>TimeSecs</td>
+    <td><a href="00-cross-t.html#TimeSecs"><small>X</small></a></td>
+    <td>Time seconds</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Time of day in seconds after midnight format</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>TimeDisp</td>
+    <td><a href="00-cross-t.html#TimeDisp"><small>X</small></a></td>
+    <td>Time</td>
+    <td>character</td>
+    <td>x(5)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Time":T99<br>D: Time of day in HH:MM format</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>PrinterName</td>
+    <td><a href="00-cross-p.html#PrinterName"><small>X</small></a></td>
+    <td>Printer name</td>
+    <td>character</td>
+    <td>X(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Printer name":T99<br>D: Name of destination printer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>PrinterCode</td>
+    <td><a href="00-cross-p.html#PrinterCode"><small>X</small></a></td>
+    <td>Printer code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Printer code":T99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td><a href="userusertabl.html">UserCode</a></td>
+    <td><a href="00-cross-u.html#UserCode"><small>X</small></a></td>
+    <td>User code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: User code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>ReportFilename</td>
+    <td><a href="00-cross-r.html#ReportFilename"><small>X</small></a></td>
+    <td>Report filename</td>
+    <td>character</td>
+    <td>X(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Report Filename":T99<br>D: Name of Crystal Report file</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>ReportTitle</td>
+    <td><a href="00-cross-r.html#ReportTitle"><small>X</small></a></td>
+    <td>Report title</td>
+    <td>character</td>
+    <td>X(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Report title":T99<br>D: Title of report</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>SelectClause</td>
+    <td><a href="00-cross-s.html#SelectClause"><small>X</small></a></td>
+    <td>Selection clause</td>
+    <td>character</td>
+    <td>X(1024)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>e</i> <i>sz</i> 40 BY 8 <i>tt</i> "SQL Record selection clause":T99<br>D: SQL record selction clause</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>SortClause</td>
+    <td><a href="00-cross-s.html#SortClause"><small>X</small></a></td>
+    <td>Sort clause</td>
+    <td>character</td>
+    <td>X(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>e</i> <i>sz</i> 40 BY 8 <i>tt</i> "SQL Record sort clause":T99<br>D: SQL record sort clause</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>Parameters</td>
+    <td><a href="00-cross-p.html#Parameters"><small>X</small></a></td>
+    <td>Parameters</td>
+    <td>character</td>
+    <td>x(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Report Parameters":T99<br>D: Parameters being passed to the report</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>ErrorMessage</td>
+    <td><a href="00-cross-e.html#ErrorMessage"><small>X</small></a></td>
+    <td>Error message</td>
+    <td>character</td>
+    <td>X(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>e</i> <i>sz</i> 40 BY 8 <i>tt</i> "Error Message":T99<br>D: Reason for failure.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>ScheduleType</td>
+    <td><a href="00-cross-s.html#ScheduleType"><small>X</small></a></td>
+    <td>Schedule type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Schedule type. Report or Program":T99<br>D: 0 = Crystal Report
+1 = Program </td>
+  </tr>
+  <tr class="oddrow">
+    <td>201</td>
+    <td>ExtraParameters</td>
+    <td><a href="00-cross-e.html#ExtraParameters"><small>X</small></a></td>
+    <td>Extra Parameters</td>
+    <td>character</td>
+    <td>x(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Extra Parameters":T99<br>D: Extra Parameters being passed for procession (Copies ect.)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td><a href="userprgrmdtl.html">ProgCode</a></td>
+    <td><a href="00-cross-p.html#ProgCode"><small>X</small></a></td>
+    <td>Program code</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Program Code":T99<br>D: Program code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>PrintToFile</td>
+    <td><a href="00-cross-p.html#PrintToFile"><small>X</small></a></td>
+    <td>Print to file</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is the output to go to file?":T99<br>D: Set to yes if the output is to go to a file.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>OutputFile</td>
+    <td><a href="00-cross-o.html#OutputFile"><small>X</small></a></td>
+    <td>File name</td>
+    <td>character</td>
+    <td>X(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Output file name":T99<br>D: Output file name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>Frequency</td>
+    <td><a href="00-cross-f.html#Frequency"><small>X</small></a></td>
+    <td>Frequency</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Frequency and time":T99<br>D: Scheduled frequency.
+0 = One off
+1 = Daily
+2 = Weekly
+3 = Monthly
+4 = Yearly</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>OneOffDate</td>
+    <td><a href="00-cross-o.html#OneOffDate"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Date of one off run":T99<br>D: One off date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>DailyFlag</td>
+    <td><a href="00-cross-d.html#DailyFlag"><small>X</small></a></td>
+    <td>Daily</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Daily":T99<br>D: 0 = Every X days
+1 = Every weekday</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>NumDays</td>
+    <td><a href="00-cross-n.html#NumDays"><small>X</small></a></td>
+    <td>Days</td>
+    <td>integer</td>
+    <td>999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Daily frequency":T99<br>D: Number of days for specific daily frequency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>NumWeeks</td>
+    <td><a href="00-cross-n.html#NumWeeks"><small>X</small></a></td>
+    <td>Weeks</td>
+    <td>integer</td>
+    <td>999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Weekly frequency":T99<br>D: Number of weeks  for specific weekly frequency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>DayofWeek</td>
+    <td><a href="00-cross-d.html#DayofWeek"><small>X</small></a></td>
+    <td>Day</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Day of week":T99<br>D: Day of Week</td>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>MonthlyFlag</td>
+    <td><a href="00-cross-m.html#MonthlyFlag"><small>X</small></a></td>
+    <td>Monthly</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Monthly":T99<br>D: 0 =Day X of every Y months
+1 = Combo</td>
+  </tr>
+  <tr class="evenrow">
+    <td>310</td>
+    <td>MonthDay</td>
+    <td><a href="00-cross-m.html#MonthDay"><small>X</small></a></td>
+    <td>Day</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Day of month":T99<br>D: Day of month</td>
+  </tr>
+  <tr class="oddrow">
+    <td>320</td>
+    <td>MonthFrequency</td>
+    <td><a href="00-cross-m.html#MonthFrequency"><small>X</small></a></td>
+    <td>Months</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Every X months":T99<br>D: Monthly frequency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>330</td>
+    <td>MonthOption1</td>
+    <td><a href="00-cross-m.html#MonthOption1"><small>X</small></a></td>
+    <td>Day</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "X day of every month":T99<br>D: X day of every month</td>
+  </tr>
+  <tr class="oddrow">
+    <td>340</td>
+    <td>MonthOption2</td>
+    <td><a href="00-cross-m.html#MonthOption2"><small>X</small></a></td>
+    <td>Day</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Day":T99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>350</td>
+    <td>YearlyFlag</td>
+    <td><a href="00-cross-y.html#YearlyFlag"><small>X</small></a></td>
+    <td>Yearly</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Yearly":T99<br>D: 0 =
+1 =</td>
+  </tr>
+  <tr class="oddrow">
+    <td>360</td>
+    <td>YearOption1</td>
+    <td><a href="00-cross-y.html#YearOption1"><small>X</small></a></td>
+    <td>Option</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> </td>
+  </tr>
+  <tr class="evenrow">
+    <td>370</td>
+    <td>YearOption2</td>
+    <td><a href="00-cross-y.html#YearOption2"><small>X</small></a></td>
+    <td>Option</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> </td>
+  </tr>
+  <tr class="oddrow">
+    <td>380</td>
+    <td>YearOption3</td>
+    <td><a href="00-cross-y.html#YearOption3"><small>X</small></a></td>
+    <td>Option</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> </td>
+  </tr>
+  <tr class="evenrow">
+    <td>390</td>
+    <td>YearOption4</td>
+    <td><a href="00-cross-y.html#YearOption4"><small>X</small></a></td>
+    <td>Option</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> </td>
+  </tr>
+  <tr class="oddrow">
+    <td>400</td>
+    <td>ExportFormat</td>
+    <td><a href="00-cross-e.html#ExportFormat"><small>X</small></a></td>
+    <td>Format</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Crystal Reports export format":T99<br>D: Crystal Reports export format</td>
+  </tr>
+  <tr class="evenrow">
+    <td>410</td>
+    <td>Sunday</td>
+    <td><a href="00-cross-s.html#Sunday"><small>X</small></a></td>
+    <td>Sunday</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is report required on a Sunday?":T99<br>D: Is report required on a Sunday?</td>
+  </tr>
+  <tr class="oddrow">
+    <td>420</td>
+    <td>Monday</td>
+    <td><a href="00-cross-m.html#Monday"><small>X</small></a></td>
+    <td>Monday</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is report required on a Monday?":T99<br>D: Is report required on a Monday?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>430</td>
+    <td>Tuesday</td>
+    <td><a href="00-cross-t.html#Tuesday"><small>X</small></a></td>
+    <td>Tuesday</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is report required on a Tuesday?":T99<br>D: Is report required on a Tuesday?</td>
+  </tr>
+  <tr class="oddrow">
+    <td>440</td>
+    <td>Wednesday</td>
+    <td><a href="00-cross-w.html#Wednesday"><small>X</small></a></td>
+    <td>Wednesday</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is report required on a Wednesday?":T99<br>D: Is report required on a Wednesday?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>450</td>
+    <td>Thursday</td>
+    <td><a href="00-cross-t.html#Thursday"><small>X</small></a></td>
+    <td>Thursday</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is report required on a Thursday?":T99<br>D: Is report required on a Thursday?</td>
+  </tr>
+  <tr class="oddrow">
+    <td>460</td>
+    <td>Friday</td>
+    <td><a href="00-cross-f.html#Friday"><small>X</small></a></td>
+    <td>Friday</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is report required on a Friday?":T99<br>D: Is report required on a Friday?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>470</td>
+    <td>Saturday</td>
+    <td><a href="00-cross-s.html#Saturday"><small>X</small></a></td>
+    <td>Saturday</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is report required on a Saturday?":T99<br>D: Is report required on a Saturday?</td>
+  </tr>
+  <tr class="oddrow">
+    <td>480</td>
+    <td>MonthFrequency2</td>
+    <td><a href="00-cross-m.html#MonthFrequency2"><small>X</small></a></td>
+    <td>Months</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Every X months":T99<br>D: Monthly frequency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>490</td>
+    <td>RunTimeMins</td>
+    <td><a href="00-cross-r.html#RunTimeMins"><small>X</small></a></td>
+    <td>Run Time</td>
+    <td>decimal-2</td>
+    <td>999999999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Run time in minutes since 01/01/2000":T99<br>D: Run time in minutes since 01/01/2000</td>
+  </tr>
+  <tr class="oddrow">
+    <td>500</td>
+    <td>MonthFrequency3</td>
+    <td><a href="00-cross-m.html#MonthFrequency3"><small>X</small></a></td>
+    <td>Months</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Every X months":T99<br>D: Monthly frequency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>510</td>
+    <td>ProcFilename</td>
+    <td><a href="00-cross-p.html#ProcFilename"><small>X</small></a></td>
+    <td>Procedure filename</td>
+    <td>character</td>
+    <td>X(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Progress procedure filename":T99<br>D: Name of Progress procedure</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>PrintId</td>
+    <td>P U     </td>
+    <td>PrintId (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>CompPlantStatusPriorityDateTime</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PrintStatus (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Priority (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Date (+)</td>
+    <td>date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>TimeSecs (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>RunTimeIdx</td>
+    <td>        </td>
+    <td>PrintStatus (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>RunTimeMins (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="evenrow">
+    <td>StatusPrintercodeDateTime</td>
+    <td>        </td>
+    <td>PrintStatus (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PrinterCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Date (+)</td>
+    <td>date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>TimeSecs (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>StatusPriorityDateTime</td>
+    <td>        </td>
+    <td>PrintStatus (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Priority (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Date (+)</td>
+    <td>date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>TimeSecs (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>StatusPriorityRunTimeMins</td>
+    <td>        </td>
+    <td>PrintStatus (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Priority (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>RunTimeMins (+)</td>
+    <td>decimal</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 14-8-2017 12:05</small></i></td></tr>
+</table>
+</body>
+</html>

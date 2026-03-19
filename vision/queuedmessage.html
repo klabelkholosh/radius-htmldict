@@ -1,0 +1,674 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PM_QueuedMessage</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="userprgmrspn.html">PM_ProgramResponse</a></td>
+    <td class="navbar" style="width:20%;">  <a href="sordreasoncd.html">PM_ReasonCode</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PM_QueuedMessage</h1>
+<p></p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> queuedmessage      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>ApplicationID</td>
+    <td><a href="00-cross-a.html#ApplicationID"><small>X</small></a></td>
+    <td>Application ID</td>
+    <td>character</td>
+    <td>x(50)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Application ID":T99<br>D: Name of the application the message is being sent to.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>20</td>
+    <td>CreatedBy</td>
+    <td><a href="00-cross-c.html#CreatedBy"><small>X</small></a></td>
+    <td>Created by</td>
+    <td>character</td>
+    <td>x(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Created by":T99<br>D: User that created this record.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>CreatedByProgName</td>
+    <td><a href="00-cross-c.html#CreatedByProgName"><small>X</small></a></td>
+    <td>Created by program name</td>
+    <td>character</td>
+    <td>x(100)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Created by program name":T99<br>D: Name of the program that created this record.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>CreatedDate</td>
+    <td><a href="00-cross-c.html#CreatedDate"><small>X</small></a></td>
+    <td>Created date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Date the record was created":T99<br>D: Date the record was created.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>CreatedTime</td>
+    <td><a href="00-cross-c.html#CreatedTime"><small>X</small></a></td>
+    <td>Created time</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Time the record created":T99<br>D: Time the record was created.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>DigitalPressId</td>
+    <td><a href="00-cross-d.html#DigitalPressId"><small>X</small></a></td>
+    <td>Digital Press Id</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Link to the Digital press</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>ErrorMessage</td>
+    <td><a href="00-cross-e.html#ErrorMessage"><small>X</small></a></td>
+    <td>Error message</td>
+    <td>character</td>
+    <td>X(2000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>e</i> <i>sz</i> 40 BY 8 <i>tt</i> "Error Message":T99<br>D: Reason for rejection by target system.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>FileName</td>
+    <td><a href="00-cross-f.html#FileName"><small>X</small></a></td>
+    <td>File name</td>
+    <td>character</td>
+    <td>x(100)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: File Name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>LinkedSequenceID</td>
+    <td><a href="00-cross-l.html#LinkedSequenceID"><small>X</small></a></td>
+    <td>Linked Sequence ID</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Linked Sequence ID":T99<br>D: Sequence ID of associated message.
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>MessageStatus</td>
+    <td><a href="00-cross-m.html#MessageStatus"><small>X</small></a></td>
+    <td>Message status</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 1 – Processed, 2 – OnHold, 3 – Retry. Every new status will be assigned an unused Integer value.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>MessageType</td>
+    <td><a href="00-cross-m.html#MessageType"><small>X</small></a></td>
+    <td>Message type</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 1 – InBound , 2 – OutBound.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>NumberOfRetries</td>
+    <td><a href="00-cross-n.html#NumberOfRetries"><small>X</small></a></td>
+    <td>Number of retries</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of times message has been attempted to be resent":T99<br>D: Number of times message has been attempted to be resent.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>OnHold</td>
+    <td><a href="00-cross-o.html#OnHold"><small>X</small></a></td>
+    <td>On hold</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i>
+  <i>tt</i> "is this record on hold?":T99<br>D: Toggle to indicate whether this record is on hold. If the record is on hold, it will not be attempted to be resent.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>postUrl</td>
+    <td><a href="00-cross-p.html#postUrl"><small>X</small></a></td>
+    <td>post url</td>
+    <td>character</td>
+    <td>x(1000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Url to post messages</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>ProgName</td>
+    <td><a href="00-cross-p.html#ProgName"><small>X</small></a></td>
+    <td>Program name</td>
+    <td>character</td>
+    <td>x(100)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Actual program name that last updated the record.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>SaveFolder</td>
+    <td><a href="00-cross-s.html#SaveFolder"><small>X</small></a></td>
+    <td>Save folder</td>
+    <td>character</td>
+    <td>x(100)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Name of the folder to save message in.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>SequenceID</td>
+    <td><a href="00-cross-s.html#SequenceID"><small>X</small></a></td>
+    <td>Sequence ID</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Sequence ID":T99<br>D: Automatically assigned number.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>UpdateDate</td>
+    <td><a href="00-cross-u.html#UpdateDate"><small>X</small></a></td>
+    <td>Update date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Date record updated":T99<br>D: Date this record was last updated.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>UpdateTime</td>
+    <td><a href="00-cross-u.html#UpdateTime"><small>X</small></a></td>
+    <td>Update time</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Time the record updated":T99<br>D: Time this record was last updated.</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>ApplicationID</td>
+    <td><a href="00-cross-a.html#ApplicationID"><small>X</small></a></td>
+    <td>Application ID</td>
+    <td>character</td>
+    <td>x(50)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Application ID":T99<br>D: Name of the application the message is being sent to.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>CreatedBy</td>
+    <td><a href="00-cross-c.html#CreatedBy"><small>X</small></a></td>
+    <td>Created by</td>
+    <td>character</td>
+    <td>x(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Created by":T99<br>D: User that created this record.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>CreatedByProgName</td>
+    <td><a href="00-cross-c.html#CreatedByProgName"><small>X</small></a></td>
+    <td>Created by program name</td>
+    <td>character</td>
+    <td>x(100)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Created by program name":T99<br>D: Name of the program that created this record.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>CreatedDate</td>
+    <td><a href="00-cross-c.html#CreatedDate"><small>X</small></a></td>
+    <td>Created date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Date the record was created":T99<br>D: Date the record was created.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>CreatedTime</td>
+    <td><a href="00-cross-c.html#CreatedTime"><small>X</small></a></td>
+    <td>Created time</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Time the record created":T99<br>D: Time the record was created.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>NumberOfRetries</td>
+    <td><a href="00-cross-n.html#NumberOfRetries"><small>X</small></a></td>
+    <td>Number of retries</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of times message has been attempted to be resent":T99<br>D: Number of times message has been attempted to be resent.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>OnHold</td>
+    <td><a href="00-cross-o.html#OnHold"><small>X</small></a></td>
+    <td>On hold</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i>
+  <i>tt</i> "is this record on hold?":T99<br>D: Toggle to indicate whether this record is on hold. If the record is on hold, it will not be attempted to be resent.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>ProgName</td>
+    <td><a href="00-cross-p.html#ProgName"><small>X</small></a></td>
+    <td>Program name</td>
+    <td>character</td>
+    <td>x(100)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Actual program name that last updated the record.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>SaveFolder</td>
+    <td><a href="00-cross-s.html#SaveFolder"><small>X</small></a></td>
+    <td>Save folder</td>
+    <td>character</td>
+    <td>x(100)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Name of the folder to save message in.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>SequenceID</td>
+    <td><a href="00-cross-s.html#SequenceID"><small>X</small></a></td>
+    <td>Sequence ID</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Sequence ID":T99<br>D: Automatically assigned number.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>UpdateDate</td>
+    <td><a href="00-cross-u.html#UpdateDate"><small>X</small></a></td>
+    <td>Update date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Date record updated":T99<br>D: Date this record was last updated.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>UpdateTime</td>
+    <td><a href="00-cross-u.html#UpdateTime"><small>X</small></a></td>
+    <td>Update time</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Time the record updated":T99<br>D: Time this record was last updated.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>postUrl</td>
+    <td><a href="00-cross-p.html#postUrl"><small>X</small></a></td>
+    <td>post url</td>
+    <td>character</td>
+    <td>x(1000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Url to post messages</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>MessageStatus</td>
+    <td><a href="00-cross-m.html#MessageStatus"><small>X</small></a></td>
+    <td>Message status</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 1 – Processed, 2 – OnHold, 3 – Retry. Every new status will be assigned an unused Integer value.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>MessageType</td>
+    <td><a href="00-cross-m.html#MessageType"><small>X</small></a></td>
+    <td>Message type</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 1 – InBound , 2 – OutBound.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>FileName</td>
+    <td><a href="00-cross-f.html#FileName"><small>X</small></a></td>
+    <td>File name</td>
+    <td>character</td>
+    <td>x(100)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: File Name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>LinkedSequenceID</td>
+    <td><a href="00-cross-l.html#LinkedSequenceID"><small>X</small></a></td>
+    <td>Linked Sequence ID</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Linked Sequence ID":T99<br>D: Sequence ID of associated message.
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>DigitalPressId</td>
+    <td><a href="00-cross-d.html#DigitalPressId"><small>X</small></a></td>
+    <td>Digital Press Id</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Link to the Digital press</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>ErrorMessage</td>
+    <td><a href="00-cross-e.html#ErrorMessage"><small>X</small></a></td>
+    <td>Error message</td>
+    <td>character</td>
+    <td>X(2000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>e</i> <i>sz</i> 40 BY 8 <i>tt</i> "Error Message":T99<br>D: Reason for rejection by target system.</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>Application-Seq</td>
+    <td>P U     </td>
+    <td>ApplicationID (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>SequenceID (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>Comp-Application-Seq</td>
+    <td>  U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ApplicationID (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>SequenceID (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>MsgIdx</td>
+    <td>        </td>
+    <td>MessageType (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>OnHold (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>MessageStatus (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 27-5-2019 16:39</small></i></td></tr>
+</table>
+</body>
+</html>

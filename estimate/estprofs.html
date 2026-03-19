@@ -1,0 +1,2645 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema estimate.estprofsumm</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="estprowc.html">estprofilewebcols</a></td>
+    <td class="navbar" style="width:20%;">  <a href="estprowi.html">estprowin</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>estimate.estprofsumm</h1>
+<p>Estimate Profile Summary costs
+used in pricing</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Schema Area</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> estprofs      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> Estimate Profile Summary      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>estpsumm-cmp-no</td>
+    <td><a href="00-cross-e.html#estpsumm-cmp-no"><small>X</small></a></td>
+    <td>Component No</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Component No</td>
+  </tr>
+  <tr class="evenrow">
+    <td>10</td>
+    <td>estpsumm-co</td>
+    <td><a href="00-cross-e.html#estpsumm-co"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Company</td>
+  </tr>
+  <tr class="oddrow">
+    <td>810</td>
+    <td>estpsumm-cost-rate</td>
+    <td><a href="00-cross-e.html#estpsumm-cost-rate"><small>X</small></a></td>
+    <td>Cost rate</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cost rate used for the version of the estimate</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>estpsumm-est-code</td>
+    <td><a href="00-cross-e.html#estpsumm-est-code"><small>X</small></a></td>
+    <td>Estimate code</td>
+    <td>character</td>
+    <td>X(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Estimate code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1210</td>
+    <td>estpsumm-fixed-labour-handle</td>
+    <td><a href="00-cross-e.html#estpsumm-fixed-labour-handle"><small>X</small></a></td>
+    <td>Fixed labour handling charge</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Fixed Labour handling charge</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1220</td>
+    <td>estpsumm-fixed-labour-mr</td>
+    <td><a href="00-cross-e.html#estpsumm-fixed-labour-mr"><small>X</small></a></td>
+    <td>Fixed labour MR value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Fixed Labour MR Value </td>
+  </tr>
+  <tr class="oddrow">
+    <td>1230</td>
+    <td>estpsumm-fixed-labour-run</td>
+    <td><a href="00-cross-e.html#estpsumm-fixed-labour-run"><small>X</small></a></td>
+    <td>Fixed labour RUN value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Fixed Labour RUN Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1240</td>
+    <td>estpsumm-fixed-labour-val</td>
+    <td><a href="00-cross-e.html#estpsumm-fixed-labour-val"><small>X</small></a></td>
+    <td>Fixed labour value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Fixed Labour Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>820</td>
+    <td>estpsumm-handle1</td>
+    <td><a href="00-cross-e.html#estpsumm-handle1"><small>X</small></a></td>
+    <td>Handling charge 1</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 1</td>
+  </tr>
+  <tr class="evenrow">
+    <td>910</td>
+    <td>estpsumm-handle10</td>
+    <td><a href="00-cross-e.html#estpsumm-handle10"><small>X</small></a></td>
+    <td>Handling charge 10</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 10</td>
+  </tr>
+  <tr class="oddrow">
+    <td>920</td>
+    <td>estpsumm-handle11</td>
+    <td><a href="00-cross-e.html#estpsumm-handle11"><small>X</small></a></td>
+    <td>Handling charge 11</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 11</td>
+  </tr>
+  <tr class="evenrow">
+    <td>930</td>
+    <td>estpsumm-handle12</td>
+    <td><a href="00-cross-e.html#estpsumm-handle12"><small>X</small></a></td>
+    <td>Handling charge 12</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 12</td>
+  </tr>
+  <tr class="oddrow">
+    <td>940</td>
+    <td>estpsumm-handle13</td>
+    <td><a href="00-cross-e.html#estpsumm-handle13"><small>X</small></a></td>
+    <td>Handling charge 13</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 13</td>
+  </tr>
+  <tr class="evenrow">
+    <td>950</td>
+    <td>estpsumm-handle14</td>
+    <td><a href="00-cross-e.html#estpsumm-handle14"><small>X</small></a></td>
+    <td>Handling charge 14</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 14</td>
+  </tr>
+  <tr class="oddrow">
+    <td>960</td>
+    <td>estpsumm-handle15</td>
+    <td><a href="00-cross-e.html#estpsumm-handle15"><small>X</small></a></td>
+    <td>Handling charge 15</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 15</td>
+  </tr>
+  <tr class="evenrow">
+    <td>970</td>
+    <td>estpsumm-handle16</td>
+    <td><a href="00-cross-e.html#estpsumm-handle16"><small>X</small></a></td>
+    <td>Handling charge 16</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 16</td>
+  </tr>
+  <tr class="oddrow">
+    <td>980</td>
+    <td>estpsumm-handle17</td>
+    <td><a href="00-cross-e.html#estpsumm-handle17"><small>X</small></a></td>
+    <td>Handling charge 17</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 17</td>
+  </tr>
+  <tr class="evenrow">
+    <td>990</td>
+    <td>estpsumm-handle18</td>
+    <td><a href="00-cross-e.html#estpsumm-handle18"><small>X</small></a></td>
+    <td>Handling charge 18</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 18</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1000</td>
+    <td>estpsumm-handle19</td>
+    <td><a href="00-cross-e.html#estpsumm-handle19"><small>X</small></a></td>
+    <td>Handling charge 19</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 19</td>
+  </tr>
+  <tr class="evenrow">
+    <td>830</td>
+    <td>estpsumm-handle2</td>
+    <td><a href="00-cross-e.html#estpsumm-handle2"><small>X</small></a></td>
+    <td>Handling charge 2</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 2</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1010</td>
+    <td>estpsumm-handle20</td>
+    <td><a href="00-cross-e.html#estpsumm-handle20"><small>X</small></a></td>
+    <td>Handling charge 20</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 20</td>
+  </tr>
+  <tr class="evenrow">
+    <td>840</td>
+    <td>estpsumm-handle3</td>
+    <td><a href="00-cross-e.html#estpsumm-handle3"><small>X</small></a></td>
+    <td>Handling charge 3</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 3</td>
+  </tr>
+  <tr class="oddrow">
+    <td>850</td>
+    <td>estpsumm-handle4</td>
+    <td><a href="00-cross-e.html#estpsumm-handle4"><small>X</small></a></td>
+    <td>Handling charge 4</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 4</td>
+  </tr>
+  <tr class="evenrow">
+    <td>860</td>
+    <td>estpsumm-handle5</td>
+    <td><a href="00-cross-e.html#estpsumm-handle5"><small>X</small></a></td>
+    <td>Handling charge 5</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 5</td>
+  </tr>
+  <tr class="oddrow">
+    <td>870</td>
+    <td>estpsumm-handle6</td>
+    <td><a href="00-cross-e.html#estpsumm-handle6"><small>X</small></a></td>
+    <td>Handling charge 6</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 6</td>
+  </tr>
+  <tr class="evenrow">
+    <td>880</td>
+    <td>estpsumm-handle7</td>
+    <td><a href="00-cross-e.html#estpsumm-handle7"><small>X</small></a></td>
+    <td>Handling charge 7</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 7</td>
+  </tr>
+  <tr class="oddrow">
+    <td>890</td>
+    <td>estpsumm-handle8</td>
+    <td><a href="00-cross-e.html#estpsumm-handle8"><small>X</small></a></td>
+    <td>Handling charge 8</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 8</td>
+  </tr>
+  <tr class="evenrow">
+    <td>900</td>
+    <td>estpsumm-handle9</td>
+    <td><a href="00-cross-e.html#estpsumm-handle9"><small>X</small></a></td>
+    <td>Handling charge 9</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 9</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1020</td>
+    <td>estpsumm-manu-oh-val</td>
+    <td><a href="00-cross-e.html#estpsumm-manu-oh-val"><small>X</small></a></td>
+    <td>Manufacturing overhead</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Manufacturing overhead</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1250</td>
+    <td>estpsumm-mat-markup-handle</td>
+    <td><a href="00-cross-e.html#estpsumm-mat-markup-handle"><small>X</small></a></td>
+    <td>Material markup handling charge</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material Markup handling charge</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1260</td>
+    <td>estpsumm-mat-markup-mr</td>
+    <td><a href="00-cross-e.html#estpsumm-mat-markup-mr"><small>X</small></a></td>
+    <td>Material markup MR value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material Markup MR Value </td>
+  </tr>
+  <tr class="evenrow">
+    <td>1270</td>
+    <td>estpsumm-mat-markup-run</td>
+    <td><a href="00-cross-e.html#estpsumm-mat-markup-run"><small>X</small></a></td>
+    <td>Material markup RUN value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material Markup RUN Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1280</td>
+    <td>estpsumm-mat-markup-val</td>
+    <td><a href="00-cross-e.html#estpsumm-mat-markup-val"><small>X</small></a></td>
+    <td>Material markup value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material Markup Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>estpsumm-mr-oh-val</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-oh-val"><small>X</small></a></td>
+    <td>oh-val</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: oh-val</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>estpsumm-mr-price-1000</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-price-1000"><small>X</small></a></td>
+    <td>price per 1000</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: price per 1000</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>estpsumm-mr-val-one-off</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val-one-off"><small>X</small></a></td>
+    <td>One Off</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: One Offval1</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>estpsumm-mr-val1</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val1"><small>X</small></a></td>
+    <td>val1</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val1</td>
+  </tr>
+  <tr class="evenrow">
+    <td>310</td>
+    <td>estpsumm-mr-val10</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val10"><small>X</small></a></td>
+    <td>val10</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val10</td>
+  </tr>
+  <tr class="oddrow">
+    <td>620</td>
+    <td>estpsumm-mr-val12</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val12"><small>X</small></a></td>
+    <td>val2</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val2</td>
+  </tr>
+  <tr class="evenrow">
+    <td>630</td>
+    <td>estpsumm-mr-val13</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val13"><small>X</small></a></td>
+    <td>val3</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val3</td>
+  </tr>
+  <tr class="oddrow">
+    <td>640</td>
+    <td>estpsumm-mr-val14</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val14"><small>X</small></a></td>
+    <td>val4</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val4</td>
+  </tr>
+  <tr class="evenrow">
+    <td>650</td>
+    <td>estpsumm-mr-val15</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val15"><small>X</small></a></td>
+    <td>val5</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val5</td>
+  </tr>
+  <tr class="oddrow">
+    <td>660</td>
+    <td>estpsumm-mr-val16</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val16"><small>X</small></a></td>
+    <td>val6</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val6</td>
+  </tr>
+  <tr class="evenrow">
+    <td>670</td>
+    <td>estpsumm-mr-val17</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val17"><small>X</small></a></td>
+    <td>val7</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val7</td>
+  </tr>
+  <tr class="oddrow">
+    <td>680</td>
+    <td>estpsumm-mr-val18</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val18"><small>X</small></a></td>
+    <td>val8</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val8</td>
+  </tr>
+  <tr class="evenrow">
+    <td>690</td>
+    <td>estpsumm-mr-val19</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val19"><small>X</small></a></td>
+    <td>val9</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val9</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>estpsumm-mr-val2</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val2"><small>X</small></a></td>
+    <td>val2</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val2</td>
+  </tr>
+  <tr class="evenrow">
+    <td>700</td>
+    <td>estpsumm-mr-val20</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val20"><small>X</small></a></td>
+    <td>val10</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val10</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>estpsumm-mr-val3</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val3"><small>X</small></a></td>
+    <td>val3</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val3</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>estpsumm-mr-val4</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val4"><small>X</small></a></td>
+    <td>val4</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val4</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>estpsumm-mr-val5</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val5"><small>X</small></a></td>
+    <td>val5</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val5</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>estpsumm-mr-val6</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val6"><small>X</small></a></td>
+    <td>val6</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val6</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>estpsumm-mr-val7</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val7"><small>X</small></a></td>
+    <td>val7</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val7</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>estpsumm-mr-val8</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val8"><small>X</small></a></td>
+    <td>val8</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val8</td>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>estpsumm-mr-val9</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val9"><small>X</small></a></td>
+    <td>val9</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val9</td>
+  </tr>
+  <tr class="evenrow">
+    <td>350</td>
+    <td>estpsumm-mr-wages-cost</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-wages-cost"><small>X</small></a></td>
+    <td>Wages Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Wages Cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1030</td>
+    <td>estpsumm-non-manu-oh-val</td>
+    <td><a href="00-cross-e.html#estpsumm-non-manu-oh-val"><small>X</small></a></td>
+    <td>Non-manufacturing overhead</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Non-manufacturing overhead</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>estpsumm-oh-val</td>
+    <td><a href="00-cross-e.html#estpsumm-oh-val"><small>X</small></a></td>
+    <td>oh-val</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: oh-val</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1300</td>
+    <td>estpsumm-order-charge</td>
+    <td><a href="00-cross-e.html#estpsumm-order-charge"><small>X</small></a></td>
+    <td>Order charge</td>
+    <td>decimal-2</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Order charge</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>estpsumm-price-1000</td>
+    <td><a href="00-cross-e.html#estpsumm-price-1000"><small>X</small></a></td>
+    <td>price per 1000</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: price per 1000</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>estpsumm-profile</td>
+    <td><a href="00-cross-e.html#estpsumm-profile"><small>X</small></a></td>
+    <td>Profile</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: estimate profile</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>estpsumm-profit-val</td>
+    <td><a href="00-cross-e.html#estpsumm-profit-val"><small>X</small></a></td>
+    <td>profit-val</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: profit-val</td>
+  </tr>
+  <tr class="oddrow">
+    <td>460</td>
+    <td>estpsumm-run-oh-val</td>
+    <td><a href="00-cross-e.html#estpsumm-run-oh-val"><small>X</small></a></td>
+    <td>oh-val</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: oh-val</td>
+  </tr>
+  <tr class="evenrow">
+    <td>470</td>
+    <td>estpsumm-run-price-1000</td>
+    <td><a href="00-cross-e.html#estpsumm-run-price-1000"><small>X</small></a></td>
+    <td>price per 1000</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: price per 1000</td>
+  </tr>
+  <tr class="oddrow">
+    <td>480</td>
+    <td>estpsumm-run-val-one-off</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val-one-off"><small>X</small></a></td>
+    <td>One Off</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: One Offval1</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>estpsumm-run-val1</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val1"><small>X</small></a></td>
+    <td>val1</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val1</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>estpsumm-run-val10</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val10"><small>X</small></a></td>
+    <td>val10</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val10</td>
+  </tr>
+  <tr class="evenrow">
+    <td>710</td>
+    <td>estpsumm-run-val12</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val12"><small>X</small></a></td>
+    <td>val2</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val2</td>
+  </tr>
+  <tr class="oddrow">
+    <td>720</td>
+    <td>estpsumm-run-val13</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val13"><small>X</small></a></td>
+    <td>val3</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val3</td>
+  </tr>
+  <tr class="evenrow">
+    <td>730</td>
+    <td>estpsumm-run-val14</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val14"><small>X</small></a></td>
+    <td>val4</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val4</td>
+  </tr>
+  <tr class="oddrow">
+    <td>740</td>
+    <td>estpsumm-run-val15</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val15"><small>X</small></a></td>
+    <td>val5</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val5</td>
+  </tr>
+  <tr class="evenrow">
+    <td>750</td>
+    <td>estpsumm-run-val16</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val16"><small>X</small></a></td>
+    <td>val6</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val6</td>
+  </tr>
+  <tr class="oddrow">
+    <td>760</td>
+    <td>estpsumm-run-val17</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val17"><small>X</small></a></td>
+    <td>val7</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val7</td>
+  </tr>
+  <tr class="evenrow">
+    <td>770</td>
+    <td>estpsumm-run-val18</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val18"><small>X</small></a></td>
+    <td>val8</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val8</td>
+  </tr>
+  <tr class="oddrow">
+    <td>780</td>
+    <td>estpsumm-run-val19</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val19"><small>X</small></a></td>
+    <td>val9</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val9</td>
+  </tr>
+  <tr class="evenrow">
+    <td>370</td>
+    <td>estpsumm-run-val2</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val2"><small>X</small></a></td>
+    <td>val2</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val2</td>
+  </tr>
+  <tr class="oddrow">
+    <td>790</td>
+    <td>estpsumm-run-val20</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val20"><small>X</small></a></td>
+    <td>val10</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val10</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>estpsumm-run-val3</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val3"><small>X</small></a></td>
+    <td>val3</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val3</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>estpsumm-run-val4</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val4"><small>X</small></a></td>
+    <td>val4</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val4</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>estpsumm-run-val5</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val5"><small>X</small></a></td>
+    <td>val5</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val5</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>estpsumm-run-val6</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val6"><small>X</small></a></td>
+    <td>val6</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val6</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>estpsumm-run-val7</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val7"><small>X</small></a></td>
+    <td>val7</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val7</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>estpsumm-run-val8</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val8"><small>X</small></a></td>
+    <td>val8</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val8</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>estpsumm-run-val9</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val9"><small>X</small></a></td>
+    <td>val9</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val9</td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>estpsumm-run-wages-cost</td>
+    <td><a href="00-cross-e.html#estpsumm-run-wages-cost"><small>X</small></a></td>
+    <td>Wages Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Wages Cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>estpsumm-selling-pr</td>
+    <td><a href="00-cross-e.html#estpsumm-selling-pr"><small>X</small></a></td>
+    <td>selling price</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: selling price</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>estpsumm-seq</td>
+    <td><a href="00-cross-e.html#estpsumm-seq"><small>X</small></a></td>
+    <td>estsumm seq</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: estsumm seq</td>
+  </tr>
+  <tr class="evenrow">
+    <td>800</td>
+    <td>estpsumm-type</td>
+    <td><a href="00-cross-e.html#estpsumm-type"><small>X</small></a></td>
+    <td>Summary type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Summary type, 0=Component, 1=Binding, 2=Multi-web</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>estpsumm-val-one-off</td>
+    <td><a href="00-cross-e.html#estpsumm-val-one-off"><small>X</small></a></td>
+    <td>One Off</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: One Offval1</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>estpsumm-val1</td>
+    <td><a href="00-cross-e.html#estpsumm-val1"><small>X</small></a></td>
+    <td>val1</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val1</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>estpsumm-val10</td>
+    <td><a href="00-cross-e.html#estpsumm-val10"><small>X</small></a></td>
+    <td>val10</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val10</td>
+  </tr>
+  <tr class="evenrow">
+    <td>530</td>
+    <td>estpsumm-val12</td>
+    <td><a href="00-cross-e.html#estpsumm-val12"><small>X</small></a></td>
+    <td>val2</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val2</td>
+  </tr>
+  <tr class="oddrow">
+    <td>540</td>
+    <td>estpsumm-val13</td>
+    <td><a href="00-cross-e.html#estpsumm-val13"><small>X</small></a></td>
+    <td>val3</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val3</td>
+  </tr>
+  <tr class="evenrow">
+    <td>550</td>
+    <td>estpsumm-val14</td>
+    <td><a href="00-cross-e.html#estpsumm-val14"><small>X</small></a></td>
+    <td>val4</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val4</td>
+  </tr>
+  <tr class="oddrow">
+    <td>560</td>
+    <td>estpsumm-val15</td>
+    <td><a href="00-cross-e.html#estpsumm-val15"><small>X</small></a></td>
+    <td>val5</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val5</td>
+  </tr>
+  <tr class="evenrow">
+    <td>570</td>
+    <td>estpsumm-val16</td>
+    <td><a href="00-cross-e.html#estpsumm-val16"><small>X</small></a></td>
+    <td>val6</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val6</td>
+  </tr>
+  <tr class="oddrow">
+    <td>580</td>
+    <td>estpsumm-val17</td>
+    <td><a href="00-cross-e.html#estpsumm-val17"><small>X</small></a></td>
+    <td>val7</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val7</td>
+  </tr>
+  <tr class="evenrow">
+    <td>590</td>
+    <td>estpsumm-val18</td>
+    <td><a href="00-cross-e.html#estpsumm-val18"><small>X</small></a></td>
+    <td>val8</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val8</td>
+  </tr>
+  <tr class="oddrow">
+    <td>600</td>
+    <td>estpsumm-val19</td>
+    <td><a href="00-cross-e.html#estpsumm-val19"><small>X</small></a></td>
+    <td>val9</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val9</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>estpsumm-val2</td>
+    <td><a href="00-cross-e.html#estpsumm-val2"><small>X</small></a></td>
+    <td>val2</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val2</td>
+  </tr>
+  <tr class="oddrow">
+    <td>610</td>
+    <td>estpsumm-val20</td>
+    <td><a href="00-cross-e.html#estpsumm-val20"><small>X</small></a></td>
+    <td>val10</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val10</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>estpsumm-val3</td>
+    <td><a href="00-cross-e.html#estpsumm-val3"><small>X</small></a></td>
+    <td>val3</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val3</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>estpsumm-val4</td>
+    <td><a href="00-cross-e.html#estpsumm-val4"><small>X</small></a></td>
+    <td>val4</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val4</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>estpsumm-val5</td>
+    <td><a href="00-cross-e.html#estpsumm-val5"><small>X</small></a></td>
+    <td>val5</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val5</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>estpsumm-val6</td>
+    <td><a href="00-cross-e.html#estpsumm-val6"><small>X</small></a></td>
+    <td>val6</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val6</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>estpsumm-val7</td>
+    <td><a href="00-cross-e.html#estpsumm-val7"><small>X</small></a></td>
+    <td>val7</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val7</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>estpsumm-val8</td>
+    <td><a href="00-cross-e.html#estpsumm-val8"><small>X</small></a></td>
+    <td>val8</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val8</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>estpsumm-val9</td>
+    <td><a href="00-cross-e.html#estpsumm-val9"><small>X</small></a></td>
+    <td>val9</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val9</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>estpsumm-wages-cost</td>
+    <td><a href="00-cross-e.html#estpsumm-wages-cost"><small>X</small></a></td>
+    <td>Wages Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Wages Cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1290</td>
+    <td>estpsumm-wc-markup-handle</td>
+    <td><a href="00-cross-e.html#estpsumm-wc-markup-handle"><small>X</small></a></td>
+    <td>WC Markup handling charge</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: WC Markup handling charge</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1180</td>
+    <td>estpsumm-wc-markup-mr</td>
+    <td><a href="00-cross-e.html#estpsumm-wc-markup-mr"><small>X</small></a></td>
+    <td>WC Markup MR Value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: WC Markup MR Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1190</td>
+    <td>estpsumm-wc-markup-run</td>
+    <td><a href="00-cross-e.html#estpsumm-wc-markup-run"><small>X</small></a></td>
+    <td>WC Markup RUN Value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: WC Markup RUN Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1200</td>
+    <td>estpsumm-wc-markup-val</td>
+    <td><a href="00-cross-e.html#estpsumm-wc-markup-val"><small>X</small></a></td>
+    <td>WC Markup Value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: WC Markup Value</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>estpsumm-co</td>
+    <td><a href="00-cross-e.html#estpsumm-co"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Company</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>estpsumm-est-code</td>
+    <td><a href="00-cross-e.html#estpsumm-est-code"><small>X</small></a></td>
+    <td>Estimate code</td>
+    <td>character</td>
+    <td>X(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Estimate code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>estpsumm-val1</td>
+    <td><a href="00-cross-e.html#estpsumm-val1"><small>X</small></a></td>
+    <td>val1</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val1</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>estpsumm-val2</td>
+    <td><a href="00-cross-e.html#estpsumm-val2"><small>X</small></a></td>
+    <td>val2</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val2</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>estpsumm-val3</td>
+    <td><a href="00-cross-e.html#estpsumm-val3"><small>X</small></a></td>
+    <td>val3</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val3</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>estpsumm-val4</td>
+    <td><a href="00-cross-e.html#estpsumm-val4"><small>X</small></a></td>
+    <td>val4</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val4</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>estpsumm-val5</td>
+    <td><a href="00-cross-e.html#estpsumm-val5"><small>X</small></a></td>
+    <td>val5</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val5</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>estpsumm-val6</td>
+    <td><a href="00-cross-e.html#estpsumm-val6"><small>X</small></a></td>
+    <td>val6</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val6</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>estpsumm-val7</td>
+    <td><a href="00-cross-e.html#estpsumm-val7"><small>X</small></a></td>
+    <td>val7</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val7</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>estpsumm-val8</td>
+    <td><a href="00-cross-e.html#estpsumm-val8"><small>X</small></a></td>
+    <td>val8</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val8</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>estpsumm-val9</td>
+    <td><a href="00-cross-e.html#estpsumm-val9"><small>X</small></a></td>
+    <td>val9</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val9</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>estpsumm-val10</td>
+    <td><a href="00-cross-e.html#estpsumm-val10"><small>X</small></a></td>
+    <td>val10</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val10</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>estpsumm-oh-val</td>
+    <td><a href="00-cross-e.html#estpsumm-oh-val"><small>X</small></a></td>
+    <td>oh-val</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: oh-val</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>estpsumm-profit-val</td>
+    <td><a href="00-cross-e.html#estpsumm-profit-val"><small>X</small></a></td>
+    <td>profit-val</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: profit-val</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>estpsumm-selling-pr</td>
+    <td><a href="00-cross-e.html#estpsumm-selling-pr"><small>X</small></a></td>
+    <td>selling price</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: selling price</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>estpsumm-price-1000</td>
+    <td><a href="00-cross-e.html#estpsumm-price-1000"><small>X</small></a></td>
+    <td>price per 1000</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: price per 1000</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>estpsumm-seq</td>
+    <td><a href="00-cross-e.html#estpsumm-seq"><small>X</small></a></td>
+    <td>estsumm seq</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: estsumm seq</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>estpsumm-val-one-off</td>
+    <td><a href="00-cross-e.html#estpsumm-val-one-off"><small>X</small></a></td>
+    <td>One Off</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: One Offval1</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>estpsumm-wages-cost</td>
+    <td><a href="00-cross-e.html#estpsumm-wages-cost"><small>X</small></a></td>
+    <td>Wages Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Wages Cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>estpsumm-profile</td>
+    <td><a href="00-cross-e.html#estpsumm-profile"><small>X</small></a></td>
+    <td>Profile</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: estimate profile</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>estpsumm-cmp-no</td>
+    <td><a href="00-cross-e.html#estpsumm-cmp-no"><small>X</small></a></td>
+    <td>Component No</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Component No</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>estpsumm-mr-val1</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val1"><small>X</small></a></td>
+    <td>val1</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val1</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>estpsumm-mr-val2</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val2"><small>X</small></a></td>
+    <td>val2</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val2</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>estpsumm-mr-val3</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val3"><small>X</small></a></td>
+    <td>val3</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val3</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>estpsumm-mr-val4</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val4"><small>X</small></a></td>
+    <td>val4</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val4</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>estpsumm-mr-val5</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val5"><small>X</small></a></td>
+    <td>val5</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val5</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>estpsumm-mr-val6</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val6"><small>X</small></a></td>
+    <td>val6</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val6</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>estpsumm-mr-val7</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val7"><small>X</small></a></td>
+    <td>val7</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val7</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>estpsumm-mr-val8</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val8"><small>X</small></a></td>
+    <td>val8</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val8</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>estpsumm-mr-val9</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val9"><small>X</small></a></td>
+    <td>val9</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val9</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>estpsumm-mr-val10</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val10"><small>X</small></a></td>
+    <td>val10</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val10</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>estpsumm-mr-oh-val</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-oh-val"><small>X</small></a></td>
+    <td>oh-val</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: oh-val</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>estpsumm-mr-price-1000</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-price-1000"><small>X</small></a></td>
+    <td>price per 1000</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: price per 1000</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>estpsumm-mr-val-one-off</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val-one-off"><small>X</small></a></td>
+    <td>One Off</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: One Offval1</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>estpsumm-mr-wages-cost</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-wages-cost"><small>X</small></a></td>
+    <td>Wages Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Wages Cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>estpsumm-run-val1</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val1"><small>X</small></a></td>
+    <td>val1</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val1</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>estpsumm-run-val2</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val2"><small>X</small></a></td>
+    <td>val2</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val2</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>estpsumm-run-val3</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val3"><small>X</small></a></td>
+    <td>val3</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val3</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>estpsumm-run-val4</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val4"><small>X</small></a></td>
+    <td>val4</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val4</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>estpsumm-run-val5</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val5"><small>X</small></a></td>
+    <td>val5</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val5</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>estpsumm-run-val6</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val6"><small>X</small></a></td>
+    <td>val6</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val6</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>estpsumm-run-val7</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val7"><small>X</small></a></td>
+    <td>val7</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val7</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>estpsumm-run-val8</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val8"><small>X</small></a></td>
+    <td>val8</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val8</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>estpsumm-run-val9</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val9"><small>X</small></a></td>
+    <td>val9</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val9</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>estpsumm-run-val10</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val10"><small>X</small></a></td>
+    <td>val10</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val10</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>estpsumm-run-oh-val</td>
+    <td><a href="00-cross-e.html#estpsumm-run-oh-val"><small>X</small></a></td>
+    <td>oh-val</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: oh-val</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>estpsumm-run-price-1000</td>
+    <td><a href="00-cross-e.html#estpsumm-run-price-1000"><small>X</small></a></td>
+    <td>price per 1000</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: price per 1000</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>estpsumm-run-val-one-off</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val-one-off"><small>X</small></a></td>
+    <td>One Off</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: One Offval1</td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>estpsumm-run-wages-cost</td>
+    <td><a href="00-cross-e.html#estpsumm-run-wages-cost"><small>X</small></a></td>
+    <td>Wages Cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Wages Cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>530</td>
+    <td>estpsumm-val12</td>
+    <td><a href="00-cross-e.html#estpsumm-val12"><small>X</small></a></td>
+    <td>val2</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val2</td>
+  </tr>
+  <tr class="oddrow">
+    <td>540</td>
+    <td>estpsumm-val13</td>
+    <td><a href="00-cross-e.html#estpsumm-val13"><small>X</small></a></td>
+    <td>val3</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val3</td>
+  </tr>
+  <tr class="evenrow">
+    <td>550</td>
+    <td>estpsumm-val14</td>
+    <td><a href="00-cross-e.html#estpsumm-val14"><small>X</small></a></td>
+    <td>val4</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val4</td>
+  </tr>
+  <tr class="oddrow">
+    <td>560</td>
+    <td>estpsumm-val15</td>
+    <td><a href="00-cross-e.html#estpsumm-val15"><small>X</small></a></td>
+    <td>val5</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val5</td>
+  </tr>
+  <tr class="evenrow">
+    <td>570</td>
+    <td>estpsumm-val16</td>
+    <td><a href="00-cross-e.html#estpsumm-val16"><small>X</small></a></td>
+    <td>val6</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val6</td>
+  </tr>
+  <tr class="oddrow">
+    <td>580</td>
+    <td>estpsumm-val17</td>
+    <td><a href="00-cross-e.html#estpsumm-val17"><small>X</small></a></td>
+    <td>val7</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val7</td>
+  </tr>
+  <tr class="evenrow">
+    <td>590</td>
+    <td>estpsumm-val18</td>
+    <td><a href="00-cross-e.html#estpsumm-val18"><small>X</small></a></td>
+    <td>val8</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val8</td>
+  </tr>
+  <tr class="oddrow">
+    <td>600</td>
+    <td>estpsumm-val19</td>
+    <td><a href="00-cross-e.html#estpsumm-val19"><small>X</small></a></td>
+    <td>val9</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val9</td>
+  </tr>
+  <tr class="evenrow">
+    <td>610</td>
+    <td>estpsumm-val20</td>
+    <td><a href="00-cross-e.html#estpsumm-val20"><small>X</small></a></td>
+    <td>val10</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val10</td>
+  </tr>
+  <tr class="oddrow">
+    <td>620</td>
+    <td>estpsumm-mr-val12</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val12"><small>X</small></a></td>
+    <td>val2</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val2</td>
+  </tr>
+  <tr class="evenrow">
+    <td>630</td>
+    <td>estpsumm-mr-val13</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val13"><small>X</small></a></td>
+    <td>val3</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val3</td>
+  </tr>
+  <tr class="oddrow">
+    <td>640</td>
+    <td>estpsumm-mr-val14</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val14"><small>X</small></a></td>
+    <td>val4</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val4</td>
+  </tr>
+  <tr class="evenrow">
+    <td>650</td>
+    <td>estpsumm-mr-val15</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val15"><small>X</small></a></td>
+    <td>val5</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val5</td>
+  </tr>
+  <tr class="oddrow">
+    <td>660</td>
+    <td>estpsumm-mr-val16</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val16"><small>X</small></a></td>
+    <td>val6</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val6</td>
+  </tr>
+  <tr class="evenrow">
+    <td>670</td>
+    <td>estpsumm-mr-val17</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val17"><small>X</small></a></td>
+    <td>val7</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val7</td>
+  </tr>
+  <tr class="oddrow">
+    <td>680</td>
+    <td>estpsumm-mr-val18</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val18"><small>X</small></a></td>
+    <td>val8</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val8</td>
+  </tr>
+  <tr class="evenrow">
+    <td>690</td>
+    <td>estpsumm-mr-val19</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val19"><small>X</small></a></td>
+    <td>val9</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val9</td>
+  </tr>
+  <tr class="oddrow">
+    <td>700</td>
+    <td>estpsumm-mr-val20</td>
+    <td><a href="00-cross-e.html#estpsumm-mr-val20"><small>X</small></a></td>
+    <td>val10</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val10</td>
+  </tr>
+  <tr class="evenrow">
+    <td>710</td>
+    <td>estpsumm-run-val12</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val12"><small>X</small></a></td>
+    <td>val2</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val2</td>
+  </tr>
+  <tr class="oddrow">
+    <td>720</td>
+    <td>estpsumm-run-val13</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val13"><small>X</small></a></td>
+    <td>val3</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val3</td>
+  </tr>
+  <tr class="evenrow">
+    <td>730</td>
+    <td>estpsumm-run-val14</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val14"><small>X</small></a></td>
+    <td>val4</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val4</td>
+  </tr>
+  <tr class="oddrow">
+    <td>740</td>
+    <td>estpsumm-run-val15</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val15"><small>X</small></a></td>
+    <td>val5</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val5</td>
+  </tr>
+  <tr class="evenrow">
+    <td>750</td>
+    <td>estpsumm-run-val16</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val16"><small>X</small></a></td>
+    <td>val6</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val6</td>
+  </tr>
+  <tr class="oddrow">
+    <td>760</td>
+    <td>estpsumm-run-val17</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val17"><small>X</small></a></td>
+    <td>val7</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val7</td>
+  </tr>
+  <tr class="evenrow">
+    <td>770</td>
+    <td>estpsumm-run-val18</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val18"><small>X</small></a></td>
+    <td>val8</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val8</td>
+  </tr>
+  <tr class="oddrow">
+    <td>780</td>
+    <td>estpsumm-run-val19</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val19"><small>X</small></a></td>
+    <td>val9</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val9</td>
+  </tr>
+  <tr class="evenrow">
+    <td>790</td>
+    <td>estpsumm-run-val20</td>
+    <td><a href="00-cross-e.html#estpsumm-run-val20"><small>X</small></a></td>
+    <td>val10</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: val10</td>
+  </tr>
+  <tr class="oddrow">
+    <td>800</td>
+    <td>estpsumm-type</td>
+    <td><a href="00-cross-e.html#estpsumm-type"><small>X</small></a></td>
+    <td>Summary type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Summary type, 0=Component, 1=Binding, 2=Multi-web</td>
+  </tr>
+  <tr class="evenrow">
+    <td>810</td>
+    <td>estpsumm-cost-rate</td>
+    <td><a href="00-cross-e.html#estpsumm-cost-rate"><small>X</small></a></td>
+    <td>Cost rate</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cost rate used for the version of the estimate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>820</td>
+    <td>estpsumm-handle1</td>
+    <td><a href="00-cross-e.html#estpsumm-handle1"><small>X</small></a></td>
+    <td>Handling charge 1</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 1</td>
+  </tr>
+  <tr class="evenrow">
+    <td>830</td>
+    <td>estpsumm-handle2</td>
+    <td><a href="00-cross-e.html#estpsumm-handle2"><small>X</small></a></td>
+    <td>Handling charge 2</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 2</td>
+  </tr>
+  <tr class="oddrow">
+    <td>840</td>
+    <td>estpsumm-handle3</td>
+    <td><a href="00-cross-e.html#estpsumm-handle3"><small>X</small></a></td>
+    <td>Handling charge 3</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 3</td>
+  </tr>
+  <tr class="evenrow">
+    <td>850</td>
+    <td>estpsumm-handle4</td>
+    <td><a href="00-cross-e.html#estpsumm-handle4"><small>X</small></a></td>
+    <td>Handling charge 4</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 4</td>
+  </tr>
+  <tr class="oddrow">
+    <td>860</td>
+    <td>estpsumm-handle5</td>
+    <td><a href="00-cross-e.html#estpsumm-handle5"><small>X</small></a></td>
+    <td>Handling charge 5</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 5</td>
+  </tr>
+  <tr class="evenrow">
+    <td>870</td>
+    <td>estpsumm-handle6</td>
+    <td><a href="00-cross-e.html#estpsumm-handle6"><small>X</small></a></td>
+    <td>Handling charge 6</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 6</td>
+  </tr>
+  <tr class="oddrow">
+    <td>880</td>
+    <td>estpsumm-handle7</td>
+    <td><a href="00-cross-e.html#estpsumm-handle7"><small>X</small></a></td>
+    <td>Handling charge 7</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 7</td>
+  </tr>
+  <tr class="evenrow">
+    <td>890</td>
+    <td>estpsumm-handle8</td>
+    <td><a href="00-cross-e.html#estpsumm-handle8"><small>X</small></a></td>
+    <td>Handling charge 8</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 8</td>
+  </tr>
+  <tr class="oddrow">
+    <td>900</td>
+    <td>estpsumm-handle9</td>
+    <td><a href="00-cross-e.html#estpsumm-handle9"><small>X</small></a></td>
+    <td>Handling charge 9</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 9</td>
+  </tr>
+  <tr class="evenrow">
+    <td>910</td>
+    <td>estpsumm-handle10</td>
+    <td><a href="00-cross-e.html#estpsumm-handle10"><small>X</small></a></td>
+    <td>Handling charge 10</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 10</td>
+  </tr>
+  <tr class="oddrow">
+    <td>920</td>
+    <td>estpsumm-handle11</td>
+    <td><a href="00-cross-e.html#estpsumm-handle11"><small>X</small></a></td>
+    <td>Handling charge 11</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 11</td>
+  </tr>
+  <tr class="evenrow">
+    <td>930</td>
+    <td>estpsumm-handle12</td>
+    <td><a href="00-cross-e.html#estpsumm-handle12"><small>X</small></a></td>
+    <td>Handling charge 12</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 12</td>
+  </tr>
+  <tr class="oddrow">
+    <td>940</td>
+    <td>estpsumm-handle13</td>
+    <td><a href="00-cross-e.html#estpsumm-handle13"><small>X</small></a></td>
+    <td>Handling charge 13</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 13</td>
+  </tr>
+  <tr class="evenrow">
+    <td>950</td>
+    <td>estpsumm-handle14</td>
+    <td><a href="00-cross-e.html#estpsumm-handle14"><small>X</small></a></td>
+    <td>Handling charge 14</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 14</td>
+  </tr>
+  <tr class="oddrow">
+    <td>960</td>
+    <td>estpsumm-handle15</td>
+    <td><a href="00-cross-e.html#estpsumm-handle15"><small>X</small></a></td>
+    <td>Handling charge 15</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 15</td>
+  </tr>
+  <tr class="evenrow">
+    <td>970</td>
+    <td>estpsumm-handle16</td>
+    <td><a href="00-cross-e.html#estpsumm-handle16"><small>X</small></a></td>
+    <td>Handling charge 16</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 16</td>
+  </tr>
+  <tr class="oddrow">
+    <td>980</td>
+    <td>estpsumm-handle17</td>
+    <td><a href="00-cross-e.html#estpsumm-handle17"><small>X</small></a></td>
+    <td>Handling charge 17</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 17</td>
+  </tr>
+  <tr class="evenrow">
+    <td>990</td>
+    <td>estpsumm-handle18</td>
+    <td><a href="00-cross-e.html#estpsumm-handle18"><small>X</small></a></td>
+    <td>Handling charge 18</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 18</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1000</td>
+    <td>estpsumm-handle19</td>
+    <td><a href="00-cross-e.html#estpsumm-handle19"><small>X</small></a></td>
+    <td>Handling charge 19</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 19</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1010</td>
+    <td>estpsumm-handle20</td>
+    <td><a href="00-cross-e.html#estpsumm-handle20"><small>X</small></a></td>
+    <td>Handling charge 20</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material handling charge sub total 20</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1020</td>
+    <td>estpsumm-manu-oh-val</td>
+    <td><a href="00-cross-e.html#estpsumm-manu-oh-val"><small>X</small></a></td>
+    <td>Manufacturing overhead</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Manufacturing overhead</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1030</td>
+    <td>estpsumm-non-manu-oh-val</td>
+    <td><a href="00-cross-e.html#estpsumm-non-manu-oh-val"><small>X</small></a></td>
+    <td>Non-manufacturing overhead</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Non-manufacturing overhead</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1180</td>
+    <td>estpsumm-wc-markup-mr</td>
+    <td><a href="00-cross-e.html#estpsumm-wc-markup-mr"><small>X</small></a></td>
+    <td>WC Markup MR Value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: WC Markup MR Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1190</td>
+    <td>estpsumm-wc-markup-run</td>
+    <td><a href="00-cross-e.html#estpsumm-wc-markup-run"><small>X</small></a></td>
+    <td>WC Markup RUN Value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: WC Markup RUN Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1200</td>
+    <td>estpsumm-wc-markup-val</td>
+    <td><a href="00-cross-e.html#estpsumm-wc-markup-val"><small>X</small></a></td>
+    <td>WC Markup Value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: WC Markup Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1210</td>
+    <td>estpsumm-fixed-labour-handle</td>
+    <td><a href="00-cross-e.html#estpsumm-fixed-labour-handle"><small>X</small></a></td>
+    <td>Fixed labour handling charge</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Fixed Labour handling charge</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1220</td>
+    <td>estpsumm-fixed-labour-mr</td>
+    <td><a href="00-cross-e.html#estpsumm-fixed-labour-mr"><small>X</small></a></td>
+    <td>Fixed labour MR value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Fixed Labour MR Value </td>
+  </tr>
+  <tr class="evenrow">
+    <td>1230</td>
+    <td>estpsumm-fixed-labour-run</td>
+    <td><a href="00-cross-e.html#estpsumm-fixed-labour-run"><small>X</small></a></td>
+    <td>Fixed labour RUN value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Fixed Labour RUN Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1240</td>
+    <td>estpsumm-fixed-labour-val</td>
+    <td><a href="00-cross-e.html#estpsumm-fixed-labour-val"><small>X</small></a></td>
+    <td>Fixed labour value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Fixed Labour Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1250</td>
+    <td>estpsumm-mat-markup-handle</td>
+    <td><a href="00-cross-e.html#estpsumm-mat-markup-handle"><small>X</small></a></td>
+    <td>Material markup handling charge</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material Markup handling charge</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1260</td>
+    <td>estpsumm-mat-markup-mr</td>
+    <td><a href="00-cross-e.html#estpsumm-mat-markup-mr"><small>X</small></a></td>
+    <td>Material markup MR value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material Markup MR Value </td>
+  </tr>
+  <tr class="evenrow">
+    <td>1270</td>
+    <td>estpsumm-mat-markup-run</td>
+    <td><a href="00-cross-e.html#estpsumm-mat-markup-run"><small>X</small></a></td>
+    <td>Material markup RUN value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material Markup RUN Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1280</td>
+    <td>estpsumm-mat-markup-val</td>
+    <td><a href="00-cross-e.html#estpsumm-mat-markup-val"><small>X</small></a></td>
+    <td>Material markup value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material Markup Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1290</td>
+    <td>estpsumm-wc-markup-handle</td>
+    <td><a href="00-cross-e.html#estpsumm-wc-markup-handle"><small>X</small></a></td>
+    <td>WC Markup handling charge</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: WC Markup handling charge</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1300</td>
+    <td>estpsumm-order-charge</td>
+    <td><a href="00-cross-e.html#estpsumm-order-charge"><small>X</small></a></td>
+    <td>Order charge</td>
+    <td>decimal-2</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Order charge</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>estpsumm-index1</td>
+    <td>P       </td>
+    <td>estpsumm-seq (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>estpsumm-cost-rate (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>estpsumm-profile (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>estpsumm-index2</td>
+    <td>        </td>
+    <td>estpsumm-seq (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 11-4-2016 13:05</small></i></td></tr>
+</table>
+</body>
+</html>

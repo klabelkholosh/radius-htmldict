@@ -1,0 +1,181 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<link rel="stylesheet" type="text/css" href="visio.css"/>
+<title>
+Radius 16.1
+</title>
+<script type="text/javascript" language="javascript">
+function UpdateTooltip(){};
+function OnShapeClick(){};
+</script>
+
+<script src="jpg_1.js" type="text/javascript" language="javascript"></script>
+<script type="text/javascript" language="javascript">
+	if( (parent.isSVG) || 
+		(parent.isVML && parent.vmlSupported) || 
+		(parent.isXAML && parent.isUpLevel)) 
+	{
+		location.replace(parent.g_FileList[parent.g_CurPageIndex].PriImage);
+	}
+</script>
+
+
+<script type="text/javascript" language="javascript">
+var pageID = 24;
+var isUpLevel = parent.isUpLevel;
+var OnShapeClick = null;
+if (!parent.isMac)
+{
+	OnShapeClick = parent.OnShapeClick;
+}
+
+var OnShapeKey = parent.OnShapeKey;
+var UpdateTooltip = parent.UpdateTooltip;
+var clickMenu = parent.clickMenu;
+var toggleMenuDiv = parent.toggleMenuDiv;
+var toggleMenuLink = parent.toggleMenuLink;
+var GoToPage = parent.GoToPage;
+
+
+if (parent.isUpLevel)
+{
+
+	if (parent.g_FirstPageToLoad != null && parent.g_FirstPageToLoad.length > 0)
+	{
+		if (parent.g_FileList[parent.g_CurPageIndex].PageID != pageID)
+		{
+			var fileEntry = parent.g_FileList[parent.g_CurPageIndex];
+			var fileToLoad = fileToLoad = fileEntry.PriImage;
+			if (fileEntry.SecImage.length > 0)
+			{
+				fileToLoad = fileEntry.SecImage;
+			}
+
+			location.replace(fileToLoad);
+		}
+
+		parent.g_FirstPageToLoad = null;
+	}
+
+
+	var viewMgr = new parent.CViewMgr();
+	parent.viewMgr = viewMgr;
+
+	viewMgr.SupportsDetails = true;
+	viewMgr.SupportsSearch = true;
+
+	viewMgr.put_Location = ViewMgrSetRasterLocation;
+	viewMgr.visBBoxLeft = 0.675894;
+	viewMgr.visBBoxRight = 41.093896;
+	viewMgr.visBBoxBottom = 0.615526;
+	viewMgr.visBBoxTop = 22.063600;
+	viewMgr.highlightDiv = null;
+}
+
+function load ()
+{
+	if(isUpLevel)
+	{
+		arrowdiv.innerHTML = '<img id="arrowgif" alt="Shows the location of the selected shape" src="arrow.gif"/>';
+
+		var pageIndex = parent.PageIndexFromID (pageID);
+		parent.CurPageUpdate (pageIndex);
+	}
+}
+
+function unload()
+{
+	if(isUpLevel)
+	{
+		viewMgr = null;
+		parent.viewMgr = null;
+	}
+}
+
+window.onload = load;
+window.onunload = unload;
+document.onclick = clickMenu;
+
+</script>
+<style type="text/css"> 
+body {
+	background:url(foo) fixed;
+	padding: 10px;
+}
+div.banner {
+	position: fixed;
+	_position: absolute;
+	top: 0;
+	left: 0;
+	_top: expression(eval(document.body.scrollTop));
+	_left: expression(eval(document.body.scrollLeft));
+	width: 100%;
+	_width: expression(eval(document.body.clientWidth));
+	margin: 0;
+	padding: 3px;
+	padding-left: 6px;
+	background:lime;
+	background-color: #FFFFC6;
+	font: 11px tahoma,arial,serif;
+	border-bottom: 2px ridge #FFFFC6;
+}
+</style>
+</head>
+
+<body class="pageView" bgcolor="#FFFFFF" style="margin: 0px">
+
+
+
+<div id="arrowdiv" style="position:absolute;top:0;left:0;visibility:hidden;z-index:5">
+</div>
+
+<div id="menu1" onclick="clickMenu()" class="hlMenu">
+</div>
+<DIV id="RasterDiv" style="margin:10px">
+
+<center>
+  <IMG id="ConvertedImage" SRC="jpg_23.jpg" ALT="Shipping Requirements, Shipping and Billing" name=RasterImage BORDER="0" USEMAP="#visImageMap">
+</center>
+
+<MAP NAME="visImageMap">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/billbillline.html" target="_blank" COORDS="1676,609,1676,718,1684,718,1684,609,1676,609" onmouseover="UpdateTooltip(this,24,64,event)" onfocus="UpdateTooltip(this,24,64,event)" onclick="return OnShapeClick(24,64,event);" onkeyup="OnShapeKey(24,64,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/billbillline.html" target="_blank" COORDS="1733,609,1733,596,1628,596,1628,609,1628,718,1733,718,1733,609" onmouseover="UpdateTooltip(this,24,64,event)" onfocus="UpdateTooltip(this,24,64,event)" onclick="return OnShapeClick(24,64,event);" onkeyup="OnShapeKey(24,64,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/billbill.html" target="_blank" COORDS="1750,474,1750,559,1758,559,1758,474,1750,474" onmouseover="UpdateTooltip(this,24,61,event)" onfocus="UpdateTooltip(this,24,61,event)" onclick="return OnShapeClick(24,61,event);" onkeyup="OnShapeKey(24,61,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/billbill.html" target="_blank" COORDS="1795,474,1795,461,1699,461,1699,474,1699,559,1795,559,1795,474" onmouseover="UpdateTooltip(this,24,61,event)" onfocus="UpdateTooltip(this,24,61,event)" onclick="return OnShapeClick(24,61,event);" onkeyup="OnShapeKey(24,61,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/itemitemdhtl.html" target="_blank" COORDS="1365,760,1365,1019,1373,1019,1373,760,1365,760" onmouseover="UpdateTooltip(this,24,56,event)" onfocus="UpdateTooltip(this,24,56,event)" onclick="return OnShapeClick(24,56,event);" onkeyup="OnShapeKey(24,56,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/itemitemdhtl.html" target="_blank" COORDS="1435,760,1435,747,1189,747,1189,760,1189,1019,1435,1019,1435,760" onmouseover="UpdateTooltip(this,24,56,event)" onfocus="UpdateTooltip(this,24,56,event)" onclick="return OnShapeClick(24,56,event);" onkeyup="OnShapeKey(24,56,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/billbillcode.html" target="_blank" COORDS="1607,768,1607,805,1615,805,1615,768,1607,768" onmouseover="UpdateTooltip(this,24,52,event)" onfocus="UpdateTooltip(this,24,52,event)" onclick="return OnShapeClick(24,52,event);" onkeyup="OnShapeKey(24,52,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/billbillcode.html" target="_blank" COORDS="1657,768,1657,755,1561,755,1561,768,1561,805,1657,805,1657,768" onmouseover="UpdateTooltip(this,24,52,event)" onfocus="UpdateTooltip(this,24,52,event)" onclick="return OnShapeClick(24,52,event);" onkeyup="OnShapeKey(24,52,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/billreqdet.html" target="_blank" COORDS="1867,768,1867,869,1875,869,1875,768,1867,768" onmouseover="UpdateTooltip(this,24,48,event)" onfocus="UpdateTooltip(this,24,48,event)" onclick="return OnShapeClick(24,48,event);" onkeyup="OnShapeKey(24,48,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/billreqdet.html" target="_blank" COORDS="1921,768,1921,755,1833,755,1833,768,1833,869,1921,869,1921,768" onmouseover="UpdateTooltip(this,24,48,event)" onfocus="UpdateTooltip(this,24,48,event)" onclick="return OnShapeClick(24,48,event);" onkeyup="OnShapeKey(24,48,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/billbillreq.html" target="_blank" COORDS="1525,546,1525,718,1533,718,1533,546,1525,546" onmouseover="UpdateTooltip(this,24,45,event)" onfocus="UpdateTooltip(this,24,45,event)" onclick="return OnShapeClick(24,45,event);" onkeyup="OnShapeKey(24,45,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/billbillreq.html" target="_blank" COORDS="1591,546,1591,533,1428,533,1428,546,1428,718,1591,718,1591,546" onmouseover="UpdateTooltip(this,24,45,event)" onfocus="UpdateTooltip(this,24,45,event)" onclick="return OnShapeClick(24,45,event);" onkeyup="OnShapeKey(24,45,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/sordverhis.html" target="_blank" COORDS="507,125,507,186,515,186,515,125,507,125" onmouseover="UpdateTooltip(this,24,40,event)" onfocus="UpdateTooltip(this,24,40,event)" onclick="return OnShapeClick(24,40,event);" onkeyup="OnShapeKey(24,40,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/sordverhis.html" target="_blank" COORDS="560,125,560,112,471,112,471,125,471,186,560,186,560,125" onmouseover="UpdateTooltip(this,24,40,event)" onfocus="UpdateTooltip(this,24,40,event)" onclick="return OnShapeClick(24,40,event);" onkeyup="OnShapeKey(24,40,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/sordsordln.html" target="_blank" COORDS="1133,546,1133,718,1141,718,1141,546,1133,546" onmouseover="UpdateTooltip(this,24,36,event)" onfocus="UpdateTooltip(this,24,36,event)" onclick="return OnShapeClick(24,36,event);" onkeyup="OnShapeKey(24,36,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/sordsordln.html" target="_blank" COORDS="1211,546,1211,533,1018,533,1018,546,1018,718,1211,718,1211,546" onmouseover="UpdateTooltip(this,24,36,event)" onfocus="UpdateTooltip(this,24,36,event)" onclick="return OnShapeClick(24,36,event);" onkeyup="OnShapeKey(24,36,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/shipsplnea.html" target="_blank" COORDS="794,474,794,535,802,535,802,474,794,474" onmouseover="UpdateTooltip(this,24,32,event)" onfocus="UpdateTooltip(this,24,32,event)" onclick="return OnShapeClick(24,32,event);" onkeyup="OnShapeKey(24,32,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/shipsplnea.html" target="_blank" COORDS="851,474,851,461,773,461,773,474,773,535,851,535,851,474" onmouseover="UpdateTooltip(this,24,32,event)" onfocus="UpdateTooltip(this,24,32,event)" onclick="return OnShapeClick(24,32,event);" onkeyup="OnShapeKey(24,32,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/shipshprqp.html" target="_blank" COORDS="923,474,923,551,931,551,931,474,923,474" onmouseover="UpdateTooltip(this,24,28,event)" onfocus="UpdateTooltip(this,24,28,event)" onclick="return OnShapeClick(24,28,event);" onkeyup="OnShapeKey(24,28,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/shipshprqp.html" target="_blank" COORDS="981,474,981,461,889,461,889,474,889,551,981,551,981,474" onmouseover="UpdateTooltip(this,24,28,event)" onfocus="UpdateTooltip(this,24,28,event)" onclick="return OnShapeClick(24,28,event);" onkeyup="OnShapeKey(24,28,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/shipshprql.html" target="_blank" COORDS="747,315,747,424,755,424,755,315,747,315" onmouseover="UpdateTooltip(this,24,24,event)" onfocus="UpdateTooltip(this,24,24,event)" onclick="return OnShapeClick(24,24,event);" onkeyup="OnShapeKey(24,24,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/shipshprql.html" target="_blank" COORDS="817,315,817,302,692,302,692,315,692,424,817,424,817,315" onmouseover="UpdateTooltip(this,24,24,event)" onfocus="UpdateTooltip(this,24,24,event)" onclick="return OnShapeClick(24,24,event);" onkeyup="OnShapeKey(24,24,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/shipshpreq.html" target="_blank" COORDS="683,125,683,265,691,265,691,125,683,125" onmouseover="UpdateTooltip(this,24,20,event)" onfocus="UpdateTooltip(this,24,20,event)" onclick="return OnShapeClick(24,20,event);" onkeyup="OnShapeKey(24,20,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/shipshpreq.html" target="_blank" COORDS="754,125,754,112,592,112,592,125,592,265,754,265,754,125" onmouseover="UpdateTooltip(this,24,20,event)" onfocus="UpdateTooltip(this,24,20,event)" onclick="return OnShapeClick(24,20,event);" onkeyup="OnShapeKey(24,20,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/systtrnsty.html" target="_blank" COORDS="76,125,76,138,84,138,84,125,76,125" onmouseover="UpdateTooltip(this,24,16,event)" onfocus="UpdateTooltip(this,24,16,event)" onclick="return OnShapeClick(24,16,event);" onkeyup="OnShapeKey(24,16,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/systtrnsty.html" target="_blank" COORDS="126,125,126,112,65,112,65,125,65,138,126,138,126,125" onmouseover="UpdateTooltip(this,24,16,event)" onfocus="UpdateTooltip(this,24,16,event)" onclick="return OnShapeClick(24,16,event);" onkeyup="OnShapeKey(24,16,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/systtrnsmd.html" target="_blank" COORDS="272,125,272,146,280,146,280,125,272,125" onmouseover="UpdateTooltip(this,24,12,event)" onfocus="UpdateTooltip(this,24,12,event)" onclick="return OnShapeClick(24,12,event);" onkeyup="OnShapeKey(24,12,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/systtrnsmd.html" target="_blank" COORDS="325,125,325,112,261,112,261,125,261,146,325,146,325,125" onmouseover="UpdateTooltip(this,24,12,event)" onfocus="UpdateTooltip(this,24,12,event)" onclick="return OnShapeClick(24,12,event);" onkeyup="OnShapeKey(24,12,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/compcarrier.html" target="_blank" COORDS="394,125,394,154,402,154,402,125,394,125" onmouseover="UpdateTooltip(this,24,8,event)" onfocus="UpdateTooltip(this,24,8,event)" onclick="return OnShapeClick(24,8,event);" onkeyup="OnShapeKey(24,8,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/compcarrier.html" target="_blank" COORDS="439,125,439,112,362,112,362,125,362,154,439,154,439,125" onmouseover="UpdateTooltip(this,24,8,event)" onfocus="UpdateTooltip(this,24,8,event)" onclick="return OnShapeClick(24,8,event);" onkeyup="OnShapeKey(24,8,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/systdeltrm.html" target="_blank" COORDS="174,125,174,146,182,146,182,125,174,125" onmouseover="UpdateTooltip(this,24,4,event)" onfocus="UpdateTooltip(this,24,4,event)" onclick="return OnShapeClick(24,4,event);" onkeyup="OnShapeKey(24,4,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/systdeltrm.html" target="_blank" COORDS="223,125,223,112,163,112,163,125,163,146,223,146,223,125" onmouseover="UpdateTooltip(this,24,4,event)" onfocus="UpdateTooltip(this,24,4,event)" onclick="return OnShapeClick(24,4,event);" onkeyup="OnShapeKey(24,4,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/shipdtlbol.html" target="_blank" COORDS="33,13,33,74,41,74,41,13,33,13" onmouseover="UpdateTooltip(this,24,1,event)" onfocus="UpdateTooltip(this,24,1,event)" onclick="return OnShapeClick(24,1,event);" onkeyup="OnShapeKey(24,1,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/shipdtlbol.html" target="_blank" COORDS="92,13,92,0,0,0,0,13,0,74,92,74,92,13" onmouseover="UpdateTooltip(this,24,1,event)" onfocus="UpdateTooltip(this,24,1,event)" onclick="return OnShapeClick(24,1,event);" onkeyup="OnShapeKey(24,1,event);">
+</MAP>
+
+
+</DIV>
+</body>
+</html>

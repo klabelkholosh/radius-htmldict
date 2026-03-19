@@ -1,0 +1,580 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_VatRate</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="userussupd.html">PV_UserSupplyDemand</a></td>
+    <td class="navbar" style="width:20%;">  <a href="sordverhis.html">PV_VersionHistory</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_VatRate</h1>
+<p>VAT Rates</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Small</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> compvatrate      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>CanadianTaxCode</td>
+    <td><a href="00-cross-c.html#CanadianTaxCode"><small>X</small></a></td>
+    <td>Canadian code</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Not Canadian
+1 = Canadian</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>CanadianTaxType</td>
+    <td><a href="00-cross-c.html#CanadianTaxType"><small>X</small></a></td>
+    <td>Canadian tax type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 =  Not Canadian
+1 = GST tax code
+2 = PST tax code
+3 = HST tax code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>CumulativeTax</td>
+    <td><a href="00-cross-c.html#CumulativeTax"><small>X</small></a></td>
+    <td>Is PST cumulative?</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is PST Cumulative":T99<br>D: Is PST cumulative?</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>GSTCode</td>
+    <td><a href="00-cross-g.html#GSTCode"><small>X</small></a></td>
+    <td>GST code</td>
+    <td>character</td>
+    <td>X</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "GST Code":T99<br>D: Goods and services tax code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>GSTIndicator</td>
+    <td><a href="00-cross-g.html#GSTIndicator"><small>X</small></a></td>
+    <td>Does GST Apply?</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Does GST Apply":T99<br>D: Does GST Apply</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>oaGSTCode</td>
+    <td><a href="00-cross-o.html#oaGSTCode"><small>X</small></a></td>
+    <td>GST code</td>
+    <td>character</td>
+    <td>X</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "GST Code":T99<br>D: Open Accounts goods and services tax code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>oaVATCode</td>
+    <td><a href="00-cross-o.html#oaVATCode"><small>X</small></a></td>
+    <td>Open accounts tax code</td>
+    <td>character</td>
+    <td>X(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Open Account Tax Code":T99
+<br>D: Open Accounts Tax Code X-Reference</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>OST_OnlineTaxCalculation</td>
+    <td><a href="00-cross-o.html#OST_OnlineTaxCalculation"><small>X</small></a></td>
+    <td>Use online tax calculation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Enable or Disable online tax calculation usage":T99<br>D: 0 = No, 1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>PLVATGLCode</td>
+    <td><a href="00-cross-p.html#PLVATGLCode"><small>X</small></a></td>
+    <td>AP VAT G/L code</td>
+    <td>character</td>
+    <td>X(35)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Accounts Payable VAT G/L Code":T99<br>D: Purchase Ledger VAT General Ledger Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>SAPTaxCode</td>
+    <td><a href="00-cross-s.html#SAPTaxCode"><small>X</small></a></td>
+    <td>SAP tax code</td>
+    <td>character</td>
+    <td>X(2)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "SAP Tax Code":T99<br>D: SAP Tax Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>SLVATGLCode</td>
+    <td><a href="00-cross-s.html#SLVATGLCode"><small>X</small></a></td>
+    <td>AR VAT G/L code</td>
+    <td>character</td>
+    <td>X(35)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Accounts Receivable VAT G/L Code":T99<br>D: Sales Ledger VAT General Ledger Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>320</td>
+    <td>TaxTypeCredit</td>
+    <td><a href="00-cross-t.html#TaxTypeCredit"><small>X</small></a></td>
+    <td>Proof of tax type (Credits)</td>
+    <td>character</td>
+    <td>x(2)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Proof of Tax Type code which forms characters 10 and 11 of the NCF invoice number":T99<br>D: Proof of Tax Type code which forms characters 10 and 11 of the NCF invoice number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>310</td>
+    <td>TaxTypeInvoice</td>
+    <td><a href="00-cross-t.html#TaxTypeInvoice"><small>X</small></a></td>
+    <td>Proof of tax type (Invoices)</td>
+    <td>character</td>
+    <td>x(2)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Proof of Tax Type code which forms characters 10 and 11 of the NCF invoice number":T99<br>D: Proof of Tax Type code which forms characters 10 and 11 of the NCF invoice number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>VATCode</td>
+    <td><a href="00-cross-v.html#VATCode"><small>X</small></a></td>
+    <td>VAT code</td>
+    <td>character</td>
+    <td>X(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "VAT Code":T99<br>D: VAT Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>VATDesc</td>
+    <td><a href="00-cross-v.html#VATDesc"><small>X</small></a></td>
+    <td>Description</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "VAT Description":T99<br>D: VAT Code Description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>VATRate</td>
+    <td><a href="00-cross-v.html#VATRate"><small>X</small></a></td>
+    <td>VAT rate</td>
+    <td>decimal-3</td>
+    <td>&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "VAT Rate":T99<br>D: Vat Rate</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>VATCode</td>
+    <td><a href="00-cross-v.html#VATCode"><small>X</small></a></td>
+    <td>VAT code</td>
+    <td>character</td>
+    <td>X(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "VAT Code":T99<br>D: VAT Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>VATDesc</td>
+    <td><a href="00-cross-v.html#VATDesc"><small>X</small></a></td>
+    <td>Description</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "VAT Description":T99<br>D: VAT Code Description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>VATRate</td>
+    <td><a href="00-cross-v.html#VATRate"><small>X</small></a></td>
+    <td>VAT rate</td>
+    <td>decimal-3</td>
+    <td>&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "VAT Rate":T99<br>D: Vat Rate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>SLVATGLCode</td>
+    <td><a href="00-cross-s.html#SLVATGLCode"><small>X</small></a></td>
+    <td>AR VAT G/L code</td>
+    <td>character</td>
+    <td>X(35)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Accounts Receivable VAT G/L Code":T99<br>D: Sales Ledger VAT General Ledger Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>PLVATGLCode</td>
+    <td><a href="00-cross-p.html#PLVATGLCode"><small>X</small></a></td>
+    <td>AP VAT G/L code</td>
+    <td>character</td>
+    <td>X(35)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Accounts Payable VAT G/L Code":T99<br>D: Purchase Ledger VAT General Ledger Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>SAPTaxCode</td>
+    <td><a href="00-cross-s.html#SAPTaxCode"><small>X</small></a></td>
+    <td>SAP tax code</td>
+    <td>character</td>
+    <td>X(2)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "SAP Tax Code":T99<br>D: SAP Tax Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>oaVATCode</td>
+    <td><a href="00-cross-o.html#oaVATCode"><small>X</small></a></td>
+    <td>Open accounts tax code</td>
+    <td>character</td>
+    <td>X(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Open Account Tax Code":T99
+<br>D: Open Accounts Tax Code X-Reference</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>GSTCode</td>
+    <td><a href="00-cross-g.html#GSTCode"><small>X</small></a></td>
+    <td>GST code</td>
+    <td>character</td>
+    <td>X</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "GST Code":T99<br>D: Goods and services tax code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>oaGSTCode</td>
+    <td><a href="00-cross-o.html#oaGSTCode"><small>X</small></a></td>
+    <td>GST code</td>
+    <td>character</td>
+    <td>X</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "GST Code":T99<br>D: Open Accounts goods and services tax code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>GSTIndicator</td>
+    <td><a href="00-cross-g.html#GSTIndicator"><small>X</small></a></td>
+    <td>Does GST Apply?</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Does GST Apply":T99<br>D: Does GST Apply</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>CumulativeTax</td>
+    <td><a href="00-cross-c.html#CumulativeTax"><small>X</small></a></td>
+    <td>Is PST cumulative?</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is PST Cumulative":T99<br>D: Is PST cumulative?</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>CanadianTaxCode</td>
+    <td><a href="00-cross-c.html#CanadianTaxCode"><small>X</small></a></td>
+    <td>Canadian code</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Not Canadian
+1 = Canadian</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>CanadianTaxType</td>
+    <td><a href="00-cross-c.html#CanadianTaxType"><small>X</small></a></td>
+    <td>Canadian tax type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 =  Not Canadian
+1 = GST tax code
+2 = PST tax code
+3 = HST tax code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>OST_OnlineTaxCalculation</td>
+    <td><a href="00-cross-o.html#OST_OnlineTaxCalculation"><small>X</small></a></td>
+    <td>Use online tax calculation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Enable or Disable online tax calculation usage":T99<br>D: 0 = No, 1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>310</td>
+    <td>TaxTypeInvoice</td>
+    <td><a href="00-cross-t.html#TaxTypeInvoice"><small>X</small></a></td>
+    <td>Proof of tax type (Invoices)</td>
+    <td>character</td>
+    <td>x(2)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Proof of Tax Type code which forms characters 10 and 11 of the NCF invoice number":T99<br>D: Proof of Tax Type code which forms characters 10 and 11 of the NCF invoice number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>320</td>
+    <td>TaxTypeCredit</td>
+    <td><a href="00-cross-t.html#TaxTypeCredit"><small>X</small></a></td>
+    <td>Proof of tax type (Credits)</td>
+    <td>character</td>
+    <td>x(2)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Proof of Tax Type code which forms characters 10 and 11 of the NCF invoice number":T99<br>D: Proof of Tax Type code which forms characters 10 and 11 of the NCF invoice number</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>MainIdx</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>VATCode (+)</td>
+    <td>character</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 10-1-2018 14:32</small></i></td></tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,766 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_CRM_Activity</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="pv_creditcardtxn.html">PV_CreditCardTxn</a></td>
+    <td class="navbar" style="width:20%;">  <a href="crm_crmact.html">PV_CRM_ActType</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_CRM_Activity</h1>
+<p></p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> crm_crmaty      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>ActDate</td>
+    <td><a href="00-cross-a.html#ActDate"><small>X</small></a></td>
+    <td>Activity Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Activity date":T99<br>D: Activity date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>ActDesc</td>
+    <td><a href="00-cross-a.html#ActDesc"><small>X</small></a></td>
+    <td>Description</td>
+    <td>character</td>
+    <td>X(50)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Description of the activity":T99<br>D: Description of the activity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>ActNotes</td>
+    <td><a href="00-cross-a.html#ActNotes"><small>X</small></a></td>
+    <td>Notes</td>
+    <td>character</td>
+    <td>X(1000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Notes regarding this activity":T99<br>D: Notes regarding this activity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>ActNum</td>
+    <td><a href="00-cross-a.html#ActNum"><small>X</small></a></td>
+    <td>Activity number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Activity number":T99<br>D: Activity number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>ActStatus</td>
+    <td><a href="00-cross-a.html#ActStatus"><small>X</small></a></td>
+    <td>Status</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Activity status":T99<br>D: Activity status</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>ActTypeNum</td>
+    <td><a href="00-cross-a.html#ActTypeNum"><small>X</small></a></td>
+    <td>Activity type</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Activity type number":T99<br>D: Activity type number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>CRMGroupCode</td>
+    <td><a href="00-cross-c.html#CRMGroupCode"><small>X</small></a></td>
+    <td>CRM Group</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "CRM Group Code":T99<br>D: CRM group code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>CustCode</td>
+    <td><a href="00-cross-c.html#CustCode"><small>X</small></a></td>
+    <td>Customer</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Customer Code":T99<br>D: Customer code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>CustContacts1</td>
+    <td><a href="00-cross-c.html#CustContacts1"><small>X</small></a></td>
+    <td>Customer Contact 1</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Customer contact":T99<br>D: First of upto six customer contacts attached to this activity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>CustContacts2</td>
+    <td><a href="00-cross-c.html#CustContacts2"><small>X</small></a></td>
+    <td>Customer Contact 2</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Customer contact":T99<br>D: Second of upto six customer contacts attached to this activity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>CustContacts3</td>
+    <td><a href="00-cross-c.html#CustContacts3"><small>X</small></a></td>
+    <td>Customer Contact 3</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Customer contact":T99<br>D: Third of upto six customer contacts attached to this activity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>CustContacts4</td>
+    <td><a href="00-cross-c.html#CustContacts4"><small>X</small></a></td>
+    <td>Customer Contact 4</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Customer contact":T99<br>D: Fourth of upto six customer contacts attached to this activity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>CustContacts5</td>
+    <td><a href="00-cross-c.html#CustContacts5"><small>X</small></a></td>
+    <td>Customer Contact 5</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Customer contact":T99<br>D: Fifth of upto six customer contacts attached to this activity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>CustContacts6</td>
+    <td><a href="00-cross-c.html#CustContacts6"><small>X</small></a></td>
+    <td>Customer Contact 6</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Customer contact":T99<br>D: Sixth of upto six customer contacts attached to this activity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>OppNum</td>
+    <td><a href="00-cross-o.html#OppNum"><small>X</small></a></td>
+    <td>Opportunity</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Opportunity number":T99<br>D: Opportunity number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>OurContacts1</td>
+    <td><a href="00-cross-o.html#OurContacts1"><small>X</small></a></td>
+    <td>Our Contact 1</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Our contact":T99<br>D: First of upto six members of our staff attached to this activity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>OurContacts2</td>
+    <td><a href="00-cross-o.html#OurContacts2"><small>X</small></a></td>
+    <td>Our Contact 2</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Our contact":T99<br>D: Second of upto six members of our staff attached to this activity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>OurContacts3</td>
+    <td><a href="00-cross-o.html#OurContacts3"><small>X</small></a></td>
+    <td>Our Contact 3</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Our contact":T99<br>D: Third of upto six members of our staff attached to this activity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>OurContacts4</td>
+    <td><a href="00-cross-o.html#OurContacts4"><small>X</small></a></td>
+    <td>Our Contact 4</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Our contact":T99<br>D: Fourth of upto six members of our staff attached to this activity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>OurContacts5</td>
+    <td><a href="00-cross-o.html#OurContacts5"><small>X</small></a></td>
+    <td>Our Contact 5</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Our contact":T99<br>D: Fifth of upto six members of our staff attached to this activity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>OurContacts6</td>
+    <td><a href="00-cross-o.html#OurContacts6"><small>X</small></a></td>
+    <td>Our Contact 6</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Our contact":T99<br>D: Sixth of upto six members of our staff attached to this activity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>ActNum</td>
+    <td><a href="00-cross-a.html#ActNum"><small>X</small></a></td>
+    <td>Activity number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Activity number":T99<br>D: Activity number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>ActDesc</td>
+    <td><a href="00-cross-a.html#ActDesc"><small>X</small></a></td>
+    <td>Description</td>
+    <td>character</td>
+    <td>X(50)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Description of the activity":T99<br>D: Description of the activity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>CustCode</td>
+    <td><a href="00-cross-c.html#CustCode"><small>X</small></a></td>
+    <td>Customer</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Customer Code":T99<br>D: Customer code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>ActDate</td>
+    <td><a href="00-cross-a.html#ActDate"><small>X</small></a></td>
+    <td>Activity Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Activity date":T99<br>D: Activity date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>ActStatus</td>
+    <td><a href="00-cross-a.html#ActStatus"><small>X</small></a></td>
+    <td>Status</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Activity status":T99<br>D: Activity status</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>ActTypeNum</td>
+    <td><a href="00-cross-a.html#ActTypeNum"><small>X</small></a></td>
+    <td>Activity type</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Activity type number":T99<br>D: Activity type number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>OppNum</td>
+    <td><a href="00-cross-o.html#OppNum"><small>X</small></a></td>
+    <td>Opportunity</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Opportunity number":T99<br>D: Opportunity number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>ActNotes</td>
+    <td><a href="00-cross-a.html#ActNotes"><small>X</small></a></td>
+    <td>Notes</td>
+    <td>character</td>
+    <td>X(1000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Notes regarding this activity":T99<br>D: Notes regarding this activity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>OurContacts1</td>
+    <td><a href="00-cross-o.html#OurContacts1"><small>X</small></a></td>
+    <td>Our Contact 1</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Our contact":T99<br>D: First of upto six members of our staff attached to this activity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>OurContacts2</td>
+    <td><a href="00-cross-o.html#OurContacts2"><small>X</small></a></td>
+    <td>Our Contact 2</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Our contact":T99<br>D: Second of upto six members of our staff attached to this activity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>OurContacts3</td>
+    <td><a href="00-cross-o.html#OurContacts3"><small>X</small></a></td>
+    <td>Our Contact 3</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Our contact":T99<br>D: Third of upto six members of our staff attached to this activity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>OurContacts4</td>
+    <td><a href="00-cross-o.html#OurContacts4"><small>X</small></a></td>
+    <td>Our Contact 4</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Our contact":T99<br>D: Fourth of upto six members of our staff attached to this activity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>OurContacts5</td>
+    <td><a href="00-cross-o.html#OurContacts5"><small>X</small></a></td>
+    <td>Our Contact 5</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Our contact":T99<br>D: Fifth of upto six members of our staff attached to this activity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>OurContacts6</td>
+    <td><a href="00-cross-o.html#OurContacts6"><small>X</small></a></td>
+    <td>Our Contact 6</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Our contact":T99<br>D: Sixth of upto six members of our staff attached to this activity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>CustContacts1</td>
+    <td><a href="00-cross-c.html#CustContacts1"><small>X</small></a></td>
+    <td>Customer Contact 1</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Customer contact":T99<br>D: First of upto six customer contacts attached to this activity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>CustContacts2</td>
+    <td><a href="00-cross-c.html#CustContacts2"><small>X</small></a></td>
+    <td>Customer Contact 2</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Customer contact":T99<br>D: Second of upto six customer contacts attached to this activity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>CustContacts3</td>
+    <td><a href="00-cross-c.html#CustContacts3"><small>X</small></a></td>
+    <td>Customer Contact 3</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Customer contact":T99<br>D: Third of upto six customer contacts attached to this activity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>CustContacts4</td>
+    <td><a href="00-cross-c.html#CustContacts4"><small>X</small></a></td>
+    <td>Customer Contact 4</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Customer contact":T99<br>D: Fourth of upto six customer contacts attached to this activity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>CustContacts5</td>
+    <td><a href="00-cross-c.html#CustContacts5"><small>X</small></a></td>
+    <td>Customer Contact 5</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Customer contact":T99<br>D: Fifth of upto six customer contacts attached to this activity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>CustContacts6</td>
+    <td><a href="00-cross-c.html#CustContacts6"><small>X</small></a></td>
+    <td>Customer Contact 6</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Customer contact":T99<br>D: Sixth of upto six customer contacts attached to this activity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>CRMGroupCode</td>
+    <td><a href="00-cross-c.html#CRMGroupCode"><small>X</small></a></td>
+    <td>CRM Group</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "CRM Group Code":T99<br>D: CRM group code</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>MainIdx</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>CustCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ActNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>ActDateIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ActDate (+)</td>
+    <td>date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>CustCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>CRMGroup</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>CRMGroupCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ActDate (+)</td>
+    <td>date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>CustCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>CutDateIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>CustCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ActDate (-)</td>
+    <td>date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>OppDateIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>OppNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ActDate (-)</td>
+    <td>date</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 11-4-2016 13:05</small></i></td></tr>
+</table>
+</body>
+</html>

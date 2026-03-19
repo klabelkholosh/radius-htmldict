@@ -1,0 +1,3160 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_HHOptions</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="emonhapems.html">PV_HapEmission</a></td>
+    <td class="navbar" style="width:20%;">  <a href="comphhrasn.html">PV_HHRecoverAsnRec</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_HHOptions</h1>
+<p>Options and parameters relating to handheld processing and label printing.</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Small</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> comphhopts      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>1050</td>
+    <td>CheckDigitReqOnPickScan</td>
+    <td><a href="00-cross-c.html#CheckDigitReqOnPickScan"><small>X</small></a></td>
+    <td>Check digit required for picking</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Check digit required for picking
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>HHASNRecAllowDupRef</td>
+    <td><a href="00-cross-h.html#HHASNRecAllowDupRef"><small>X</small></a></td>
+    <td>Allow duplicate receipt reference</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Are duplicate receipt references allowed?":T99<br>D: 0 = No (Cannot continue)
+1 = Warn (with option to continue or cancel)
+2 = Yes (continues without warning)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>HHASNRecAllowMultiple</td>
+    <td><a href="00-cross-h.html#HHASNRecAllowMultiple"><small>X</small></a></td>
+    <td>Allow multiple materials</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Do not allow multiple materials per batch
+1 = Allow multiple materials per batch with warning
+2 = Allow multiple materials per batch with no warning</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>HHASNRecAllowQtyOverride</td>
+    <td><a href="00-cross-h.html#HHASNRecAllowQtyOverride"><small>X</small></a></td>
+    <td>Allow quantity override</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Allow inventory quantity entered on ASN line to be overriden at receipt time?":T99<br>D: Allow inventory quantity (as entered on ASN line) to be overriden at receipt time?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>HHASNRecAutoGenRef</td>
+    <td><a href="00-cross-h.html#HHASNRecAutoGenRef"><small>X</small></a></td>
+    <td>Auto generate receipt reference</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is receipt reference auto generated?":T99<br>D: 0 = Never (Must be entered)
+1 = Optional (Can be entered or F3 pressed to generate new ref)
+2 = Always (Auto generated at update time)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>HHASNRecAutoSelect</td>
+    <td><a href="00-cross-h.html#HHASNRecAutoSelect"><small>X</small></a></td>
+    <td>Auto select inventory into batch</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto select into batch?":T99<br>D: 0 = No (defaults to blank)
+1 = Yes, but show any warnings
+2 = Yes, no warnings</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>HHASNRecInvLabNumberOf</td>
+    <td><a href="00-cross-h.html#HHASNRecInvLabNumberOf"><small>X</small></a></td>
+    <td>Number of inventory labels</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of inventory labels required":T99<br>D: 1 - 99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>HHASNRecInvLabPrinter</td>
+    <td><a href="00-cross-h.html#HHASNRecInvLabPrinter"><small>X</small></a></td>
+    <td>Inventory Label Printer</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Printer code of inventory label printer":T99<br>D: Printer code of inventory label printer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>HHASNRecInvLabRequired</td>
+    <td><a href="00-cross-h.html#HHASNRecInvLabRequired"><small>X</small></a></td>
+    <td>Inventory label required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is an inventory label to be printed?":T99<br>D: 0 = Never
+1 = Ask
+2 = Always</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>HHASNRecPreSelectLoc</td>
+    <td><a href="00-cross-h.html#HHASNRecPreSelectLoc"><small>X</small></a></td>
+    <td>Pre-select location</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is the location to be selected before transaction details":T99<br>D: 0 = No
+1 = Yes, with override
+2 = Yes, without override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>HHASNRecQuarantined</td>
+    <td><a href="00-cross-h.html#HHASNRecQuarantined"><small>X</small></a></td>
+    <td>Quarantine Inventory</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is received inventory to be quarantined?":T99<br>D: 0 = Never quarantine
+1 = Ask
+2 = Always quarantine</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1230</td>
+    <td>HHASNRecQuarEntry</td>
+    <td><a href="00-cross-h.html#HHASNRecQuarEntry"><small>X</small></a></td>
+    <td>Quarantine entry</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is quarantine field enabled for entry?":T99<br>D: Is quarantine field enabled for entry?
+0 = Use warehouse setting
+1 = Disabled, set to No
+2 = Disabled, set to Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>HHASNRecRecoveryHours</td>
+    <td><a href="00-cross-h.html#HHASNRecRecoveryHours"><small>X</small></a></td>
+    <td>Incomplete session recovery time limit</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Recovery of a crashed session can only take place within x hours of the crashed session.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>HHBinCodeLength</td>
+    <td><a href="00-cross-h.html#HHBinCodeLength"><small>X</small></a></td>
+    <td>Bin code length</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Bin code length":T99<br>D: Bin Code Length</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>HHBinCodePosition</td>
+    <td><a href="00-cross-h.html#HHBinCodePosition"><small>X</small></a></td>
+    <td>Bin code position</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Bin code position":T99<br>D: Bin Code Position</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>HHDefaultMessageTimeout</td>
+    <td><a href="00-cross-h.html#HHDefaultMessageTimeout"><small>X</small></a></td>
+    <td>Message timeout (secs)</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default message timout interval in seconds (99 = no timeout)":T99<br>D: Some messages are programmed to timeout if not acknowledged after a certain interval.  This parameter determines that interval in seconds.  99 disables the timeout facility.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>710</td>
+    <td>HHInvCountAutoConfirm</td>
+    <td><a href="00-cross-h.html#HHInvCountAutoConfirm"><small>X</small></a></td>
+    <td>Auto confirm inventory count</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto confirm picked inventory?":T99<br>D: 0 = No (defaults to blank)
+1 = Yes, but show any warnings
+2 = Yes, no warnings</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1231</td>
+    <td>HHInvMoveAllowQtySplit</td>
+    <td><a href="00-cross-h.html#HHInvMoveAllowQtySplit"><small>X</small></a></td>
+    <td>AllowQuantitySplit</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow split of inventory quantity when moved?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>560</td>
+    <td>HHInvMoveAllowQuar</td>
+    <td><a href="00-cross-h.html#HHInvMoveAllowQuar"><small>X</small></a></td>
+    <td>Allow quarantine</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Allow inventory to be quarantined when moved?":T99<br>D: Allow inventory to be quarantined when moved?</td>
+  </tr>
+  <tr class="oddrow">
+    <td>870</td>
+    <td>HHInvMoveAutoSelect</td>
+    <td><a href="00-cross-h.html#HHInvMoveAutoSelect"><small>X</small></a></td>
+    <td>Auto select inventory into batch</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> 'Auto select inventory into batch':t99<br>D: 0 - No (defaults to blank)
+1 - Yes, but show warnings
+2 - Yes, no warnings</td>
+  </tr>
+  <tr class="evenrow">
+    <td>930</td>
+    <td>HHInvMoveConfirm</td>
+    <td><a href="00-cross-h.html#HHInvMoveConfirm"><small>X</small></a></td>
+    <td>Default confirmation value</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>   <i>tt</i> "Default confirmation value":t99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>540</td>
+    <td>HHInvMoveDefaultReason</td>
+    <td><a href="00-cross-h.html#HHInvMoveDefaultReason"><small>X</small></a></td>
+    <td>Default reason code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default reason code ":T99<br>D: Default reason code for handheld issue transactions</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1010</td>
+    <td>HHInvMoveFGWIP</td>
+    <td><a href="00-cross-h.html#HHInvMoveFGWIP"><small>X</small></a></td>
+    <td>Allow movement of FG WIP inventory</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Never (Default)
+1 = Ask
+2 = Always
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>520</td>
+    <td>HHInvMoveInvLabNumberOf</td>
+    <td><a href="00-cross-h.html#HHInvMoveInvLabNumberOf"><small>X</small></a></td>
+    <td>Number of inventory labels</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of inventory labels required":T99<br>D: 1 - 99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>530</td>
+    <td>HHInvMoveInvLabPrinter</td>
+    <td><a href="00-cross-h.html#HHInvMoveInvLabPrinter"><small>X</small></a></td>
+    <td>Inventory Label Printer</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Printer code of inventory label printer":T99<br>D: Printer code of inventory label printer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>510</td>
+    <td>HHInvMoveInvLabRequired</td>
+    <td><a href="00-cross-h.html#HHInvMoveInvLabRequired"><small>X</small></a></td>
+    <td>Inventory label required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is an inventory label to be printed?":T99<br>D: 0 = Never
+1 = Ask
+2 = Always</td>
+  </tr>
+  <tr class="evenrow">
+    <td>860</td>
+    <td>HHInvMoveMultiple</td>
+    <td><a href="00-cross-h.html#HHInvMoveMultiple"><small>X</small></a></td>
+    <td>Inv movements - allow multiple inv refs</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Inventory Movements - Allow multiple Inventory references":T99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>500</td>
+    <td>HHInvMovePreSelectLoc</td>
+    <td><a href="00-cross-h.html#HHInvMovePreSelectLoc"><small>X</small></a></td>
+    <td>Pre-select location</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is the location to be selected before transaction details":T99<br>D: 0 = No
+1 = Yes, with override
+2 = Yes, without override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>550</td>
+    <td>HHInvMoveReasonOverride</td>
+    <td><a href="00-cross-h.html#HHInvMoveReasonOverride"><small>X</small></a></td>
+    <td>Allow reason code override</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Allow override of default reason code":T99<br>D: Allow default reason code to be overriden?</td>
+  </tr>
+  <tr class="oddrow">
+    <td>940</td>
+    <td>HHInvMoveUsePallets</td>
+    <td><a href="00-cross-h.html#HHInvMoveUsePallets"><small>X</small></a></td>
+    <td>Should the pallet field be active?</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>   <i>tt</i> "Should the pallet field be active?":t99<br>D: 0 = Never
+1 = Always (Default Value)
+2 = Ask question (default Yes)
+3 = Ask question (default No)
+4 = Ask question (default blank)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>920</td>
+    <td>HHInvPickAllowNextFullBox</td>
+    <td><a href="00-cross-h.html#HHInvPickAllowNextFullBox"><small>X</small></a></td>
+    <td>Next full box</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>   <i>tt</i> "Allow over delivery to the next fill box quantity":t99<br>D: Allow over delivery to the next fill box quantity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>880</td>
+    <td>HHInvPickAllowSplitOuters</td>
+    <td><a href="00-cross-h.html#HHInvPickAllowSplitOuters"><small>X</small></a></td>
+    <td>Allow split by outers if over picked</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow inventory ref to be split by outers if over picked?":T99<br>D: 0 = No (default)
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>590</td>
+    <td>HHInvPickAutoConfirm</td>
+    <td><a href="00-cross-h.html#HHInvPickAutoConfirm"><small>X</small></a></td>
+    <td>Auto confirm picked inventory</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto confirm picked inventory?":T99<br>D: 0 = No (defaults to blank)
+1 = Yes, but show any warnings
+2 = Yes, no warnings</td>
+  </tr>
+  <tr class="oddrow">
+    <td>980</td>
+    <td>HHInvPickAutoNextShipLine</td>
+    <td><a href="00-cross-h.html#HHInvPickAutoNextShipLine"><small>X</small></a></td>
+    <td>Auto prompt for next shipping line</td>
+    <td>integer</td>
+    <td>Z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: If qty to pick is zero auto prompt for next ship req line
+0 = No (Default)
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>580</td>
+    <td>HHInvPickEnterLine</td>
+    <td><a href="00-cross-h.html#HHInvPickEnterLine"><small>X</small></a></td>
+    <td>Enter shipping request line</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>2</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is shipping request line to be entered?":T99<br>D: 0 = No
+1 = Optional
+2 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1020</td>
+    <td>HHInvPickIgnoreInvRes</td>
+    <td><a href="00-cross-h.html#HHInvPickIgnoreInvRes"><small>X</small></a></td>
+    <td>Ignore reservations when picking inventory</td>
+    <td>integer</td>
+    <td>Z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Should inventory picking program ignore the fact that inventory is reserved for another shipment":T120<br>D: Should inventory picking program ignore the fact that inventory is reserved for another shipment
+0 = No (Default)
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>890</td>
+    <td>HHInvPickPreSelectLoc</td>
+    <td><a href="00-cross-h.html#HHInvPickPreSelectLoc"><small>X</small></a></td>
+    <td>Pre-select location</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is the location to be selected before transaction details":T99<br>D: 0 = No
+1 = Yes, with default
+2 = Yes, without default</td>
+  </tr>
+  <tr class="oddrow">
+    <td>420</td>
+    <td>HHIssueAllowDiffItem</td>
+    <td><a href="00-cross-h.html#HHIssueAllowDiffItem"><small>X</small></a></td>
+    <td>Allow issue of different item</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow issue of different item?":T99<br>D: 0 = No (Cannot continue)
+1 = Warn (with option to continue or cancel)
+2 = Yes (continues without warning)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>690</td>
+    <td>HHIssueAllowDiffSize</td>
+    <td><a href="00-cross-h.html#HHIssueAllowDiffSize"><small>X</small></a></td>
+    <td>Allow issue of different size</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow issue of different <i>sz</i>?":T99<br>D: 0 = No (Cannot continue)
+1 = Warn (with option to continue or cancel)
+2 = Yes (continues without warning)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>650</td>
+    <td>HHIssueAllowQtyOverride</td>
+    <td><a href="00-cross-h.html#HHIssueAllowQtyOverride"><small>X</small></a></td>
+    <td>Allow quantity override</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Allow quantity to be overriden when issuing?":T99<br>D: Allow quantity to be overriden when issuing?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>660</td>
+    <td>HHIssueAutoConfirm</td>
+    <td><a href="00-cross-h.html#HHIssueAutoConfirm"><small>X</small></a></td>
+    <td>Auto confirm issues</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto Confirm Issues":T99<br>D: 0 = No
+1 = Yes, but show any warnings
+2 = Yes, do not show any warnings</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>HHIssueDefaultReason</td>
+    <td><a href="00-cross-h.html#HHIssueDefaultReason"><small>X</small></a></td>
+    <td>Default reason code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default reason code ":T99<br>D: Default reason code for handheld issue transactions</td>
+  </tr>
+  <tr class="evenrow">
+    <td>990</td>
+    <td>HHIssuePassword</td>
+    <td><a href="00-cross-h.html#HHIssuePassword"><small>X</small></a></td>
+    <td>Password needed</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Password needed for issuing of different item":T99<br>D: Password needed for issuing of different item .
+0 = No
+1 = Always
+2 = Change Of Item
+(Default = 0)
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>680</td>
+    <td>HHIssuePickAutoConfirm</td>
+    <td><a href="00-cross-h.html#HHIssuePickAutoConfirm"><small>X</small></a></td>
+    <td>Auto confirm picked inventory</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto confirm picked inventory?":T99<br>D: 0 = No (defaults to blank)
+1 = Yes, but show any warnings
+2 = Yes, no warnings</td>
+  </tr>
+  <tr class="evenrow">
+    <td>671</td>
+    <td>HHIssuePickEnterLine</td>
+    <td><a href="00-cross-h.html#HHIssuePickEnterLine"><small>X</small></a></td>
+    <td>Enter picking list line</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>2</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is picking list line to be entered?":T99<br>D: 0 = No
+1 = Optional
+2 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>440</td>
+    <td>HHIssueReasonOverride</td>
+    <td><a href="00-cross-h.html#HHIssueReasonOverride"><small>X</small></a></td>
+    <td>Allow reason code override</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Allow override of default reason code":T99<br>D: Allow default reason code to be overriden?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>450</td>
+    <td>HHIssueRetDefaultReason</td>
+    <td><a href="00-cross-h.html#HHIssueRetDefaultReason"><small>X</small></a></td>
+    <td>Default reason code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default reason code ":T99<br>D: Default reason code for handheld return of issue transactions</td>
+  </tr>
+  <tr class="oddrow">
+    <td>480</td>
+    <td>HHIssueRetInvLabNumberOf</td>
+    <td><a href="00-cross-h.html#HHIssueRetInvLabNumberOf"><small>X</small></a></td>
+    <td>Number of inventory labels</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of inventory labels required":T99<br>D: 1 - 99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>490</td>
+    <td>HHIssueRetInvLabPrinter</td>
+    <td><a href="00-cross-h.html#HHIssueRetInvLabPrinter"><small>X</small></a></td>
+    <td>Inventory Label Printer</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Printer code of inventory label printer":T99<br>D: Printer code of inventory label printer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>HHIssueRetInvLabRequired</td>
+    <td><a href="00-cross-h.html#HHIssueRetInvLabRequired"><small>X</small></a></td>
+    <td>Inventory label required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is an inventory label to be printed?":T99<br>D: 0 = Never
+1 = Ask
+2 = Always</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>HHIssueRetReasonOverride</td>
+    <td><a href="00-cross-h.html#HHIssueRetReasonOverride"><small>X</small></a></td>
+    <td>Allow reason code override</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Allow override of default reason code":T99<br>D: Allow default reason code to be overriden?</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>HHLocBarcodeFormat</td>
+    <td><a href="00-cross-h.html#HHLocBarcodeFormat"><small>X</small></a></td>
+    <td>Location barcode format</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Location barcode format (0 = Use Separator ; 1 = Fixed Position)":T99<br>D: 0 = Use Separator; 1 = Fixed Position</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>HHLocBarcodeMaxLength</td>
+    <td><a href="00-cross-h.html#HHLocBarcodeMaxLength"><small>X</small></a></td>
+    <td>Maximum length</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Maximum length":T99<br>D: Location barcode maximum length allowed</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>HHLocBarcodeMinLength</td>
+    <td><a href="00-cross-h.html#HHLocBarcodeMinLength"><small>X</small></a></td>
+    <td>Minimum length</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Minimum length":T99<br>D: Location barcode minimum length allowed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>HHLocBarcodeSeparator</td>
+    <td><a href="00-cross-h.html#HHLocBarcodeSeparator"><small>X</small></a></td>
+    <td>Location barcode separator</td>
+    <td>character</td>
+    <td>X</td>
+    <td>-</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Location barcode separator character":T99<br>D: Default = CHR(45) = Hyphen</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1060</td>
+    <td>HHMoveInvToPallAutoSelect</td>
+    <td><a href="00-cross-h.html#HHMoveInvToPallAutoSelect"><small>X</small></a></td>
+    <td>Auto select inventory onto pallet</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No (defaults to the default confirmation value)
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1070</td>
+    <td>HHMoveInvToPallConfirm</td>
+    <td><a href="00-cross-h.html#HHMoveInvToPallConfirm"><small>X</small></a></td>
+    <td>Default confirmation value</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No
+1 = Yes
+2 = Blank</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1081</td>
+    <td>HHMoveInvToPallLabReq</td>
+    <td><a href="00-cross-h.html#HHMoveInvToPallLabReq"><small>X</small></a></td>
+    <td>Pallet label required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Never
+1 = Ask
+2 - Always</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1000</td>
+    <td>HHOuterPickSplitOuterQty</td>
+    <td><a href="00-cross-h.html#HHOuterPickSplitOuterQty"><small>X</small></a></td>
+    <td>Allow outer split by quantity</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow outer to be split by quantity if overpicked?":t99<br>D: Allow outer to be split by quantity if overpicked?
+0 = Never (default)
+1 = Only when overpicking
+2 = Always</td>
+  </tr>
+  <tr class="oddrow">
+    <td>570</td>
+    <td>HHPalletiseAllowQtyOverride</td>
+    <td><a href="00-cross-h.html#HHPalletiseAllowQtyOverride"><small>X</small></a></td>
+    <td>Allow quantity override</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Allow outer quantity to be overriden when palletising?":T99<br>D: Allow outer quantity to be overriden when palletising?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1240</td>
+    <td>HHPalletiseAutoSelect</td>
+    <td><a href="00-cross-h.html#HHPalletiseAutoSelect"><small>X</small></a></td>
+    <td>Auto select outers into batch</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto select outers into batch?":T99<br>D: 0 = No (defaults to blank)
+1 = Yes, but show any warnings
+2 = Yes, no warnings</td>
+  </tr>
+  <tr class="oddrow">
+    <td>630</td>
+    <td>HHPalletiseInvLabNumberOf</td>
+    <td><a href="00-cross-h.html#HHPalletiseInvLabNumberOf"><small>X</small></a></td>
+    <td>Number of inventory labels</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of inventory labels required":T99<br>D: 1 - 99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>640</td>
+    <td>HHPalletiseInvLabPrinter</td>
+    <td><a href="00-cross-h.html#HHPalletiseInvLabPrinter"><small>X</small></a></td>
+    <td>Inventory Label Printer</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Printer code of inventory label printer":T99<br>D: Printer code of inventory label printer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>620</td>
+    <td>HHPalletiseInvLabRequired</td>
+    <td><a href="00-cross-h.html#HHPalletiseInvLabRequired"><small>X</small></a></td>
+    <td>Inventory label required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is an inventory label to be printed?":T99<br>D: 0 = Never
+1 = Ask
+2 = Always</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1120</td>
+    <td>HHPalletiseInvRefConfirm</td>
+    <td><a href="00-cross-h.html#HHPalletiseInvRefConfirm"><small>X</small></a></td>
+    <td>Auto confirm inventory reference creation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1140</td>
+    <td>HHPalletiseOuterQty</td>
+    <td><a href="00-cross-h.html#HHPalletiseOuterQty"><small>X</small></a></td>
+    <td>Default outer quantity</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = From the outer on the first scan and then from previous outer
+1 = From the scanned outer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1110</td>
+    <td>HHPalletisePalLabPrint</td>
+    <td><a href="00-cross-h.html#HHPalletisePalLabPrint"><small>X</small></a></td>
+    <td>Pallet label print</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = With the inventory label
+1 = Pallet creation</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1100</td>
+    <td>HHPalletisePalLabReq</td>
+    <td><a href="00-cross-h.html#HHPalletisePalLabReq"><small>X</small></a></td>
+    <td>Pallet label required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Never
+1 = Ask
+2 = Always</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1130</td>
+    <td>HHPalletisePalRefConfirm</td>
+    <td><a href="00-cross-h.html#HHPalletisePalRefConfirm"><small>X</small></a></td>
+    <td>Auto confirm pallet reference creation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1150</td>
+    <td>HHPalletiseQtyCheck</td>
+    <td><a href="00-cross-h.html#HHPalletiseQtyCheck"><small>X</small></a></td>
+    <td>Bypass pallet quantity check</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1160</td>
+    <td>HHPalletiseQtyOR</td>
+    <td><a href="00-cross-h.html#HHPalletiseQtyOR"><small>X</small></a></td>
+    <td>Allow quantity override</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No, 1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>730</td>
+    <td>HHPORecAutoGenInvRef</td>
+    <td><a href="00-cross-h.html#HHPORecAutoGenInvRef"><small>X</small></a></td>
+    <td>Auto generate inventory reference</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is inventory reference auto generated?":T99<br>D: 0 = Never (Must be entered)
+1 = Optional (Can be entered or F3 pressed to generate new inv ref)
+2 = Always (Auto generated at update time)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1181</td>
+    <td>HHPORecEnterMillRef</td>
+    <td><a href="00-cross-h.html#HHPORecEnterMillRef"><small>X</small></a></td>
+    <td>PO receipts - Enter mill reference</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Enter mill reference in PO receipts:
+0 - No
+1 - Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>950</td>
+    <td>HHPORecItemOrLine</td>
+    <td><a href="00-cross-h.html#HHPORecItemOrLine"><small>X</small></a></td>
+    <td>PO Receipts - Line selection not item</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Prompt for the PO line rather than the item":t99<br>D: The routine will prompt for the PO Line number as opposed to the item. 0 = No, 1 = Yes (Default = 0)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>970</td>
+    <td>HHPORecOnHold</td>
+    <td><a href="00-cross-h.html#HHPORecOnHold"><small>X</small></a></td>
+    <td>Allow receipt against held PO</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow a user to receive against a PO that has not been authorised (On Hold):
+0 = Never
+1 = Always
+2 = Ask</td>
+  </tr>
+  <tr class="oddrow">
+    <td>740</td>
+    <td>HHPORecSuppBCInUse</td>
+    <td><a href="00-cross-h.html#HHPORecSuppBCInUse"><small>X</small></a></td>
+    <td>PO receipts - supplier barcodes in use</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Supplier Barcodes in Use on PO Receipts":T99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>310</td>
+    <td>HHProdRecAllowDupRef</td>
+    <td><a href="00-cross-h.html#HHProdRecAllowDupRef"><small>X</small></a></td>
+    <td>Allow duplicate receipt reference</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Are duplicate receipt references allowed?":T99<br>D: 0 = No (Cannot continue)
+1 = Warn (with option to continue or cancel)
+2 = Yes (continues without warning)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>340</td>
+    <td>HHProdRecAllowQtyOverride</td>
+    <td><a href="00-cross-h.html#HHProdRecAllowQtyOverride"><small>X</small></a></td>
+    <td>Allow quantity override</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Allow inventory quantity entered on WIP inventory to be overriden at receipt time?":T99<br>D: Allow inventory quantity (as entered on WIP Inventory) to be overriden at receipt time?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>HHProdRecAutoGenRef</td>
+    <td><a href="00-cross-h.html#HHProdRecAutoGenRef"><small>X</small></a></td>
+    <td>Auto generate receipt reference</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is receipt reference auto generated?":T99<br>D: 0 = Never (Must be entered)
+1 = Optional (Can be entered or F3 pressed to generate new ref)
+2 = Always (Auto generated at update time)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>HHProdRecAutoSelect</td>
+    <td><a href="00-cross-h.html#HHProdRecAutoSelect"><small>X</small></a></td>
+    <td>Auto select inventory into batch</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto select into batch?":T99<br>D: 0 = No (defaults to blank)
+1 = Yes, but show any warnings
+2 = Yes, no warnings</td>
+  </tr>
+  <tr class="evenrow">
+    <td>370</td>
+    <td>HHProdRecInvLabNumberOf</td>
+    <td><a href="00-cross-h.html#HHProdRecInvLabNumberOf"><small>X</small></a></td>
+    <td>Number of inventory labels</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of inventory labels required":T99<br>D: 1 - 99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>380</td>
+    <td>HHProdRecInvLabPrinter</td>
+    <td><a href="00-cross-h.html#HHProdRecInvLabPrinter"><small>X</small></a></td>
+    <td>Inventory Label Printer</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Printer code of inventory label printer":T99<br>D: Printer code of inventory label printer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>HHProdRecInvLabRequired</td>
+    <td><a href="00-cross-h.html#HHProdRecInvLabRequired"><small>X</small></a></td>
+    <td>Inventory label required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is an inventory label to be printed?":T99<br>D: 0 = Never
+1 = Ask
+2 = Always</td>
+  </tr>
+  <tr class="oddrow">
+    <td>900</td>
+    <td>HHProdRecPackWtRequired</td>
+    <td><a href="00-cross-h.html#HHProdRecPackWtRequired"><small>X</small></a></td>
+    <td>Packing weight required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is the packing weight to be entered?":T99<br>D: 0 = Never ; 1 = Ask ; 2 = Always</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1091</td>
+    <td>HHProdRecPallLabReq</td>
+    <td><a href="00-cross-h.html#HHProdRecPallLabReq"><small>X</small></a></td>
+    <td>Pallet label required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Never
+1 = Ask
+2 = Always</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>HHProdRecPreSelectLoc</td>
+    <td><a href="00-cross-h.html#HHProdRecPreSelectLoc"><small>X</small></a></td>
+    <td>Pre-select location</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is the location to be selected before transaction details":T99<br>D: 0 = No
+1 = Yes, with override
+2 = Yes, without override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>HHProdRecQuarantined</td>
+    <td><a href="00-cross-h.html#HHProdRecQuarantined"><small>X</small></a></td>
+    <td>Quarantine Inventory</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is received inventory to be quarantined?":T99<br>D: 0 = Never quarantine
+1 = Ask
+2 = Always quarantine</td>
+  </tr>
+  <tr class="oddrow">
+    <td>910</td>
+    <td>HHProdRecRecalcGoodsWt</td>
+    <td><a href="00-cross-h.html#HHProdRecRecalcGoodsWt"><small>X</small></a></td>
+    <td>Recalculate goods weights</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Recalculate breakdown goods weights":T99<br>D: 0 = No ; 1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>700</td>
+    <td>HHProdRecRecoveryHours</td>
+    <td><a href="00-cross-h.html#HHProdRecRecoveryHours"><small>X</small></a></td>
+    <td>Incomplete session recovery time limit</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Recovery of a crashed session can only take place within x hours of the crashed session.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>720</td>
+    <td>HHProdRecReprintLabReq</td>
+    <td><a href="00-cross-h.html#HHProdRecReprintLabReq"><small>X</small></a></td>
+    <td>Inventory label reprint required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1030</td>
+    <td>HHProdRecShowPackInstruct</td>
+    <td><a href="00-cross-h.html#HHProdRecShowPackInstruct"><small>X</small></a></td>
+    <td>Show packing instructions in production receipts</td>
+    <td>integer</td>
+    <td>Z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Should production receipts program show packing information after inventory is scanned":T120<br>D: Should production receipts program show packing information after inventory is scanned
+0 = No (Default)
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>400</td>
+    <td>HHProdRetAllowDupRef</td>
+    <td><a href="00-cross-h.html#HHProdRetAllowDupRef"><small>X</small></a></td>
+    <td>Allow duplicate return reference</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Are duplicate return references allowed?":T99<br>D: 0 = No (Cannot continue)
+1 = Warn (with option to continue or cancel)
+2 = Yes (continues without warning)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>390</td>
+    <td>HHProdRetAutoGenRef</td>
+    <td><a href="00-cross-h.html#HHProdRetAutoGenRef"><small>X</small></a></td>
+    <td>Auto generate return reference</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is return reference auto generated?":T99<br>D: 0 = Never (Must be entered)
+1 = Optional (Can be entered or F3 pressed to generate new ref)
+2 = Always (Auto generated at update time)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>HHProdRetAutoSelect</td>
+    <td><a href="00-cross-h.html#HHProdRetAutoSelect"><small>X</small></a></td>
+    <td>Auto select inventory into batch</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto select into batch?":T99<br>D: 0 = No (defaults to blank)
+1 = Yes, but show any warnings
+2 = Yes, no warnings</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>HHRackCodeLength</td>
+    <td><a href="00-cross-h.html#HHRackCodeLength"><small>X</small></a></td>
+    <td>Rack code length</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Rack code length":T99<br>D: Rack Code Length</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>HHRackCodePosition</td>
+    <td><a href="00-cross-h.html#HHRackCodePosition"><small>X</small></a></td>
+    <td>Rack code position</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Rack code position":T99<br>D: Rack Code Position</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1170</td>
+    <td>HHRecalcInvWtFromOuters</td>
+    <td><a href="00-cross-h.html#HHRecalcInvWtFromOuters"><small>X</small></a></td>
+    <td>Recalculate weight from outers</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Recalculate inventory weights (Goods, Packing, Total) based on breakdown records whenever the
+inventory breakdown is updated:
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>HHRowCodeLength</td>
+    <td><a href="00-cross-h.html#HHRowCodeLength"><small>X</small></a></td>
+    <td>Row code length</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Row code length":T99<br>D: Row Code Length</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>HHRowCodePosition</td>
+    <td><a href="00-cross-h.html#HHRowCodePosition"><small>X</small></a></td>
+    <td>Row code position</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Row code position":T99<br>D: Row Code Position</td>
+  </tr>
+  <tr class="oddrow">
+    <td>830</td>
+    <td>HHSuppBCInvIdLen</td>
+    <td><a href="00-cross-h.html#HHSuppBCInvIdLen"><small>X</small></a></td>
+    <td>Length of inventory id within barcode</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Length of inventory id within barcode":t99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>820</td>
+    <td>HHSuppBCInvIdPos</td>
+    <td><a href="00-cross-h.html#HHSuppBCInvIdPos"><small>X</small></a></td>
+    <td>Position of inventory id within barcode</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Position of inventory id within barcode":t99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>810</td>
+    <td>HHSuppBCInvQtyDP</td>
+    <td><a href="00-cross-h.html#HHSuppBCInvQtyDP"><small>X</small></a></td>
+    <td>Decimal places included in inventory quantity</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Decimal places included in inventory quantity":t99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>800</td>
+    <td>HHSuppBCInvQtyLen</td>
+    <td><a href="00-cross-h.html#HHSuppBCInvQtyLen"><small>X</small></a></td>
+    <td>Length of inventory quantity within barcode</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Length of inventory quantity within barcode":t99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>790</td>
+    <td>HHSuppBCInvQtyPos</td>
+    <td><a href="00-cross-h.html#HHSuppBCInvQtyPos"><small>X</small></a></td>
+    <td>Position of inventory quantity within barcode</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Position of inventory quantity within barcode":t99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>850</td>
+    <td>HHSuppBCMaxLen</td>
+    <td><a href="00-cross-h.html#HHSuppBCMaxLen"><small>X</small></a></td>
+    <td>Maximum length of valid barcode</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Maximum length of valid barcode":t99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>840</td>
+    <td>HHSuppBCMinLen</td>
+    <td><a href="00-cross-h.html#HHSuppBCMinLen"><small>X</small></a></td>
+    <td>Minimum length of valid barcode</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Minimum length of valid barcode":t99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>780</td>
+    <td>HHSuppBCPOLineLen</td>
+    <td><a href="00-cross-h.html#HHSuppBCPOLineLen"><small>X</small></a></td>
+    <td>Length of PO line number within barcode</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Length of PO line number within barcode":T99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>770</td>
+    <td>HHSuppBCPOLinePos</td>
+    <td><a href="00-cross-h.html#HHSuppBCPOLinePos"><small>X</small></a></td>
+    <td>Position of PO line number within barcode</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Position of PO line number within barcode":T99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>760</td>
+    <td>HHSuppBCPONumLen</td>
+    <td><a href="00-cross-h.html#HHSuppBCPONumLen"><small>X</small></a></td>
+    <td>Length of PO number witihin barcode</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Length of PO number witihin barcode":T99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>750</td>
+    <td>HHSuppBCPONumPos</td>
+    <td><a href="00-cross-h.html#HHSuppBCPONumPos"><small>X</small></a></td>
+    <td>Position of PO number within barcode</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Position of PO number within barcode":T99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>HHSupRetAllowDupRef</td>
+    <td><a href="00-cross-h.html#HHSupRetAllowDupRef"><small>X</small></a></td>
+    <td>Allow duplicate return reference</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Are duplicate return references allowed?":T99<br>D: 0 = No (Cannot continue)
+1 = Warn (with option to continue or cancel)
+2 = Yes (continues without warning)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>HHSupRetAutoGenRef</td>
+    <td><a href="00-cross-h.html#HHSupRetAutoGenRef"><small>X</small></a></td>
+    <td>Auto generate return reference</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is return reference auto generated?":T99<br>D: 0 = Never (Must be entered)
+1 = Optional (Can be entered or F3 pressed to generate new ref)
+2 = Always (Auto generated at update time)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>HHSupRetAutoSelect</td>
+    <td><a href="00-cross-h.html#HHSupRetAutoSelect"><small>X</small></a></td>
+    <td>Auto select inventory into batch</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto select into batch?":T99<br>D: 0 = No (defaults to blank)
+1 = Yes, but show any warnings
+2 = Yes, no warnings</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1210</td>
+    <td>HHUnpackInvConfirm</td>
+    <td><a href="00-cross-h.html#HHUnpackInvConfirm"><small>X</small></a></td>
+    <td>Default confirmation value</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No
+1 = Yes
+2 = Blank</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1200</td>
+    <td>HHUnpackInvPreSelectLoc</td>
+    <td><a href="00-cross-h.html#HHUnpackInvPreSelectLoc"><small>X</small></a></td>
+    <td>Pre-select location</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is the location to be selected before transaction details":T99<br>D: 0 = No
+1 = Yes, with default
+2 = Yes, without default</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>HHWhouseCodeLength</td>
+    <td><a href="00-cross-h.html#HHWhouseCodeLength"><small>X</small></a></td>
+    <td>Warehouse code length</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Warehouse code length":T99<br>D: Warehouse Code Length</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>HHWhouseCodePosition</td>
+    <td><a href="00-cross-h.html#HHWhouseCodePosition"><small>X</small></a></td>
+    <td>Warehouse code position</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Warehouse code position":T99<br>D: Warehouse Code Position</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1220</td>
+    <td>HHWIPTraceAction</td>
+    <td><a href="00-cross-h.html#HHWIPTraceAction"><small>X</small></a></td>
+    <td>WIP trace action</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Action to take if the operator load WIP Inventory from a different job or job step
+0 = warning
+1 = prevent
+2 = prevent with lockdown</td>
+  </tr>
+  <tr class="evenrow">
+    <td>960</td>
+    <td>ItemLocationScan</td>
+    <td><a href="00-cross-i.html#ItemLocationScan"><small>X</small></a></td>
+    <td>Item plant locations in use for inventory moves</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Item plant locations in use for inventory moves":T99<br>D: 0 = NO
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>600</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1040</td>
+    <td>PalletRefGeneration</td>
+    <td><a href="00-cross-p.html#PalletRefGeneration"><small>X</small></a></td>
+    <td>Do not allow pallet ref generation via handheld</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Should handheld programs be allowed to generate new pallet references?":T99<br>D: Should handheld programs be allowed to generate new pallet references?  (0 = Allow ; 1 = Do not allow)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>20</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>610</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>HHDefaultMessageTimeout</td>
+    <td><a href="00-cross-h.html#HHDefaultMessageTimeout"><small>X</small></a></td>
+    <td>Message timeout (secs)</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default message timout interval in seconds (99 = no timeout)":T99<br>D: Some messages are programmed to timeout if not acknowledged after a certain interval.  This parameter determines that interval in seconds.  99 disables the timeout facility.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>HHLocBarcodeFormat</td>
+    <td><a href="00-cross-h.html#HHLocBarcodeFormat"><small>X</small></a></td>
+    <td>Location barcode format</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Location barcode format (0 = Use Separator ; 1 = Fixed Position)":T99<br>D: 0 = Use Separator; 1 = Fixed Position</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>HHLocBarcodeSeparator</td>
+    <td><a href="00-cross-h.html#HHLocBarcodeSeparator"><small>X</small></a></td>
+    <td>Location barcode separator</td>
+    <td>character</td>
+    <td>X</td>
+    <td>-</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Location barcode separator character":T99<br>D: Default = CHR(45) = Hyphen</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>HHWhouseCodePosition</td>
+    <td><a href="00-cross-h.html#HHWhouseCodePosition"><small>X</small></a></td>
+    <td>Warehouse code position</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Warehouse code position":T99<br>D: Warehouse Code Position</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>HHWhouseCodeLength</td>
+    <td><a href="00-cross-h.html#HHWhouseCodeLength"><small>X</small></a></td>
+    <td>Warehouse code length</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Warehouse code length":T99<br>D: Warehouse Code Length</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>HHRackCodePosition</td>
+    <td><a href="00-cross-h.html#HHRackCodePosition"><small>X</small></a></td>
+    <td>Rack code position</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Rack code position":T99<br>D: Rack Code Position</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>HHRackCodeLength</td>
+    <td><a href="00-cross-h.html#HHRackCodeLength"><small>X</small></a></td>
+    <td>Rack code length</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Rack code length":T99<br>D: Rack Code Length</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>HHRowCodePosition</td>
+    <td><a href="00-cross-h.html#HHRowCodePosition"><small>X</small></a></td>
+    <td>Row code position</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Row code position":T99<br>D: Row Code Position</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>HHRowCodeLength</td>
+    <td><a href="00-cross-h.html#HHRowCodeLength"><small>X</small></a></td>
+    <td>Row code length</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Row code length":T99<br>D: Row Code Length</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>HHBinCodePosition</td>
+    <td><a href="00-cross-h.html#HHBinCodePosition"><small>X</small></a></td>
+    <td>Bin code position</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Bin code position":T99<br>D: Bin Code Position</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>HHBinCodeLength</td>
+    <td><a href="00-cross-h.html#HHBinCodeLength"><small>X</small></a></td>
+    <td>Bin code length</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Bin code length":T99<br>D: Bin Code Length</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>HHLocBarcodeMinLength</td>
+    <td><a href="00-cross-h.html#HHLocBarcodeMinLength"><small>X</small></a></td>
+    <td>Minimum length</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Minimum length":T99<br>D: Location barcode minimum length allowed</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>HHLocBarcodeMaxLength</td>
+    <td><a href="00-cross-h.html#HHLocBarcodeMaxLength"><small>X</small></a></td>
+    <td>Maximum length</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Maximum length":T99<br>D: Location barcode maximum length allowed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>HHASNRecAutoGenRef</td>
+    <td><a href="00-cross-h.html#HHASNRecAutoGenRef"><small>X</small></a></td>
+    <td>Auto generate receipt reference</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is receipt reference auto generated?":T99<br>D: 0 = Never (Must be entered)
+1 = Optional (Can be entered or F3 pressed to generate new ref)
+2 = Always (Auto generated at update time)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>HHASNRecAllowDupRef</td>
+    <td><a href="00-cross-h.html#HHASNRecAllowDupRef"><small>X</small></a></td>
+    <td>Allow duplicate receipt reference</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Are duplicate receipt references allowed?":T99<br>D: 0 = No (Cannot continue)
+1 = Warn (with option to continue or cancel)
+2 = Yes (continues without warning)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>HHASNRecQuarantined</td>
+    <td><a href="00-cross-h.html#HHASNRecQuarantined"><small>X</small></a></td>
+    <td>Quarantine Inventory</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is received inventory to be quarantined?":T99<br>D: 0 = Never quarantine
+1 = Ask
+2 = Always quarantine</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>HHASNRecAutoSelect</td>
+    <td><a href="00-cross-h.html#HHASNRecAutoSelect"><small>X</small></a></td>
+    <td>Auto select inventory into batch</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto select into batch?":T99<br>D: 0 = No (defaults to blank)
+1 = Yes, but show any warnings
+2 = Yes, no warnings</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>HHASNRecAllowQtyOverride</td>
+    <td><a href="00-cross-h.html#HHASNRecAllowQtyOverride"><small>X</small></a></td>
+    <td>Allow quantity override</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Allow inventory quantity entered on ASN line to be overriden at receipt time?":T99<br>D: Allow inventory quantity (as entered on ASN line) to be overriden at receipt time?</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>HHASNRecRecoveryHours</td>
+    <td><a href="00-cross-h.html#HHASNRecRecoveryHours"><small>X</small></a></td>
+    <td>Incomplete session recovery time limit</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Recovery of a crashed session can only take place within x hours of the crashed session.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>HHASNRecAllowMultiple</td>
+    <td><a href="00-cross-h.html#HHASNRecAllowMultiple"><small>X</small></a></td>
+    <td>Allow multiple materials</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Do not allow multiple materials per batch
+1 = Allow multiple materials per batch with warning
+2 = Allow multiple materials per batch with no warning</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>HHASNRecPreSelectLoc</td>
+    <td><a href="00-cross-h.html#HHASNRecPreSelectLoc"><small>X</small></a></td>
+    <td>Pre-select location</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is the location to be selected before transaction details":T99<br>D: 0 = No
+1 = Yes, with override
+2 = Yes, without override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>HHASNRecInvLabRequired</td>
+    <td><a href="00-cross-h.html#HHASNRecInvLabRequired"><small>X</small></a></td>
+    <td>Inventory label required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is an inventory label to be printed?":T99<br>D: 0 = Never
+1 = Ask
+2 = Always</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>HHASNRecInvLabNumberOf</td>
+    <td><a href="00-cross-h.html#HHASNRecInvLabNumberOf"><small>X</small></a></td>
+    <td>Number of inventory labels</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of inventory labels required":T99<br>D: 1 - 99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>HHASNRecInvLabPrinter</td>
+    <td><a href="00-cross-h.html#HHASNRecInvLabPrinter"><small>X</small></a></td>
+    <td>Inventory Label Printer</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Printer code of inventory label printer":T99<br>D: Printer code of inventory label printer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>HHSupRetAutoGenRef</td>
+    <td><a href="00-cross-h.html#HHSupRetAutoGenRef"><small>X</small></a></td>
+    <td>Auto generate return reference</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is return reference auto generated?":T99<br>D: 0 = Never (Must be entered)
+1 = Optional (Can be entered or F3 pressed to generate new ref)
+2 = Always (Auto generated at update time)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>HHSupRetAllowDupRef</td>
+    <td><a href="00-cross-h.html#HHSupRetAllowDupRef"><small>X</small></a></td>
+    <td>Allow duplicate return reference</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Are duplicate return references allowed?":T99<br>D: 0 = No (Cannot continue)
+1 = Warn (with option to continue or cancel)
+2 = Yes (continues without warning)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>HHSupRetAutoSelect</td>
+    <td><a href="00-cross-h.html#HHSupRetAutoSelect"><small>X</small></a></td>
+    <td>Auto select inventory into batch</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto select into batch?":T99<br>D: 0 = No (defaults to blank)
+1 = Yes, but show any warnings
+2 = Yes, no warnings</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>HHProdRecAutoGenRef</td>
+    <td><a href="00-cross-h.html#HHProdRecAutoGenRef"><small>X</small></a></td>
+    <td>Auto generate receipt reference</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is receipt reference auto generated?":T99<br>D: 0 = Never (Must be entered)
+1 = Optional (Can be entered or F3 pressed to generate new ref)
+2 = Always (Auto generated at update time)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>HHProdRecAllowDupRef</td>
+    <td><a href="00-cross-h.html#HHProdRecAllowDupRef"><small>X</small></a></td>
+    <td>Allow duplicate receipt reference</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Are duplicate receipt references allowed?":T99<br>D: 0 = No (Cannot continue)
+1 = Warn (with option to continue or cancel)
+2 = Yes (continues without warning)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>HHProdRecQuarantined</td>
+    <td><a href="00-cross-h.html#HHProdRecQuarantined"><small>X</small></a></td>
+    <td>Quarantine Inventory</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is received inventory to be quarantined?":T99<br>D: 0 = Never quarantine
+1 = Ask
+2 = Always quarantine</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>HHProdRecAutoSelect</td>
+    <td><a href="00-cross-h.html#HHProdRecAutoSelect"><small>X</small></a></td>
+    <td>Auto select inventory into batch</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto select into batch?":T99<br>D: 0 = No (defaults to blank)
+1 = Yes, but show any warnings
+2 = Yes, no warnings</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>HHProdRecAllowQtyOverride</td>
+    <td><a href="00-cross-h.html#HHProdRecAllowQtyOverride"><small>X</small></a></td>
+    <td>Allow quantity override</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Allow inventory quantity entered on WIP inventory to be overriden at receipt time?":T99<br>D: Allow inventory quantity (as entered on WIP Inventory) to be overriden at receipt time?</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>HHProdRecPreSelectLoc</td>
+    <td><a href="00-cross-h.html#HHProdRecPreSelectLoc"><small>X</small></a></td>
+    <td>Pre-select location</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is the location to be selected before transaction details":T99<br>D: 0 = No
+1 = Yes, with override
+2 = Yes, without override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>HHProdRecInvLabRequired</td>
+    <td><a href="00-cross-h.html#HHProdRecInvLabRequired"><small>X</small></a></td>
+    <td>Inventory label required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is an inventory label to be printed?":T99<br>D: 0 = Never
+1 = Ask
+2 = Always</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>HHProdRecInvLabNumberOf</td>
+    <td><a href="00-cross-h.html#HHProdRecInvLabNumberOf"><small>X</small></a></td>
+    <td>Number of inventory labels</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of inventory labels required":T99<br>D: 1 - 99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>HHProdRecInvLabPrinter</td>
+    <td><a href="00-cross-h.html#HHProdRecInvLabPrinter"><small>X</small></a></td>
+    <td>Inventory Label Printer</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Printer code of inventory label printer":T99<br>D: Printer code of inventory label printer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>HHProdRetAutoGenRef</td>
+    <td><a href="00-cross-h.html#HHProdRetAutoGenRef"><small>X</small></a></td>
+    <td>Auto generate return reference</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is return reference auto generated?":T99<br>D: 0 = Never (Must be entered)
+1 = Optional (Can be entered or F3 pressed to generate new ref)
+2 = Always (Auto generated at update time)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>HHProdRetAllowDupRef</td>
+    <td><a href="00-cross-h.html#HHProdRetAllowDupRef"><small>X</small></a></td>
+    <td>Allow duplicate return reference</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Are duplicate return references allowed?":T99<br>D: 0 = No (Cannot continue)
+1 = Warn (with option to continue or cancel)
+2 = Yes (continues without warning)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>HHProdRetAutoSelect</td>
+    <td><a href="00-cross-h.html#HHProdRetAutoSelect"><small>X</small></a></td>
+    <td>Auto select inventory into batch</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto select into batch?":T99<br>D: 0 = No (defaults to blank)
+1 = Yes, but show any warnings
+2 = Yes, no warnings</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>HHIssueAllowDiffItem</td>
+    <td><a href="00-cross-h.html#HHIssueAllowDiffItem"><small>X</small></a></td>
+    <td>Allow issue of different item</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow issue of different item?":T99<br>D: 0 = No (Cannot continue)
+1 = Warn (with option to continue or cancel)
+2 = Yes (continues without warning)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>HHIssueDefaultReason</td>
+    <td><a href="00-cross-h.html#HHIssueDefaultReason"><small>X</small></a></td>
+    <td>Default reason code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default reason code ":T99<br>D: Default reason code for handheld issue transactions</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>HHIssueReasonOverride</td>
+    <td><a href="00-cross-h.html#HHIssueReasonOverride"><small>X</small></a></td>
+    <td>Allow reason code override</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Allow override of default reason code":T99<br>D: Allow default reason code to be overriden?</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>HHIssueRetDefaultReason</td>
+    <td><a href="00-cross-h.html#HHIssueRetDefaultReason"><small>X</small></a></td>
+    <td>Default reason code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default reason code ":T99<br>D: Default reason code for handheld return of issue transactions</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>HHIssueRetReasonOverride</td>
+    <td><a href="00-cross-h.html#HHIssueRetReasonOverride"><small>X</small></a></td>
+    <td>Allow reason code override</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Allow override of default reason code":T99<br>D: Allow default reason code to be overriden?</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>HHIssueRetInvLabRequired</td>
+    <td><a href="00-cross-h.html#HHIssueRetInvLabRequired"><small>X</small></a></td>
+    <td>Inventory label required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is an inventory label to be printed?":T99<br>D: 0 = Never
+1 = Ask
+2 = Always</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>HHIssueRetInvLabNumberOf</td>
+    <td><a href="00-cross-h.html#HHIssueRetInvLabNumberOf"><small>X</small></a></td>
+    <td>Number of inventory labels</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of inventory labels required":T99<br>D: 1 - 99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>HHIssueRetInvLabPrinter</td>
+    <td><a href="00-cross-h.html#HHIssueRetInvLabPrinter"><small>X</small></a></td>
+    <td>Inventory Label Printer</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Printer code of inventory label printer":T99<br>D: Printer code of inventory label printer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>500</td>
+    <td>HHInvMovePreSelectLoc</td>
+    <td><a href="00-cross-h.html#HHInvMovePreSelectLoc"><small>X</small></a></td>
+    <td>Pre-select location</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is the location to be selected before transaction details":T99<br>D: 0 = No
+1 = Yes, with override
+2 = Yes, without override</td>
+  </tr>
+  <tr class="oddrow">
+    <td>510</td>
+    <td>HHInvMoveInvLabRequired</td>
+    <td><a href="00-cross-h.html#HHInvMoveInvLabRequired"><small>X</small></a></td>
+    <td>Inventory label required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is an inventory label to be printed?":T99<br>D: 0 = Never
+1 = Ask
+2 = Always</td>
+  </tr>
+  <tr class="evenrow">
+    <td>520</td>
+    <td>HHInvMoveInvLabNumberOf</td>
+    <td><a href="00-cross-h.html#HHInvMoveInvLabNumberOf"><small>X</small></a></td>
+    <td>Number of inventory labels</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of inventory labels required":T99<br>D: 1 - 99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>HHInvMoveInvLabPrinter</td>
+    <td><a href="00-cross-h.html#HHInvMoveInvLabPrinter"><small>X</small></a></td>
+    <td>Inventory Label Printer</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Printer code of inventory label printer":T99<br>D: Printer code of inventory label printer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>540</td>
+    <td>HHInvMoveDefaultReason</td>
+    <td><a href="00-cross-h.html#HHInvMoveDefaultReason"><small>X</small></a></td>
+    <td>Default reason code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default reason code ":T99<br>D: Default reason code for handheld issue transactions</td>
+  </tr>
+  <tr class="oddrow">
+    <td>550</td>
+    <td>HHInvMoveReasonOverride</td>
+    <td><a href="00-cross-h.html#HHInvMoveReasonOverride"><small>X</small></a></td>
+    <td>Allow reason code override</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Allow override of default reason code":T99<br>D: Allow default reason code to be overriden?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>560</td>
+    <td>HHInvMoveAllowQuar</td>
+    <td><a href="00-cross-h.html#HHInvMoveAllowQuar"><small>X</small></a></td>
+    <td>Allow quarantine</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Allow inventory to be quarantined when moved?":T99<br>D: Allow inventory to be quarantined when moved?</td>
+  </tr>
+  <tr class="oddrow">
+    <td>570</td>
+    <td>HHPalletiseAllowQtyOverride</td>
+    <td><a href="00-cross-h.html#HHPalletiseAllowQtyOverride"><small>X</small></a></td>
+    <td>Allow quantity override</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Allow outer quantity to be overriden when palletising?":T99<br>D: Allow outer quantity to be overriden when palletising?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>580</td>
+    <td>HHInvPickEnterLine</td>
+    <td><a href="00-cross-h.html#HHInvPickEnterLine"><small>X</small></a></td>
+    <td>Enter shipping request line</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>2</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is shipping request line to be entered?":T99<br>D: 0 = No
+1 = Optional
+2 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>590</td>
+    <td>HHInvPickAutoConfirm</td>
+    <td><a href="00-cross-h.html#HHInvPickAutoConfirm"><small>X</small></a></td>
+    <td>Auto confirm picked inventory</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto confirm picked inventory?":T99<br>D: 0 = No (defaults to blank)
+1 = Yes, but show any warnings
+2 = Yes, no warnings</td>
+  </tr>
+  <tr class="evenrow">
+    <td>600</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>610</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>620</td>
+    <td>HHPalletiseInvLabRequired</td>
+    <td><a href="00-cross-h.html#HHPalletiseInvLabRequired"><small>X</small></a></td>
+    <td>Inventory label required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is an inventory label to be printed?":T99<br>D: 0 = Never
+1 = Ask
+2 = Always</td>
+  </tr>
+  <tr class="oddrow">
+    <td>630</td>
+    <td>HHPalletiseInvLabNumberOf</td>
+    <td><a href="00-cross-h.html#HHPalletiseInvLabNumberOf"><small>X</small></a></td>
+    <td>Number of inventory labels</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of inventory labels required":T99<br>D: 1 - 99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>640</td>
+    <td>HHPalletiseInvLabPrinter</td>
+    <td><a href="00-cross-h.html#HHPalletiseInvLabPrinter"><small>X</small></a></td>
+    <td>Inventory Label Printer</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Printer code of inventory label printer":T99<br>D: Printer code of inventory label printer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>650</td>
+    <td>HHIssueAllowQtyOverride</td>
+    <td><a href="00-cross-h.html#HHIssueAllowQtyOverride"><small>X</small></a></td>
+    <td>Allow quantity override</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Allow quantity to be overriden when issuing?":T99<br>D: Allow quantity to be overriden when issuing?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>660</td>
+    <td>HHIssueAutoConfirm</td>
+    <td><a href="00-cross-h.html#HHIssueAutoConfirm"><small>X</small></a></td>
+    <td>Auto confirm issues</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto Confirm Issues":T99<br>D: 0 = No
+1 = Yes, but show any warnings
+2 = Yes, do not show any warnings</td>
+  </tr>
+  <tr class="oddrow">
+    <td>671</td>
+    <td>HHIssuePickEnterLine</td>
+    <td><a href="00-cross-h.html#HHIssuePickEnterLine"><small>X</small></a></td>
+    <td>Enter picking list line</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>2</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is picking list line to be entered?":T99<br>D: 0 = No
+1 = Optional
+2 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>680</td>
+    <td>HHIssuePickAutoConfirm</td>
+    <td><a href="00-cross-h.html#HHIssuePickAutoConfirm"><small>X</small></a></td>
+    <td>Auto confirm picked inventory</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto confirm picked inventory?":T99<br>D: 0 = No (defaults to blank)
+1 = Yes, but show any warnings
+2 = Yes, no warnings</td>
+  </tr>
+  <tr class="oddrow">
+    <td>690</td>
+    <td>HHIssueAllowDiffSize</td>
+    <td><a href="00-cross-h.html#HHIssueAllowDiffSize"><small>X</small></a></td>
+    <td>Allow issue of different size</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow issue of different <i>sz</i>?":T99<br>D: 0 = No (Cannot continue)
+1 = Warn (with option to continue or cancel)
+2 = Yes (continues without warning)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>700</td>
+    <td>HHProdRecRecoveryHours</td>
+    <td><a href="00-cross-h.html#HHProdRecRecoveryHours"><small>X</small></a></td>
+    <td>Incomplete session recovery time limit</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Recovery of a crashed session can only take place within x hours of the crashed session.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>710</td>
+    <td>HHInvCountAutoConfirm</td>
+    <td><a href="00-cross-h.html#HHInvCountAutoConfirm"><small>X</small></a></td>
+    <td>Auto confirm inventory count</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto confirm picked inventory?":T99<br>D: 0 = No (defaults to blank)
+1 = Yes, but show any warnings
+2 = Yes, no warnings</td>
+  </tr>
+  <tr class="evenrow">
+    <td>720</td>
+    <td>HHProdRecReprintLabReq</td>
+    <td><a href="00-cross-h.html#HHProdRecReprintLabReq"><small>X</small></a></td>
+    <td>Inventory label reprint required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>730</td>
+    <td>HHPORecAutoGenInvRef</td>
+    <td><a href="00-cross-h.html#HHPORecAutoGenInvRef"><small>X</small></a></td>
+    <td>Auto generate inventory reference</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is inventory reference auto generated?":T99<br>D: 0 = Never (Must be entered)
+1 = Optional (Can be entered or F3 pressed to generate new inv ref)
+2 = Always (Auto generated at update time)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>740</td>
+    <td>HHPORecSuppBCInUse</td>
+    <td><a href="00-cross-h.html#HHPORecSuppBCInUse"><small>X</small></a></td>
+    <td>PO receipts - supplier barcodes in use</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Supplier Barcodes in Use on PO Receipts":T99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>750</td>
+    <td>HHSuppBCPONumPos</td>
+    <td><a href="00-cross-h.html#HHSuppBCPONumPos"><small>X</small></a></td>
+    <td>Position of PO number within barcode</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Position of PO number within barcode":T99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>760</td>
+    <td>HHSuppBCPONumLen</td>
+    <td><a href="00-cross-h.html#HHSuppBCPONumLen"><small>X</small></a></td>
+    <td>Length of PO number witihin barcode</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Length of PO number witihin barcode":T99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>770</td>
+    <td>HHSuppBCPOLinePos</td>
+    <td><a href="00-cross-h.html#HHSuppBCPOLinePos"><small>X</small></a></td>
+    <td>Position of PO line number within barcode</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Position of PO line number within barcode":T99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>780</td>
+    <td>HHSuppBCPOLineLen</td>
+    <td><a href="00-cross-h.html#HHSuppBCPOLineLen"><small>X</small></a></td>
+    <td>Length of PO line number within barcode</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Length of PO line number within barcode":T99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>790</td>
+    <td>HHSuppBCInvQtyPos</td>
+    <td><a href="00-cross-h.html#HHSuppBCInvQtyPos"><small>X</small></a></td>
+    <td>Position of inventory quantity within barcode</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Position of inventory quantity within barcode":t99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>800</td>
+    <td>HHSuppBCInvQtyLen</td>
+    <td><a href="00-cross-h.html#HHSuppBCInvQtyLen"><small>X</small></a></td>
+    <td>Length of inventory quantity within barcode</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Length of inventory quantity within barcode":t99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>810</td>
+    <td>HHSuppBCInvQtyDP</td>
+    <td><a href="00-cross-h.html#HHSuppBCInvQtyDP"><small>X</small></a></td>
+    <td>Decimal places included in inventory quantity</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Decimal places included in inventory quantity":t99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>820</td>
+    <td>HHSuppBCInvIdPos</td>
+    <td><a href="00-cross-h.html#HHSuppBCInvIdPos"><small>X</small></a></td>
+    <td>Position of inventory id within barcode</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Position of inventory id within barcode":t99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>830</td>
+    <td>HHSuppBCInvIdLen</td>
+    <td><a href="00-cross-h.html#HHSuppBCInvIdLen"><small>X</small></a></td>
+    <td>Length of inventory id within barcode</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Length of inventory id within barcode":t99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>840</td>
+    <td>HHSuppBCMinLen</td>
+    <td><a href="00-cross-h.html#HHSuppBCMinLen"><small>X</small></a></td>
+    <td>Minimum length of valid barcode</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Minimum length of valid barcode":t99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>850</td>
+    <td>HHSuppBCMaxLen</td>
+    <td><a href="00-cross-h.html#HHSuppBCMaxLen"><small>X</small></a></td>
+    <td>Maximum length of valid barcode</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Maximum length of valid barcode":t99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>860</td>
+    <td>HHInvMoveMultiple</td>
+    <td><a href="00-cross-h.html#HHInvMoveMultiple"><small>X</small></a></td>
+    <td>Inv movements - allow multiple inv refs</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Inventory Movements - Allow multiple Inventory references":T99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>870</td>
+    <td>HHInvMoveAutoSelect</td>
+    <td><a href="00-cross-h.html#HHInvMoveAutoSelect"><small>X</small></a></td>
+    <td>Auto select inventory into batch</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> 'Auto select inventory into batch':t99<br>D: 0 - No (defaults to blank)
+1 - Yes, but show warnings
+2 - Yes, no warnings</td>
+  </tr>
+  <tr class="evenrow">
+    <td>880</td>
+    <td>HHInvPickAllowSplitOuters</td>
+    <td><a href="00-cross-h.html#HHInvPickAllowSplitOuters"><small>X</small></a></td>
+    <td>Allow split by outers if over picked</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow inventory ref to be split by outers if over picked?":T99<br>D: 0 = No (default)
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>890</td>
+    <td>HHInvPickPreSelectLoc</td>
+    <td><a href="00-cross-h.html#HHInvPickPreSelectLoc"><small>X</small></a></td>
+    <td>Pre-select location</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is the location to be selected before transaction details":T99<br>D: 0 = No
+1 = Yes, with default
+2 = Yes, without default</td>
+  </tr>
+  <tr class="evenrow">
+    <td>900</td>
+    <td>HHProdRecPackWtRequired</td>
+    <td><a href="00-cross-h.html#HHProdRecPackWtRequired"><small>X</small></a></td>
+    <td>Packing weight required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is the packing weight to be entered?":T99<br>D: 0 = Never ; 1 = Ask ; 2 = Always</td>
+  </tr>
+  <tr class="oddrow">
+    <td>910</td>
+    <td>HHProdRecRecalcGoodsWt</td>
+    <td><a href="00-cross-h.html#HHProdRecRecalcGoodsWt"><small>X</small></a></td>
+    <td>Recalculate goods weights</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Recalculate breakdown goods weights":T99<br>D: 0 = No ; 1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>920</td>
+    <td>HHInvPickAllowNextFullBox</td>
+    <td><a href="00-cross-h.html#HHInvPickAllowNextFullBox"><small>X</small></a></td>
+    <td>Next full box</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>   <i>tt</i> "Allow over delivery to the next fill box quantity":t99<br>D: Allow over delivery to the next fill box quantity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>930</td>
+    <td>HHInvMoveConfirm</td>
+    <td><a href="00-cross-h.html#HHInvMoveConfirm"><small>X</small></a></td>
+    <td>Default confirmation value</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>   <i>tt</i> "Default confirmation value":t99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>940</td>
+    <td>HHInvMoveUsePallets</td>
+    <td><a href="00-cross-h.html#HHInvMoveUsePallets"><small>X</small></a></td>
+    <td>Should the pallet field be active?</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>   <i>tt</i> "Should the pallet field be active?":t99<br>D: 0 = Never
+1 = Always (Default Value)
+2 = Ask question (default Yes)
+3 = Ask question (default No)
+4 = Ask question (default blank)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>950</td>
+    <td>HHPORecItemOrLine</td>
+    <td><a href="00-cross-h.html#HHPORecItemOrLine"><small>X</small></a></td>
+    <td>PO Receipts - Line selection not item</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Prompt for the PO line rather than the item":t99<br>D: The routine will prompt for the PO Line number as opposed to the item. 0 = No, 1 = Yes (Default = 0)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>960</td>
+    <td>ItemLocationScan</td>
+    <td><a href="00-cross-i.html#ItemLocationScan"><small>X</small></a></td>
+    <td>Item plant locations in use for inventory moves</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Item plant locations in use for inventory moves":T99<br>D: 0 = NO
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>970</td>
+    <td>HHPORecOnHold</td>
+    <td><a href="00-cross-h.html#HHPORecOnHold"><small>X</small></a></td>
+    <td>Allow receipt against held PO</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow a user to receive against a PO that has not been authorised (On Hold):
+0 = Never
+1 = Always
+2 = Ask</td>
+  </tr>
+  <tr class="evenrow">
+    <td>980</td>
+    <td>HHInvPickAutoNextShipLine</td>
+    <td><a href="00-cross-h.html#HHInvPickAutoNextShipLine"><small>X</small></a></td>
+    <td>Auto prompt for next shipping line</td>
+    <td>integer</td>
+    <td>Z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: If qty to pick is zero auto prompt for next ship req line
+0 = No (Default)
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>990</td>
+    <td>HHIssuePassword</td>
+    <td><a href="00-cross-h.html#HHIssuePassword"><small>X</small></a></td>
+    <td>Password needed</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Password needed for issuing of different item":T99<br>D: Password needed for issuing of different item .
+0 = No
+1 = Always
+2 = Change Of Item
+(Default = 0)
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1000</td>
+    <td>HHOuterPickSplitOuterQty</td>
+    <td><a href="00-cross-h.html#HHOuterPickSplitOuterQty"><small>X</small></a></td>
+    <td>Allow outer split by quantity</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow outer to be split by quantity if overpicked?":t99<br>D: Allow outer to be split by quantity if overpicked?
+0 = Never (default)
+1 = Only when overpicking
+2 = Always</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1010</td>
+    <td>HHInvMoveFGWIP</td>
+    <td><a href="00-cross-h.html#HHInvMoveFGWIP"><small>X</small></a></td>
+    <td>Allow movement of FG WIP inventory</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Never (Default)
+1 = Ask
+2 = Always
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1020</td>
+    <td>HHInvPickIgnoreInvRes</td>
+    <td><a href="00-cross-h.html#HHInvPickIgnoreInvRes"><small>X</small></a></td>
+    <td>Ignore reservations when picking inventory</td>
+    <td>integer</td>
+    <td>Z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Should inventory picking program ignore the fact that inventory is reserved for another shipment":T120<br>D: Should inventory picking program ignore the fact that inventory is reserved for another shipment
+0 = No (Default)
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1030</td>
+    <td>HHProdRecShowPackInstruct</td>
+    <td><a href="00-cross-h.html#HHProdRecShowPackInstruct"><small>X</small></a></td>
+    <td>Show packing instructions in production receipts</td>
+    <td>integer</td>
+    <td>Z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Should production receipts program show packing information after inventory is scanned":T120<br>D: Should production receipts program show packing information after inventory is scanned
+0 = No (Default)
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1040</td>
+    <td>PalletRefGeneration</td>
+    <td><a href="00-cross-p.html#PalletRefGeneration"><small>X</small></a></td>
+    <td>Do not allow pallet ref generation via handheld</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Should handheld programs be allowed to generate new pallet references?":T99<br>D: Should handheld programs be allowed to generate new pallet references?  (0 = Allow ; 1 = Do not allow)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1050</td>
+    <td>CheckDigitReqOnPickScan</td>
+    <td><a href="00-cross-c.html#CheckDigitReqOnPickScan"><small>X</small></a></td>
+    <td>Check digit required for picking</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Check digit required for picking
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1060</td>
+    <td>HHMoveInvToPallAutoSelect</td>
+    <td><a href="00-cross-h.html#HHMoveInvToPallAutoSelect"><small>X</small></a></td>
+    <td>Auto select inventory onto pallet</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No (defaults to the default confirmation value)
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1070</td>
+    <td>HHMoveInvToPallConfirm</td>
+    <td><a href="00-cross-h.html#HHMoveInvToPallConfirm"><small>X</small></a></td>
+    <td>Default confirmation value</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No
+1 = Yes
+2 = Blank</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1081</td>
+    <td>HHMoveInvToPallLabReq</td>
+    <td><a href="00-cross-h.html#HHMoveInvToPallLabReq"><small>X</small></a></td>
+    <td>Pallet label required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Never
+1 = Ask
+2 - Always</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1091</td>
+    <td>HHProdRecPallLabReq</td>
+    <td><a href="00-cross-h.html#HHProdRecPallLabReq"><small>X</small></a></td>
+    <td>Pallet label required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Never
+1 = Ask
+2 = Always</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1100</td>
+    <td>HHPalletisePalLabReq</td>
+    <td><a href="00-cross-h.html#HHPalletisePalLabReq"><small>X</small></a></td>
+    <td>Pallet label required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Never
+1 = Ask
+2 = Always</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1110</td>
+    <td>HHPalletisePalLabPrint</td>
+    <td><a href="00-cross-h.html#HHPalletisePalLabPrint"><small>X</small></a></td>
+    <td>Pallet label print</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = With the inventory label
+1 = Pallet creation</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1120</td>
+    <td>HHPalletiseInvRefConfirm</td>
+    <td><a href="00-cross-h.html#HHPalletiseInvRefConfirm"><small>X</small></a></td>
+    <td>Auto confirm inventory reference creation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1130</td>
+    <td>HHPalletisePalRefConfirm</td>
+    <td><a href="00-cross-h.html#HHPalletisePalRefConfirm"><small>X</small></a></td>
+    <td>Auto confirm pallet reference creation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1140</td>
+    <td>HHPalletiseOuterQty</td>
+    <td><a href="00-cross-h.html#HHPalletiseOuterQty"><small>X</small></a></td>
+    <td>Default outer quantity</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = From the outer on the first scan and then from previous outer
+1 = From the scanned outer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1150</td>
+    <td>HHPalletiseQtyCheck</td>
+    <td><a href="00-cross-h.html#HHPalletiseQtyCheck"><small>X</small></a></td>
+    <td>Bypass pallet quantity check</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1160</td>
+    <td>HHPalletiseQtyOR</td>
+    <td><a href="00-cross-h.html#HHPalletiseQtyOR"><small>X</small></a></td>
+    <td>Allow quantity override</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No, 1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1170</td>
+    <td>HHRecalcInvWtFromOuters</td>
+    <td><a href="00-cross-h.html#HHRecalcInvWtFromOuters"><small>X</small></a></td>
+    <td>Recalculate weight from outers</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Recalculate inventory weights (Goods, Packing, Total) based on breakdown records whenever the
+inventory breakdown is updated:
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1181</td>
+    <td>HHPORecEnterMillRef</td>
+    <td><a href="00-cross-h.html#HHPORecEnterMillRef"><small>X</small></a></td>
+    <td>PO receipts - Enter mill reference</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Enter mill reference in PO receipts:
+0 - No
+1 - Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1200</td>
+    <td>HHUnpackInvPreSelectLoc</td>
+    <td><a href="00-cross-h.html#HHUnpackInvPreSelectLoc"><small>X</small></a></td>
+    <td>Pre-select location</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is the location to be selected before transaction details":T99<br>D: 0 = No
+1 = Yes, with default
+2 = Yes, without default</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1210</td>
+    <td>HHUnpackInvConfirm</td>
+    <td><a href="00-cross-h.html#HHUnpackInvConfirm"><small>X</small></a></td>
+    <td>Default confirmation value</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No
+1 = Yes
+2 = Blank</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1220</td>
+    <td>HHWIPTraceAction</td>
+    <td><a href="00-cross-h.html#HHWIPTraceAction"><small>X</small></a></td>
+    <td>WIP trace action</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Action to take if the operator load WIP Inventory from a different job or job step
+0 = warning
+1 = prevent
+2 = prevent with lockdown</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1230</td>
+    <td>HHASNRecQuarEntry</td>
+    <td><a href="00-cross-h.html#HHASNRecQuarEntry"><small>X</small></a></td>
+    <td>Quarantine entry</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is quarantine field enabled for entry?":T99<br>D: Is quarantine field enabled for entry?
+0 = Use warehouse setting
+1 = Disabled, set to No
+2 = Disabled, set to Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1231</td>
+    <td>HHInvMoveAllowQtySplit</td>
+    <td><a href="00-cross-h.html#HHInvMoveAllowQtySplit"><small>X</small></a></td>
+    <td>AllowQuantitySplit</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow split of inventory quantity when moved?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1240</td>
+    <td>HHPalletiseAutoSelect</td>
+    <td><a href="00-cross-h.html#HHPalletiseAutoSelect"><small>X</small></a></td>
+    <td>Auto select outers into batch</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto select outers into batch?":T99<br>D: 0 = No (defaults to blank)
+1 = Yes, but show any warnings
+2 = Yes, no warnings</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>CompPlant</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 29-7-2020 12:15</small></i></td></tr>
+</table>
+</body>
+</html>

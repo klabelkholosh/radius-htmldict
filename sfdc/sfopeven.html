@@ -1,0 +1,914 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema sfdc.sfopevent</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="sfopcode.html">sfopcode</a></td>
+    <td class="navbar" style="width:20%;">  <a href="sfopeass.html">sfopeventass</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>sfdc.sfopevent</h1>
+<p>Operation Events</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Schema Area</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> sfopeven      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> Operation Events      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>amended</td>
+    <td><a href="00-cross-a.html#amended"><small>X</small></a></td>
+    <td>Amendment Indicator</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=not amended 1=amended</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>ass-no</td>
+    <td><a href="00-cross-a.html#ass-no"><small>X</small></a></td>
+    <td>Number of Assistants</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of assistants</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>audit-time</td>
+    <td><a href="00-cross-a.html#audit-time"><small>X</small></a></td>
+    <td>Audit Time</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Audit time in seconds since 10190 to uniquely match with audit rec.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>comment-flag</td>
+    <td><a href="00-cross-c.html#comment-flag"><small>X</small></a></td>
+    <td>Comments Flag</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Associated comments indicator</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>DataOrigin</td>
+    <td><a href="00-cross-d.html#DataOrigin"><small>X</small></a></td>
+    <td>Data origin</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Identifies where the data originated from;
+0 - Radius
+1 - Plant Manager</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>elapse-time</td>
+    <td><a href="00-cross-e.html#elapse-time"><small>X</small></a></td>
+    <td>Elapse Time</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;,&gt;&gt;9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Elapse time in seconds.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>end-time</td>
+    <td><a href="00-cross-e.html#end-time"><small>X</small></a></td>
+    <td>End Time</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: End Time in seconds since 01/01/1990</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>EventID</td>
+    <td><a href="00-cross-e.html#EventID"><small>X</small></a></td>
+    <td>Event ID</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: unique event record ID</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>extract-flag</td>
+    <td><a href="00-cross-e.html#extract-flag"><small>X</small></a></td>
+    <td>Extract Flag</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=not extracted 1=extracted costing 2=extracted history 3=both</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>group-code</td>
+    <td><a href="00-cross-g.html#group-code"><small>X</small></a></td>
+    <td>Group Status Code</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Group Status Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>history-flag</td>
+    <td><a href="00-cross-h.html#history-flag"><small>X</small></a></td>
+    <td>History Flag</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Not on History, 1 = On History</td>
+  </tr>
+  <tr class="evenrow">
+    <td>10</td>
+    <td>kco</td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>&gt;&gt;9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Company number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>LastUpdatedDateTime</td>
+    <td><a href="00-cross-l.html#LastUpdatedDateTime"><small>X</small></a></td>
+    <td>Last updated date time</td>
+    <td>datetime-tz</td>
+    <td>99/99/9999 HH:MM:SS.SSS+HH:MM</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Last Updated Date Time with Time Zone</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>mach-id</td>
+    <td><a href="00-cross-m.html#mach-id"><small>X</small></a></td>
+    <td>Work Centre</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: machine identification number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>op-code</td>
+    <td><a href="00-cross-o.html#op-code"><small>X</small></a></td>
+    <td>Operator Code</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Operator code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>overtime-flag</td>
+    <td><a href="00-cross-o.html#overtime-flag"><small>X</small></a></td>
+    <td>Overtime Flag</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 1 = overtime</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plant Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>seq-code</td>
+    <td><a href="00-cross-s.html#seq-code"><small>X</small></a></td>
+    <td>Event Seq. No.</td>
+    <td>integer</td>
+    <td>9999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Event Seq. No.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>shift-code</td>
+    <td><a href="00-cross-s.html#shift-code"><small>X</small></a></td>
+    <td>Shift Code</td>
+    <td>integer</td>
+    <td>ZZ9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Shift Code Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>start-time</td>
+    <td><a href="00-cross-s.html#start-time"><small>X</small></a></td>
+    <td>Start Time</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: start time in seconds since  010190</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>stat-code</td>
+    <td><a href="00-cross-s.html#stat-code"><small>X</small></a></td>
+    <td>Status code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Status Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>sub-type</td>
+    <td><a href="00-cross-s.html#sub-type"><small>X</small></a></td>
+    <td>Sub Type</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: A = Auto</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>substat-final</td>
+    <td><a href="00-cross-s.html#substat-final"><small>X</small></a></td>
+    <td>Type Final</td>
+    <td>character</td>
+    <td>x(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: N = Interrupt , F = End (Final)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>substat-init</td>
+    <td><a href="00-cross-s.html#substat-init"><small>X</small></a></td>
+    <td>Type Init</td>
+    <td>character</td>
+    <td>x(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: I = Initial , R = Continued</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>sundry-qty</td>
+    <td><a href="00-cross-s.html#sundry-qty"><small>X</small></a></td>
+    <td>Sundry Quantity</td>
+    <td>decimal-3</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sundry Quantity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>type</td>
+    <td><a href="00-cross-t.html#type"><small>X</small></a></td>
+    <td>Type</td>
+    <td>character</td>
+    <td>x(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: event type L=logon F=logoff D=Active Operation E=Non-Active Operation</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>kco</td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>&gt;&gt;9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Company number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>mach-id</td>
+    <td><a href="00-cross-m.html#mach-id"><small>X</small></a></td>
+    <td>Work Centre</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: machine identification number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>start-time</td>
+    <td><a href="00-cross-s.html#start-time"><small>X</small></a></td>
+    <td>Start Time</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: start time in seconds since  010190</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>seq-code</td>
+    <td><a href="00-cross-s.html#seq-code"><small>X</small></a></td>
+    <td>Event Seq. No.</td>
+    <td>integer</td>
+    <td>9999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Event Seq. No.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>op-code</td>
+    <td><a href="00-cross-o.html#op-code"><small>X</small></a></td>
+    <td>Operator Code</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Operator code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>type</td>
+    <td><a href="00-cross-t.html#type"><small>X</small></a></td>
+    <td>Type</td>
+    <td>character</td>
+    <td>x(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: event type L=logon F=logoff D=Active Operation E=Non-Active Operation</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>stat-code</td>
+    <td><a href="00-cross-s.html#stat-code"><small>X</small></a></td>
+    <td>Status code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Status Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>elapse-time</td>
+    <td><a href="00-cross-e.html#elapse-time"><small>X</small></a></td>
+    <td>Elapse Time</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;,&gt;&gt;9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Elapse time in seconds.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>shift-code</td>
+    <td><a href="00-cross-s.html#shift-code"><small>X</small></a></td>
+    <td>Shift Code</td>
+    <td>integer</td>
+    <td>ZZ9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Shift Code Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>extract-flag</td>
+    <td><a href="00-cross-e.html#extract-flag"><small>X</small></a></td>
+    <td>Extract Flag</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=not extracted 1=extracted costing 2=extracted history 3=both</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>overtime-flag</td>
+    <td><a href="00-cross-o.html#overtime-flag"><small>X</small></a></td>
+    <td>Overtime Flag</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 1 = overtime</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>history-flag</td>
+    <td><a href="00-cross-h.html#history-flag"><small>X</small></a></td>
+    <td>History Flag</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Not on History, 1 = On History</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>audit-time</td>
+    <td><a href="00-cross-a.html#audit-time"><small>X</small></a></td>
+    <td>Audit Time</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Audit time in seconds since 10190 to uniquely match with audit rec.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>substat-init</td>
+    <td><a href="00-cross-s.html#substat-init"><small>X</small></a></td>
+    <td>Type Init</td>
+    <td>character</td>
+    <td>x(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: I = Initial , R = Continued</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>substat-final</td>
+    <td><a href="00-cross-s.html#substat-final"><small>X</small></a></td>
+    <td>Type Final</td>
+    <td>character</td>
+    <td>x(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: N = Interrupt , F = End (Final)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>end-time</td>
+    <td><a href="00-cross-e.html#end-time"><small>X</small></a></td>
+    <td>End Time</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: End Time in seconds since 01/01/1990</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>amended</td>
+    <td><a href="00-cross-a.html#amended"><small>X</small></a></td>
+    <td>Amendment Indicator</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=not amended 1=amended</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>sundry-qty</td>
+    <td><a href="00-cross-s.html#sundry-qty"><small>X</small></a></td>
+    <td>Sundry Quantity</td>
+    <td>decimal-3</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sundry Quantity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>ass-no</td>
+    <td><a href="00-cross-a.html#ass-no"><small>X</small></a></td>
+    <td>Number of Assistants</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of assistants</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>group-code</td>
+    <td><a href="00-cross-g.html#group-code"><small>X</small></a></td>
+    <td>Group Status Code</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Group Status Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>comment-flag</td>
+    <td><a href="00-cross-c.html#comment-flag"><small>X</small></a></td>
+    <td>Comments Flag</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Associated comments indicator</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plant Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>sub-type</td>
+    <td><a href="00-cross-s.html#sub-type"><small>X</small></a></td>
+    <td>Sub Type</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: A = Auto</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>EventID</td>
+    <td><a href="00-cross-e.html#EventID"><small>X</small></a></td>
+    <td>Event ID</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: unique event record ID</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>DataOrigin</td>
+    <td><a href="00-cross-d.html#DataOrigin"><small>X</small></a></td>
+    <td>Data origin</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Identifies where the data originated from;
+0 - Radius
+1 - Plant Manager</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>LastUpdatedDateTime</td>
+    <td><a href="00-cross-l.html#LastUpdatedDateTime"><small>X</small></a></td>
+    <td>Last updated date time</td>
+    <td>datetime-tz</td>
+    <td>99/99/9999 HH:MM:SS.SSS+HH:MM</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Last Updated Date Time with Time Zone</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>op-plant-index</td>
+    <td>P U     </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>mach-id (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>op-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>start-time (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>seq-code (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>end-plant-index</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>end-time (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>event-plant-index</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>mach-id (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>start-time (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>seq-code (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>eventid-plant-index</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>mach-id (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>op-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>EventID (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>extract-plant-index</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>extract-flag (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>mach-id (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>op-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>stat-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>start-time (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>history-plant-index</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>history-flag (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>mach-id (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>start-time (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>start-plant-index</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>start-time (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 14-1-2020 12:46</small></i></td></tr>
+</table>
+</body>
+</html>

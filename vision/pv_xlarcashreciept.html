@@ -1,0 +1,586 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_XLARCashReciept</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="xlnkxlanlycd.html">PV_XLAnalysisCode</a></td>
+    <td class="navbar" style="width:20%;">  <a href="xlnkxlasn_pv.html">PV_XLAsn</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_XLARCashReciept</h1>
+<p>To record the cash reciept transcations for a credit card paid order</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Medium</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> pv_xlarcashreciept      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> PV_XLARCashReciept      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>baseval</td>
+    <td><a href="00-cross-b.html#baseval"><small>X</small></a></td>
+    <td>baseval</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Credit Card transaction value (as a credit) in local currency if the Customer currency is different to the Company currency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>CreationDate</td>
+    <td><a href="00-cross-c.html#CreationDate"><small>X</small></a></td>
+    <td>Creation date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Date record created":T99<br>D: Date record created</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>CreationTime</td>
+    <td><a href="00-cross-c.html#CreationTime"><small>X</small></a></td>
+    <td>Creation time</td>
+    <td>character</td>
+    <td>X(5)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Creation Time":T99<br>D: Creation time of day in HH:MM format</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>CreationTimeSecs</td>
+    <td><a href="00-cross-c.html#CreationTimeSecs"><small>X</small></a></td>
+    <td>Creation time seconds</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Creation time of day in seconds after midnight format</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>currency</td>
+    <td><a href="00-cross-c.html#currency"><small>X</small></a></td>
+    <td>currency</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Customer currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>Direction</td>
+    <td><a href="00-cross-d.html#Direction"><small>X</small></a></td>
+    <td>Direction</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Record direction":T99<br>D: 0 = Exported from Vision
+1 = For Import to Vision</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>doc-id</td>
+    <td><a href="00-cross-d.html#doc-id"><small>X</small></a></td>
+    <td>doc-id</td>
+    <td>character</td>
+    <td>x(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Radius cash reciept Transaction Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>doc-ref</td>
+    <td><a href="00-cross-d.html#doc-ref"><small>X</small></a></td>
+    <td>doc-ref</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: mDSF order number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>docdate</td>
+    <td><a href="00-cross-d.html#docdate"><small>X</small></a></td>
+    <td>docdate</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cash reciept date(credit card processing date)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>docval</td>
+    <td><a href="00-cross-d.html#docval"><small>X</small></a></td>
+    <td>docval</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Credit Card transcation value (as credit)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>period</td>
+    <td><a href="00-cross-p.html#period"><small>X</small></a></td>
+    <td>period</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Current period related to doc date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>RecordStatus</td>
+    <td><a href="00-cross-r.html#RecordStatus"><small>X</small></a></td>
+    <td>Record status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Record status":T99<br>D: 0 = Not processed ; 1 = Processed OK ; 2 = Exported OK; 3 = Imported OK; 5 = Retry; 7 = Re-Process; 8 = Held; 9 = Rejected</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>recordtype</td>
+    <td><a href="00-cross-r.html#recordtype"><small>X</small></a></td>
+    <td>recordtype</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Record Type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>srcacc</td>
+    <td><a href="00-cross-s.html#srcacc"><small>X</small></a></td>
+    <td>srcacc</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Customer code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>sref</td>
+    <td><a href="00-cross-s.html#sref"><small>X</small></a></td>
+    <td>sref</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Radius Invoice number being paid by credit card. Needs to be prefixed with the Radius Transaction Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td><a href="pm_copycriteria.html">TableRecid</a></td>
+    <td><a href="00-cross-t.html#TableRecid"><small>X</small></a></td>
+    <td>TableRecid</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>yearno</td>
+    <td><a href="00-cross-y.html#yearno"><small>X</small></a></td>
+    <td>yearno</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Current year realted to the doc date</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>recordtype</td>
+    <td><a href="00-cross-r.html#recordtype"><small>X</small></a></td>
+    <td>recordtype</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Record Type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>srcacc</td>
+    <td><a href="00-cross-s.html#srcacc"><small>X</small></a></td>
+    <td>srcacc</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Customer code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>doc-id</td>
+    <td><a href="00-cross-d.html#doc-id"><small>X</small></a></td>
+    <td>doc-id</td>
+    <td>character</td>
+    <td>x(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Radius cash reciept Transaction Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>doc-ref</td>
+    <td><a href="00-cross-d.html#doc-ref"><small>X</small></a></td>
+    <td>doc-ref</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: mDSF order number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>docdate</td>
+    <td><a href="00-cross-d.html#docdate"><small>X</small></a></td>
+    <td>docdate</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cash reciept date(credit card processing date)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>period</td>
+    <td><a href="00-cross-p.html#period"><small>X</small></a></td>
+    <td>period</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Current period related to doc date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>yearno</td>
+    <td><a href="00-cross-y.html#yearno"><small>X</small></a></td>
+    <td>yearno</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Current year realted to the doc date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>currency</td>
+    <td><a href="00-cross-c.html#currency"><small>X</small></a></td>
+    <td>currency</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Customer currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>docval</td>
+    <td><a href="00-cross-d.html#docval"><small>X</small></a></td>
+    <td>docval</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Credit Card transcation value (as credit)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>baseval</td>
+    <td><a href="00-cross-b.html#baseval"><small>X</small></a></td>
+    <td>baseval</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Credit Card transaction value (as a credit) in local currency if the Customer currency is different to the Company currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>sref</td>
+    <td><a href="00-cross-s.html#sref"><small>X</small></a></td>
+    <td>sref</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Radius Invoice number being paid by credit card. Needs to be prefixed with the Radius Transaction Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td><a href="pm_copycriteria.html">TableRecid</a></td>
+    <td><a href="00-cross-t.html#TableRecid"><small>X</small></a></td>
+    <td>TableRecid</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>Direction</td>
+    <td><a href="00-cross-d.html#Direction"><small>X</small></a></td>
+    <td>Direction</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Record direction":T99<br>D: 0 = Exported from Vision
+1 = For Import to Vision</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>CreationDate</td>
+    <td><a href="00-cross-c.html#CreationDate"><small>X</small></a></td>
+    <td>Creation date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Date record created":T99<br>D: Date record created</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>CreationTimeSecs</td>
+    <td><a href="00-cross-c.html#CreationTimeSecs"><small>X</small></a></td>
+    <td>Creation time seconds</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Creation time of day in seconds after midnight format</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>CreationTime</td>
+    <td><a href="00-cross-c.html#CreationTime"><small>X</small></a></td>
+    <td>Creation time</td>
+    <td>character</td>
+    <td>X(5)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Creation Time":T99<br>D: Creation time of day in HH:MM format</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>RecordStatus</td>
+    <td><a href="00-cross-r.html#RecordStatus"><small>X</small></a></td>
+    <td>Record status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Record status":T99<br>D: 0 = Not processed ; 1 = Processed OK ; 2 = Exported OK; 3 = Imported OK; 5 = Retry; 7 = Re-Process; 8 = Held; 9 = Rejected</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>SRCACCIDX</td>
+    <td>P       </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>srcacc (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>DOCDATEIDX</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>docdate (+)</td>
+    <td>date</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 14-4-2020 22:33</small></i></td></tr>
+</table>
+</body>
+</html>

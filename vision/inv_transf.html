@@ -1,0 +1,1062 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_Transfer</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="pv_traceoverridehist.html">PV_TraceOverrideHist</a></td>
+    <td class="navbar" style="width:20%;">  <a href="inv_trnsdt.html">PV_TransferDetails</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_Transfer</h1>
+<p>Header table for inventory transfers where the transfer must be sent by the source plant and received by the target plant.  This is not a movement which is single stage and must be within a single plant.</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Small</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> inv_transf      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>ActualTransferDate</td>
+    <td><a href="00-cross-a.html#ActualTransferDate"><small>X</small></a></td>
+    <td>Actual transfer date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Actual Transfer Date":T99<br>D: Actual date of Transfer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>ActualTransferTime</td>
+    <td><a href="00-cross-a.html#ActualTransferTime"><small>X</small></a></td>
+    <td>Actual transfer time</td>
+    <td>character</td>
+    <td>x(5)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Actual Transfer Time":T99<br>D: Actual transfer time of day in HH:MM format</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>ActualTransferTimeSecs</td>
+    <td><a href="00-cross-a.html#ActualTransferTimeSecs"><small>X</small></a></td>
+    <td>Actual Transfer time secs</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Actual Transfer time of day in seconds after midnight format</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>AllowedInventory</td>
+    <td><a href="00-cross-a.html#AllowedInventory"><small>X</small></a></td>
+    <td>Allow pick of</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i> 
+<i>lip</i> 
+    "Free inventory, full quantity":T99, 0,  
+    "Free inventory, any quantity":T99, 1,
+    "Any inventory, full quantity":T99, 2,
+    "Any inventoy, any quantity":T99, 3
+<i>tt</i> "Inventory selection restrictions":T99<br>D: 0 = Free inventory, Full quantity (i.e all of inv ref)
+1 = Free inventory, any quantity (i.e.all or part of inv ref)
+2 = Any inventory, full quantity
+3 = Any inventory, any quanity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>CarrierCode</td>
+    <td><a href="00-cross-c.html#CarrierCode"><small>X</small></a></td>
+    <td>Carrier code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Carrier Code":T99<br>D: Code for carrier handling this Bill of Lading</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>Comments</td>
+    <td><a href="00-cross-c.html#Comments"><small>X</small></a></td>
+    <td>Comments</td>
+    <td>character</td>
+    <td>X(250)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>e</i> <i>sv</i>
+<i>sz</i> 45 BY 3.57 <i>tt</i> "Transfer Comments":T99<br>D: Transfer comments</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td><a href="systdeltrm.html">DeliveryTerms</a></td>
+    <td><a href="00-cross-d.html#DeliveryTerms"><small>X</small></a></td>
+    <td>Delivery terms</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Terms of delivery":T99<br>D: Terms of delivery</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>FromPlantCode</td>
+    <td><a href="00-cross-f.html#FromPlantCode"><small>X</small></a></td>
+    <td>From plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "From Plant Code":T99<br>D: Plant code the transfer is from</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>FromWhouseCode</td>
+    <td><a href="00-cross-f.html#FromWhouseCode"><small>X</small></a></td>
+    <td>From warehouse code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "From Warehouse Code":T99<br>D: Warehouse code transfer is from (can be overriden on receipt)
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>InTransitBinCode</td>
+    <td><a href="00-cross-i.html#InTransitBinCode"><small>X</small></a></td>
+    <td>In transit bin code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "In Transit Bin Code":T99<br>D: In transit bin code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>InTransitRackCode</td>
+    <td><a href="00-cross-i.html#InTransitRackCode"><small>X</small></a></td>
+    <td>In transit rack code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "In Transit Rack Code":T99<br>D: In transit rack code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>InTransitRowCode</td>
+    <td><a href="00-cross-i.html#InTransitRowCode"><small>X</small></a></td>
+    <td>In transit row code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "In Transit Row Code":T99<br>D: In Transit Row code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>InTransitWhouseCode</td>
+    <td><a href="00-cross-i.html#InTransitWhouseCode"><small>X</small></a></td>
+    <td>In transit warehouse code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "In Transit Warehouse Code":T99<br>D: In Transit Warehouse code
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>PickListPrintStatus</td>
+    <td><a href="00-cross-p.html#PickListPrintStatus"><small>X</small></a></td>
+    <td>Print status</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i> <i>lip</i> 
+"New":T99, 0,
+"Amended":T99, 1,
+"Printed":T99, 2
+<i>sz</i> 30 BY 1 <i>tt</i> "Print Status":T99<br>D: 0 - Not yet printed
+1 - Amended not yet printed
+2 - Printed</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code which raised the transfer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td><a href="systlangdtal.html">PrintLang</a></td>
+    <td><a href="00-cross-p.html#PrintLang"><small>X</small></a></td>
+    <td>Language code</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print Language Code":T99<br>D: Language code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>PrintStatus</td>
+    <td><a href="00-cross-p.html#PrintStatus"><small>X</small></a></td>
+    <td>Print status</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i> <i>lip</i> 
+"New":T99, 0,
+"Amended":T99, 1,
+"Printed":T99, 2
+<i>sz</i> 30 BY 1 <i>tt</i> "Print Status":T99<br>D: 0 - Not yet printed
+1 - Amended not yet printed
+2 - Printed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>Routing</td>
+    <td><a href="00-cross-r.html#Routing"><small>X</small></a></td>
+    <td>Routing</td>
+    <td>character</td>
+    <td>X(35)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Routing":T99<br>D: Details of route</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>SealRef</td>
+    <td><a href="00-cross-s.html#SealRef"><small>X</small></a></td>
+    <td>Seal reference</td>
+    <td>character</td>
+    <td>X(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Seal Reference":T99<br>D: Id of any seal on vehicle</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Record Indentifier":T99<br>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>ToPlantCode</td>
+    <td><a href="00-cross-t.html#ToPlantCode"><small>X</small></a></td>
+    <td>To plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "To Plant Code":T99<br>D: Plant code the transfer is to</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>ToWhouseCode</td>
+    <td><a href="00-cross-t.html#ToWhouseCode"><small>X</small></a></td>
+    <td>To warehouse code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "To Warehouse Code":T99<br>D: Warehouse code transfer is to (can be overriden on receipt)
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>TransferDate</td>
+    <td><a href="00-cross-t.html#TransferDate"><small>X</small></a></td>
+    <td>Transfer date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transfer Date":T99<br>D: Date transfer is planned for.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>TransferNumber</td>
+    <td><a href="00-cross-t.html#TransferNumber"><small>X</small></a></td>
+    <td>Transfer number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transfer Number":T99<br>D: Transfer number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>TransferRef</td>
+    <td><a href="00-cross-t.html#TransferRef"><small>X</small></a></td>
+    <td>Transfer reference</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transfer Reference":T99<br>D: A reference to identify this transfer request header</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>TransferStatus</td>
+    <td><a href="00-cross-t.html#TransferStatus"><small>X</small></a></td>
+    <td>Transfer status</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> 
+"Active":T99,"0":U,
+"In Transit":T99,"6":U,
+"Complete":T99,"9":U
+<i>tt</i> "Transfer Status":T99<br>D: Transfer status.
+0 = Being entered.
+1 = Finalised
+2 = Rejected
+3 = Authorised
+6 = Confirmed
+7 = Shipped
+9 = Received.
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>TransferTime</td>
+    <td><a href="00-cross-t.html#TransferTime"><small>X</small></a></td>
+    <td>Transfer time</td>
+    <td>character</td>
+    <td>x(5)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transfer Time":T99<br>D: Transfer time of day in HH:MM format</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>TransferTimeSecs</td>
+    <td><a href="00-cross-t.html#TransferTimeSecs"><small>X</small></a></td>
+    <td>Transfer time seconds</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Transfer time of day in seconds after midnight format</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>TransportId</td>
+    <td><a href="00-cross-t.html#TransportId"><small>X</small></a></td>
+    <td>Transport Id</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transport Id":T99<br>D: Transport Id ( e.g. Truck reg no.)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>310</td>
+    <td><a href="systtrnsmd.html">TransportMode</a></td>
+    <td><a href="00-cross-t.html#TransportMode"><small>X</small></a></td>
+    <td>Transport mode</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transport mode":T99<br>D: Transport mode</td>
+  </tr>
+  <tr class="oddrow">
+    <td>320</td>
+    <td><a href="systtrnsty.html">TransportType</a></td>
+    <td><a href="00-cross-t.html#TransportType"><small>X</small></a></td>
+    <td>Transport type</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transport type":T99<br>D: Transport type</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>TransferNumber</td>
+    <td><a href="00-cross-t.html#TransferNumber"><small>X</small></a></td>
+    <td>Transfer number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transfer Number":T99<br>D: Transfer number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code which raised the transfer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>FromPlantCode</td>
+    <td><a href="00-cross-f.html#FromPlantCode"><small>X</small></a></td>
+    <td>From plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "From Plant Code":T99<br>D: Plant code the transfer is from</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>FromWhouseCode</td>
+    <td><a href="00-cross-f.html#FromWhouseCode"><small>X</small></a></td>
+    <td>From warehouse code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "From Warehouse Code":T99<br>D: Warehouse code transfer is from (can be overriden on receipt)
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>ToPlantCode</td>
+    <td><a href="00-cross-t.html#ToPlantCode"><small>X</small></a></td>
+    <td>To plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "To Plant Code":T99<br>D: Plant code the transfer is to</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>ToWhouseCode</td>
+    <td><a href="00-cross-t.html#ToWhouseCode"><small>X</small></a></td>
+    <td>To warehouse code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "To Warehouse Code":T99<br>D: Warehouse code transfer is to (can be overriden on receipt)
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>InTransitWhouseCode</td>
+    <td><a href="00-cross-i.html#InTransitWhouseCode"><small>X</small></a></td>
+    <td>In transit warehouse code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "In Transit Warehouse Code":T99<br>D: In Transit Warehouse code
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>InTransitRackCode</td>
+    <td><a href="00-cross-i.html#InTransitRackCode"><small>X</small></a></td>
+    <td>In transit rack code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "In Transit Rack Code":T99<br>D: In transit rack code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>InTransitRowCode</td>
+    <td><a href="00-cross-i.html#InTransitRowCode"><small>X</small></a></td>
+    <td>In transit row code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "In Transit Row Code":T99<br>D: In Transit Row code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>InTransitBinCode</td>
+    <td><a href="00-cross-i.html#InTransitBinCode"><small>X</small></a></td>
+    <td>In transit bin code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "In Transit Bin Code":T99<br>D: In transit bin code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>TransferDate</td>
+    <td><a href="00-cross-t.html#TransferDate"><small>X</small></a></td>
+    <td>Transfer date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transfer Date":T99<br>D: Date transfer is planned for.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>TransferTime</td>
+    <td><a href="00-cross-t.html#TransferTime"><small>X</small></a></td>
+    <td>Transfer time</td>
+    <td>character</td>
+    <td>x(5)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transfer Time":T99<br>D: Transfer time of day in HH:MM format</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>TransferTimeSecs</td>
+    <td><a href="00-cross-t.html#TransferTimeSecs"><small>X</small></a></td>
+    <td>Transfer time seconds</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Transfer time of day in seconds after midnight format</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>AllowedInventory</td>
+    <td><a href="00-cross-a.html#AllowedInventory"><small>X</small></a></td>
+    <td>Allow pick of</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i> 
+<i>lip</i> 
+    "Free inventory, full quantity":T99, 0,  
+    "Free inventory, any quantity":T99, 1,
+    "Any inventory, full quantity":T99, 2,
+    "Any inventoy, any quantity":T99, 3
+<i>tt</i> "Inventory selection restrictions":T99<br>D: 0 = Free inventory, Full quantity (i.e all of inv ref)
+1 = Free inventory, any quantity (i.e.all or part of inv ref)
+2 = Any inventory, full quantity
+3 = Any inventory, any quanity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>ActualTransferDate</td>
+    <td><a href="00-cross-a.html#ActualTransferDate"><small>X</small></a></td>
+    <td>Actual transfer date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Actual Transfer Date":T99<br>D: Actual date of Transfer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>ActualTransferTime</td>
+    <td><a href="00-cross-a.html#ActualTransferTime"><small>X</small></a></td>
+    <td>Actual transfer time</td>
+    <td>character</td>
+    <td>x(5)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Actual Transfer Time":T99<br>D: Actual transfer time of day in HH:MM format</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>ActualTransferTimeSecs</td>
+    <td><a href="00-cross-a.html#ActualTransferTimeSecs"><small>X</small></a></td>
+    <td>Actual Transfer time secs</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Actual Transfer time of day in seconds after midnight format</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>PrintStatus</td>
+    <td><a href="00-cross-p.html#PrintStatus"><small>X</small></a></td>
+    <td>Print status</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i> <i>lip</i> 
+"New":T99, 0,
+"Amended":T99, 1,
+"Printed":T99, 2
+<i>sz</i> 30 BY 1 <i>tt</i> "Print Status":T99<br>D: 0 - Not yet printed
+1 - Amended not yet printed
+2 - Printed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>PickListPrintStatus</td>
+    <td><a href="00-cross-p.html#PickListPrintStatus"><small>X</small></a></td>
+    <td>Print status</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i> <i>lip</i> 
+"New":T99, 0,
+"Amended":T99, 1,
+"Printed":T99, 2
+<i>sz</i> 30 BY 1 <i>tt</i> "Print Status":T99<br>D: 0 - Not yet printed
+1 - Amended not yet printed
+2 - Printed</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>TransferStatus</td>
+    <td><a href="00-cross-t.html#TransferStatus"><small>X</small></a></td>
+    <td>Transfer status</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> 
+"Active":T99,"0":U,
+"In Transit":T99,"6":U,
+"Complete":T99,"9":U
+<i>tt</i> "Transfer Status":T99<br>D: Transfer status.
+0 = Being entered.
+1 = Finalised
+2 = Rejected
+3 = Authorised
+6 = Confirmed
+7 = Shipped
+9 = Received.
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>Comments</td>
+    <td><a href="00-cross-c.html#Comments"><small>X</small></a></td>
+    <td>Comments</td>
+    <td>character</td>
+    <td>X(250)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>e</i> <i>sv</i>
+<i>sz</i> 45 BY 3.57 <i>tt</i> "Transfer Comments":T99<br>D: Transfer comments</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td><a href="systlangdtal.html">PrintLang</a></td>
+    <td><a href="00-cross-p.html#PrintLang"><small>X</small></a></td>
+    <td>Language code</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print Language Code":T99<br>D: Language code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Record Indentifier":T99<br>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>CarrierCode</td>
+    <td><a href="00-cross-c.html#CarrierCode"><small>X</small></a></td>
+    <td>Carrier code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Carrier Code":T99<br>D: Code for carrier handling this Bill of Lading</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>TransportId</td>
+    <td><a href="00-cross-t.html#TransportId"><small>X</small></a></td>
+    <td>Transport Id</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transport Id":T99<br>D: Transport Id ( e.g. Truck reg no.)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>SealRef</td>
+    <td><a href="00-cross-s.html#SealRef"><small>X</small></a></td>
+    <td>Seal reference</td>
+    <td>character</td>
+    <td>X(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Seal Reference":T99<br>D: Id of any seal on vehicle</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>Routing</td>
+    <td><a href="00-cross-r.html#Routing"><small>X</small></a></td>
+    <td>Routing</td>
+    <td>character</td>
+    <td>X(35)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Routing":T99<br>D: Details of route</td>
+  </tr>
+  <tr class="evenrow">
+    <td>310</td>
+    <td><a href="systtrnsmd.html">TransportMode</a></td>
+    <td><a href="00-cross-t.html#TransportMode"><small>X</small></a></td>
+    <td>Transport mode</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transport mode":T99<br>D: Transport mode</td>
+  </tr>
+  <tr class="oddrow">
+    <td>320</td>
+    <td><a href="systtrnsty.html">TransportType</a></td>
+    <td><a href="00-cross-t.html#TransportType"><small>X</small></a></td>
+    <td>Transport type</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transport type":T99<br>D: Transport type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>330</td>
+    <td>TransferRef</td>
+    <td><a href="00-cross-t.html#TransferRef"><small>X</small></a></td>
+    <td>Transfer reference</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transfer Reference":T99<br>D: A reference to identify this transfer request header</td>
+  </tr>
+  <tr class="oddrow">
+    <td>340</td>
+    <td><a href="systdeltrm.html">DeliveryTerms</a></td>
+    <td><a href="00-cross-d.html#DeliveryTerms"><small>X</small></a></td>
+    <td>Delivery terms</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Terms of delivery":T99<br>D: Terms of delivery</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>CompTransnum</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>TransferNumber (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>CompFromplantTransnum</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>FromPlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>TransferNumber (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>CompPlantTransnum</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>TransferNumber (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>CompToplantTransnum</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ToPlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>TransferNumber (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>IdxDelTerms</td>
+    <td>        </td>
+    <td>DeliveryTerms (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>LangIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PrintLang (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>TrfStatusIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ToPlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>TransferStatus (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 11-4-2016 13:05</small></i></td></tr>
+</table>
+</body>
+</html>

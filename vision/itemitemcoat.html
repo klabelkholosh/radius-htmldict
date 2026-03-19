@@ -1,0 +1,940 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.item-coating</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="iteminkstoin.html">InkStation</a></td>
+    <td class="navbar" style="width:20%;">  <a href="itemitmlabls.html">Item-labels</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.item-coating</h1>
+<p>Inks and coatings associated with an item</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Estimating</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> itemitemcoat      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> Item coating      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>1330</td>
+    <td>calc-method</td>
+    <td><a href="00-cross-c.html#calc-method"><small>X</small></a></td>
+    <td>?</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coatings calculation method 1 = Weight per item, 2 = % cover</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>coat-coverage</td>
+    <td><a href="00-cross-c.html#coat-coverage"><small>X</small></a></td>
+    <td>Coverage</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Percentage of surface area coated</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1200</td>
+    <td>coat-cyl-ref</td>
+    <td><a href="00-cross-c.html#coat-cyl-ref"><small>X</small></a></td>
+    <td>Coating cylinder reference</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating cylinder reference</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1280</td>
+    <td>coat-dry-wgt</td>
+    <td><a href="00-cross-c.html#coat-dry-wgt"><small>X</small></a></td>
+    <td>Coating dry weight at 100%</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating dry weight at 100%, metric = gsm, imperial = lb. per ream.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1250</td>
+    <td>coat-factor</td>
+    <td><a href="00-cross-c.html#coat-factor"><small>X</small></a></td>
+    <td>Release factor</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Release factor</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1230</td>
+    <td>coat-galsrm</td>
+    <td><a href="00-cross-c.html#coat-galsrm"><small>X</small></a></td>
+    <td>Gallons per ream</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Gallons per ream</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1240</td>
+    <td>coat-ltrs</td>
+    <td><a href="00-cross-c.html#coat-ltrs"><small>X</small></a></td>
+    <td>Litres per 1000 sq.metres</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Litres per 1000 sq. metres</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1270</td>
+    <td>coat-machine</td>
+    <td><a href="00-cross-c.html#coat-machine"><small>X</small></a></td>
+    <td>Coating machine type</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating machine type</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1320</td>
+    <td>coat-mat-code</td>
+    <td><a href="00-cross-c.html#coat-mat-code"><small>X</small></a></td>
+    <td>?</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>coat-mat-desc</td>
+    <td><a href="00-cross-c.html#coat-mat-desc"><small>X</small></a></td>
+    <td>Material Desc</td>
+    <td>character</td>
+    <td>X(40)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material desc that relates to the coating</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1190</td>
+    <td>coat-pantone</td>
+    <td><a href="00-cross-c.html#coat-pantone"><small>X</small></a></td>
+    <td>Pantone Code</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Item coating pantone code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1210</td>
+    <td>coat-rec</td>
+    <td><a href="00-cross-c.html#coat-rec"><small>X</small></a></td>
+    <td>Record number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Record number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>coat-seq</td>
+    <td><a href="00-cross-c.html#coat-seq"><small>X</small></a></td>
+    <td>Sequence</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sequence number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1220</td>
+    <td>coat-side</td>
+    <td><a href="00-cross-c.html#coat-side"><small>X</small></a></td>
+    <td>Side of substrate</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Side of substrate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>coat-type</td>
+    <td><a href="00-cross-c.html#coat-type"><small>X</small></a></td>
+    <td>Used as</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating type (used as) eg INK1, INK2, VAR1, VAR2 etc</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1260</td>
+    <td>coat-wgt</td>
+    <td><a href="00-cross-c.html#coat-wgt"><small>X</small></a></td>
+    <td>Coating wet weight at 100%</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating wet weight at 100%, metric = gsm, imperial = lb. per ream.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1340</td>
+    <td>CoatColour</td>
+    <td><a href="00-cross-c.html#CoatColour"><small>X</small></a></td>
+    <td>Colour</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Colour</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1350</td>
+    <td>CoatFilmRef</td>
+    <td><a href="00-cross-c.html#CoatFilmRef"><small>X</small></a></td>
+    <td>Film ref.</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Film reference</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1390</td>
+    <td>CoatingGroupCode</td>
+    <td><a href="00-cross-c.html#CoatingGroupCode"><small>X</small></a></td>
+    <td>Coating group code</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Coating group code":T99<br>D: Coating group code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>10</td>
+    <td>item-code</td>
+    <td><a href="00-cross-i.html#item-code"><small>X</small></a></td>
+    <td>Item Code</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Item Code - Matches kvar-code on the Pecas.OVariety table</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Company</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>kitemkey</td>
+    <td><a href="00-cross-k.html#kitemkey"><small>X</small></a></td>
+    <td>kitemkey</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: kitemkey from pecas.material file</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1310</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>?</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Last user to modify this record.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1360</td>
+    <td>PartNum</td>
+    <td><a href="00-cross-p.html#PartNum"><small>X</small></a></td>
+    <td>Part number</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Part Number for multi-part product":T99<br>D: Part Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1370</td>
+    <td>PlateChange</td>
+    <td><a href="00-cross-p.html#PlateChange"><small>X</small></a></td>
+    <td>Plate change</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Indicates print unique to this part":T99<br>D: Plate Change: No indicates copy is the same as another part.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1290</td>
+    <td>ReversePrint</td>
+    <td><a href="00-cross-r.html#ReversePrint"><small>X</small></a></td>
+    <td>?</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Indicates that the print is reversed to read through the material.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1380</td>
+    <td>SameAsPartNum</td>
+    <td><a href="00-cross-s.html#SameAsPartNum"><small>X</small></a></td>
+    <td>Same as part</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Print is common with this part":T99<br>D: The part this one is the same as. 0 when Plate Change is Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1300</td>
+    <td><a href="pm_copycriteria.html">TableRecid</a></td>
+    <td><a href="00-cross-t.html#TableRecid"><small>X</small></a></td>
+    <td>?</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>type</td>
+    <td><a href="00-cross-t.html#type"><small>X</small></a></td>
+    <td>type</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating type (name)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>version-no</td>
+    <td><a href="00-cross-v.html#version-no"><small>X</small></a></td>
+    <td>Version</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Version Number</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>item-code</td>
+    <td><a href="00-cross-i.html#item-code"><small>X</small></a></td>
+    <td>Item Code</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Item Code - Matches kvar-code on the Pecas.OVariety table</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>coat-mat-desc</td>
+    <td><a href="00-cross-c.html#coat-mat-desc"><small>X</small></a></td>
+    <td>Material Desc</td>
+    <td>character</td>
+    <td>X(40)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material desc that relates to the coating</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>version-no</td>
+    <td><a href="00-cross-v.html#version-no"><small>X</small></a></td>
+    <td>Version</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Version Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Company</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>coat-type</td>
+    <td><a href="00-cross-c.html#coat-type"><small>X</small></a></td>
+    <td>Used as</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating type (used as) eg INK1, INK2, VAR1, VAR2 etc</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>coat-seq</td>
+    <td><a href="00-cross-c.html#coat-seq"><small>X</small></a></td>
+    <td>Sequence</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sequence number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>kitemkey</td>
+    <td><a href="00-cross-k.html#kitemkey"><small>X</small></a></td>
+    <td>kitemkey</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: kitemkey from pecas.material file</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>type</td>
+    <td><a href="00-cross-t.html#type"><small>X</small></a></td>
+    <td>type</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating type (name)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>coat-coverage</td>
+    <td><a href="00-cross-c.html#coat-coverage"><small>X</small></a></td>
+    <td>Coverage</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Percentage of surface area coated</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1190</td>
+    <td>coat-pantone</td>
+    <td><a href="00-cross-c.html#coat-pantone"><small>X</small></a></td>
+    <td>Pantone Code</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Item coating pantone code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1200</td>
+    <td>coat-cyl-ref</td>
+    <td><a href="00-cross-c.html#coat-cyl-ref"><small>X</small></a></td>
+    <td>Coating cylinder reference</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating cylinder reference</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1210</td>
+    <td>coat-rec</td>
+    <td><a href="00-cross-c.html#coat-rec"><small>X</small></a></td>
+    <td>Record number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Record number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1220</td>
+    <td>coat-side</td>
+    <td><a href="00-cross-c.html#coat-side"><small>X</small></a></td>
+    <td>Side of substrate</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Side of substrate</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1230</td>
+    <td>coat-galsrm</td>
+    <td><a href="00-cross-c.html#coat-galsrm"><small>X</small></a></td>
+    <td>Gallons per ream</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Gallons per ream</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1240</td>
+    <td>coat-ltrs</td>
+    <td><a href="00-cross-c.html#coat-ltrs"><small>X</small></a></td>
+    <td>Litres per 1000 sq.metres</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Litres per 1000 sq. metres</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1250</td>
+    <td>coat-factor</td>
+    <td><a href="00-cross-c.html#coat-factor"><small>X</small></a></td>
+    <td>Release factor</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Release factor</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1260</td>
+    <td>coat-wgt</td>
+    <td><a href="00-cross-c.html#coat-wgt"><small>X</small></a></td>
+    <td>Coating wet weight at 100%</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating wet weight at 100%, metric = gsm, imperial = lb. per ream.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1270</td>
+    <td>coat-machine</td>
+    <td><a href="00-cross-c.html#coat-machine"><small>X</small></a></td>
+    <td>Coating machine type</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating machine type</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1280</td>
+    <td>coat-dry-wgt</td>
+    <td><a href="00-cross-c.html#coat-dry-wgt"><small>X</small></a></td>
+    <td>Coating dry weight at 100%</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating dry weight at 100%, metric = gsm, imperial = lb. per ream.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1290</td>
+    <td>ReversePrint</td>
+    <td><a href="00-cross-r.html#ReversePrint"><small>X</small></a></td>
+    <td>?</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Indicates that the print is reversed to read through the material.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1300</td>
+    <td><a href="pm_copycriteria.html">TableRecid</a></td>
+    <td><a href="00-cross-t.html#TableRecid"><small>X</small></a></td>
+    <td>?</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1310</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>?</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Last user to modify this record.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1320</td>
+    <td>coat-mat-code</td>
+    <td><a href="00-cross-c.html#coat-mat-code"><small>X</small></a></td>
+    <td>?</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1330</td>
+    <td>calc-method</td>
+    <td><a href="00-cross-c.html#calc-method"><small>X</small></a></td>
+    <td>?</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coatings calculation method 1 = Weight per item, 2 = % cover</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1340</td>
+    <td>CoatColour</td>
+    <td><a href="00-cross-c.html#CoatColour"><small>X</small></a></td>
+    <td>Colour</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Colour</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1350</td>
+    <td>CoatFilmRef</td>
+    <td><a href="00-cross-c.html#CoatFilmRef"><small>X</small></a></td>
+    <td>Film ref.</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Film reference</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1360</td>
+    <td>PartNum</td>
+    <td><a href="00-cross-p.html#PartNum"><small>X</small></a></td>
+    <td>Part number</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Part Number for multi-part product":T99<br>D: Part Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1370</td>
+    <td>PlateChange</td>
+    <td><a href="00-cross-p.html#PlateChange"><small>X</small></a></td>
+    <td>Plate change</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Indicates print unique to this part":T99<br>D: Plate Change: No indicates copy is the same as another part.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1380</td>
+    <td>SameAsPartNum</td>
+    <td><a href="00-cross-s.html#SameAsPartNum"><small>X</small></a></td>
+    <td>Same as part</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Print is common with this part":T99<br>D: The part this one is the same as. 0 when Plate Change is Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1390</td>
+    <td>CoatingGroupCode</td>
+    <td><a href="00-cross-c.html#CoatingGroupCode"><small>X</small></a></td>
+    <td>Coating group code</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Coating group code":T99<br>D: Coating group code</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>main-idx</td>
+    <td>P U     </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>item-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>version-no (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>coat-type (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>coat-seq (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>coat-mat-idx</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>coat-mat-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>index2</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>coat-rec (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>version-no (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>index3</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>item-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>coat-side (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>coat-type (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>LastSeqNumIdx</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>item-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>version-no (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>coat-seq (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>MixTickt</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>item-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>calc-method (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>coat-wgt (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="oddrow">
+    <td>TableRecidIdx</td>
+    <td>        </td>
+    <td>TableRecid (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 7-1-2019 14:01</small></i></td></tr>
+</table>
+</body>
+</html>

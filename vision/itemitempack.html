@@ -1,0 +1,1146 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_ItemPacking</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="itemitemnum.html">PV_ItemNumbers</a></td>
+    <td class="navbar" style="width:20%;">  <a href="pv_itemplantlocation.html">PV_ItemPlantLocation</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_ItemPacking</h1>
+<p>Item Packing details</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Small</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> itemitempack      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> Item Packing      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>DefaultQty</td>
+    <td><a href="00-cross-d.html#DefaultQty"><small>X</small></a></td>
+    <td>Default outer quantity</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default outer quantity (used by SFDC to create output traces)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>20</td>
+    <td>ItemCode</td>
+    <td><a href="00-cross-i.html#ItemCode"><small>X</small></a></td>
+    <td>Item</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Item":T99<br>D: Item Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>350</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>MaxRollDiam</td>
+    <td><a href="00-cross-m.html#MaxRollDiam"><small>X</small></a></td>
+    <td>Max. diam.</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Maximum roll diameter":T99<br>D: Maximum roll daimeter</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>MaxSplice</td>
+    <td><a href="00-cross-m.html#MaxSplice"><small>X</small></a></td>
+    <td>Max. splices</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Maximum number of splices on a roll":T99<br>D: Maximum number of splices on a roll</td>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>NumAcross</td>
+    <td><a href="00-cross-n.html#NumAcross"><small>X</small></a></td>
+    <td>Number across</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of lables across the finished sheet":T99<br>D: Number of labels across the finished sheet</td>
+  </tr>
+  <tr class="evenrow">
+    <td>310</td>
+    <td>NumDown</td>
+    <td><a href="00-cross-n.html#NumDown"><small>X</small></a></td>
+    <td>Number down</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of labels down the finished sheet":T99<br>D: Number of labels down the finished sheet</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>NumOnRepeat</td>
+    <td><a href="00-cross-n.html#NumOnRepeat"><small>X</small></a></td>
+    <td>Number on</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number on the repeat":T99<br>D: Number on the repeat or sheet</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>OuterMethod</td>
+    <td><a href="00-cross-o.html#OuterMethod"><small>X</small></a></td>
+    <td>Method</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Method of defining quantity in an outer":T99<br>D: Method of defining quantity in an outer
+0 = None
+1 = Variable
+2 = Products
+4 = Rolls
+5 = Wickets
+6 = Sheets
+7 = Fanfold sheets
+8 = Weight</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>Outers</td>
+    <td><a href="00-cross-o.html#Outers"><small>X</small></a></td>
+    <td>Outers</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Packed in outers?":T99<br>D: Outers required</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>OuterUnitQty</td>
+    <td><a href="00-cross-o.html#OuterUnitQty"><small>X</small></a></td>
+    <td>Pallet quantity</td>
+    <td>decimal-3</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Quanity of packing units per outer":T99<br>D: Quantity of packing units per outer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>OuterVar</td>
+    <td><a href="00-cross-o.html#OuterVar"><small>X</small></a></td>
+    <td>Variable</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Variable nummber for calculating quantity of outers":T99<br>D: Variable number for calculating quantity of outers</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>PackType</td>
+    <td><a href="00-cross-p.html#PackType"><small>X</small></a></td>
+    <td>Packing type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Packing type":T99<br>D: Packing type
+1 = Products
+2 = Rolls
+3 = Sheets
+4 = Fanfold</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>PalletMethod</td>
+    <td><a href="00-cross-p.html#PalletMethod"><small>X</small></a></td>
+    <td>Method</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Method of defining quantity on a pallet":T99<br>D: Method of defining quanity on a pallet
+0 = None
+1 = Variable
+2 = Products
+3 = Outers
+4 = Rolls
+5 = Wickets
+6 = Sheets
+7 = Fanfold sheets
+8 = Weight</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>Pallets</td>
+    <td><a href="00-cross-p.html#Pallets"><small>X</small></a></td>
+    <td>Pallets</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Packed on pallets":T99<br>D: Pallets required</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>PalletUnitQty</td>
+    <td><a href="00-cross-p.html#PalletUnitQty"><small>X</small></a></td>
+    <td>Pallet quantity</td>
+    <td>decimal-3</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Quanity of packing units per pallet":T99<br>D: Quantity of packing units per pallet</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>PalletVar</td>
+    <td><a href="00-cross-p.html#PalletVar"><small>X</small></a></td>
+    <td>Variable</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Variable nummber for calculating quantity of pallets":T99<br>D: Variable number for calculating quantity of pallets</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>PerLayer</td>
+    <td><a href="00-cross-p.html#PerLayer"><small>X</small></a></td>
+    <td>Per layer</td>
+    <td>integer</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number per layer":T99<br>D: Number per layer, the unit varies with the packing method.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>RollArea</td>
+    <td><a href="00-cross-r.html#RollArea"><small>X</small></a></td>
+    <td>Area</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Area on a roll":T99<br>D: Area on a roll</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>RollCalcMethod</td>
+    <td><a href="00-cross-r.html#RollCalcMethod"><small>X</small></a></td>
+    <td>Roll method</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Base for calculation of roll quantity":T99<br>D: Base for calculation of roll quantity
+1 = Repeats
+2 = Lenght
+3 = Area
+4 = Weight </td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>RollLenght</td>
+    <td><a href="00-cross-r.html#RollLenght"><small>X</small></a></td>
+    <td>Lenght</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Lenght on the roll":T99<br>D: Lenght on the roll</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>RollProducts</td>
+    <td><a href="00-cross-r.html#RollProducts"><small>X</small></a></td>
+    <td>Products</td>
+    <td>integer</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of products on the roll":T99<br>D: Number of products on the roll</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>RollRepeats</td>
+    <td><a href="00-cross-r.html#RollRepeats"><small>X</small></a></td>
+    <td>Repeats</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of repeats on a roll":T99<br>D: Number of repeats on a roll</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>RollWeight</td>
+    <td><a href="00-cross-r.html#RollWeight"><small>X</small></a></td>
+    <td>?</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Net weight of a roll":T99<br>D: Weight on a roll</td>
+  </tr>
+  <tr class="evenrow">
+    <td>370</td>
+    <td>SetNumberBy</td>
+    <td><a href="00-cross-s.html#SetNumberBy"><small>X</small></a></td>
+    <td>Set number override</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Overrides plant set numbering held on sfsystem:-
+0 = No Override
+1 = By Job
+2 = By Input Trace</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>Splice</td>
+    <td><a href="00-cross-s.html#Splice"><small>X</small></a></td>
+    <td>Splice</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Description of splice":T99<br>D: Description of splice</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>StackSheets</td>
+    <td><a href="00-cross-s.html#StackSheets"><small>X</small></a></td>
+    <td>Sheets per stack</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of sheets per stack":T99<br>D: Number of sheets per stack</td>
+  </tr>
+  <tr class="oddrow">
+    <td>340</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>UnitDimA</td>
+    <td><a href="00-cross-u.html#UnitDimA"><small>X</small></a></td>
+    <td>Unit Dim A</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 13 BY 1
+ <i>tt</i> 'Dimension A':T99<br>D: Item Unit dimension A</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>UnitDimB</td>
+    <td><a href="00-cross-u.html#UnitDimB"><small>X</small></a></td>
+    <td>Unit Dim B</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 13 BY 1
+<i>tt</i> 'Dimension B':T99<br>D: Item Unit dimension B</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>UnitDimC</td>
+    <td><a href="00-cross-u.html#UnitDimC"><small>X</small></a></td>
+    <td>Unit Dim C</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 13 BY 1
+ <i>tt</i> 'Dimension C':T99<br>D: Item Unit dimension C</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>UnitMaxStack</td>
+    <td><a href="00-cross-u.html#UnitMaxStack"><small>X</small></a></td>
+    <td>Unit max stack</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Total number of units that can be stacked.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>Weight</td>
+    <td><a href="00-cross-w.html#Weight"><small>X</small></a></td>
+    <td>Weight</td>
+    <td>decimal-3</td>
+    <td>zzzzzz9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Weight of Item":T99<br>D: Weight</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>WicketHoleDiam</td>
+    <td><a href="00-cross-w.html#WicketHoleDiam"><small>X</small></a></td>
+    <td>Hole diameter</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Wicket hole diameter":T99<br>D: Wicket hole diameter</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>WicketMethod</td>
+    <td><a href="00-cross-w.html#WicketMethod"><small>X</small></a></td>
+    <td>Method</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Method of defining quantity on an wicket":T99<br>D: Method of defining quantity on a wicket
+0 = None
+1 = Variable
+2 = Products
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>WicketPosition</td>
+    <td><a href="00-cross-w.html#WicketPosition"><small>X</small></a></td>
+    <td>Position</td>
+    <td>decimal-4</td>
+    <td>&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Wicket hole position":T99<br>D: Wicket hole position</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>Wickets</td>
+    <td><a href="00-cross-w.html#Wickets"><small>X</small></a></td>
+    <td>Wickets</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Packed on wickets?":T99<br>D: Wickets required</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>WicketUnitQty</td>
+    <td><a href="00-cross-w.html#WicketUnitQty"><small>X</small></a></td>
+    <td>Pallet quantity</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Quanity of bags per wicket":T99<br>D: Quantity of bags per wicket</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>WicketVar</td>
+    <td><a href="00-cross-w.html#WicketVar"><small>X</small></a></td>
+    <td>Variable</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Variable nummber for calculating quantity of wickets":T99<br>D: Variable number for calculating quantity of wickets</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>WindCodeBack</td>
+    <td><a href="00-cross-w.html#WindCodeBack"><small>X</small></a></td>
+    <td>Winding-B</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Winding code for the inner side of the material on the roll":T99<br>D: Winding code for the inner side of the material on the roll</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>WindCodeFront</td>
+    <td><a href="00-cross-w.html#WindCodeFront"><small>X</small></a></td>
+    <td>Winding-F</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Winding code for face of roll":T99<br>D: Winding code for face of roll</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>ItemCode</td>
+    <td><a href="00-cross-i.html#ItemCode"><small>X</small></a></td>
+    <td>Item</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Item":T99<br>D: Item Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>PackType</td>
+    <td><a href="00-cross-p.html#PackType"><small>X</small></a></td>
+    <td>Packing type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Packing type":T99<br>D: Packing type
+1 = Products
+2 = Rolls
+3 = Sheets
+4 = Fanfold</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>Pallets</td>
+    <td><a href="00-cross-p.html#Pallets"><small>X</small></a></td>
+    <td>Pallets</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Packed on pallets":T99<br>D: Pallets required</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>PalletMethod</td>
+    <td><a href="00-cross-p.html#PalletMethod"><small>X</small></a></td>
+    <td>Method</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Method of defining quantity on a pallet":T99<br>D: Method of defining quanity on a pallet
+0 = None
+1 = Variable
+2 = Products
+3 = Outers
+4 = Rolls
+5 = Wickets
+6 = Sheets
+7 = Fanfold sheets
+8 = Weight</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>PalletUnitQty</td>
+    <td><a href="00-cross-p.html#PalletUnitQty"><small>X</small></a></td>
+    <td>Pallet quantity</td>
+    <td>decimal-3</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Quanity of packing units per pallet":T99<br>D: Quantity of packing units per pallet</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>PalletVar</td>
+    <td><a href="00-cross-p.html#PalletVar"><small>X</small></a></td>
+    <td>Variable</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Variable nummber for calculating quantity of pallets":T99<br>D: Variable number for calculating quantity of pallets</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>Outers</td>
+    <td><a href="00-cross-o.html#Outers"><small>X</small></a></td>
+    <td>Outers</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Packed in outers?":T99<br>D: Outers required</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>OuterMethod</td>
+    <td><a href="00-cross-o.html#OuterMethod"><small>X</small></a></td>
+    <td>Method</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Method of defining quantity in an outer":T99<br>D: Method of defining quantity in an outer
+0 = None
+1 = Variable
+2 = Products
+4 = Rolls
+5 = Wickets
+6 = Sheets
+7 = Fanfold sheets
+8 = Weight</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>OuterUnitQty</td>
+    <td><a href="00-cross-o.html#OuterUnitQty"><small>X</small></a></td>
+    <td>Pallet quantity</td>
+    <td>decimal-3</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Quanity of packing units per outer":T99<br>D: Quantity of packing units per outer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>OuterVar</td>
+    <td><a href="00-cross-o.html#OuterVar"><small>X</small></a></td>
+    <td>Variable</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Variable nummber for calculating quantity of outers":T99<br>D: Variable number for calculating quantity of outers</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>Wickets</td>
+    <td><a href="00-cross-w.html#Wickets"><small>X</small></a></td>
+    <td>Wickets</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Packed on wickets?":T99<br>D: Wickets required</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>WicketMethod</td>
+    <td><a href="00-cross-w.html#WicketMethod"><small>X</small></a></td>
+    <td>Method</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Method of defining quantity on an wicket":T99<br>D: Method of defining quantity on a wicket
+0 = None
+1 = Variable
+2 = Products
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>WicketUnitQty</td>
+    <td><a href="00-cross-w.html#WicketUnitQty"><small>X</small></a></td>
+    <td>Pallet quantity</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Quanity of bags per wicket":T99<br>D: Quantity of bags per wicket</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>WicketVar</td>
+    <td><a href="00-cross-w.html#WicketVar"><small>X</small></a></td>
+    <td>Variable</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Variable nummber for calculating quantity of wickets":T99<br>D: Variable number for calculating quantity of wickets</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>WicketHoleDiam</td>
+    <td><a href="00-cross-w.html#WicketHoleDiam"><small>X</small></a></td>
+    <td>Hole diameter</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Wicket hole diameter":T99<br>D: Wicket hole diameter</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>WicketPosition</td>
+    <td><a href="00-cross-w.html#WicketPosition"><small>X</small></a></td>
+    <td>Position</td>
+    <td>decimal-4</td>
+    <td>&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Wicket hole position":T99<br>D: Wicket hole position</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>MaxRollDiam</td>
+    <td><a href="00-cross-m.html#MaxRollDiam"><small>X</small></a></td>
+    <td>Max. diam.</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Maximum roll diameter":T99<br>D: Maximum roll daimeter</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>RollCalcMethod</td>
+    <td><a href="00-cross-r.html#RollCalcMethod"><small>X</small></a></td>
+    <td>Roll method</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Base for calculation of roll quantity":T99<br>D: Base for calculation of roll quantity
+1 = Repeats
+2 = Lenght
+3 = Area
+4 = Weight </td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>RollRepeats</td>
+    <td><a href="00-cross-r.html#RollRepeats"><small>X</small></a></td>
+    <td>Repeats</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of repeats on a roll":T99<br>D: Number of repeats on a roll</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>NumOnRepeat</td>
+    <td><a href="00-cross-n.html#NumOnRepeat"><small>X</small></a></td>
+    <td>Number on</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number on the repeat":T99<br>D: Number on the repeat or sheet</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>RollProducts</td>
+    <td><a href="00-cross-r.html#RollProducts"><small>X</small></a></td>
+    <td>Products</td>
+    <td>integer</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of products on the roll":T99<br>D: Number of products on the roll</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>RollLenght</td>
+    <td><a href="00-cross-r.html#RollLenght"><small>X</small></a></td>
+    <td>Lenght</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Lenght on the roll":T99<br>D: Lenght on the roll</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>RollArea</td>
+    <td><a href="00-cross-r.html#RollArea"><small>X</small></a></td>
+    <td>Area</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Area on a roll":T99<br>D: Area on a roll</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>RollWeight</td>
+    <td><a href="00-cross-r.html#RollWeight"><small>X</small></a></td>
+    <td>?</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Net weight of a roll":T99<br>D: Weight on a roll</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>WindCodeFront</td>
+    <td><a href="00-cross-w.html#WindCodeFront"><small>X</small></a></td>
+    <td>Winding-F</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Winding code for face of roll":T99<br>D: Winding code for face of roll</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>WindCodeBack</td>
+    <td><a href="00-cross-w.html#WindCodeBack"><small>X</small></a></td>
+    <td>Winding-B</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Winding code for the inner side of the material on the roll":T99<br>D: Winding code for the inner side of the material on the roll</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>Splice</td>
+    <td><a href="00-cross-s.html#Splice"><small>X</small></a></td>
+    <td>Splice</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Description of splice":T99<br>D: Description of splice</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>MaxSplice</td>
+    <td><a href="00-cross-m.html#MaxSplice"><small>X</small></a></td>
+    <td>Max. splices</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Maximum number of splices on a roll":T99<br>D: Maximum number of splices on a roll</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>NumAcross</td>
+    <td><a href="00-cross-n.html#NumAcross"><small>X</small></a></td>
+    <td>Number across</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of lables across the finished sheet":T99<br>D: Number of labels across the finished sheet</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>NumDown</td>
+    <td><a href="00-cross-n.html#NumDown"><small>X</small></a></td>
+    <td>Number down</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of labels down the finished sheet":T99<br>D: Number of labels down the finished sheet</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>StackSheets</td>
+    <td><a href="00-cross-s.html#StackSheets"><small>X</small></a></td>
+    <td>Sheets per stack</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of sheets per stack":T99<br>D: Number of sheets per stack</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>PerLayer</td>
+    <td><a href="00-cross-p.html#PerLayer"><small>X</small></a></td>
+    <td>Per layer</td>
+    <td>integer</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number per layer":T99<br>D: Number per layer, the unit varies with the packing method.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>DefaultQty</td>
+    <td><a href="00-cross-d.html#DefaultQty"><small>X</small></a></td>
+    <td>Default outer quantity</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default outer quantity (used by SFDC to create output traces)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>SetNumberBy</td>
+    <td><a href="00-cross-s.html#SetNumberBy"><small>X</small></a></td>
+    <td>Set number override</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Overrides plant set numbering held on sfsystem:-
+0 = No Override
+1 = By Job
+2 = By Input Trace</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>UnitDimA</td>
+    <td><a href="00-cross-u.html#UnitDimA"><small>X</small></a></td>
+    <td>Unit Dim A</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 13 BY 1
+ <i>tt</i> 'Dimension A':T99<br>D: Item Unit dimension A</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>UnitDimB</td>
+    <td><a href="00-cross-u.html#UnitDimB"><small>X</small></a></td>
+    <td>Unit Dim B</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 13 BY 1
+<i>tt</i> 'Dimension B':T99<br>D: Item Unit dimension B</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>UnitDimC</td>
+    <td><a href="00-cross-u.html#UnitDimC"><small>X</small></a></td>
+    <td>Unit Dim C</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 13 BY 1
+ <i>tt</i> 'Dimension C':T99<br>D: Item Unit dimension C</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>UnitMaxStack</td>
+    <td><a href="00-cross-u.html#UnitMaxStack"><small>X</small></a></td>
+    <td>Unit max stack</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Total number of units that can be stacked.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>Weight</td>
+    <td><a href="00-cross-w.html#Weight"><small>X</small></a></td>
+    <td>Weight</td>
+    <td>decimal-3</td>
+    <td>zzzzzz9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Weight of Item":T99<br>D: Weight</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>MainIdx</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ItemCode (+)</td>
+    <td>character</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 7-12-2018 10:10</small></i></td></tr>
+</table>
+</body>
+</html>

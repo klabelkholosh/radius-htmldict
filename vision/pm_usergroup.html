@@ -1,0 +1,672 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PM_UserGroup</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="usercomp.html">PM_UserCompany</a></td>
+    <td class="navbar" style="width:20%;">  <a href="userusjobttl.html">PM_UserJobTitle</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PM_UserGroup</h1>
+<p>User Group Details</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Medium</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> pm_usergroup      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> User Group Details      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>AccessLevel</td>
+    <td><a href="00-cross-a.html#AccessLevel"><small>X</small></a></td>
+    <td>Access level</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: User access level.
+0 = Standard, 
+1 = Executive, 
+2 = Super, 
+3 = Restricted
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>AllowMenuChange</td>
+    <td><a href="00-cross-a.html#AllowMenuChange"><small>X</small></a></td>
+    <td>Allow menu change</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow menu change</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>BackgroundProcessingLimit</td>
+    <td><a href="00-cross-b.html#BackgroundProcessingLimit"><small>X</small></a></td>
+    <td>Background processing limit</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Company number":T99<br>D: Company number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>CRNGroupCode</td>
+    <td><a href="00-cross-c.html#CRNGroupCode"><small>X</small></a></td>
+    <td>OA group code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "OA group code":T99<br>D: OA group code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>CSR</td>
+    <td><a href="00-cross-c.html#CSR"><small>X</small></a></td>
+    <td>CSR</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: CSR</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>EstConnectParam</td>
+    <td><a href="00-cross-e.html#EstConnectParam"><small>X</small></a></td>
+    <td>Other connection parameters</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Other connection parameters":T99<br>D: Other connection parameters</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>EstimateDB</td>
+    <td><a href="00-cross-e.html#EstimateDB"><small>X</small></a></td>
+    <td>Estimate database</td>
+    <td>character</td>
+    <td>x(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimate database":T99<br>D: Estimate database</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>EstimatingUser</td>
+    <td><a href="00-cross-e.html#EstimatingUser"><small>X</small></a></td>
+    <td>Estimating user</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimating user":T99<br>D: Estimating user</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>GroupName</td>
+    <td><a href="00-cross-g.html#GroupName"><small>X</small></a></td>
+    <td>Group name</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Group name":T99<br>D: Group name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>GUIUserGroup</td>
+    <td><a href="00-cross-g.html#GUIUserGroup"><small>X</small></a></td>
+    <td>Estimating/SFDC menus group</td>
+    <td>character</td>
+    <td>x(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimating/SFDC menus group":T99<br>D: Estimating/SFDC menus group</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>HHMenuCode</td>
+    <td><a href="00-cross-h.html#HHMenuCode"><small>X</small></a></td>
+    <td>Handheld menu</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Handheld menu":T99<br>D: Handheld menu</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>IssueDiffMat</td>
+    <td><a href="00-cross-i.html#IssueDiffMat"><small>X</small></a></td>
+    <td>Allow issue of different materials</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "This works in conjunction with the new password parameters on the handheld and SFDC parameters":T124<br>D: Allow issue of different materials (handheld and SFDC only)
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Last user to modify this record":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>MainLanguage</td>
+    <td><a href="00-cross-m.html#MainLanguage"><small>X</small></a></td>
+    <td>Print language</td>
+    <td>character</td>
+    <td>x(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print language":T99<br>D: Print language</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td><a href="userpecasmen.html">MenuCode</a></td>
+    <td><a href="00-cross-m.html#MenuCode"><small>X</small></a></td>
+    <td>Vision menu</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Vision menu":T99<br>D: Vision menu</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>MenuLevel</td>
+    <td><a href="00-cross-m.html#MenuLevel"><small>X</small></a></td>
+    <td>Menu access level</td>
+    <td>integer</td>
+    <td>-&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Menu access level</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>MultipleAccess</td>
+    <td><a href="00-cross-m.html#MultipleAccess"><small>X</small></a></td>
+    <td>Multiple access</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Multiple access</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Plant code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>SalesRepUser</td>
+    <td><a href="00-cross-s.html#SalesRepUser"><small>X</small></a></td>
+    <td>Sales Rep.</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sales Rep.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>SFDCUser</td>
+    <td><a href="00-cross-s.html#SFDCUser"><small>X</small></a></td>
+    <td>SFDC user</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "SFDC user":T99<br>D: SFDC user</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td><a href="pm_copycriteria.html">TableRecID</a></td>
+    <td><a href="00-cross-t.html#TableRecID"><small>X</small></a></td>
+    <td>Record ID</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Unique table record identifier":T99<br>D: Unique table record identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>UserGroup</td>
+    <td><a href="00-cross-u.html#UserGroup"><small>X</small></a></td>
+    <td>User group</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "User group":T99<br>D: User group</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>UserGroup</td>
+    <td><a href="00-cross-u.html#UserGroup"><small>X</small></a></td>
+    <td>User group</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "User group":T99<br>D: User group</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>GroupName</td>
+    <td><a href="00-cross-g.html#GroupName"><small>X</small></a></td>
+    <td>Group name</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Group name":T99<br>D: Group name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td><a href="userpecasmen.html">MenuCode</a></td>
+    <td><a href="00-cross-m.html#MenuCode"><small>X</small></a></td>
+    <td>Vision menu</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Vision menu":T99<br>D: Vision menu</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Company number":T99<br>D: Company number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Plant code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>MenuLevel</td>
+    <td><a href="00-cross-m.html#MenuLevel"><small>X</small></a></td>
+    <td>Menu access level</td>
+    <td>integer</td>
+    <td>-&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Menu access level</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>GUIUserGroup</td>
+    <td><a href="00-cross-g.html#GUIUserGroup"><small>X</small></a></td>
+    <td>Estimating/SFDC menus group</td>
+    <td>character</td>
+    <td>x(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimating/SFDC menus group":T99<br>D: Estimating/SFDC menus group</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>CRNGroupCode</td>
+    <td><a href="00-cross-c.html#CRNGroupCode"><small>X</small></a></td>
+    <td>OA group code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "OA group code":T99<br>D: OA group code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>AccessLevel</td>
+    <td><a href="00-cross-a.html#AccessLevel"><small>X</small></a></td>
+    <td>Access level</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: User access level.
+0 = Standard, 
+1 = Executive, 
+2 = Super, 
+3 = Restricted
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>MainLanguage</td>
+    <td><a href="00-cross-m.html#MainLanguage"><small>X</small></a></td>
+    <td>Print language</td>
+    <td>character</td>
+    <td>x(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print language":T99<br>D: Print language</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>HHMenuCode</td>
+    <td><a href="00-cross-h.html#HHMenuCode"><small>X</small></a></td>
+    <td>Handheld menu</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Handheld menu":T99<br>D: Handheld menu</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>EstimatingUser</td>
+    <td><a href="00-cross-e.html#EstimatingUser"><small>X</small></a></td>
+    <td>Estimating user</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimating user":T99<br>D: Estimating user</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>SFDCUser</td>
+    <td><a href="00-cross-s.html#SFDCUser"><small>X</small></a></td>
+    <td>SFDC user</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "SFDC user":T99<br>D: SFDC user</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>CSR</td>
+    <td><a href="00-cross-c.html#CSR"><small>X</small></a></td>
+    <td>CSR</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: CSR</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>SalesRepUser</td>
+    <td><a href="00-cross-s.html#SalesRepUser"><small>X</small></a></td>
+    <td>Sales Rep.</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sales Rep.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>AllowMenuChange</td>
+    <td><a href="00-cross-a.html#AllowMenuChange"><small>X</small></a></td>
+    <td>Allow menu change</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow menu change</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>MultipleAccess</td>
+    <td><a href="00-cross-m.html#MultipleAccess"><small>X</small></a></td>
+    <td>Multiple access</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Multiple access</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>EstimateDB</td>
+    <td><a href="00-cross-e.html#EstimateDB"><small>X</small></a></td>
+    <td>Estimate database</td>
+    <td>character</td>
+    <td>x(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimate database":T99<br>D: Estimate database</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>EstConnectParam</td>
+    <td><a href="00-cross-e.html#EstConnectParam"><small>X</small></a></td>
+    <td>Other connection parameters</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Other connection parameters":T99<br>D: Other connection parameters</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Last user to modify this record":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td><a href="pm_copycriteria.html">TableRecID</a></td>
+    <td><a href="00-cross-t.html#TableRecID"><small>X</small></a></td>
+    <td>Record ID</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Unique table record identifier":T99<br>D: Unique table record identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>IssueDiffMat</td>
+    <td><a href="00-cross-i.html#IssueDiffMat"><small>X</small></a></td>
+    <td>Allow issue of different materials</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "This works in conjunction with the new password parameters on the handheld and SFDC parameters":T124<br>D: Allow issue of different materials (handheld and SFDC only)
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>BackgroundProcessingLimit</td>
+    <td><a href="00-cross-b.html#BackgroundProcessingLimit"><small>X</small></a></td>
+    <td>Background processing limit</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>UserGroup</td>
+    <td>P U     </td>
+    <td>UserGroup (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>GroupName</td>
+    <td>  U     </td>
+    <td>GroupName (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>MenuCode</td>
+    <td>        </td>
+    <td>MenuCode (+)</td>
+    <td>character</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 11-7-2018 14:27</small></i></td></tr>
+</table>
+</body>
+</html>

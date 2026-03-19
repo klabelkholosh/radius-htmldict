@@ -1,0 +1,4495 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema sfdc.sfmachine</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="sflibtex.html">sflibtext</a></td>
+    <td class="navbar" style="width:20%;">  <a href="sfmateve.html">sfmatevent</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>sfdc.sfmachine</h1>
+<p>Work Centres
+</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Schema Area</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> sfmachin      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> Work Centres      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>830</td>
+    <td>all-groups</td>
+    <td><a href="00-cross-a.html#all-groups"><small>X</small></a></td>
+    <td>All Groups</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=just defined groups, 1=all groups</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1300</td>
+    <td>AllowCombineOutputs</td>
+    <td><a href="00-cross-a.html#AllowCombineOutputs"><small>X</small></a></td>
+    <td>Allow Combine Outputs</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Determines if the the operator can combine trace outputs.
+0 = No
+1 = Yes
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1580</td>
+    <td>AllowDroolWaste</td>
+    <td><a href="00-cross-a.html#AllowDroolWaste"><small>X</small></a></td>
+    <td>Allow addition of drool waste</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow addition of drool waste field values:
+0 = Off (Default)
+1 = On exit of first make ready
+2 = On exit of every make ready
+3 = On job end or suspend</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1450</td>
+    <td>AllowManualSplit</td>
+    <td><a href="00-cross-a.html#AllowManualSplit"><small>X</small></a></td>
+    <td>?</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>   <i>tt</i> "Does this machine allow for a single output to be manually divided into multiple traces as the material is produced":T99<br>D: Does this machine allow for a single output to be manually divided into multiple traces as the material is produced</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1170</td>
+    <td>AllowNoBadUpdate</td>
+    <td><a href="00-cross-a.html#AllowNoBadUpdate"><small>X</small></a></td>
+    <td>Allow no bad update</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1380</td>
+    <td>AllowOffCut</td>
+    <td><a href="00-cross-a.html#AllowOffCut"><small>X</small></a></td>
+    <td>Allow Raw Material Off-Cut</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "1 = Allow user to enter a number of off-cut tracks on the machine's trace screen.":T99<br>D: 1 = Allow user to enter a number of off-cut tracks on the machine's trace screen.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1130</td>
+    <td>AllowStaging</td>
+    <td><a href="00-cross-a.html#AllowStaging"><small>X</small></a></td>
+    <td>Material Staging</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>apply-no-up</td>
+    <td><a href="00-cross-a.html#apply-no-up"><small>X</small></a></td>
+    <td>Apply Number Up</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Apply number up: 0=No, 1=Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>apply-no-up-req</td>
+    <td><a href="00-cross-a.html#apply-no-up-req"><small>X</small></a></td>
+    <td>Apply Number Up To Required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Apply number up to required quantity: 0=No, 1=Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1750</td>
+    <td>ApplyFactorToType</td>
+    <td><a href="00-cross-a.html#ApplyFactorToType"><small>X</small></a></td>
+    <td>Apply factoring to status type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Good copy , 1 = All</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1760</td>
+    <td>ApplyFactorToType2</td>
+    <td><a href="00-cross-a.html#ApplyFactorToType2"><small>X</small></a></td>
+    <td>Apply factoring to status type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Counter 2 apply factor type to
+0 = Good copy , 1 = All</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1770</td>
+    <td>ApplyFactorToType3</td>
+    <td><a href="00-cross-a.html#ApplyFactorToType3"><small>X</small></a></td>
+    <td>Apply factoring to status type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Counter 3 apply factor type to
+0 = Good copy , 1 = All</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1720</td>
+    <td>AskForPackingWeight</td>
+    <td><a href="00-cross-a.html#AskForPackingWeight"><small>X</small></a></td>
+    <td>Ask for packing weight</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Does the user enter the actual packing materials (e.g. Core)
+0 - No
+1 - Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>860</td>
+    <td>ass-cost-1</td>
+    <td><a href="00-cross-a.html#ass-cost-1"><small>X</small></a></td>
+    <td>Ass. Cost 1</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Assistant Costing Work Centre 1</td>
+  </tr>
+  <tr class="oddrow">
+    <td>850</td>
+    <td>ass-cost-2</td>
+    <td><a href="00-cross-a.html#ass-cost-2"><small>X</small></a></td>
+    <td>Ass. Cost 2</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Assistant Costing Machine 2</td>
+  </tr>
+  <tr class="evenrow">
+    <td>840</td>
+    <td>ass-costs</td>
+    <td><a href="00-cross-a.html#ass-costs"><small>X</small></a></td>
+    <td>Assistant Costs</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 1 = Enable Assistant Costs, 2 = Disable Assistant Costs</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1480</td>
+    <td>AutoFGReceipt</td>
+    <td><a href="00-cross-a.html#AutoFGReceipt"><small>X</small></a></td>
+    <td>Auto FG Receipt</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Enable Auto Finished Goods receipt from WIP
+0 = disable, 1 = enable</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1570</td>
+    <td>AutoInputChange</td>
+    <td><a href="00-cross-a.html#AutoInputChange"><small>X</small></a></td>
+    <td>Auto Input change</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Automatic Input Change
+0 = No (default)
+1 = from queue
+2 = from previous step</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1120</td>
+    <td>AutoOutput</td>
+    <td><a href="00-cross-a.html#AutoOutput"><small>X</small></a></td>
+    <td>Auto Output</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No
+1 = Yes
+2 = Bundles
+3 = Multiple Outputs</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1830</td>
+    <td>AutoWaste</td>
+    <td><a href="00-cross-a.html#AutoWaste"><small>X</small></a></td>
+    <td>Auto waste</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 - Not enabled, 1 = Enabled</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>backupip</td>
+    <td><a href="00-cross-b.html#backupip"><small>X</small></a></td>
+    <td>Backup IP Address</td>
+    <td>character</td>
+    <td>X(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Backup TCP/IP dot address</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>bad-copy-2</td>
+    <td><a href="00-cross-b.html#bad-copy-2"><small>X</small></a></td>
+    <td>Bad Copy 2</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Bad Copy 2 Status Copy.
+** No longer used **</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>bad-copy-3</td>
+    <td><a href="00-cross-b.html#bad-copy-3"><small>X</small></a></td>
+    <td>Bad Copy 3</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Bad Copy 3 Status Copy.
+** No longer used **</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>bad-copy-4</td>
+    <td><a href="00-cross-b.html#bad-copy-4"><small>X</small></a></td>
+    <td>Bad Copy 4</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Bad Copy 4 Status Copy.
+** No longer used **</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>bad-copy-5</td>
+    <td><a href="00-cross-b.html#bad-copy-5"><small>X</small></a></td>
+    <td>Bad Copy 5</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Bad Copy 5 Status Copy.
+** No longer used **</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>bad-copy-6</td>
+    <td><a href="00-cross-b.html#bad-copy-6"><small>X</small></a></td>
+    <td>Bad Copy 6</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Bad Copy 6 Status Copy.
+** No longer used **</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>bad-copy-code</td>
+    <td><a href="00-cross-b.html#bad-copy-code"><small>X</small></a></td>
+    <td>Bad Copy Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Bad Copy Status Copy.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>760</td>
+    <td>bad-group-code</td>
+    <td><a href="00-cross-b.html#bad-group-code"><small>X</small></a></td>
+    <td>Bad Group Code</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Bad Group Status Copy.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1610</td>
+    <td>BadToGoodOutputChange</td>
+    <td><a href="00-cross-b.html#BadToGoodOutputChange"><small>X</small></a></td>
+    <td>Bad to good output change</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Should an output change be performed when moving from Bad to Good Copy</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1210</td>
+    <td>BinCode</td>
+    <td><a href="00-cross-b.html#BinCode"><small>X</small></a></td>
+    <td>Bin</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Bin code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>copy-mod</td>
+    <td><a href="00-cross-c.html#copy-mod"><small>X</small></a></td>
+    <td>Good/Bad Copy Mod.</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of copies subtracted on going to Bad Copy Status Copy.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>cost-link</td>
+    <td><a href="00-cross-c.html#cost-link"><small>X</small></a></td>
+    <td>Costing Link</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Costing System Mapping Work Centre</td>
+  </tr>
+  <tr class="oddrow">
+    <td>320</td>
+    <td>count1-type</td>
+    <td><a href="00-cross-c.html#count1-type"><small>X</small></a></td>
+    <td>Count 1 Type</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: X = not used, I = Input, O = output</td>
+  </tr>
+  <tr class="evenrow">
+    <td>330</td>
+    <td>count2-type</td>
+    <td><a href="00-cross-c.html#count2-type"><small>X</small></a></td>
+    <td>Count 2 Type</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: X = not used, I = Input, O = output</td>
+  </tr>
+  <tr class="oddrow">
+    <td>340</td>
+    <td>count3-type</td>
+    <td><a href="00-cross-c.html#count3-type"><small>X</small></a></td>
+    <td>Count 3 Type</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: X = not used, I = Input, O = output</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>dcu-no</td>
+    <td><a href="00-cross-d.html#dcu-no"><small>X</small></a></td>
+    <td>DCU Number</td>
+    <td>integer</td>
+    <td>999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: DCU Identification Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>dcu-no-primary</td>
+    <td><a href="00-cross-d.html#dcu-no-primary"><small>X</small></a></td>
+    <td>Primary DCU</td>
+    <td>integer</td>
+    <td>999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Primary DCU ID Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>debug</td>
+    <td><a href="00-cross-d.html#debug"><small>X</small></a></td>
+    <td>Debug Mode</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=debug off 1=debug on</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1240</td>
+    <td>defaultTargetView</td>
+    <td><a href="00-cross-d.html#defaultTargetView"><small>X</small></a></td>
+    <td>Default target view</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default target view
+0 = Job Target
+1 = Item Target
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>690</td>
+    <td>dept-view-mode</td>
+    <td><a href="00-cross-d.html#dept-view-mode"><small>X</small></a></td>
+    <td>Dept. View Mode</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: N = Not Available, D = Department</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>description</td>
+    <td><a href="00-cross-d.html#description"><small>X</small></a></td>
+    <td>Description</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Work Centre Description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1010</td>
+    <td>disableBadInput</td>
+    <td><a href="00-cross-d.html#disableBadInput"><small>X</small></a></td>
+    <td>Disable Bad Input</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Bad Input Allowed 1 = Bad Input not allowed</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1400</td>
+    <td>DMIIOActive</td>
+    <td><a href="00-cross-d.html#DMIIOActive"><small>X</small></a></td>
+    <td>Input/Output Active</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Indicates if this work centre has active input and/or output sensors (dedicated only):
+0 = Not active
+1 = Active</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1390</td>
+    <td>DMIType</td>
+    <td><a href="00-cross-d.html#DMIType"><small>X</small></a></td>
+    <td>DMI type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: DMI Type this work centre is connected to (dedicated only):
+0 = PLC
+1 = AutoCount</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1020</td>
+    <td>downtime-limit</td>
+    <td><a href="00-cross-d.html#downtime-limit"><small>X</small></a></td>
+    <td>Downtime Limit</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>1040</td>
+    <td>efficiency-limit</td>
+    <td><a href="00-cross-e.html#efficiency-limit"><small>X</small></a></td>
+    <td>Efficiency Limit</td>
+    <td>decimal-2</td>
+    <td>&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>1510</td>
+    <td>EndRunningCheck</td>
+    <td><a href="00-cross-e.html#EndRunningCheck"><small>X</small></a></td>
+    <td>End Running Check</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Job End machine running check
+0 = Allow whilst machine running,
+1 = Ask operator and allow,
+2 = Warn operator and prohibit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1050</td>
+    <td>est-waste-limit</td>
+    <td><a href="00-cross-e.html#est-waste-limit"><small>X</small></a></td>
+    <td>Estimate Waste</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Y = apply estimate waste limit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>750</td>
+    <td>factoring</td>
+    <td><a href="00-cross-f.html#factoring"><small>X</small></a></td>
+    <td>Multiply Factoring</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Factoring Enabled , 1 = Factoring Disabled</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1780</td>
+    <td>factoring2</td>
+    <td><a href="00-cross-f.html#factoring2"><small>X</small></a></td>
+    <td>Count 2 factoring</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Counter 2 factoring</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1790</td>
+    <td>factoring3</td>
+    <td><a href="00-cross-f.html#factoring3"><small>X</small></a></td>
+    <td>Count 3 factoring</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Counter 3 factoring</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1500</td>
+    <td>FinishByOrder</td>
+    <td><a href="00-cross-f.html#FinishByOrder"><small>X</small></a></td>
+    <td>Finish by order</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Finish by Order
+0 = No (default)
+1 = Yes
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1220</td>
+    <td>ForceMatIssue</td>
+    <td><a href="00-cross-f.html#ForceMatIssue"><small>X</small></a></td>
+    <td>Force Material Issue</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Overrides low level tracabiliry for the work centre and forces issue of input materials before good copy can be selected.
+0 = n1= yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1630</td>
+    <td>GenerateMROutputs</td>
+    <td><a href="00-cross-g.html#GenerateMROutputs"><small>X</small></a></td>
+    <td>Generate MR outputs</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Should we generate output trace records for Make Ready
+0 - No
+1 - Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1620</td>
+    <td>GenerateTrimOutputs</td>
+    <td><a href="00-cross-g.html#GenerateTrimOutputs"><small>X</small></a></td>
+    <td>Generate trim outputs</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Should we generate output trace records for trim waste
+0 - No
+1 - Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>good-copy-code</td>
+    <td><a href="00-cross-g.html#good-copy-code"><small>X</small></a></td>
+    <td>Good Copy Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Good Copy Status Copy.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>770</td>
+    <td>good-group-code</td>
+    <td><a href="00-cross-g.html#good-group-code"><small>X</small></a></td>
+    <td>Good Group Code</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Good Group Status Copy.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>940</td>
+    <td>group-orders</td>
+    <td><a href="00-cross-g.html#group-orders"><small>X</small></a></td>
+    <td>Group Orders</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=Disable, 1=Time Only, 2=Time and mat.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1290</td>
+    <td>GroupByItem</td>
+    <td><a href="00-cross-g.html#GroupByItem"><small>X</small></a></td>
+    <td>Group by Item</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Group by item":t99<br>D: 0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>inp-unit</td>
+    <td><a href="00-cross-i.html#inp-unit"><small>X</small></a></td>
+    <td>Input Units</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Input Unit indicator : M = Metres, S = Sheets, etc</td>
+  </tr>
+  <tr class="oddrow">
+    <td>420</td>
+    <td>input-type</td>
+    <td><a href="00-cross-i.html#input-type"><small>X</small></a></td>
+    <td>Input Type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Manual Input Type: 0=Serial,1=Parallel:Status Change Sync./Independant</td>
+  </tr>
+  <tr class="evenrow">
+    <td>960</td>
+    <td>InputMaterial</td>
+    <td><a href="00-cross-i.html#InputMaterial"><small>X</small></a></td>
+    <td>Input Material</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=No, 1=Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1690</td>
+    <td>InputStopActive</td>
+    <td><a href="00-cross-i.html#InputStopActive"><small>X</small></a></td>
+    <td>Input Stop Active</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Input Stop Active
+0 - No (default)
+1 - DMI Input Stop</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1700</td>
+    <td>InputStopCode</td>
+    <td><a href="00-cross-i.html#InputStopCode"><small>X</small></a></td>
+    <td>Input Stop Code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: default Input Stop production status code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1640</td>
+    <td>InputTraceAction</td>
+    <td><a href="00-cross-i.html#InputTraceAction"><small>X</small></a></td>
+    <td>Input trace action</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Action to take if the operator loads WIP inventory from a different job or job step
+0 -  Warning
+1 - Prevent
+2 - Prevent with lockdown
+3 - Default
+
+default value is 3</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1260</td>
+    <td>IssDiffMatPassword</td>
+    <td><a href="00-cross-i.html#IssDiffMatPassword"><small>X</small></a></td>
+    <td>Password needed</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Password needed for issuing of different item":T99<br>D: Password needed for issuing of different item
+0 = No
+1 = Always
+2 = Change Of Item
+3 = Default
+
+default value is 3
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>890</td>
+    <td>item-recording</td>
+    <td><a href="00-cross-i.html#item-recording"><small>X</small></a></td>
+    <td>Item Recording</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 1 = Enable Item Rec. Costs, 0 = Disable Item Rec. Costs</td>
+  </tr>
+  <tr class="evenrow">
+    <td>410</td>
+    <td>job-cutoff</td>
+    <td><a href="00-cross-j.html#job-cutoff"><small>X</small></a></td>
+    <td>Job Cut Off</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Job cut off point for work list display (in number of days)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>kco</td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>&gt;&gt;9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Company number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>470</td>
+    <td>kdeptsn</td>
+    <td><a href="00-cross-k.html#kdeptsn"><small>X</small></a></td>
+    <td>Department</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Department Shortname</td>
+  </tr>
+  <tr class="oddrow">
+    <td>910</td>
+    <td>line-clear</td>
+    <td><a href="00-cross-l.html#line-clear"><small>X</small></a></td>
+    <td>Line Clearance</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: line clearance required =1, not required = 0</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1670</td>
+    <td>LinkInputTo</td>
+    <td><a href="00-cross-l.html#LinkInputTo"><small>X</small></a></td>
+    <td>Link input to</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Applicable to dedicated work centres using input change signals and determines whether to link the new input material to the current or next output:
+0 - Current output
+1 - Next output</td>
+  </tr>
+  <tr class="oddrow">
+    <td>20</td>
+    <td>mach-id</td>
+    <td><a href="00-cross-m.html#mach-id"><small>X</small></a></td>
+    <td>Work Centre</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Work Centre Identification Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>510</td>
+    <td>mach-param</td>
+    <td><a href="00-cross-m.html#mach-param"><small>X</small></a></td>
+    <td>Param</td>
+    <td>character [5]</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Machine Parameters</td>
+  </tr>
+  <tr class="oddrow">
+    <td>980</td>
+    <td>mach-param1</td>
+    <td><a href="00-cross-m.html#mach-param1"><small>X</small></a></td>
+    <td>Machine Parameter1</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>990</td>
+    <td>mach-param2</td>
+    <td><a href="00-cross-m.html#mach-param2"><small>X</small></a></td>
+    <td>Machine Parameter2</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>680</td>
+    <td>mach-speed</td>
+    <td><a href="00-cross-m.html#mach-speed"><small>X</small></a></td>
+    <td>Machine Speed</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Speed Time recording OFF, 1 = Speed Time recording ON</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>mach-state</td>
+    <td><a href="00-cross-m.html#mach-state"><small>X</small></a></td>
+    <td>Machine State</td>
+    <td>character</td>
+    <td>x(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: N = sfdc not active, J = job running, O = Operation running</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>mach-type</td>
+    <td><a href="00-cross-m.html#mach-type"><small>X</small></a></td>
+    <td>Machine Type</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: D = Dedicated (PLC linked), P = Pseudo Dedicated (Manual), M = Manual</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>make-ready-code</td>
+    <td><a href="00-cross-m.html#make-ready-code"><small>X</small></a></td>
+    <td>Make Ready Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Make Ready Copy Status.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>780</td>
+    <td>make-ready-group-code</td>
+    <td><a href="00-cross-m.html#make-ready-group-code"><small>X</small></a></td>
+    <td>Make Ready Group Code</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Make Ready Group Status Code.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>390</td>
+    <td>manual-type</td>
+    <td><a href="00-cross-m.html#manual-type"><small>X</small></a></td>
+    <td>Manual Type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Manual Input Type : 0=Increment, 1=Absolute (Total from counter)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>930</td>
+    <td>material-group</td>
+    <td><a href="00-cross-m.html#material-group"><small>X</small></a></td>
+    <td>Material Group</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: primary material type 1 = paper web,2= paper sheet,3= board web</td>
+  </tr>
+  <tr class="evenrow">
+    <td>920</td>
+    <td>material-issue</td>
+    <td><a href="00-cross-m.html#material-issue"><small>X</small></a></td>
+    <td>Material Issue</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = not enabled, 1 = enabled</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1470</td>
+    <td>MaterialIssueType</td>
+    <td><a href="00-cross-m.html#MaterialIssueType"><small>X</small></a></td>
+    <td>Material issue type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Determines how inventory is issued for this work centre
+0 - By inventory reference
+1 - By inventory reference and quantity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>900</td>
+    <td>max-mr-qty</td>
+    <td><a href="00-cross-m.html#max-mr-qty"><small>X</small></a></td>
+    <td>Max MR Quantity</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Max MR quantity before changing into running state</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1000</td>
+    <td>mintime</td>
+    <td><a href="00-cross-m.html#mintime"><small>X</small></a></td>
+    <td>Min Time</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Minimum time required for records to appear on reports</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1540</td>
+    <td>Move-To-Run-Mode</td>
+    <td><a href="00-cross-m.html#Move-To-Run-Mode"><small>X</small></a></td>
+    <td>Move To Run Mode</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Off
+1 = From Make Ready
+2 = From All Status</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1530</td>
+    <td>Move-To-Run-Speed</td>
+    <td><a href="00-cross-m.html#Move-To-Run-Speed"><small>X</small></a></td>
+    <td>Move-To-Run-Speed</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Move-To-Run-Speed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1060</td>
+    <td>mr-time-limit</td>
+    <td><a href="00-cross-m.html#mr-time-limit"><small>X</small></a></td>
+    <td>MR Time Limit</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Y = apply estimate make ready time limit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1150</td>
+    <td>MRInputChgMsg</td>
+    <td><a href="00-cross-m.html#MRInputChgMsg"><small>X</small></a></td>
+    <td>MR Input change message</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Determines if the input change message appears during automatic input change.
+0 - Message does not appear.
+1 - Message appears if the job is in MR.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1850</td>
+    <td>MRreuseCode</td>
+    <td><a href="00-cross-m.html#MRreuseCode"><small>X</small></a></td>
+    <td>MR Reuse</td>
+    <td>character</td>
+    <td>x(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>multi-good</td>
+    <td><a href="00-cross-m.html#multi-good"><small>X</small></a></td>
+    <td>Muliple Good</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = disable multiple Good, 1 = enable multiple Good</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>multi-jobs</td>
+    <td><a href="00-cross-m.html#multi-jobs"><small>X</small></a></td>
+    <td>Muliple JOBS</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = disable multiple Jobs, 1 = enable multiple Jobs</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>multi-mr</td>
+    <td><a href="00-cross-m.html#multi-mr"><small>X</small></a></td>
+    <td>Muliple M/R</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = disable multiple M/R, 1 = enable multiple M/R</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>multi-sort</td>
+    <td><a href="00-cross-m.html#multi-sort"><small>X</small></a></td>
+    <td>Muliple Sort</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = disable multiple Sort, 1 = enable multiple Sort</td>
+  </tr>
+  <tr class="oddrow">
+    <td>520</td>
+    <td>non-productive-code</td>
+    <td><a href="00-cross-n.html#non-productive-code"><small>X</small></a></td>
+    <td>Non-Productive Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Non-Productive Status Copy Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1590</td>
+    <td>NumTestResultsToShow</td>
+    <td><a href="00-cross-n.html#NumTestResultsToShow"><small>X</small></a></td>
+    <td>Number of Results to show</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: How many quantity test results to show on the DCU.
+0 - shows no results</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>operation-code</td>
+    <td><a href="00-cross-o.html#operation-code"><small>X</small></a></td>
+    <td>Operation Copy Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Indirect Operations Status Copy Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>790</td>
+    <td>operation-group-code</td>
+    <td><a href="00-cross-o.html#operation-group-code"><small>X</small></a></td>
+    <td>Operation Group Code</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Indirect Operations Group Status Code.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>440</td>
+    <td>operations</td>
+    <td><a href="00-cross-o.html#operations"><small>X</small></a></td>
+    <td>Operations</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = disable Operations logging, 1 = enable operations logging</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>out-unit</td>
+    <td><a href="00-cross-o.html#out-unit"><small>X</small></a></td>
+    <td>Output Unit Type</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Output Unit indicator : M = Metres, S = Sheets, C = Copies, L = Labels</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1310</td>
+    <td>OutputChangeAction</td>
+    <td><a href="00-cross-o.html#OutputChangeAction"><small>X</small></a></td>
+    <td>Output Change Action</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Output Change Action":T99<br>D: Manual output change action
+0 = Never open receiving window
+1 = Ask to open receiving window
+2 = Always open receiving window</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1430</td>
+    <td>OutputChangeCheck</td>
+    <td><a href="00-cross-o.html#OutputChangeCheck"><small>X</small></a></td>
+    <td>Output change verify</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Output change verify":T99<br>D: 0 = No (default)
+1 = Yes
+2 = Adjust</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1520</td>
+    <td>PackByPosition</td>
+    <td><a href="00-cross-p.html#PackByPosition"><small>X</small></a></td>
+    <td>Pack by position</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pack by Position
+0 = No (default)
+1 = Yes
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1660</td>
+    <td>PackByPositionUD</td>
+    <td><a href="00-cross-p.html#PackByPositionUD"><small>X</small></a></td>
+    <td>User defined pack by position</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Determines if the operator is allowed to define their own pack by position template at the DCU
+0 - No (default)
+1 - Yes"</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1600</td>
+    <td>PalletiseIntermediateTraces</td>
+    <td><a href="00-cross-p.html#PalletiseIntermediateTraces"><small>X</small></a></td>
+    <td>Palletise Intermediate Traces</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Can intermediate traces be palletised at the work centre
+0 - No (Default)
+1 - Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>pattern-code</td>
+    <td><a href="00-cross-p.html#pattern-code"><small>X</small></a></td>
+    <td>Pattern Code</td>
+    <td>integer</td>
+    <td>Z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Shift Pattern Code Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1710</td>
+    <td>PerformFinalOutput</td>
+    <td><a href="00-cross-p.html#PerformFinalOutput"><small>X</small></a></td>
+    <td>Perform final output</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Applicable to blown extuders (L300) only.
+Determines if an output change should occur when the job is ended/suspended
+0 - Always
+1 - Ask
+2 - Never</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1460</td>
+    <td>PickShip</td>
+    <td><a href="00-cross-p.html#PickShip"><small>X</small></a></td>
+    <td>Pick/Ship</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Enable pick and ship functionality for pseudo deciated DCUs":T99<br>D: Enable pick and ship functionality for pseudo deciated DCUs
+0 = No,
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1440</td>
+    <td>PlannedMaintCode</td>
+    <td><a href="00-cross-p.html#PlannedMaintCode"><small>X</small></a></td>
+    <td>Planned Maintenance Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The maintenance code to be used for planned maintenance events</td>
+  </tr>
+  <tr class="evenrow">
+    <td>970</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plant Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>plc-read-start</td>
+    <td><a href="00-cross-p.html#plc-read-start"><small>X</small></a></td>
+    <td>PLC Read Start</td>
+    <td>integer</td>
+    <td>99999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Initial Register of the PLC read table</td>
+  </tr>
+  <tr class="evenrow">
+    <td>310</td>
+    <td>plc-write-start</td>
+    <td><a href="00-cross-p.html#plc-write-start"><small>X</small></a></td>
+    <td>PLC Write Start</td>
+    <td>integer</td>
+    <td>99999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Initial Register of the PLC write table</td>
+  </tr>
+  <tr class="oddrow">
+    <td>550</td>
+    <td>plcaddr</td>
+    <td><a href="00-cross-p.html#plcaddr"><small>X</small></a></td>
+    <td>PLC Address</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC Address Node Number, default = 1, only use other if multiple PLCs</td>
+  </tr>
+  <tr class="evenrow">
+    <td>590</td>
+    <td>plcbaud</td>
+    <td><a href="00-cross-p.html#plcbaud"><small>X</small></a></td>
+    <td>PLC Baud Rate</td>
+    <td>integer</td>
+    <td>999999</td>
+    <td>9600</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC Communications Baud Rate, default = 9600</td>
+  </tr>
+  <tr class="oddrow">
+    <td>610</td>
+    <td>plcdatabits</td>
+    <td><a href="00-cross-p.html#plcdatabits"><small>X</small></a></td>
+    <td>Plc Databits</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>8</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC Communications Databits, 7 or 8, default = 8</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1800</td>
+    <td>plcfactor</td>
+    <td><a href="00-cross-p.html#plcfactor"><small>X</small></a></td>
+    <td>Count 1 factor</td>
+    <td>decimal-6</td>
+    <td>&gt;&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC Factor count 1</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1810</td>
+    <td>plcfactor2</td>
+    <td><a href="00-cross-p.html#plcfactor2"><small>X</small></a></td>
+    <td>Count 2 factor</td>
+    <td>decimal-6</td>
+    <td>&gt;&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC Factor count 2</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1820</td>
+    <td>plcfactor3</td>
+    <td><a href="00-cross-p.html#plcfactor3"><small>X</small></a></td>
+    <td>Count 3 factor</td>
+    <td>decimal-6</td>
+    <td>&gt;&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC Factor count 3</td>
+  </tr>
+  <tr class="oddrow">
+    <td>630</td>
+    <td>plcinqueue</td>
+    <td><a href="00-cross-p.html#plcinqueue"><small>X</small></a></td>
+    <td>PLC InQueue</td>
+    <td>integer</td>
+    <td>9999</td>
+    <td>1024</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC Communications Input Queue Size, default 1024</td>
+  </tr>
+  <tr class="evenrow">
+    <td>570</td>
+    <td>plcmode</td>
+    <td><a href="00-cross-p.html#plcmode"><small>X</small></a></td>
+    <td>PLC Mode</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC addressing mode, 0 = ASCII 1=RTU, default 1 (RTU)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>640</td>
+    <td>plcoutqueue</td>
+    <td><a href="00-cross-p.html#plcoutqueue"><small>X</small></a></td>
+    <td>PLC OutQueue</td>
+    <td>integer</td>
+    <td>999</td>
+    <td>128</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC Communications Out Queue Size, default 128</td>
+  </tr>
+  <tr class="evenrow">
+    <td>600</td>
+    <td>plcparity</td>
+    <td><a href="00-cross-p.html#plcparity"><small>X</small></a></td>
+    <td>PLC Parity</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>2</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC Communications Parity, 1=None 2=Even 3=Odd, default 2 (Even)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>580</td>
+    <td>plcport</td>
+    <td><a href="00-cross-p.html#plcport"><small>X</small></a></td>
+    <td>PLC Port Number</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>2</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC Communications Port Number, default = 2</td>
+  </tr>
+  <tr class="evenrow">
+    <td>620</td>
+    <td>plcstopbits</td>
+    <td><a href="00-cross-p.html#plcstopbits"><small>X</small></a></td>
+    <td>PLC Stopbits</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC Communications Stopbits, 1 or 2, default = 1</td>
+  </tr>
+  <tr class="oddrow">
+    <td>560</td>
+    <td>plctimeout</td>
+    <td><a href="00-cross-p.html#plctimeout"><small>X</small></a></td>
+    <td>PLC Timeout</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>3</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC Serial Comms timeout, default = 3</td>
+  </tr>
+  <tr class="evenrow">
+    <td>540</td>
+    <td>primaryip</td>
+    <td><a href="00-cross-p.html#primaryip"><small>X</small></a></td>
+    <td>Primary IP Address</td>
+    <td>character</td>
+    <td>X(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Primary TCP/IP dot address</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1490</td>
+    <td>PrintChangeWarning</td>
+    <td><a href="00-cross-p.html#PrintChangeWarning"><small>X</small></a></td>
+    <td>Print Change Warning</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Give warning message if entered quantity is greater than print change quantity of job in DCU 
+0= No , 1= Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1110</td>
+    <td>PrinterCode</td>
+    <td><a href="00-cross-p.html#PrinterCode"><small>X</small></a></td>
+    <td>Printer Code</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>480</td>
+    <td>prod-unit</td>
+    <td><a href="00-cross-p.html#prod-unit"><small>X</small></a></td>
+    <td>Product Unit Type</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Product Unit Description, i.e. B = Cartons , S = Sheets</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1270</td>
+    <td>QuantityInputUnit</td>
+    <td><a href="00-cross-q.html#QuantityInputUnit"><small>X</small></a></td>
+    <td>Quantity input unit</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Quantity input unit
+0 = Current view
+1 = Output type unit
+2 = Product type unit
+3 = Weight
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1190</td>
+    <td>RackCode</td>
+    <td><a href="00-cross-r.html#RackCode"><small>X</small></a></td>
+    <td>Rack</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Rack</td>
+  </tr>
+  <tr class="evenrow">
+    <td>950</td>
+    <td>record-coating</td>
+    <td><a href="00-cross-r.html#record-coating"><small>X</small></a></td>
+    <td>Record coatings</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Record coating material at this machine ?
+0=No, 1=Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>rectify-code</td>
+    <td><a href="00-cross-r.html#rectify-code"><small>X</small></a></td>
+    <td>Rectify Copy Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Rectification Copy Status (Sort Copy).</td>
+  </tr>
+  <tr class="evenrow">
+    <td>800</td>
+    <td>rectify-group-code</td>
+    <td><a href="00-cross-r.html#rectify-group-code"><small>X</small></a></td>
+    <td>Rectify Group Code</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Rectification Group Status Code (Sort Copy).</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1680</td>
+    <td>ResinCalcMethod</td>
+    <td><a href="00-cross-r.html#ResinCalcMethod"><small>X</small></a></td>
+    <td>Resin calulation method</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Determines which resin calculation method should be used:
+0 - All winders (default)
+1 - Selected winder</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>restart-copy-code</td>
+    <td><a href="00-cross-r.html#restart-copy-code"><small>X</small></a></td>
+    <td>Restart Copy</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default Code to log when the machine speed picks up from zero</td>
+  </tr>
+  <tr class="oddrow">
+    <td>810</td>
+    <td>restart-group-code</td>
+    <td><a href="00-cross-r.html#restart-group-code"><small>X</small></a></td>
+    <td>Restart Group</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default Group to log when the machine picks up speed from zero.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>710</td>
+    <td>retro-copy</td>
+    <td><a href="00-cross-r.html#retro-copy"><small>X</small></a></td>
+    <td>Retro. Copy</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Retrospective Copy Code Change on Stopped Status : 0=disable, 1=enable</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1090</td>
+    <td>reworkWC</td>
+    <td><a href="00-cross-r.html#reworkWC"><small>X</small></a></td>
+    <td>Rework Work Centre</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>1200</td>
+    <td>RowCode</td>
+    <td><a href="00-cross-r.html#RowCode"><small>X</small></a></td>
+    <td>Row</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Row code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>500</td>
+    <td>seq-code</td>
+    <td><a href="00-cross-s.html#seq-code"><small>X</small></a></td>
+    <td>Machine Sequence</td>
+    <td>integer</td>
+    <td>9999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Seq. number used to order the company enquiry</td>
+  </tr>
+  <tr class="evenrow">
+    <td>880</td>
+    <td>speed-end</td>
+    <td><a href="00-cross-s.html#speed-end"><small>X</small></a></td>
+    <td>End Time</td>
+    <td>integer</td>
+    <td>99999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Speed period end time</td>
+  </tr>
+  <tr class="oddrow">
+    <td>700</td>
+    <td>speed-stall-time</td>
+    <td><a href="00-cross-s.html#speed-stall-time"><small>X</small></a></td>
+    <td>Speed Stall</td>
+    <td>integer</td>
+    <td>&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Speed Stall time in seconds when the machine is at zero speed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>870</td>
+    <td>speed-start</td>
+    <td><a href="00-cross-s.html#speed-start"><small>X</small></a></td>
+    <td>Start Time</td>
+    <td>integer</td>
+    <td>99999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Speed period start time</td>
+  </tr>
+  <tr class="oddrow">
+    <td>670</td>
+    <td>speed-timing</td>
+    <td><a href="00-cross-s.html#speed-timing"><small>X</small></a></td>
+    <td>Speed Timing</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Speed Frequency Timing in seconds</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>stall-time</td>
+    <td><a href="00-cross-s.html#stall-time"><small>X</small></a></td>
+    <td>Stall Time</td>
+    <td>integer</td>
+    <td>&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Stall time in seconds when machine is at zero speed before switching t</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1740</td>
+    <td>StallTimeLong</td>
+    <td><a href="00-cross-s.html#StallTimeLong"><small>X</small></a></td>
+    <td>Long stall time</td>
+    <td>integer</td>
+    <td>&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The stop time in seconds before the job is changed into the long stop status code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>740</td>
+    <td>start-copy-code</td>
+    <td><a href="00-cross-s.html#start-copy-code"><small>X</small></a></td>
+    <td>Start Copy</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default Status Code to Start the Job</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>start-status</td>
+    <td><a href="00-cross-s.html#start-status"><small>X</small></a></td>
+    <td>Start Status</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plan Status to Start Job : U=Unplanned, P=Planned, F=Firm, R=Released</td>
+  </tr>
+  <tr class="evenrow">
+    <td>650</td>
+    <td>stat-verify</td>
+    <td><a href="00-cross-s.html#stat-verify"><small>X</small></a></td>
+    <td>Status Change Verify</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=no status change verification, 1=status change verification</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>stay-bad</td>
+    <td><a href="00-cross-s.html#stay-bad"><small>X</small></a></td>
+    <td>Stay Bad Indicator</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = stay in bad copy mode, 1 = return to good copy mode</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>stop-copy-code</td>
+    <td><a href="00-cross-s.html#stop-copy-code"><small>X</small></a></td>
+    <td>Stop Copy Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default Code to log when the machine speed is zero.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>820</td>
+    <td>stop-group-code</td>
+    <td><a href="00-cross-s.html#stop-group-code"><small>X</small></a></td>
+    <td>Stop Group Code</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default Group to log when the machine speed is zero.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>stop-off</td>
+    <td><a href="00-cross-s.html#stop-off"><small>X</small></a></td>
+    <td>Disable Auto Stop</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Auto Stop Enabled , 1 = Auto Stop Disabled</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1730</td>
+    <td>StopCodeLong</td>
+    <td><a href="00-cross-s.html#StopCodeLong"><small>X</small></a></td>
+    <td>Long stop status code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The status the job should move to when the stall time long value has been reached</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1230</td>
+    <td>SuppressOutputTrace</td>
+    <td><a href="00-cross-s.html#SuppressOutputTrace"><small>X</small></a></td>
+    <td>Suppress Output Trace</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: If material trace is enabled at plant level, enabling this field on a work centre will switch off output trace records.
+0 = no 
+1 = yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>top-speed</td>
+    <td><a href="00-cross-t.html#top-speed"><small>X</small></a></td>
+    <td>Top Speed</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Top Speed - Measured in Units Per Hour (units = output-unit)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1550</td>
+    <td>traceLabelFormat</td>
+    <td><a href="00-cross-t.html#traceLabelFormat"><small>X</small></a></td>
+    <td>Trace Label Format</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Trace label to be used when printing trace labels</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1420</td>
+    <td>TraceProcessType</td>
+    <td><a href="00-cross-t.html#TraceProcessType"><small>X</small></a></td>
+    <td>Trace process type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Identifies the default trace process type.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1250</td>
+    <td>TrackWarningLevel</td>
+    <td><a href="00-cross-t.html#TrackWarningLevel"><small>X</small></a></td>
+    <td>Track Warning Level</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Error
+1 = Warning</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>trans-cost</td>
+    <td><a href="00-cross-t.html#trans-cost"><small>X</small></a></td>
+    <td>Costing Transfer</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Transfer To Costing , 1 = Don't Transfer to Costing</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1320</td>
+    <td>TreaterSignal</td>
+    <td><a href="00-cross-t.html#TreaterSignal"><small>X</small></a></td>
+    <td>Treater signal</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Treater signal</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1650</td>
+    <td>UPCScanning</td>
+    <td><a href="00-cross-u.html#UPCScanning"><small>X</small></a></td>
+    <td>UPC Scanning</td>
+    <td>int64</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: This field determines if we require to scan UPC itemcodes for this machine or not.
+0 = Off(Default)
+1= On</td>
+  </tr>
+  <tr class="evenrow">
+    <td>730</td>
+    <td>use-last-copy</td>
+    <td><a href="00-cross-u.html#use-last-copy"><small>X</small></a></td>
+    <td>Use Last Copy</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Use Last Copy Code, 0=No , 1=Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>720</td>
+    <td>use-last-restart</td>
+    <td><a href="00-cross-u.html#use-last-restart"><small>X</small></a></td>
+    <td>Use Last Restart</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Use Last Restart Copy Code, 0=No , 1=Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>view-mode</td>
+    <td><a href="00-cross-v.html#view-mode"><small>X</small></a></td>
+    <td>View Mode</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: V = Available Jobs only, A = All Jobs</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1030</td>
+    <td>waste-limit</td>
+    <td><a href="00-cross-w.html#waste-limit"><small>X</small></a></td>
+    <td>Waste Limit</td>
+    <td>decimal-2</td>
+    <td>&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Waste Limit percentage</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1840</td>
+    <td>waste-quantity-code</td>
+    <td><a href="00-cross-w.html#waste-quantity-code"><small>X</small></a></td>
+    <td>Waste Quantity Code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to use when logging bad copy event/quantity for waste entered with input material</td>
+  </tr>
+  <tr class="oddrow">
+    <td>660</td>
+    <td>wc-type</td>
+    <td><a href="00-cross-w.html#wc-type"><small>X</small></a></td>
+    <td>Work Centre Type</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: O-Orig,L-Litho,R-Repro,F-Folder,G-Gluer,C-Cut/Crease,S-Strip,W-Web...</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1370</td>
+    <td>WeightIncPacking</td>
+    <td><a href="00-cross-w.html#WeightIncPacking"><small>X</small></a></td>
+    <td>Weight inc packing</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Does the weight entered include packing materials (e.g. Core)
+0 - No
+1 - Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1340</td>
+    <td>WeightMandatory</td>
+    <td><a href="00-cross-w.html#WeightMandatory"><small>X</small></a></td>
+    <td>Weight rmandatory</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: When is weight mandatory
+0 - During output change
+1 - To receive into inventory</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1350</td>
+    <td>WeightProcessType</td>
+    <td><a href="00-cross-w.html#WeightProcessType"><small>X</small></a></td>
+    <td>Weight process type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Process type required for weight entry
+0 - Both
+1 - Intermediate process
+2 - Final process</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1280</td>
+    <td>WeightRequired</td>
+    <td><a href="00-cross-w.html#WeightRequired"><small>X</small></a></td>
+    <td>Weight required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Weight required":T99<br>D: 0 = No actual weight required
+1 = Every output change
+2 = Only if input has changed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1360</td>
+    <td>WeightValidation</td>
+    <td><a href="00-cross-w.html#WeightValidation"><small>X</small></a></td>
+    <td>Weight validation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Is weight validation required
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1180</td>
+    <td>WhouseCode</td>
+    <td><a href="00-cross-w.html#WhouseCode"><small>X</small></a></td>
+    <td>Warehouse</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Warehouse code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1140</td>
+    <td>WIPPalletisationType</td>
+    <td><a href="00-cross-w.html#WIPPalletisationType"><small>X</small></a></td>
+    <td>WIP Palletisation Type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Standard
+1 = via Conveyor/Scanner</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1100</td>
+    <td>WIPPalletizing</td>
+    <td><a href="00-cross-w.html#WIPPalletizing"><small>X</small></a></td>
+    <td>WIP Palletizing</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>1160</td>
+    <td>WIPPalletQtyMode</td>
+    <td><a href="00-cross-w.html#WIPPalletQtyMode"><small>X</small></a></td>
+    <td>WIP pallet qty update</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 - Allow update of trace quantities from wip palletizing screen
+1 - Disallow update of trace quantities from wip palletizing screen</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1560</td>
+    <td>WIPTraceLockout</td>
+    <td><a href="00-cross-w.html#WIPTraceLockout"><small>X</small></a></td>
+    <td>WIP Trace Lockout</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>1070</td>
+    <td>work-list-view</td>
+    <td><a href="00-cross-w.html#work-list-view"><small>X</small></a></td>
+    <td>Work List View</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Dynamic Work List View</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1080</td>
+    <td>work-list-view-zoom</td>
+    <td><a href="00-cross-w.html#work-list-view-zoom"><small>X</small></a></td>
+    <td>Work List View Zoom</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Dynamic Work To List Zoom View</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>kco</td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>&gt;&gt;9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Company number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>mach-id</td>
+    <td><a href="00-cross-m.html#mach-id"><small>X</small></a></td>
+    <td>Work Centre</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Work Centre Identification Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>dcu-no</td>
+    <td><a href="00-cross-d.html#dcu-no"><small>X</small></a></td>
+    <td>DCU Number</td>
+    <td>integer</td>
+    <td>999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: DCU Identification Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>description</td>
+    <td><a href="00-cross-d.html#description"><small>X</small></a></td>
+    <td>Description</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Work Centre Description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>inp-unit</td>
+    <td><a href="00-cross-i.html#inp-unit"><small>X</small></a></td>
+    <td>Input Units</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Input Unit indicator : M = Metres, S = Sheets, etc</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>out-unit</td>
+    <td><a href="00-cross-o.html#out-unit"><small>X</small></a></td>
+    <td>Output Unit Type</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Output Unit indicator : M = Metres, S = Sheets, C = Copies, L = Labels</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>cost-link</td>
+    <td><a href="00-cross-c.html#cost-link"><small>X</small></a></td>
+    <td>Costing Link</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Costing System Mapping Work Centre</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>mach-state</td>
+    <td><a href="00-cross-m.html#mach-state"><small>X</small></a></td>
+    <td>Machine State</td>
+    <td>character</td>
+    <td>x(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: N = sfdc not active, J = job running, O = Operation running</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>good-copy-code</td>
+    <td><a href="00-cross-g.html#good-copy-code"><small>X</small></a></td>
+    <td>Good Copy Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Good Copy Status Copy.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>make-ready-code</td>
+    <td><a href="00-cross-m.html#make-ready-code"><small>X</small></a></td>
+    <td>Make Ready Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Make Ready Copy Status.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>bad-copy-code</td>
+    <td><a href="00-cross-b.html#bad-copy-code"><small>X</small></a></td>
+    <td>Bad Copy Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Bad Copy Status Copy.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>rectify-code</td>
+    <td><a href="00-cross-r.html#rectify-code"><small>X</small></a></td>
+    <td>Rectify Copy Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Rectification Copy Status (Sort Copy).</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>stay-bad</td>
+    <td><a href="00-cross-s.html#stay-bad"><small>X</small></a></td>
+    <td>Stay Bad Indicator</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = stay in bad copy mode, 1 = return to good copy mode</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>copy-mod</td>
+    <td><a href="00-cross-c.html#copy-mod"><small>X</small></a></td>
+    <td>Good/Bad Copy Mod.</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of copies subtracted on going to Bad Copy Status Copy.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>trans-cost</td>
+    <td><a href="00-cross-t.html#trans-cost"><small>X</small></a></td>
+    <td>Costing Transfer</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Transfer To Costing , 1 = Don't Transfer to Costing</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>debug</td>
+    <td><a href="00-cross-d.html#debug"><small>X</small></a></td>
+    <td>Debug Mode</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=debug off 1=debug on</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>mach-type</td>
+    <td><a href="00-cross-m.html#mach-type"><small>X</small></a></td>
+    <td>Machine Type</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: D = Dedicated (PLC linked), P = Pseudo Dedicated (Manual), M = Manual</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>bad-copy-2</td>
+    <td><a href="00-cross-b.html#bad-copy-2"><small>X</small></a></td>
+    <td>Bad Copy 2</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Bad Copy 2 Status Copy.
+** No longer used **</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>bad-copy-3</td>
+    <td><a href="00-cross-b.html#bad-copy-3"><small>X</small></a></td>
+    <td>Bad Copy 3</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Bad Copy 3 Status Copy.
+** No longer used **</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>bad-copy-4</td>
+    <td><a href="00-cross-b.html#bad-copy-4"><small>X</small></a></td>
+    <td>Bad Copy 4</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Bad Copy 4 Status Copy.
+** No longer used **</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>bad-copy-5</td>
+    <td><a href="00-cross-b.html#bad-copy-5"><small>X</small></a></td>
+    <td>Bad Copy 5</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Bad Copy 5 Status Copy.
+** No longer used **</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>bad-copy-6</td>
+    <td><a href="00-cross-b.html#bad-copy-6"><small>X</small></a></td>
+    <td>Bad Copy 6</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Bad Copy 6 Status Copy.
+** No longer used **</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>top-speed</td>
+    <td><a href="00-cross-t.html#top-speed"><small>X</small></a></td>
+    <td>Top Speed</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Top Speed - Measured in Units Per Hour (units = output-unit)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>pattern-code</td>
+    <td><a href="00-cross-p.html#pattern-code"><small>X</small></a></td>
+    <td>Pattern Code</td>
+    <td>integer</td>
+    <td>Z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Shift Pattern Code Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>stop-copy-code</td>
+    <td><a href="00-cross-s.html#stop-copy-code"><small>X</small></a></td>
+    <td>Stop Copy Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default Code to log when the machine speed is zero.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>restart-copy-code</td>
+    <td><a href="00-cross-r.html#restart-copy-code"><small>X</small></a></td>
+    <td>Restart Copy</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default Code to log when the machine speed picks up from zero</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>stall-time</td>
+    <td><a href="00-cross-s.html#stall-time"><small>X</small></a></td>
+    <td>Stall Time</td>
+    <td>integer</td>
+    <td>&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Stall time in seconds when machine is at zero speed before switching t</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>apply-no-up</td>
+    <td><a href="00-cross-a.html#apply-no-up"><small>X</small></a></td>
+    <td>Apply Number Up</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Apply number up: 0=No, 1=Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>apply-no-up-req</td>
+    <td><a href="00-cross-a.html#apply-no-up-req"><small>X</small></a></td>
+    <td>Apply Number Up To Required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Apply number up to required quantity: 0=No, 1=Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>plc-read-start</td>
+    <td><a href="00-cross-p.html#plc-read-start"><small>X</small></a></td>
+    <td>PLC Read Start</td>
+    <td>integer</td>
+    <td>99999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Initial Register of the PLC read table</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>plc-write-start</td>
+    <td><a href="00-cross-p.html#plc-write-start"><small>X</small></a></td>
+    <td>PLC Write Start</td>
+    <td>integer</td>
+    <td>99999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Initial Register of the PLC write table</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>count1-type</td>
+    <td><a href="00-cross-c.html#count1-type"><small>X</small></a></td>
+    <td>Count 1 Type</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: X = not used, I = Input, O = output</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>count2-type</td>
+    <td><a href="00-cross-c.html#count2-type"><small>X</small></a></td>
+    <td>Count 2 Type</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: X = not used, I = Input, O = output</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>count3-type</td>
+    <td><a href="00-cross-c.html#count3-type"><small>X</small></a></td>
+    <td>Count 3 Type</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: X = not used, I = Input, O = output</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>dcu-no-primary</td>
+    <td><a href="00-cross-d.html#dcu-no-primary"><small>X</small></a></td>
+    <td>Primary DCU</td>
+    <td>integer</td>
+    <td>999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Primary DCU ID Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>stop-off</td>
+    <td><a href="00-cross-s.html#stop-off"><small>X</small></a></td>
+    <td>Disable Auto Stop</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Auto Stop Enabled , 1 = Auto Stop Disabled</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>multi-mr</td>
+    <td><a href="00-cross-m.html#multi-mr"><small>X</small></a></td>
+    <td>Muliple M/R</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = disable multiple M/R, 1 = enable multiple M/R</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>multi-jobs</td>
+    <td><a href="00-cross-m.html#multi-jobs"><small>X</small></a></td>
+    <td>Muliple JOBS</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = disable multiple Jobs, 1 = enable multiple Jobs</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>manual-type</td>
+    <td><a href="00-cross-m.html#manual-type"><small>X</small></a></td>
+    <td>Manual Type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Manual Input Type : 0=Increment, 1=Absolute (Total from counter)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>multi-sort</td>
+    <td><a href="00-cross-m.html#multi-sort"><small>X</small></a></td>
+    <td>Muliple Sort</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = disable multiple Sort, 1 = enable multiple Sort</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>job-cutoff</td>
+    <td><a href="00-cross-j.html#job-cutoff"><small>X</small></a></td>
+    <td>Job Cut Off</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Job cut off point for work list display (in number of days)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>input-type</td>
+    <td><a href="00-cross-i.html#input-type"><small>X</small></a></td>
+    <td>Input Type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Manual Input Type: 0=Serial,1=Parallel:Status Change Sync./Independant</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>operation-code</td>
+    <td><a href="00-cross-o.html#operation-code"><small>X</small></a></td>
+    <td>Operation Copy Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Indirect Operations Status Copy Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>operations</td>
+    <td><a href="00-cross-o.html#operations"><small>X</small></a></td>
+    <td>Operations</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = disable Operations logging, 1 = enable operations logging</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>start-status</td>
+    <td><a href="00-cross-s.html#start-status"><small>X</small></a></td>
+    <td>Start Status</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plan Status to Start Job : U=Unplanned, P=Planned, F=Firm, R=Released</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>view-mode</td>
+    <td><a href="00-cross-v.html#view-mode"><small>X</small></a></td>
+    <td>View Mode</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: V = Available Jobs only, A = All Jobs</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>kdeptsn</td>
+    <td><a href="00-cross-k.html#kdeptsn"><small>X</small></a></td>
+    <td>Department</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Department Shortname</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>prod-unit</td>
+    <td><a href="00-cross-p.html#prod-unit"><small>X</small></a></td>
+    <td>Product Unit Type</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Product Unit Description, i.e. B = Cartons , S = Sheets</td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>multi-good</td>
+    <td><a href="00-cross-m.html#multi-good"><small>X</small></a></td>
+    <td>Muliple Good</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = disable multiple Good, 1 = enable multiple Good</td>
+  </tr>
+  <tr class="evenrow">
+    <td>500</td>
+    <td>seq-code</td>
+    <td><a href="00-cross-s.html#seq-code"><small>X</small></a></td>
+    <td>Machine Sequence</td>
+    <td>integer</td>
+    <td>9999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Seq. number used to order the company enquiry</td>
+  </tr>
+  <tr class="oddrow">
+    <td>510</td>
+    <td>mach-param</td>
+    <td><a href="00-cross-m.html#mach-param"><small>X</small></a></td>
+    <td>Param</td>
+    <td>character [5]</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Machine Parameters</td>
+  </tr>
+  <tr class="evenrow">
+    <td>520</td>
+    <td>non-productive-code</td>
+    <td><a href="00-cross-n.html#non-productive-code"><small>X</small></a></td>
+    <td>Non-Productive Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Non-Productive Status Copy Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>backupip</td>
+    <td><a href="00-cross-b.html#backupip"><small>X</small></a></td>
+    <td>Backup IP Address</td>
+    <td>character</td>
+    <td>X(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Backup TCP/IP dot address</td>
+  </tr>
+  <tr class="evenrow">
+    <td>540</td>
+    <td>primaryip</td>
+    <td><a href="00-cross-p.html#primaryip"><small>X</small></a></td>
+    <td>Primary IP Address</td>
+    <td>character</td>
+    <td>X(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Primary TCP/IP dot address</td>
+  </tr>
+  <tr class="oddrow">
+    <td>550</td>
+    <td>plcaddr</td>
+    <td><a href="00-cross-p.html#plcaddr"><small>X</small></a></td>
+    <td>PLC Address</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC Address Node Number, default = 1, only use other if multiple PLCs</td>
+  </tr>
+  <tr class="evenrow">
+    <td>560</td>
+    <td>plctimeout</td>
+    <td><a href="00-cross-p.html#plctimeout"><small>X</small></a></td>
+    <td>PLC Timeout</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>3</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC Serial Comms timeout, default = 3</td>
+  </tr>
+  <tr class="oddrow">
+    <td>570</td>
+    <td>plcmode</td>
+    <td><a href="00-cross-p.html#plcmode"><small>X</small></a></td>
+    <td>PLC Mode</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC addressing mode, 0 = ASCII 1=RTU, default 1 (RTU)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>580</td>
+    <td>plcport</td>
+    <td><a href="00-cross-p.html#plcport"><small>X</small></a></td>
+    <td>PLC Port Number</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>2</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC Communications Port Number, default = 2</td>
+  </tr>
+  <tr class="oddrow">
+    <td>590</td>
+    <td>plcbaud</td>
+    <td><a href="00-cross-p.html#plcbaud"><small>X</small></a></td>
+    <td>PLC Baud Rate</td>
+    <td>integer</td>
+    <td>999999</td>
+    <td>9600</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC Communications Baud Rate, default = 9600</td>
+  </tr>
+  <tr class="evenrow">
+    <td>600</td>
+    <td>plcparity</td>
+    <td><a href="00-cross-p.html#plcparity"><small>X</small></a></td>
+    <td>PLC Parity</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>2</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC Communications Parity, 1=None 2=Even 3=Odd, default 2 (Even)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>610</td>
+    <td>plcdatabits</td>
+    <td><a href="00-cross-p.html#plcdatabits"><small>X</small></a></td>
+    <td>Plc Databits</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>8</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC Communications Databits, 7 or 8, default = 8</td>
+  </tr>
+  <tr class="evenrow">
+    <td>620</td>
+    <td>plcstopbits</td>
+    <td><a href="00-cross-p.html#plcstopbits"><small>X</small></a></td>
+    <td>PLC Stopbits</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC Communications Stopbits, 1 or 2, default = 1</td>
+  </tr>
+  <tr class="oddrow">
+    <td>630</td>
+    <td>plcinqueue</td>
+    <td><a href="00-cross-p.html#plcinqueue"><small>X</small></a></td>
+    <td>PLC InQueue</td>
+    <td>integer</td>
+    <td>9999</td>
+    <td>1024</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC Communications Input Queue Size, default 1024</td>
+  </tr>
+  <tr class="evenrow">
+    <td>640</td>
+    <td>plcoutqueue</td>
+    <td><a href="00-cross-p.html#plcoutqueue"><small>X</small></a></td>
+    <td>PLC OutQueue</td>
+    <td>integer</td>
+    <td>999</td>
+    <td>128</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC Communications Out Queue Size, default 128</td>
+  </tr>
+  <tr class="oddrow">
+    <td>650</td>
+    <td>stat-verify</td>
+    <td><a href="00-cross-s.html#stat-verify"><small>X</small></a></td>
+    <td>Status Change Verify</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=no status change verification, 1=status change verification</td>
+  </tr>
+  <tr class="evenrow">
+    <td>660</td>
+    <td>wc-type</td>
+    <td><a href="00-cross-w.html#wc-type"><small>X</small></a></td>
+    <td>Work Centre Type</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: O-Orig,L-Litho,R-Repro,F-Folder,G-Gluer,C-Cut/Crease,S-Strip,W-Web...</td>
+  </tr>
+  <tr class="oddrow">
+    <td>670</td>
+    <td>speed-timing</td>
+    <td><a href="00-cross-s.html#speed-timing"><small>X</small></a></td>
+    <td>Speed Timing</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Speed Frequency Timing in seconds</td>
+  </tr>
+  <tr class="evenrow">
+    <td>680</td>
+    <td>mach-speed</td>
+    <td><a href="00-cross-m.html#mach-speed"><small>X</small></a></td>
+    <td>Machine Speed</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Speed Time recording OFF, 1 = Speed Time recording ON</td>
+  </tr>
+  <tr class="oddrow">
+    <td>690</td>
+    <td>dept-view-mode</td>
+    <td><a href="00-cross-d.html#dept-view-mode"><small>X</small></a></td>
+    <td>Dept. View Mode</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: N = Not Available, D = Department</td>
+  </tr>
+  <tr class="evenrow">
+    <td>700</td>
+    <td>speed-stall-time</td>
+    <td><a href="00-cross-s.html#speed-stall-time"><small>X</small></a></td>
+    <td>Speed Stall</td>
+    <td>integer</td>
+    <td>&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Speed Stall time in seconds when the machine is at zero speed</td>
+  </tr>
+  <tr class="oddrow">
+    <td>710</td>
+    <td>retro-copy</td>
+    <td><a href="00-cross-r.html#retro-copy"><small>X</small></a></td>
+    <td>Retro. Copy</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Retrospective Copy Code Change on Stopped Status : 0=disable, 1=enable</td>
+  </tr>
+  <tr class="evenrow">
+    <td>720</td>
+    <td>use-last-restart</td>
+    <td><a href="00-cross-u.html#use-last-restart"><small>X</small></a></td>
+    <td>Use Last Restart</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Use Last Restart Copy Code, 0=No , 1=Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>730</td>
+    <td>use-last-copy</td>
+    <td><a href="00-cross-u.html#use-last-copy"><small>X</small></a></td>
+    <td>Use Last Copy</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Use Last Copy Code, 0=No , 1=Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>740</td>
+    <td>start-copy-code</td>
+    <td><a href="00-cross-s.html#start-copy-code"><small>X</small></a></td>
+    <td>Start Copy</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default Status Code to Start the Job</td>
+  </tr>
+  <tr class="oddrow">
+    <td>750</td>
+    <td>factoring</td>
+    <td><a href="00-cross-f.html#factoring"><small>X</small></a></td>
+    <td>Multiply Factoring</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Factoring Enabled , 1 = Factoring Disabled</td>
+  </tr>
+  <tr class="evenrow">
+    <td>760</td>
+    <td>bad-group-code</td>
+    <td><a href="00-cross-b.html#bad-group-code"><small>X</small></a></td>
+    <td>Bad Group Code</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Bad Group Status Copy.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>770</td>
+    <td>good-group-code</td>
+    <td><a href="00-cross-g.html#good-group-code"><small>X</small></a></td>
+    <td>Good Group Code</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Good Group Status Copy.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>780</td>
+    <td>make-ready-group-code</td>
+    <td><a href="00-cross-m.html#make-ready-group-code"><small>X</small></a></td>
+    <td>Make Ready Group Code</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Make Ready Group Status Code.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>790</td>
+    <td>operation-group-code</td>
+    <td><a href="00-cross-o.html#operation-group-code"><small>X</small></a></td>
+    <td>Operation Group Code</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Indirect Operations Group Status Code.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>800</td>
+    <td>rectify-group-code</td>
+    <td><a href="00-cross-r.html#rectify-group-code"><small>X</small></a></td>
+    <td>Rectify Group Code</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to log when in Rectification Group Status Code (Sort Copy).</td>
+  </tr>
+  <tr class="oddrow">
+    <td>810</td>
+    <td>restart-group-code</td>
+    <td><a href="00-cross-r.html#restart-group-code"><small>X</small></a></td>
+    <td>Restart Group</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default Group to log when the machine picks up speed from zero.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>820</td>
+    <td>stop-group-code</td>
+    <td><a href="00-cross-s.html#stop-group-code"><small>X</small></a></td>
+    <td>Stop Group Code</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default Group to log when the machine speed is zero.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>830</td>
+    <td>all-groups</td>
+    <td><a href="00-cross-a.html#all-groups"><small>X</small></a></td>
+    <td>All Groups</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=just defined groups, 1=all groups</td>
+  </tr>
+  <tr class="evenrow">
+    <td>840</td>
+    <td>ass-costs</td>
+    <td><a href="00-cross-a.html#ass-costs"><small>X</small></a></td>
+    <td>Assistant Costs</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 1 = Enable Assistant Costs, 2 = Disable Assistant Costs</td>
+  </tr>
+  <tr class="oddrow">
+    <td>850</td>
+    <td>ass-cost-2</td>
+    <td><a href="00-cross-a.html#ass-cost-2"><small>X</small></a></td>
+    <td>Ass. Cost 2</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Assistant Costing Machine 2</td>
+  </tr>
+  <tr class="evenrow">
+    <td>860</td>
+    <td>ass-cost-1</td>
+    <td><a href="00-cross-a.html#ass-cost-1"><small>X</small></a></td>
+    <td>Ass. Cost 1</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Assistant Costing Work Centre 1</td>
+  </tr>
+  <tr class="oddrow">
+    <td>870</td>
+    <td>speed-start</td>
+    <td><a href="00-cross-s.html#speed-start"><small>X</small></a></td>
+    <td>Start Time</td>
+    <td>integer</td>
+    <td>99999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Speed period start time</td>
+  </tr>
+  <tr class="evenrow">
+    <td>880</td>
+    <td>speed-end</td>
+    <td><a href="00-cross-s.html#speed-end"><small>X</small></a></td>
+    <td>End Time</td>
+    <td>integer</td>
+    <td>99999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Speed period end time</td>
+  </tr>
+  <tr class="oddrow">
+    <td>890</td>
+    <td>item-recording</td>
+    <td><a href="00-cross-i.html#item-recording"><small>X</small></a></td>
+    <td>Item Recording</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 1 = Enable Item Rec. Costs, 0 = Disable Item Rec. Costs</td>
+  </tr>
+  <tr class="evenrow">
+    <td>900</td>
+    <td>max-mr-qty</td>
+    <td><a href="00-cross-m.html#max-mr-qty"><small>X</small></a></td>
+    <td>Max MR Quantity</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Max MR quantity before changing into running state</td>
+  </tr>
+  <tr class="oddrow">
+    <td>910</td>
+    <td>line-clear</td>
+    <td><a href="00-cross-l.html#line-clear"><small>X</small></a></td>
+    <td>Line Clearance</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: line clearance required =1, not required = 0</td>
+  </tr>
+  <tr class="evenrow">
+    <td>920</td>
+    <td>material-issue</td>
+    <td><a href="00-cross-m.html#material-issue"><small>X</small></a></td>
+    <td>Material Issue</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = not enabled, 1 = enabled</td>
+  </tr>
+  <tr class="oddrow">
+    <td>930</td>
+    <td>material-group</td>
+    <td><a href="00-cross-m.html#material-group"><small>X</small></a></td>
+    <td>Material Group</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: primary material type 1 = paper web,2= paper sheet,3= board web</td>
+  </tr>
+  <tr class="evenrow">
+    <td>940</td>
+    <td>group-orders</td>
+    <td><a href="00-cross-g.html#group-orders"><small>X</small></a></td>
+    <td>Group Orders</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=Disable, 1=Time Only, 2=Time and mat.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>950</td>
+    <td>record-coating</td>
+    <td><a href="00-cross-r.html#record-coating"><small>X</small></a></td>
+    <td>Record coatings</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Record coating material at this machine ?
+0=No, 1=Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>960</td>
+    <td>InputMaterial</td>
+    <td><a href="00-cross-i.html#InputMaterial"><small>X</small></a></td>
+    <td>Input Material</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=No, 1=Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>970</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plant Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>980</td>
+    <td>mach-param1</td>
+    <td><a href="00-cross-m.html#mach-param1"><small>X</small></a></td>
+    <td>Machine Parameter1</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>990</td>
+    <td>mach-param2</td>
+    <td><a href="00-cross-m.html#mach-param2"><small>X</small></a></td>
+    <td>Machine Parameter2</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>1000</td>
+    <td>mintime</td>
+    <td><a href="00-cross-m.html#mintime"><small>X</small></a></td>
+    <td>Min Time</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Minimum time required for records to appear on reports</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1010</td>
+    <td>disableBadInput</td>
+    <td><a href="00-cross-d.html#disableBadInput"><small>X</small></a></td>
+    <td>Disable Bad Input</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Bad Input Allowed 1 = Bad Input not allowed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1020</td>
+    <td>downtime-limit</td>
+    <td><a href="00-cross-d.html#downtime-limit"><small>X</small></a></td>
+    <td>Downtime Limit</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>1030</td>
+    <td>waste-limit</td>
+    <td><a href="00-cross-w.html#waste-limit"><small>X</small></a></td>
+    <td>Waste Limit</td>
+    <td>decimal-2</td>
+    <td>&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Waste Limit percentage</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1040</td>
+    <td>efficiency-limit</td>
+    <td><a href="00-cross-e.html#efficiency-limit"><small>X</small></a></td>
+    <td>Efficiency Limit</td>
+    <td>decimal-2</td>
+    <td>&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>1050</td>
+    <td>est-waste-limit</td>
+    <td><a href="00-cross-e.html#est-waste-limit"><small>X</small></a></td>
+    <td>Estimate Waste</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Y = apply estimate waste limit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1060</td>
+    <td>mr-time-limit</td>
+    <td><a href="00-cross-m.html#mr-time-limit"><small>X</small></a></td>
+    <td>MR Time Limit</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Y = apply estimate make ready time limit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1070</td>
+    <td>work-list-view</td>
+    <td><a href="00-cross-w.html#work-list-view"><small>X</small></a></td>
+    <td>Work List View</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Dynamic Work List View</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1080</td>
+    <td>work-list-view-zoom</td>
+    <td><a href="00-cross-w.html#work-list-view-zoom"><small>X</small></a></td>
+    <td>Work List View Zoom</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Dynamic Work To List Zoom View</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1090</td>
+    <td>reworkWC</td>
+    <td><a href="00-cross-r.html#reworkWC"><small>X</small></a></td>
+    <td>Rework Work Centre</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>1100</td>
+    <td>WIPPalletizing</td>
+    <td><a href="00-cross-w.html#WIPPalletizing"><small>X</small></a></td>
+    <td>WIP Palletizing</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>1110</td>
+    <td>PrinterCode</td>
+    <td><a href="00-cross-p.html#PrinterCode"><small>X</small></a></td>
+    <td>Printer Code</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>1120</td>
+    <td>AutoOutput</td>
+    <td><a href="00-cross-a.html#AutoOutput"><small>X</small></a></td>
+    <td>Auto Output</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No
+1 = Yes
+2 = Bundles
+3 = Multiple Outputs</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1130</td>
+    <td>AllowStaging</td>
+    <td><a href="00-cross-a.html#AllowStaging"><small>X</small></a></td>
+    <td>Material Staging</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1140</td>
+    <td>WIPPalletisationType</td>
+    <td><a href="00-cross-w.html#WIPPalletisationType"><small>X</small></a></td>
+    <td>WIP Palletisation Type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Standard
+1 = via Conveyor/Scanner</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1150</td>
+    <td>MRInputChgMsg</td>
+    <td><a href="00-cross-m.html#MRInputChgMsg"><small>X</small></a></td>
+    <td>MR Input change message</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Determines if the input change message appears during automatic input change.
+0 - Message does not appear.
+1 - Message appears if the job is in MR.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1160</td>
+    <td>WIPPalletQtyMode</td>
+    <td><a href="00-cross-w.html#WIPPalletQtyMode"><small>X</small></a></td>
+    <td>WIP pallet qty update</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 - Allow update of trace quantities from wip palletizing screen
+1 - Disallow update of trace quantities from wip palletizing screen</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1170</td>
+    <td>AllowNoBadUpdate</td>
+    <td><a href="00-cross-a.html#AllowNoBadUpdate"><small>X</small></a></td>
+    <td>Allow no bad update</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1180</td>
+    <td>WhouseCode</td>
+    <td><a href="00-cross-w.html#WhouseCode"><small>X</small></a></td>
+    <td>Warehouse</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Warehouse code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1190</td>
+    <td>RackCode</td>
+    <td><a href="00-cross-r.html#RackCode"><small>X</small></a></td>
+    <td>Rack</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Rack</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1200</td>
+    <td>RowCode</td>
+    <td><a href="00-cross-r.html#RowCode"><small>X</small></a></td>
+    <td>Row</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Row code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1210</td>
+    <td>BinCode</td>
+    <td><a href="00-cross-b.html#BinCode"><small>X</small></a></td>
+    <td>Bin</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Bin code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1220</td>
+    <td>ForceMatIssue</td>
+    <td><a href="00-cross-f.html#ForceMatIssue"><small>X</small></a></td>
+    <td>Force Material Issue</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Overrides low level tracabiliry for the work centre and forces issue of input materials before good copy can be selected.
+0 = n1= yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1230</td>
+    <td>SuppressOutputTrace</td>
+    <td><a href="00-cross-s.html#SuppressOutputTrace"><small>X</small></a></td>
+    <td>Suppress Output Trace</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: If material trace is enabled at plant level, enabling this field on a work centre will switch off output trace records.
+0 = no 
+1 = yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1240</td>
+    <td>defaultTargetView</td>
+    <td><a href="00-cross-d.html#defaultTargetView"><small>X</small></a></td>
+    <td>Default target view</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default target view
+0 = Job Target
+1 = Item Target
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1250</td>
+    <td>TrackWarningLevel</td>
+    <td><a href="00-cross-t.html#TrackWarningLevel"><small>X</small></a></td>
+    <td>Track Warning Level</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Error
+1 = Warning</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1260</td>
+    <td>IssDiffMatPassword</td>
+    <td><a href="00-cross-i.html#IssDiffMatPassword"><small>X</small></a></td>
+    <td>Password needed</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Password needed for issuing of different item":T99<br>D: Password needed for issuing of different item
+0 = No
+1 = Always
+2 = Change Of Item
+3 = Default
+
+default value is 3
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1270</td>
+    <td>QuantityInputUnit</td>
+    <td><a href="00-cross-q.html#QuantityInputUnit"><small>X</small></a></td>
+    <td>Quantity input unit</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Quantity input unit
+0 = Current view
+1 = Output type unit
+2 = Product type unit
+3 = Weight
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1280</td>
+    <td>WeightRequired</td>
+    <td><a href="00-cross-w.html#WeightRequired"><small>X</small></a></td>
+    <td>Weight required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Weight required":T99<br>D: 0 = No actual weight required
+1 = Every output change
+2 = Only if input has changed</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1290</td>
+    <td>GroupByItem</td>
+    <td><a href="00-cross-g.html#GroupByItem"><small>X</small></a></td>
+    <td>Group by Item</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Group by item":t99<br>D: 0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1300</td>
+    <td>AllowCombineOutputs</td>
+    <td><a href="00-cross-a.html#AllowCombineOutputs"><small>X</small></a></td>
+    <td>Allow Combine Outputs</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Determines if the the operator can combine trace outputs.
+0 = No
+1 = Yes
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1310</td>
+    <td>OutputChangeAction</td>
+    <td><a href="00-cross-o.html#OutputChangeAction"><small>X</small></a></td>
+    <td>Output Change Action</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Output Change Action":T99<br>D: Manual output change action
+0 = Never open receiving window
+1 = Ask to open receiving window
+2 = Always open receiving window</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1320</td>
+    <td>TreaterSignal</td>
+    <td><a href="00-cross-t.html#TreaterSignal"><small>X</small></a></td>
+    <td>Treater signal</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Treater signal</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1340</td>
+    <td>WeightMandatory</td>
+    <td><a href="00-cross-w.html#WeightMandatory"><small>X</small></a></td>
+    <td>Weight rmandatory</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: When is weight mandatory
+0 - During output change
+1 - To receive into inventory</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1350</td>
+    <td>WeightProcessType</td>
+    <td><a href="00-cross-w.html#WeightProcessType"><small>X</small></a></td>
+    <td>Weight process type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Process type required for weight entry
+0 - Both
+1 - Intermediate process
+2 - Final process</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1360</td>
+    <td>WeightValidation</td>
+    <td><a href="00-cross-w.html#WeightValidation"><small>X</small></a></td>
+    <td>Weight validation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Is weight validation required
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1370</td>
+    <td>WeightIncPacking</td>
+    <td><a href="00-cross-w.html#WeightIncPacking"><small>X</small></a></td>
+    <td>Weight inc packing</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Does the weight entered include packing materials (e.g. Core)
+0 - No
+1 - Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1380</td>
+    <td>AllowOffCut</td>
+    <td><a href="00-cross-a.html#AllowOffCut"><small>X</small></a></td>
+    <td>Allow Raw Material Off-Cut</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "1 = Allow user to enter a number of off-cut tracks on the machine's trace screen.":T99<br>D: 1 = Allow user to enter a number of off-cut tracks on the machine's trace screen.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1390</td>
+    <td>DMIType</td>
+    <td><a href="00-cross-d.html#DMIType"><small>X</small></a></td>
+    <td>DMI type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: DMI Type this work centre is connected to (dedicated only):
+0 = PLC
+1 = AutoCount</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1400</td>
+    <td>DMIIOActive</td>
+    <td><a href="00-cross-d.html#DMIIOActive"><small>X</small></a></td>
+    <td>Input/Output Active</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Indicates if this work centre has active input and/or output sensors (dedicated only):
+0 = Not active
+1 = Active</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1420</td>
+    <td>TraceProcessType</td>
+    <td><a href="00-cross-t.html#TraceProcessType"><small>X</small></a></td>
+    <td>Trace process type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Identifies the default trace process type.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1430</td>
+    <td>OutputChangeCheck</td>
+    <td><a href="00-cross-o.html#OutputChangeCheck"><small>X</small></a></td>
+    <td>Output change verify</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Output change verify":T99<br>D: 0 = No (default)
+1 = Yes
+2 = Adjust</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1440</td>
+    <td>PlannedMaintCode</td>
+    <td><a href="00-cross-p.html#PlannedMaintCode"><small>X</small></a></td>
+    <td>Planned Maintenance Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The maintenance code to be used for planned maintenance events</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1450</td>
+    <td>AllowManualSplit</td>
+    <td><a href="00-cross-a.html#AllowManualSplit"><small>X</small></a></td>
+    <td>?</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>   <i>tt</i> "Does this machine allow for a single output to be manually divided into multiple traces as the material is produced":T99<br>D: Does this machine allow for a single output to be manually divided into multiple traces as the material is produced</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1460</td>
+    <td>PickShip</td>
+    <td><a href="00-cross-p.html#PickShip"><small>X</small></a></td>
+    <td>Pick/Ship</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Enable pick and ship functionality for pseudo deciated DCUs":T99<br>D: Enable pick and ship functionality for pseudo deciated DCUs
+0 = No,
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1470</td>
+    <td>MaterialIssueType</td>
+    <td><a href="00-cross-m.html#MaterialIssueType"><small>X</small></a></td>
+    <td>Material issue type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Determines how inventory is issued for this work centre
+0 - By inventory reference
+1 - By inventory reference and quantity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1480</td>
+    <td>AutoFGReceipt</td>
+    <td><a href="00-cross-a.html#AutoFGReceipt"><small>X</small></a></td>
+    <td>Auto FG Receipt</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Enable Auto Finished Goods receipt from WIP
+0 = disable, 1 = enable</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1490</td>
+    <td>PrintChangeWarning</td>
+    <td><a href="00-cross-p.html#PrintChangeWarning"><small>X</small></a></td>
+    <td>Print Change Warning</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Give warning message if entered quantity is greater than print change quantity of job in DCU 
+0= No , 1= Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1500</td>
+    <td>FinishByOrder</td>
+    <td><a href="00-cross-f.html#FinishByOrder"><small>X</small></a></td>
+    <td>Finish by order</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Finish by Order
+0 = No (default)
+1 = Yes
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1510</td>
+    <td>EndRunningCheck</td>
+    <td><a href="00-cross-e.html#EndRunningCheck"><small>X</small></a></td>
+    <td>End Running Check</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Job End machine running check
+0 = Allow whilst machine running,
+1 = Ask operator and allow,
+2 = Warn operator and prohibit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1520</td>
+    <td>PackByPosition</td>
+    <td><a href="00-cross-p.html#PackByPosition"><small>X</small></a></td>
+    <td>Pack by position</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pack by Position
+0 = No (default)
+1 = Yes
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1530</td>
+    <td>Move-To-Run-Speed</td>
+    <td><a href="00-cross-m.html#Move-To-Run-Speed"><small>X</small></a></td>
+    <td>Move-To-Run-Speed</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Move-To-Run-Speed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1540</td>
+    <td>Move-To-Run-Mode</td>
+    <td><a href="00-cross-m.html#Move-To-Run-Mode"><small>X</small></a></td>
+    <td>Move To Run Mode</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Off
+1 = From Make Ready
+2 = From All Status</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1550</td>
+    <td>traceLabelFormat</td>
+    <td><a href="00-cross-t.html#traceLabelFormat"><small>X</small></a></td>
+    <td>Trace Label Format</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Trace label to be used when printing trace labels</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1560</td>
+    <td>WIPTraceLockout</td>
+    <td><a href="00-cross-w.html#WIPTraceLockout"><small>X</small></a></td>
+    <td>WIP Trace Lockout</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>1570</td>
+    <td>AutoInputChange</td>
+    <td><a href="00-cross-a.html#AutoInputChange"><small>X</small></a></td>
+    <td>Auto Input change</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Automatic Input Change
+0 = No (default)
+1 = from queue
+2 = from previous step</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1580</td>
+    <td>AllowDroolWaste</td>
+    <td><a href="00-cross-a.html#AllowDroolWaste"><small>X</small></a></td>
+    <td>Allow addition of drool waste</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow addition of drool waste field values:
+0 = Off (Default)
+1 = On exit of first make ready
+2 = On exit of every make ready
+3 = On job end or suspend</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1590</td>
+    <td>NumTestResultsToShow</td>
+    <td><a href="00-cross-n.html#NumTestResultsToShow"><small>X</small></a></td>
+    <td>Number of Results to show</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: How many quantity test results to show on the DCU.
+0 - shows no results</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1600</td>
+    <td>PalletiseIntermediateTraces</td>
+    <td><a href="00-cross-p.html#PalletiseIntermediateTraces"><small>X</small></a></td>
+    <td>Palletise Intermediate Traces</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Can intermediate traces be palletised at the work centre
+0 - No (Default)
+1 - Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1610</td>
+    <td>BadToGoodOutputChange</td>
+    <td><a href="00-cross-b.html#BadToGoodOutputChange"><small>X</small></a></td>
+    <td>Bad to good output change</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Should an output change be performed when moving from Bad to Good Copy</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1620</td>
+    <td>GenerateTrimOutputs</td>
+    <td><a href="00-cross-g.html#GenerateTrimOutputs"><small>X</small></a></td>
+    <td>Generate trim outputs</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Should we generate output trace records for trim waste
+0 - No
+1 - Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1630</td>
+    <td>GenerateMROutputs</td>
+    <td><a href="00-cross-g.html#GenerateMROutputs"><small>X</small></a></td>
+    <td>Generate MR outputs</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Should we generate output trace records for Make Ready
+0 - No
+1 - Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1640</td>
+    <td>InputTraceAction</td>
+    <td><a href="00-cross-i.html#InputTraceAction"><small>X</small></a></td>
+    <td>Input trace action</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Action to take if the operator loads WIP inventory from a different job or job step
+0 -  Warning
+1 - Prevent
+2 - Prevent with lockdown
+3 - Default
+
+default value is 3</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1650</td>
+    <td>UPCScanning</td>
+    <td><a href="00-cross-u.html#UPCScanning"><small>X</small></a></td>
+    <td>UPC Scanning</td>
+    <td>int64</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: This field determines if we require to scan UPC itemcodes for this machine or not.
+0 = Off(Default)
+1= On</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1660</td>
+    <td>PackByPositionUD</td>
+    <td><a href="00-cross-p.html#PackByPositionUD"><small>X</small></a></td>
+    <td>User defined pack by position</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Determines if the operator is allowed to define their own pack by position template at the DCU
+0 - No (default)
+1 - Yes"</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1670</td>
+    <td>LinkInputTo</td>
+    <td><a href="00-cross-l.html#LinkInputTo"><small>X</small></a></td>
+    <td>Link input to</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Applicable to dedicated work centres using input change signals and determines whether to link the new input material to the current or next output:
+0 - Current output
+1 - Next output</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1680</td>
+    <td>ResinCalcMethod</td>
+    <td><a href="00-cross-r.html#ResinCalcMethod"><small>X</small></a></td>
+    <td>Resin calulation method</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Determines which resin calculation method should be used:
+0 - All winders (default)
+1 - Selected winder</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1690</td>
+    <td>InputStopActive</td>
+    <td><a href="00-cross-i.html#InputStopActive"><small>X</small></a></td>
+    <td>Input Stop Active</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Input Stop Active
+0 - No (default)
+1 - DMI Input Stop</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1700</td>
+    <td>InputStopCode</td>
+    <td><a href="00-cross-i.html#InputStopCode"><small>X</small></a></td>
+    <td>Input Stop Code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: default Input Stop production status code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1710</td>
+    <td>PerformFinalOutput</td>
+    <td><a href="00-cross-p.html#PerformFinalOutput"><small>X</small></a></td>
+    <td>Perform final output</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Applicable to blown extuders (L300) only.
+Determines if an output change should occur when the job is ended/suspended
+0 - Always
+1 - Ask
+2 - Never</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1720</td>
+    <td>AskForPackingWeight</td>
+    <td><a href="00-cross-a.html#AskForPackingWeight"><small>X</small></a></td>
+    <td>Ask for packing weight</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Does the user enter the actual packing materials (e.g. Core)
+0 - No
+1 - Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1730</td>
+    <td>StopCodeLong</td>
+    <td><a href="00-cross-s.html#StopCodeLong"><small>X</small></a></td>
+    <td>Long stop status code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The status the job should move to when the stall time long value has been reached</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1740</td>
+    <td>StallTimeLong</td>
+    <td><a href="00-cross-s.html#StallTimeLong"><small>X</small></a></td>
+    <td>Long stall time</td>
+    <td>integer</td>
+    <td>&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The stop time in seconds before the job is changed into the long stop status code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1750</td>
+    <td>ApplyFactorToType</td>
+    <td><a href="00-cross-a.html#ApplyFactorToType"><small>X</small></a></td>
+    <td>Apply factoring to status type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Good copy , 1 = All</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1760</td>
+    <td>ApplyFactorToType2</td>
+    <td><a href="00-cross-a.html#ApplyFactorToType2"><small>X</small></a></td>
+    <td>Apply factoring to status type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Counter 2 apply factor type to
+0 = Good copy , 1 = All</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1770</td>
+    <td>ApplyFactorToType3</td>
+    <td><a href="00-cross-a.html#ApplyFactorToType3"><small>X</small></a></td>
+    <td>Apply factoring to status type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Counter 3 apply factor type to
+0 = Good copy , 1 = All</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1780</td>
+    <td>factoring2</td>
+    <td><a href="00-cross-f.html#factoring2"><small>X</small></a></td>
+    <td>Count 2 factoring</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Counter 2 factoring</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1790</td>
+    <td>factoring3</td>
+    <td><a href="00-cross-f.html#factoring3"><small>X</small></a></td>
+    <td>Count 3 factoring</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Counter 3 factoring</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1800</td>
+    <td>plcfactor</td>
+    <td><a href="00-cross-p.html#plcfactor"><small>X</small></a></td>
+    <td>Count 1 factor</td>
+    <td>decimal-6</td>
+    <td>&gt;&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC Factor count 1</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1810</td>
+    <td>plcfactor2</td>
+    <td><a href="00-cross-p.html#plcfactor2"><small>X</small></a></td>
+    <td>Count 2 factor</td>
+    <td>decimal-6</td>
+    <td>&gt;&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC Factor count 2</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1820</td>
+    <td>plcfactor3</td>
+    <td><a href="00-cross-p.html#plcfactor3"><small>X</small></a></td>
+    <td>Count 3 factor</td>
+    <td>decimal-6</td>
+    <td>&gt;&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PLC Factor count 3</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1830</td>
+    <td>AutoWaste</td>
+    <td><a href="00-cross-a.html#AutoWaste"><small>X</small></a></td>
+    <td>Auto waste</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 - Not enabled, 1 = Enabled</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1840</td>
+    <td>waste-quantity-code</td>
+    <td><a href="00-cross-w.html#waste-quantity-code"><small>X</small></a></td>
+    <td>Waste Quantity Code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Code to use when logging bad copy event/quantity for waste entered with input material</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1850</td>
+    <td>MRreuseCode</td>
+    <td><a href="00-cross-m.html#MRreuseCode"><small>X</small></a></td>
+    <td>MR Reuse</td>
+    <td>character</td>
+    <td>x(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>mach-plant-key</td>
+    <td>P U     </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>mach-id (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>dcu-plant-key</td>
+    <td>  U     </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>dcu-no (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>mach-type (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>mach-id (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>dept-plant-key</td>
+    <td>  U     </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kdeptsn (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>mach-id (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>mach-comp-index</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>mach-id (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>seq-plant-key</td>
+    <td>  U     </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>seq-code (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>mach-id (+)</td>
+    <td>character</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 17-3-2020 16:28</small></i></td></tr>
+</table>
+</body>
+</html>

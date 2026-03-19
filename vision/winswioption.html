@@ -1,0 +1,625 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.wi-options</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="winswinarrat.html">wi-narr</a></td>
+    <td class="navbar" style="width:20%;">  <a href="winswiorgppd.html">wi-orig-dets</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.wi-options</h1>
+<p>Production/works instructions options table
+</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Estimating</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> winswioption      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> Production options      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Company number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>wiopt-alloc-cyl</td>
+    <td><a href="00-cross-w.html#wiopt-alloc-cyl"><small>X</small></a></td>
+    <td>Include allocated cylinders</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include the allocated cylinder details in the works instruction</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>wiopt-amend-cmp-narr</td>
+    <td><a href="00-cross-w.html#wiopt-amend-cmp-narr"><small>X</small></a></td>
+    <td>Component text</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow amend of component text</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>wiopt-amend-coating</td>
+    <td><a href="00-cross-w.html#wiopt-amend-coating"><small>X</small></a></td>
+    <td>Amend coating</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow amend of coating details</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>wiopt-amend-item</td>
+    <td><a href="00-cross-w.html#wiopt-amend-item"><small>X</small></a></td>
+    <td>Amend item</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow amend of item details</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>wiopt-amend-pack-narr</td>
+    <td><a href="00-cross-w.html#wiopt-amend-pack-narr"><small>X</small></a></td>
+    <td>Packing narrative</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow amend of packing narrative</td>
+  </tr>
+  <tr class="oddrow">
+    <td>20</td>
+    <td>wiopt-amend-prod-narr</td>
+    <td><a href="00-cross-w.html#wiopt-amend-prod-narr"><small>X</small></a></td>
+    <td>Production text</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Production narrative amend control</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>wiopt-amend-var-narr</td>
+    <td><a href="00-cross-w.html#wiopt-amend-var-narr"><small>X</small></a></td>
+    <td>Version text</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow amend of version text</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>wiopt-amend-wc-narr</td>
+    <td><a href="00-cross-w.html#wiopt-amend-wc-narr"><small>X</small></a></td>
+    <td>Work centre narrative</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow amend of work centre narrative</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>wiopt-cmp-narr-use</td>
+    <td><a href="00-cross-w.html#wiopt-cmp-narr-use"><small>X</small></a></td>
+    <td>Component Narrative In Use</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>wiopt-contact-home-phone</td>
+    <td><a href="00-cross-w.html#wiopt-contact-home-phone"><small>X</small></a></td>
+    <td>Show home phone number</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Show home phone number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>wiopt-cust-contacts</td>
+    <td><a href="00-cross-w.html#wiopt-cust-contacts"><small>X</small></a></td>
+    <td>Customer contacts</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Customer contacts</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>wiopt-film-ref</td>
+    <td><a href="00-cross-w.html#wiopt-film-ref"><small>X</small></a></td>
+    <td>Include item film references</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include the item film reference details in the works instruction</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>wiopt-int-contact-lab</td>
+    <td><a href="00-cross-w.html#wiopt-int-contact-lab"><small>X</small></a></td>
+    <td>Internal contact label</td>
+    <td>character</td>
+    <td>x(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Internal contact label</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>wiopt-item-coat</td>
+    <td><a href="00-cross-w.html#wiopt-item-coat"><small>X</small></a></td>
+    <td>Include item coatings</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include the item coating details in the works instruction</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>wiopt-labour</td>
+    <td><a href="00-cross-w.html#wiopt-labour"><small>X</small></a></td>
+    <td>Show labour</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include Labour times, speeds and wastage details in WI</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>wiopt-pack-last-dept</td>
+    <td><a href="00-cross-w.html#wiopt-pack-last-dept"><small>X</small></a></td>
+    <td>Show packing with last department</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Show packinf details with last department in WI</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>wiopt-prod-narr-use</td>
+    <td><a href="00-cross-w.html#wiopt-prod-narr-use"><small>X</small></a></td>
+    <td>Product Narrative In Use</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>wiopt-reserved-mat</td>
+    <td><a href="00-cross-w.html#wiopt-reserved-mat"><small>X</small></a></td>
+    <td>Show Reserved Materials</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include reserved material details in WI</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>wiopt-sundry</td>
+    <td><a href="00-cross-w.html#wiopt-sundry"><small>X</small></a></td>
+    <td>Amend item</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include Sundry details in WI</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>wiopt-tools</td>
+    <td><a href="00-cross-w.html#wiopt-tools"><small>X</small></a></td>
+    <td>Attached tools</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include the tool details in the works instruction</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>wiopt-view-print</td>
+    <td><a href="00-cross-w.html#wiopt-view-print"><small>X</small></a></td>
+    <td>Print WI from view</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print works instruction from works instruction view</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Company number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>wiopt-amend-prod-narr</td>
+    <td><a href="00-cross-w.html#wiopt-amend-prod-narr"><small>X</small></a></td>
+    <td>Production text</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Production narrative amend control</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>wiopt-amend-var-narr</td>
+    <td><a href="00-cross-w.html#wiopt-amend-var-narr"><small>X</small></a></td>
+    <td>Version text</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow amend of version text</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>wiopt-amend-cmp-narr</td>
+    <td><a href="00-cross-w.html#wiopt-amend-cmp-narr"><small>X</small></a></td>
+    <td>Component text</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow amend of component text</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>wiopt-amend-item</td>
+    <td><a href="00-cross-w.html#wiopt-amend-item"><small>X</small></a></td>
+    <td>Amend item</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow amend of item details</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>wiopt-prod-narr-use</td>
+    <td><a href="00-cross-w.html#wiopt-prod-narr-use"><small>X</small></a></td>
+    <td>Product Narrative In Use</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>wiopt-cmp-narr-use</td>
+    <td><a href="00-cross-w.html#wiopt-cmp-narr-use"><small>X</small></a></td>
+    <td>Component Narrative In Use</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>wiopt-item-coat</td>
+    <td><a href="00-cross-w.html#wiopt-item-coat"><small>X</small></a></td>
+    <td>Include item coatings</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include the item coating details in the works instruction</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>wiopt-sundry</td>
+    <td><a href="00-cross-w.html#wiopt-sundry"><small>X</small></a></td>
+    <td>Amend item</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include Sundry details in WI</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>wiopt-amend-pack-narr</td>
+    <td><a href="00-cross-w.html#wiopt-amend-pack-narr"><small>X</small></a></td>
+    <td>Packing narrative</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow amend of packing narrative</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>wiopt-amend-wc-narr</td>
+    <td><a href="00-cross-w.html#wiopt-amend-wc-narr"><small>X</small></a></td>
+    <td>Work centre narrative</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow amend of work centre narrative</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>wiopt-cust-contacts</td>
+    <td><a href="00-cross-w.html#wiopt-cust-contacts"><small>X</small></a></td>
+    <td>Customer contacts</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Customer contacts</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>wiopt-contact-home-phone</td>
+    <td><a href="00-cross-w.html#wiopt-contact-home-phone"><small>X</small></a></td>
+    <td>Show home phone number</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Show home phone number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>wiopt-int-contact-lab</td>
+    <td><a href="00-cross-w.html#wiopt-int-contact-lab"><small>X</small></a></td>
+    <td>Internal contact label</td>
+    <td>character</td>
+    <td>x(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Internal contact label</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>wiopt-labour</td>
+    <td><a href="00-cross-w.html#wiopt-labour"><small>X</small></a></td>
+    <td>Show labour</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include Labour times, speeds and wastage details in WI</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>wiopt-pack-last-dept</td>
+    <td><a href="00-cross-w.html#wiopt-pack-last-dept"><small>X</small></a></td>
+    <td>Show packing with last department</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Show packinf details with last department in WI</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>wiopt-reserved-mat</td>
+    <td><a href="00-cross-w.html#wiopt-reserved-mat"><small>X</small></a></td>
+    <td>Show Reserved Materials</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include reserved material details in WI</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>wiopt-film-ref</td>
+    <td><a href="00-cross-w.html#wiopt-film-ref"><small>X</small></a></td>
+    <td>Include item film references</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include the item film reference details in the works instruction</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>wiopt-alloc-cyl</td>
+    <td><a href="00-cross-w.html#wiopt-alloc-cyl"><small>X</small></a></td>
+    <td>Include allocated cylinders</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include the allocated cylinder details in the works instruction</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>wiopt-amend-coating</td>
+    <td><a href="00-cross-w.html#wiopt-amend-coating"><small>X</small></a></td>
+    <td>Amend coating</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow amend of coating details</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>wiopt-tools</td>
+    <td><a href="00-cross-w.html#wiopt-tools"><small>X</small></a></td>
+    <td>Attached tools</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include the tool details in the works instruction</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>wiopt-view-print</td>
+    <td><a href="00-cross-w.html#wiopt-view-print"><small>X</small></a></td>
+    <td>Print WI from view</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print works instruction from works instruction view</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>wiopt-index1</td>
+    <td>P U     </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 11-4-2016 13:05</small></i></td></tr>
+</table>
+</body>
+</html>

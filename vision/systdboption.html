@@ -1,0 +1,1162 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PM_DBOption</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="systcrysrepo.html">PM_CrystalReports</a></td>
+    <td class="navbar" style="width:20%;">  <a href="systdbversid.html">PM_DBVersionID</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PM_DBOption</h1>
+<p>Store options at database level</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> systdboption      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>AppService</td>
+    <td><a href="00-cross-a.html#AppService"><small>X</small></a></td>
+    <td>Application service</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Application Service":T99<br>D: Application service</td>
+  </tr>
+  <tr class="evenrow">
+    <td>470</td>
+    <td>BrowserType</td>
+    <td><a href="00-cross-b.html#BrowserType"><small>X</small></a></td>
+    <td>Browser type</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Internet browser type
+0 - Internet Explorer
+1 - Google Chrome
+2 - Mozilla Firefox
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>CreateAuditRecords</td>
+    <td><a href="00-cross-c.html#CreateAuditRecords"><small>X</small></a></td>
+    <td>Create audit records?</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Create Audit Records?":T99<br>D: Are Audit records to be created?
+
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>DaysPasswordExpires</td>
+    <td><a href="00-cross-d.html#DaysPasswordExpires"><small>X</small></a></td>
+    <td>Expire user password after this many days</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Expire user password after this many days</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>DefaultEsthelpFile</td>
+    <td><a href="00-cross-d.html#DefaultEsthelpFile"><small>X</small></a></td>
+    <td>Default estimating help file</td>
+    <td>character</td>
+    <td>X(40)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default Estimating Help File Name":T99<br>D: The name of the estimating help file to be used for al help not identified against each program</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>DefaulthelpFile</td>
+    <td><a href="00-cross-d.html#DefaulthelpFile"><small>X</small></a></td>
+    <td>Default help file</td>
+    <td>character</td>
+    <td>X(40)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default Help File Name":T99<br>D: The name of the help file to be used for al help not identified against each program</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>DefaultSFDChelpFile</td>
+    <td><a href="00-cross-d.html#DefaultSFDChelpFile"><small>X</small></a></td>
+    <td>Default SFDC help file</td>
+    <td>character</td>
+    <td>X(40)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default SFDC Help File Name":T99<br>D: The name of the SFDC help file to be used for al help not identified against each program</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>DemoTime</td>
+    <td><a href="00-cross-d.html#DemoTime"><small>X</small></a></td>
+    <td>Demo time</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Time for Demostration Purposes":T99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>DemoTodaysDate</td>
+    <td><a href="00-cross-d.html#DemoTodaysDate"><small>X</small></a></td>
+    <td>Demo todays date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Todays date for demonstration purposes":T99<br>D: Todays date for demonstration purposes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>450</td>
+    <td>eFlowHostName</td>
+    <td><a href="00-cross-e.html#eFlowHostName"><small>X</small></a></td>
+    <td>eFlow host name</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "eFlow Host Name":T99<br>D: eFlow Host Name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>460</td>
+    <td>eFlowPortNum</td>
+    <td><a href="00-cross-e.html#eFlowPortNum"><small>X</small></a></td>
+    <td>eFlow port</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "eFlow Port Number":T99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>EFlowURL</td>
+    <td><a href="00-cross-e.html#EFlowURL"><small>X</small></a></td>
+    <td>EFlow URL</td>
+    <td>character</td>
+    <td>x(100)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Holds the URL for eFlow</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>EstConnectParam</td>
+    <td><a href="00-cross-e.html#EstConnectParam"><small>X</small></a></td>
+    <td>Other connection parameters</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Other Connection Parameters":T99<br>D: Any other connection parameters specified in the correct format.
+
+eg  "-d dmy -L 200"</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>EstimateDB</td>
+    <td><a href="00-cross-e.html#EstimateDB"><small>X</small></a></td>
+    <td>Estimate database</td>
+    <td>character</td>
+    <td>x(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Full path name of the local estimate database":T99<br>D: Full path name of the local estimate database</td>
+  </tr>
+  <tr class="oddrow">
+    <td>380</td>
+    <td>GraceExpirationDate</td>
+    <td><a href="00-cross-g.html#GraceExpirationDate"><small>X</small></a></td>
+    <td>Grace expiration date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: If populated, indicates the date that any activation code grace period will expire</td>
+  </tr>
+  <tr class="evenrow">
+    <td>350</td>
+    <td>GracePeriodDate</td>
+    <td><a href="00-cross-g.html#GracePeriodDate"><small>X</small></a></td>
+    <td>Grace period date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Todays date for demonstration purposes":T99<br>D: Date that named user license grace period expires</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>HostName</td>
+    <td><a href="00-cross-h.html#HostName"><small>X</small></a></td>
+    <td>Host name (-H)</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Host Name":T99<br>D: Host Name (-H)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>LoginType</td>
+    <td><a href="00-cross-l.html#LoginType"><small>X</small></a></td>
+    <td>Login type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is the login by user name or user code":T99<br>D: Indicates if the login is by user name or user code.
+
+0 = User Name
+1 = User Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>410</td>
+    <td>LookupWildcardSearch</td>
+    <td><a href="00-cross-l.html#LookupWildcardSearch"><small>X</small></a></td>
+    <td>Lookup Wildcard Search</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 - Disabled
+1 - Enabled</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>MenuAccelerators</td>
+    <td><a href="00-cross-m.html#MenuAccelerators"><small>X</small></a></td>
+    <td>Menu accelerators</td>
+    <td>character</td>
+    <td>X(512)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Accelerators for all available menu options</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>MessageInterval</td>
+    <td><a href="00-cross-m.html#MessageInterval"><small>X</small></a></td>
+    <td>Message checking interval</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Message Checking Interval":T99<br>D: Sets the message checking interval in seconds. 0 is off.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>MinPasswordLength</td>
+    <td><a href="00-cross-m.html#MinPasswordLength"><small>X</small></a></td>
+    <td>Minimum password length</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The minimum number of characters that the users password has to be.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>MonitorUserLogin</td>
+    <td><a href="00-cross-m.html#MonitorUserLogin"><small>X</small></a></td>
+    <td>Monitor user logins</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Monitor Users Logged in?":T99<br>D: Set to yes if user logins are to be monitored. Note that if this is switched on the user can only be logged in once. </td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>NameServer</td>
+    <td><a href="00-cross-n.html#NameServer"><small>X</small></a></td>
+    <td>Name server (-S)</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Name Server":T99<br>D: Name Server (-S)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>NextDASetNo</td>
+    <td><a href="00-cross-n.html#NextDASetNo"><small>X</small></a></td>
+    <td>Next DA set no</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print Id":T99<br>D: Next unique number for a data analyser set
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>NextPrintId</td>
+    <td><a href="00-cross-n.html#NextPrintId"><small>X</small></a></td>
+    <td>Next print id</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print Id":T99<br>D: Next unique number for a print queue record.
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>PasswordReactivationLimit</td>
+    <td><a href="00-cross-p.html#PasswordReactivationLimit"><small>X</small></a></td>
+    <td>Password Reactivation Limit</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The maximum number of days that a user can change their password after their password has expired. 0 (zero) means no limit.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>PrintServerInterval</td>
+    <td><a href="00-cross-p.html#PrintServerInterval"><small>X</small></a></td>
+    <td>Print server interval</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print Server Interval":T99<br>D: Sets the print server checking interval in seconds. 0 is off.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>370</td>
+    <td>QMessageDeleteDays</td>
+    <td><a href="00-cross-q.html#QMessageDeleteDays"><small>X</small></a></td>
+    <td>QMessage delete days</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Delete QueuedMessages & LargeSequenceData after so many days.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>360</td>
+    <td>QMessageRetry</td>
+    <td><a href="00-cross-q.html#QMessageRetry"><small>X</small></a></td>
+    <td>QMessage retry</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of times the listener / Broker should retry to send a message. Queued Message Retry Attempts</td>
+  </tr>
+  <tr class="evenrow">
+    <td>430</td>
+    <td>RecordBatchSize</td>
+    <td><a href="00-cross-r.html#RecordBatchSize"><small>X</small></a></td>
+    <td>Record batch size</td>
+    <td>integer</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Record batch size</td>
+  </tr>
+  <tr class="oddrow">
+    <td>420</td>
+    <td>RecordLastActivity</td>
+    <td><a href="00-cross-r.html#RecordLastActivity"><small>X</small></a></td>
+    <td>Record last activity</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Record last activity against users (0 = No ; 1 = Yes)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>ReportService</td>
+    <td><a href="00-cross-r.html#ReportService"><small>X</small></a></td>
+    <td>Report DB service name</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Report Database Service Name":T99<br>D: Report database service name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>SAP</td>
+    <td><a href="00-cross-s.html#SAP"><small>X</small></a></td>
+    <td>SAP Interface</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "SAP Interface":T99<br>D: Is Pecas interfacing to SAP?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>SMTPAuthReq</td>
+    <td><a href="00-cross-s.html#SMTPAuthReq"><small>X</small></a></td>
+    <td>Authorisation required</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "SMTP mail server authorisation required":T99<br>D: SMTP Authorisation required</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>SMTPMailServer</td>
+    <td><a href="00-cross-s.html#SMTPMailServer"><small>X</small></a></td>
+    <td>SMTP Mail server</td>
+    <td>character</td>
+    <td>x(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "SMTP Mail Server name / IP address":T99<br>D: SMTP Mail server name / IP address</td>
+  </tr>
+  <tr class="evenrow">
+    <td>330</td>
+    <td>SMTPUserName</td>
+    <td><a href="00-cross-s.html#SMTPUserName"><small>X</small></a></td>
+    <td>SMTP User name</td>
+    <td>character</td>
+    <td>x(32)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "SMTP Authorisation user name":T99<br>D: SMTP Authorisation user name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>340</td>
+    <td>SMTPUserPasswd</td>
+    <td><a href="00-cross-s.html#SMTPUserPasswd"><small>X</small></a></td>
+    <td>SMTP Password</td>
+    <td>character</td>
+    <td>x(32)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "SMTP user authorisation password":T99 <br>D: SMTP User authorisation password</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>440</td>
+    <td>TempLicenceWarningDays</td>
+    <td><a href="00-cross-t.html#TempLicenceWarningDays"><small>X</small></a></td>
+    <td>Temporary license expiry warning period in days</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>14</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of days before a temporary license expires that warnings start to appear":T99<br>D: The number of days before a temporary license expires that warnings start to appear at login.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>TimeOutInterval</td>
+    <td><a href="00-cross-t.html#TimeOutInterval"><small>X</small></a></td>
+    <td>Time out interval</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Time Out Interval in Minutes":T99<br>D: Time out interval in minutes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>UsersCanChangeOwnPasswords</td>
+    <td><a href="00-cross-u.html#UsersCanChangeOwnPasswords"><small>X</small></a></td>
+    <td>Users can change own passwords</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Can users change their own passwords</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>UserService</td>
+    <td><a href="00-cross-u.html#UserService"><small>X</small></a></td>
+    <td>User DB service name</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "User Database Service Name":T99<br>D: User database service name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>WebHelpURL</td>
+    <td><a href="00-cross-w.html#WebHelpURL"><small>X</small></a></td>
+    <td>Web help URL</td>
+    <td>character</td>
+    <td>x(100)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Holds the URL for the web help documentation</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>MenuAccelerators</td>
+    <td><a href="00-cross-m.html#MenuAccelerators"><small>X</small></a></td>
+    <td>Menu accelerators</td>
+    <td>character</td>
+    <td>X(512)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Accelerators for all available menu options</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>MonitorUserLogin</td>
+    <td><a href="00-cross-m.html#MonitorUserLogin"><small>X</small></a></td>
+    <td>Monitor user logins</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Monitor Users Logged in?":T99<br>D: Set to yes if user logins are to be monitored. Note that if this is switched on the user can only be logged in once. </td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>DefaulthelpFile</td>
+    <td><a href="00-cross-d.html#DefaulthelpFile"><small>X</small></a></td>
+    <td>Default help file</td>
+    <td>character</td>
+    <td>X(40)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default Help File Name":T99<br>D: The name of the help file to be used for al help not identified against each program</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>MessageInterval</td>
+    <td><a href="00-cross-m.html#MessageInterval"><small>X</small></a></td>
+    <td>Message checking interval</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Message Checking Interval":T99<br>D: Sets the message checking interval in seconds. 0 is off.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>TimeOutInterval</td>
+    <td><a href="00-cross-t.html#TimeOutInterval"><small>X</small></a></td>
+    <td>Time out interval</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Time Out Interval in Minutes":T99<br>D: Time out interval in minutes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>DemoTodaysDate</td>
+    <td><a href="00-cross-d.html#DemoTodaysDate"><small>X</small></a></td>
+    <td>Demo todays date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Todays date for demonstration purposes":T99<br>D: Todays date for demonstration purposes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>DemoTime</td>
+    <td><a href="00-cross-d.html#DemoTime"><small>X</small></a></td>
+    <td>Demo time</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Time for Demostration Purposes":T99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>HostName</td>
+    <td><a href="00-cross-h.html#HostName"><small>X</small></a></td>
+    <td>Host name (-H)</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Host Name":T99<br>D: Host Name (-H)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>NameServer</td>
+    <td><a href="00-cross-n.html#NameServer"><small>X</small></a></td>
+    <td>Name server (-S)</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Name Server":T99<br>D: Name Server (-S)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>AppService</td>
+    <td><a href="00-cross-a.html#AppService"><small>X</small></a></td>
+    <td>Application service</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Application Service":T99<br>D: Application service</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>EstimateDB</td>
+    <td><a href="00-cross-e.html#EstimateDB"><small>X</small></a></td>
+    <td>Estimate database</td>
+    <td>character</td>
+    <td>x(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Full path name of the local estimate database":T99<br>D: Full path name of the local estimate database</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>EstConnectParam</td>
+    <td><a href="00-cross-e.html#EstConnectParam"><small>X</small></a></td>
+    <td>Other connection parameters</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Other Connection Parameters":T99<br>D: Any other connection parameters specified in the correct format.
+
+eg  "-d dmy -L 200"</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>SAP</td>
+    <td><a href="00-cross-s.html#SAP"><small>X</small></a></td>
+    <td>SAP Interface</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "SAP Interface":T99<br>D: Is Pecas interfacing to SAP?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>NextPrintId</td>
+    <td><a href="00-cross-n.html#NextPrintId"><small>X</small></a></td>
+    <td>Next print id</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print Id":T99<br>D: Next unique number for a print queue record.
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>PrintServerInterval</td>
+    <td><a href="00-cross-p.html#PrintServerInterval"><small>X</small></a></td>
+    <td>Print server interval</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print Server Interval":T99<br>D: Sets the print server checking interval in seconds. 0 is off.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>CreateAuditRecords</td>
+    <td><a href="00-cross-c.html#CreateAuditRecords"><small>X</small></a></td>
+    <td>Create audit records?</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Create Audit Records?":T99<br>D: Are Audit records to be created?
+
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>NextDASetNo</td>
+    <td><a href="00-cross-n.html#NextDASetNo"><small>X</small></a></td>
+    <td>Next DA set no</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print Id":T99<br>D: Next unique number for a data analyser set
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>ReportService</td>
+    <td><a href="00-cross-r.html#ReportService"><small>X</small></a></td>
+    <td>Report DB service name</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Report Database Service Name":T99<br>D: Report database service name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>UserService</td>
+    <td><a href="00-cross-u.html#UserService"><small>X</small></a></td>
+    <td>User DB service name</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "User Database Service Name":T99<br>D: User database service name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>DefaultEsthelpFile</td>
+    <td><a href="00-cross-d.html#DefaultEsthelpFile"><small>X</small></a></td>
+    <td>Default estimating help file</td>
+    <td>character</td>
+    <td>X(40)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default Estimating Help File Name":T99<br>D: The name of the estimating help file to be used for al help not identified against each program</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>DefaultSFDChelpFile</td>
+    <td><a href="00-cross-d.html#DefaultSFDChelpFile"><small>X</small></a></td>
+    <td>Default SFDC help file</td>
+    <td>character</td>
+    <td>X(40)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default SFDC Help File Name":T99<br>D: The name of the SFDC help file to be used for al help not identified against each program</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>MinPasswordLength</td>
+    <td><a href="00-cross-m.html#MinPasswordLength"><small>X</small></a></td>
+    <td>Minimum password length</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The minimum number of characters that the users password has to be.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>DaysPasswordExpires</td>
+    <td><a href="00-cross-d.html#DaysPasswordExpires"><small>X</small></a></td>
+    <td>Expire user password after this many days</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Expire user password after this many days</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>PasswordReactivationLimit</td>
+    <td><a href="00-cross-p.html#PasswordReactivationLimit"><small>X</small></a></td>
+    <td>Password Reactivation Limit</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The maximum number of days that a user can change their password after their password has expired. 0 (zero) means no limit.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>UsersCanChangeOwnPasswords</td>
+    <td><a href="00-cross-u.html#UsersCanChangeOwnPasswords"><small>X</small></a></td>
+    <td>Users can change own passwords</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Can users change their own passwords</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>LoginType</td>
+    <td><a href="00-cross-l.html#LoginType"><small>X</small></a></td>
+    <td>Login type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is the login by user name or user code":T99<br>D: Indicates if the login is by user name or user code.
+
+0 = User Name
+1 = User Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>SMTPMailServer</td>
+    <td><a href="00-cross-s.html#SMTPMailServer"><small>X</small></a></td>
+    <td>SMTP Mail server</td>
+    <td>character</td>
+    <td>x(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "SMTP Mail Server name / IP address":T99<br>D: SMTP Mail server name / IP address</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>SMTPAuthReq</td>
+    <td><a href="00-cross-s.html#SMTPAuthReq"><small>X</small></a></td>
+    <td>Authorisation required</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "SMTP mail server authorisation required":T99<br>D: SMTP Authorisation required</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>SMTPUserName</td>
+    <td><a href="00-cross-s.html#SMTPUserName"><small>X</small></a></td>
+    <td>SMTP User name</td>
+    <td>character</td>
+    <td>x(32)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "SMTP Authorisation user name":T99<br>D: SMTP Authorisation user name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>SMTPUserPasswd</td>
+    <td><a href="00-cross-s.html#SMTPUserPasswd"><small>X</small></a></td>
+    <td>SMTP Password</td>
+    <td>character</td>
+    <td>x(32)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "SMTP user authorisation password":T99 <br>D: SMTP User authorisation password</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>GracePeriodDate</td>
+    <td><a href="00-cross-g.html#GracePeriodDate"><small>X</small></a></td>
+    <td>Grace period date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Todays date for demonstration purposes":T99<br>D: Date that named user license grace period expires</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>QMessageRetry</td>
+    <td><a href="00-cross-q.html#QMessageRetry"><small>X</small></a></td>
+    <td>QMessage retry</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of times the listener / Broker should retry to send a message. Queued Message Retry Attempts</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>QMessageDeleteDays</td>
+    <td><a href="00-cross-q.html#QMessageDeleteDays"><small>X</small></a></td>
+    <td>QMessage delete days</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Delete QueuedMessages & LargeSequenceData after so many days.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>GraceExpirationDate</td>
+    <td><a href="00-cross-g.html#GraceExpirationDate"><small>X</small></a></td>
+    <td>Grace expiration date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: If populated, indicates the date that any activation code grace period will expire</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>WebHelpURL</td>
+    <td><a href="00-cross-w.html#WebHelpURL"><small>X</small></a></td>
+    <td>Web help URL</td>
+    <td>character</td>
+    <td>x(100)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Holds the URL for the web help documentation</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>EFlowURL</td>
+    <td><a href="00-cross-e.html#EFlowURL"><small>X</small></a></td>
+    <td>EFlow URL</td>
+    <td>character</td>
+    <td>x(100)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Holds the URL for eFlow</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>LookupWildcardSearch</td>
+    <td><a href="00-cross-l.html#LookupWildcardSearch"><small>X</small></a></td>
+    <td>Lookup Wildcard Search</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 - Disabled
+1 - Enabled</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>RecordLastActivity</td>
+    <td><a href="00-cross-r.html#RecordLastActivity"><small>X</small></a></td>
+    <td>Record last activity</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Record last activity against users (0 = No ; 1 = Yes)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>RecordBatchSize</td>
+    <td><a href="00-cross-r.html#RecordBatchSize"><small>X</small></a></td>
+    <td>Record batch size</td>
+    <td>integer</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Record batch size</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>TempLicenceWarningDays</td>
+    <td><a href="00-cross-t.html#TempLicenceWarningDays"><small>X</small></a></td>
+    <td>Temporary license expiry warning period in days</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>14</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of days before a temporary license expires that warnings start to appear":T99<br>D: The number of days before a temporary license expires that warnings start to appear at login.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>eFlowHostName</td>
+    <td><a href="00-cross-e.html#eFlowHostName"><small>X</small></a></td>
+    <td>eFlow host name</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "eFlow Host Name":T99<br>D: eFlow Host Name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>eFlowPortNum</td>
+    <td><a href="00-cross-e.html#eFlowPortNum"><small>X</small></a></td>
+    <td>eFlow port</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "eFlow Port Number":T99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>BrowserType</td>
+    <td><a href="00-cross-b.html#BrowserType"><small>X</small></a></td>
+    <td>Browser type</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Internet browser type
+0 - Internet Explorer
+1 - Google Chrome
+2 - Mozilla Firefox
+</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>OptionIdx</td>
+    <td>P U     </td>
+    <td>TableRecId (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 28-5-2019 14:46</small></i></td></tr>
+</table>
+</body>
+</html>

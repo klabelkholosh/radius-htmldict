@@ -1,0 +1,734 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_ItemGroup</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="itemitmdef.html">PV_ItemDefaults</a></td>
+    <td class="navbar" style="width:20%;">  <a href="itemitmhnd.html">PV_ItemHandling</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_ItemGroup</h1>
+<p>Item Group Details</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> itemitmgrp      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>35</td>
+    <td><a href="itemclass.html">ClassId</a></td>
+    <td><a href="00-cross-c.html#ClassId"><small>X</small></a></td>
+    <td>Class</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Raw Material Class":T99<br>D: Class identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td><a href="intsiscomc.html">CommCode</a></td>
+    <td><a href="00-cross-c.html#CommCode"><small>X</small></a></td>
+    <td>Commodity code</td>
+    <td>integer</td>
+    <td>99999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Intrastat Commodity Code":T99<br>D: Intratstat commodity code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>CostCatNum</td>
+    <td><a href="00-cross-c.html#CostCatNum"><small>X</small></a></td>
+    <td>Cost category</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Cost Category Number":T99<br>D: Cost category number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>CostCatSubNum</td>
+    <td><a href="00-cross-c.html#CostCatSubNum"><small>X</small></a></td>
+    <td>Sub category</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Cost Sub Category Number":T99<br>D: Cost sub category number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>DefaultQAStatus</td>
+    <td><a href="00-cross-d.html#DefaultQAStatus"><small>X</small></a></td>
+    <td>Default QA Status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: This is the default status given to inventory before entering a Goods</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>DefaultQAStatusRetIssue</td>
+    <td><a href="00-cross-d.html#DefaultQAStatusRetIssue"><small>X</small></a></td>
+    <td>Default QA Status (Return of Issue)</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: This is the default status given to inventory when retuning from issue back into inventory.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>DefaultQAStatusRetIssueAuto</td>
+    <td><a href="00-cross-d.html#DefaultQAStatusRetIssueAuto"><small>X</small></a></td>
+    <td>Return of issue QA status update</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: QA status update when returning an issue; 
+0 = Automatically update
+1 = Ask</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>EstimateMarkup</td>
+    <td><a href="00-cross-e.html#EstimateMarkup"><small>X</small></a></td>
+    <td>Estimating markup</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i> <i>lip</i>
+"None":T99, 0,
+"Group Mark-up":T99, 1,
+"Percentage":T99, 2,
+"Amount per unit":T99, 3 <i>tt</i> "Estimating mark-up":T99<br>D: Estimating Markup:
+0 = None,
+1 = Group Mark-up,
+2 = Percentage,
+3 = Amount per unit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>EstimateMarkupAmount</td>
+    <td><a href="00-cross-e.html#EstimateMarkupAmount"><small>X</small></a></td>
+    <td>Estimate mark-up amount</td>
+    <td>decimal-2</td>
+    <td>zzz,zz9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimate mark-up amount":T99<br>D: Estimate mark-up amount</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>EstimateMarkupPercent</td>
+    <td><a href="00-cross-e.html#EstimateMarkupPercent"><small>X</small></a></td>
+    <td>Estimate percentage mark-up</td>
+    <td>decimal-2</td>
+    <td>zz9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimate percentage mark-up":T99<br>D: Estimate percentage mark-up</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>EstimateMarkupUnit</td>
+    <td><a href="00-cross-e.html#EstimateMarkupUnit"><small>X</small></a></td>
+    <td>Estimate mark-up unit</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimate mark-up unit":T99<br>D: Estimate mark-up unit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>ExpiryDateRequired</td>
+    <td><a href="00-cross-e.html#ExpiryDateRequired"><small>X</small></a></td>
+    <td>Expiry date required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is inventory in this group assigned an expiry date?":T99<br>D: Is inventory in this group assigned an expiry date?
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>ExportShipDetails</td>
+    <td><a href="00-cross-e.html#ExportShipDetails"><small>X</small></a></td>
+    <td>ExportShipDetails</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Export Shipping Details on creation of a picking list?
+Default value
+0 = Don't Export
+1 = Export Shipment Details</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>FieryXFUse</td>
+    <td><a href="00-cross-f.html#FieryXFUse"><small>X</small></a></td>
+    <td>FieryXF Use</td>
+    <td>integer</td>
+    <td>ZZ9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 – none
+1 - Export in media mapping message</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>ItemGroupCode</td>
+    <td><a href="00-cross-i.html#ItemGroupCode"><small>X</small></a></td>
+    <td>Item group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Item Group Code":T99<br>D: Item group code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>ItemGroupName</td>
+    <td><a href="00-cross-i.html#ItemGroupName"><small>X</small></a></td>
+    <td>Item group</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Item Group":T99<br>D: Item group name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>OST_ProductNum</td>
+    <td><a href="00-cross-o.html#OST_ProductNum"><small>X</small></a></td>
+    <td>OST Product Number</td>
+    <td>integer</td>
+    <td>9999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Online sales tax Product Number":T99<br>D: OST Product Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>OverReservePercent</td>
+    <td><a href="00-cross-o.html#OverReservePercent"><small>X</small></a></td>
+    <td>Over receipt reserve percentage</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Enter percentage of over receipts be reserved to jobs":T99<br>D: Percentage value used to calculate the quantity of over receipts to be allocated to jobs</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>ReceiptWhouseCode</td>
+    <td><a href="00-cross-r.html#ReceiptWhouseCode"><small>X</small></a></td>
+    <td>Receipt warehouse</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Default Receipt Warehouse Code":T99<br>D: Default Receipt Warehouse code for this item group</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>Recycle</td>
+    <td><a href="00-cross-r.html#Recycle"><small>X</small></a></td>
+    <td>Recycle</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>ReqGroupCode</td>
+    <td><a href="00-cross-r.html#ReqGroupCode"><small>X</small></a></td>
+    <td>Requirement group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Requirement Group Code":T99<br>D: Unique identifier for the requirement group.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>ItemGroupCode</td>
+    <td><a href="00-cross-i.html#ItemGroupCode"><small>X</small></a></td>
+    <td>Item group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Item Group Code":T99<br>D: Item group code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>ItemGroupName</td>
+    <td><a href="00-cross-i.html#ItemGroupName"><small>X</small></a></td>
+    <td>Item group</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Item Group":T99<br>D: Item group name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>35</td>
+    <td><a href="itemclass.html">ClassId</a></td>
+    <td><a href="00-cross-c.html#ClassId"><small>X</small></a></td>
+    <td>Class</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Raw Material Class":T99<br>D: Class identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>CostCatNum</td>
+    <td><a href="00-cross-c.html#CostCatNum"><small>X</small></a></td>
+    <td>Cost category</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Cost Category Number":T99<br>D: Cost category number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>CostCatSubNum</td>
+    <td><a href="00-cross-c.html#CostCatSubNum"><small>X</small></a></td>
+    <td>Sub category</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Cost Sub Category Number":T99<br>D: Cost sub category number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>ReqGroupCode</td>
+    <td><a href="00-cross-r.html#ReqGroupCode"><small>X</small></a></td>
+    <td>Requirement group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Requirement Group Code":T99<br>D: Unique identifier for the requirement group.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td><a href="intsiscomc.html">CommCode</a></td>
+    <td><a href="00-cross-c.html#CommCode"><small>X</small></a></td>
+    <td>Commodity code</td>
+    <td>integer</td>
+    <td>99999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Intrastat Commodity Code":T99<br>D: Intratstat commodity code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>OverReservePercent</td>
+    <td><a href="00-cross-o.html#OverReservePercent"><small>X</small></a></td>
+    <td>Over receipt reserve percentage</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Enter percentage of over receipts be reserved to jobs":T99<br>D: Percentage value used to calculate the quantity of over receipts to be allocated to jobs</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>EstimateMarkup</td>
+    <td><a href="00-cross-e.html#EstimateMarkup"><small>X</small></a></td>
+    <td>Estimating markup</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i> <i>lip</i>
+"None":T99, 0,
+"Group Mark-up":T99, 1,
+"Percentage":T99, 2,
+"Amount per unit":T99, 3 <i>tt</i> "Estimating mark-up":T99<br>D: Estimating Markup:
+0 = None,
+1 = Group Mark-up,
+2 = Percentage,
+3 = Amount per unit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>EstimateMarkupPercent</td>
+    <td><a href="00-cross-e.html#EstimateMarkupPercent"><small>X</small></a></td>
+    <td>Estimate percentage mark-up</td>
+    <td>decimal-2</td>
+    <td>zz9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimate percentage mark-up":T99<br>D: Estimate percentage mark-up</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>EstimateMarkupAmount</td>
+    <td><a href="00-cross-e.html#EstimateMarkupAmount"><small>X</small></a></td>
+    <td>Estimate mark-up amount</td>
+    <td>decimal-2</td>
+    <td>zzz,zz9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimate mark-up amount":T99<br>D: Estimate mark-up amount</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>EstimateMarkupUnit</td>
+    <td><a href="00-cross-e.html#EstimateMarkupUnit"><small>X</small></a></td>
+    <td>Estimate mark-up unit</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimate mark-up unit":T99<br>D: Estimate mark-up unit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>ReceiptWhouseCode</td>
+    <td><a href="00-cross-r.html#ReceiptWhouseCode"><small>X</small></a></td>
+    <td>Receipt warehouse</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Default Receipt Warehouse Code":T99<br>D: Default Receipt Warehouse code for this item group</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>OST_ProductNum</td>
+    <td><a href="00-cross-o.html#OST_ProductNum"><small>X</small></a></td>
+    <td>OST Product Number</td>
+    <td>integer</td>
+    <td>9999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Online sales tax Product Number":T99<br>D: OST Product Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>FieryXFUse</td>
+    <td><a href="00-cross-f.html#FieryXFUse"><small>X</small></a></td>
+    <td>FieryXF Use</td>
+    <td>integer</td>
+    <td>ZZ9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 – none
+1 - Export in media mapping message</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>DefaultQAStatus</td>
+    <td><a href="00-cross-d.html#DefaultQAStatus"><small>X</small></a></td>
+    <td>Default QA Status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: This is the default status given to inventory before entering a Goods</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>ExportShipDetails</td>
+    <td><a href="00-cross-e.html#ExportShipDetails"><small>X</small></a></td>
+    <td>ExportShipDetails</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Export Shipping Details on creation of a picking list?
+Default value
+0 = Don't Export
+1 = Export Shipment Details</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>Recycle</td>
+    <td><a href="00-cross-r.html#Recycle"><small>X</small></a></td>
+    <td>Recycle</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>DefaultQAStatusRetIssue</td>
+    <td><a href="00-cross-d.html#DefaultQAStatusRetIssue"><small>X</small></a></td>
+    <td>Default QA Status (Return of Issue)</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: This is the default status given to inventory when retuning from issue back into inventory.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>DefaultQAStatusRetIssueAuto</td>
+    <td><a href="00-cross-d.html#DefaultQAStatusRetIssueAuto"><small>X</small></a></td>
+    <td>Return of issue QA status update</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: QA status update when returning an issue; 
+0 = Automatically update
+1 = Ask</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>ExpiryDateRequired</td>
+    <td><a href="00-cross-e.html#ExpiryDateRequired"><small>X</small></a></td>
+    <td>Expiry date required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is inventory in this group assigned an expiry date?":T99<br>D: Is inventory in this group assigned an expiry date?
+0 = No
+1 = Yes</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>GrpMatGroupCode</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ItemGroupCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>GrpMatGroupName</td>
+    <td>  U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ItemGroupName (+)</td>
+    <td>character</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 4-9-2018 11:13</small></i></td></tr>
+</table>
+</body>
+</html>

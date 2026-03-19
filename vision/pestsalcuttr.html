@@ -1,0 +1,1538 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.sal-cutter</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="pestsalctpfs.html">sal-cut-perfs</a></td>
+    <td class="navbar" style="width:20%;">  <a href="pestsalctrfm.html">sal-cutter-formats</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.sal-cutter</h1>
+<p>Cutter detail</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Estimating</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> pestsalcuttr      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> Cutter details      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>k-cut-gear</td>
+    <td><a href="00-cross-k.html#k-cut-gear"><small>X</small></a></td>
+    <td>Cutter gear</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cutter gear</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>k-cut-location</td>
+    <td><a href="00-cross-k.html#k-cut-location"><small>X</small></a></td>
+    <td>Location</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Location</td>
+  </tr>
+  <tr class="oddrow">
+    <td>20</td>
+    <td>k-cutref</td>
+    <td><a href="00-cross-k.html#k-cutref"><small>X</small></a></td>
+    <td>Cutter ref</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cutter ref</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>k-cyl-gear</td>
+    <td><a href="00-cross-k.html#k-cyl-gear"><small>X</small></a></td>
+    <td>Cylinder gear</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cylinder gear</td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>k-flat-turn</td>
+    <td><a href="00-cross-k.html#k-flat-turn"><small>X</small></a></td>
+    <td>Turnable flat cutter</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Turnable flat cutter</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>k-flatbed</td>
+    <td><a href="00-cross-k.html#k-flatbed"><small>X</small></a></td>
+    <td>Flatbed</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Flatbed cutter</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>k-sal-die-type</td>
+    <td><a href="00-cross-k.html#k-sal-die-type"><small>X</small></a></td>
+    <td>Die type</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Die type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>390</td>
+    <td>k-sal-liner</td>
+    <td><a href="00-cross-k.html#k-sal-liner"><small>X</small></a></td>
+    <td>Liner weight</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Liner weight</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>k-shape</td>
+    <td><a href="00-cross-k.html#k-shape"><small>X</small></a></td>
+    <td>Shape</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Shape</td>
+  </tr>
+  <tr class="evenrow">
+    <td>10</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Company</td>
+  </tr>
+  <tr class="oddrow">
+    <td>520</td>
+    <td>scut-cut-gear-turn</td>
+    <td><a href="00-cross-s.html#scut-cut-gear-turn"><small>X</small></a></td>
+    <td>Cutter gear turned cutter</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cutter gear turned cutter</td>
+  </tr>
+  <tr class="evenrow">
+    <td>330</td>
+    <td>scut-cut-repeat</td>
+    <td><a href="00-cross-s.html#scut-cut-repeat"><small>X</small></a></td>
+    <td>Cutter repeat</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cutter repeat</td>
+  </tr>
+  <tr class="oddrow">
+    <td>540</td>
+    <td>scut-cut-repeat-turn</td>
+    <td><a href="00-cross-s.html#scut-cut-repeat-turn"><small>X</small></a></td>
+    <td>Cutter repeat turned cutter</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cutter repeat turned cutter</td>
+  </tr>
+  <tr class="evenrow">
+    <td>530</td>
+    <td>scut-cyl-gear-turn</td>
+    <td><a href="00-cross-s.html#scut-cyl-gear-turn"><small>X</small></a></td>
+    <td>Cylinder gear turned cutter</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cylinder gear turned cutter</td>
+  </tr>
+  <tr class="oddrow">
+    <td>340</td>
+    <td>scut-cyl-repeat</td>
+    <td><a href="00-cross-s.html#scut-cyl-repeat"><small>X</small></a></td>
+    <td>Cylinder repeat</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cylinder repeat</td>
+  </tr>
+  <tr class="evenrow">
+    <td>550</td>
+    <td>scut-cyl-repeat-turn</td>
+    <td><a href="00-cross-s.html#scut-cyl-repeat-turn"><small>X</small></a></td>
+    <td>Cylinder repeat turned cutter</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cylinder repeat turned cutter</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>scut-desc</td>
+    <td><a href="00-cross-s.html#scut-desc"><small>X</small></a></td>
+    <td>Description</td>
+    <td>character</td>
+    <td>x(50)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>scut-drawing-ref</td>
+    <td><a href="00-cross-s.html#scut-drawing-ref"><small>X</small></a></td>
+    <td>Drawing ref</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Drawing ref</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>scut-flatbed-desc</td>
+    <td><a href="00-cross-s.html#scut-flatbed-desc"><small>X</small></a></td>
+    <td>Flatbed/Rotary</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Flatbed/Rotary</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>scut-gap-across</td>
+    <td><a href="00-cross-s.html#scut-gap-across"><small>X</small></a></td>
+    <td>Size across</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Size across</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>scut-gap-down</td>
+    <td><a href="00-cross-s.html#scut-gap-down"><small>X</small></a></td>
+    <td>Size down</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Size down</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>scut-gaps-desc</td>
+    <td><a href="00-cross-s.html#scut-gaps-desc"><small>X</small></a></td>
+    <td>Gaps</td>
+    <td>character</td>
+    <td>x(22)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Gaps</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>scut-impressions</td>
+    <td><a href="00-cross-s.html#scut-impressions"><small>X</small></a></td>
+    <td>Impressions</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Impressions</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>scut-label</td>
+    <td><a href="00-cross-s.html#scut-label"><small>X</small></a></td>
+    <td>Label</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Label</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>scut-narrative</td>
+    <td><a href="00-cross-s.html#scut-narrative"><small>X</small></a></td>
+    <td>Die narrative</td>
+    <td>character</td>
+    <td>x(1000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Die narrative</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>scut-no-across</td>
+    <td><a href="00-cross-s.html#scut-no-across"><small>X</small></a></td>
+    <td>Number across</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number across</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>scut-no-cyl-down</td>
+    <td><a href="00-cross-s.html#scut-no-cyl-down"><small>X</small></a></td>
+    <td>Cylinder number down</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cylinder number down</td>
+  </tr>
+  <tr class="evenrow">
+    <td>510</td>
+    <td>scut-no-cyl-down-turn</td>
+    <td><a href="00-cross-s.html#scut-no-cyl-down-turn"><small>X</small></a></td>
+    <td>Cyl. no. down turned cutter</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cylinder number down turned cutter</td>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>scut-no-down</td>
+    <td><a href="00-cross-s.html#scut-no-down"><small>X</small></a></td>
+    <td>Number down</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number down</td>
+  </tr>
+  <tr class="evenrow">
+    <td>430</td>
+    <td>scut-no-holes</td>
+    <td><a href="00-cross-s.html#scut-no-holes"><small>X</small></a></td>
+    <td>No. holes</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: No. holes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>420</td>
+    <td>scut-no-perfs</td>
+    <td><a href="00-cross-s.html#scut-no-perfs"><small>X</small></a></td>
+    <td>No. perfs</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: No. perfs</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>scut-noup-desc</td>
+    <td><a href="00-cross-s.html#scut-noup-desc"><small>X</small></a></td>
+    <td>No up</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: No up</td>
+  </tr>
+  <tr class="oddrow">
+    <td>360</td>
+    <td>scut-rad-corns</td>
+    <td><a href="00-cross-s.html#scut-rad-corns"><small>X</small></a></td>
+    <td>Radius corners</td>
+    <td>decimal-6</td>
+    <td>&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Radius corners</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>scut-retool</td>
+    <td><a href="00-cross-s.html#scut-retool"><small>X</small></a></td>
+    <td>Re-tooled</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Re-tooled</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>scut-size-across</td>
+    <td><a href="00-cross-s.html#scut-size-across"><small>X</small></a></td>
+    <td>Size across</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Size across</td>
+  </tr>
+  <tr class="evenrow">
+    <td>470</td>
+    <td>scut-size-desc</td>
+    <td><a href="00-cross-s.html#scut-size-desc"><small>X</small></a></td>
+    <td>Size</td>
+    <td>character</td>
+    <td>x(22)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Size</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>scut-size-down</td>
+    <td><a href="00-cross-s.html#scut-size-down"><small>X</small></a></td>
+    <td>Size down</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Size down</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>scut-web-width</td>
+    <td><a href="00-cross-s.html#scut-web-width"><small>X</small></a></td>
+    <td>Web width</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Web width</td>
+  </tr>
+  <tr class="oddrow">
+    <td>500</td>
+    <td>scut-web-width-turn</td>
+    <td><a href="00-cross-s.html#scut-web-width-turn"><small>X</small></a></td>
+    <td>Turned cutter web width</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Web width of turned cutter</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Company</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>k-cutref</td>
+    <td><a href="00-cross-k.html#k-cutref"><small>X</small></a></td>
+    <td>Cutter ref</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cutter ref</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>scut-desc</td>
+    <td><a href="00-cross-s.html#scut-desc"><small>X</small></a></td>
+    <td>Description</td>
+    <td>character</td>
+    <td>x(50)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>k-cut-location</td>
+    <td><a href="00-cross-k.html#k-cut-location"><small>X</small></a></td>
+    <td>Location</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Location</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>k-shape</td>
+    <td><a href="00-cross-k.html#k-shape"><small>X</small></a></td>
+    <td>Shape</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Shape</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>k-flatbed</td>
+    <td><a href="00-cross-k.html#k-flatbed"><small>X</small></a></td>
+    <td>Flatbed</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Flatbed cutter</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>scut-size-across</td>
+    <td><a href="00-cross-s.html#scut-size-across"><small>X</small></a></td>
+    <td>Size across</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Size across</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>scut-size-down</td>
+    <td><a href="00-cross-s.html#scut-size-down"><small>X</small></a></td>
+    <td>Size down</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Size down</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>scut-gap-across</td>
+    <td><a href="00-cross-s.html#scut-gap-across"><small>X</small></a></td>
+    <td>Size across</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Size across</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>scut-gap-down</td>
+    <td><a href="00-cross-s.html#scut-gap-down"><small>X</small></a></td>
+    <td>Size down</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Size down</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>k-cut-gear</td>
+    <td><a href="00-cross-k.html#k-cut-gear"><small>X</small></a></td>
+    <td>Cutter gear</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cutter gear</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>k-cyl-gear</td>
+    <td><a href="00-cross-k.html#k-cyl-gear"><small>X</small></a></td>
+    <td>Cylinder gear</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cylinder gear</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>scut-no-across</td>
+    <td><a href="00-cross-s.html#scut-no-across"><small>X</small></a></td>
+    <td>Number across</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number across</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>scut-no-down</td>
+    <td><a href="00-cross-s.html#scut-no-down"><small>X</small></a></td>
+    <td>Number down</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number down</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>scut-no-cyl-down</td>
+    <td><a href="00-cross-s.html#scut-no-cyl-down"><small>X</small></a></td>
+    <td>Cylinder number down</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cylinder number down</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>scut-web-width</td>
+    <td><a href="00-cross-s.html#scut-web-width"><small>X</small></a></td>
+    <td>Web width</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Web width</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>scut-cut-repeat</td>
+    <td><a href="00-cross-s.html#scut-cut-repeat"><small>X</small></a></td>
+    <td>Cutter repeat</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cutter repeat</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>scut-cyl-repeat</td>
+    <td><a href="00-cross-s.html#scut-cyl-repeat"><small>X</small></a></td>
+    <td>Cylinder repeat</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cylinder repeat</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>scut-narrative</td>
+    <td><a href="00-cross-s.html#scut-narrative"><small>X</small></a></td>
+    <td>Die narrative</td>
+    <td>character</td>
+    <td>x(1000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Die narrative</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>scut-rad-corns</td>
+    <td><a href="00-cross-s.html#scut-rad-corns"><small>X</small></a></td>
+    <td>Radius corners</td>
+    <td>decimal-6</td>
+    <td>&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Radius corners</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>scut-impressions</td>
+    <td><a href="00-cross-s.html#scut-impressions"><small>X</small></a></td>
+    <td>Impressions</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Impressions</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>scut-retool</td>
+    <td><a href="00-cross-s.html#scut-retool"><small>X</small></a></td>
+    <td>Re-tooled</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Re-tooled</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>k-sal-liner</td>
+    <td><a href="00-cross-k.html#k-sal-liner"><small>X</small></a></td>
+    <td>Liner weight</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Liner weight</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>scut-drawing-ref</td>
+    <td><a href="00-cross-s.html#scut-drawing-ref"><small>X</small></a></td>
+    <td>Drawing ref</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Drawing ref</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>k-sal-die-type</td>
+    <td><a href="00-cross-k.html#k-sal-die-type"><small>X</small></a></td>
+    <td>Die type</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Die type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>scut-no-perfs</td>
+    <td><a href="00-cross-s.html#scut-no-perfs"><small>X</small></a></td>
+    <td>No. perfs</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: No. perfs</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>scut-no-holes</td>
+    <td><a href="00-cross-s.html#scut-no-holes"><small>X</small></a></td>
+    <td>No. holes</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: No. holes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>scut-label</td>
+    <td><a href="00-cross-s.html#scut-label"><small>X</small></a></td>
+    <td>Label</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Label</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>scut-flatbed-desc</td>
+    <td><a href="00-cross-s.html#scut-flatbed-desc"><small>X</small></a></td>
+    <td>Flatbed/Rotary</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Flatbed/Rotary</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>scut-noup-desc</td>
+    <td><a href="00-cross-s.html#scut-noup-desc"><small>X</small></a></td>
+    <td>No up</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: No up</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>scut-size-desc</td>
+    <td><a href="00-cross-s.html#scut-size-desc"><small>X</small></a></td>
+    <td>Size</td>
+    <td>character</td>
+    <td>x(22)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Size</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>scut-gaps-desc</td>
+    <td><a href="00-cross-s.html#scut-gaps-desc"><small>X</small></a></td>
+    <td>Gaps</td>
+    <td>character</td>
+    <td>x(22)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Gaps</td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>k-flat-turn</td>
+    <td><a href="00-cross-k.html#k-flat-turn"><small>X</small></a></td>
+    <td>Turnable flat cutter</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Turnable flat cutter</td>
+  </tr>
+  <tr class="evenrow">
+    <td>500</td>
+    <td>scut-web-width-turn</td>
+    <td><a href="00-cross-s.html#scut-web-width-turn"><small>X</small></a></td>
+    <td>Turned cutter web width</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Web width of turned cutter</td>
+  </tr>
+  <tr class="oddrow">
+    <td>510</td>
+    <td>scut-no-cyl-down-turn</td>
+    <td><a href="00-cross-s.html#scut-no-cyl-down-turn"><small>X</small></a></td>
+    <td>Cyl. no. down turned cutter</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cylinder number down turned cutter</td>
+  </tr>
+  <tr class="evenrow">
+    <td>520</td>
+    <td>scut-cut-gear-turn</td>
+    <td><a href="00-cross-s.html#scut-cut-gear-turn"><small>X</small></a></td>
+    <td>Cutter gear turned cutter</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cutter gear turned cutter</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>scut-cyl-gear-turn</td>
+    <td><a href="00-cross-s.html#scut-cyl-gear-turn"><small>X</small></a></td>
+    <td>Cylinder gear turned cutter</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cylinder gear turned cutter</td>
+  </tr>
+  <tr class="evenrow">
+    <td>540</td>
+    <td>scut-cut-repeat-turn</td>
+    <td><a href="00-cross-s.html#scut-cut-repeat-turn"><small>X</small></a></td>
+    <td>Cutter repeat turned cutter</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cutter repeat turned cutter</td>
+  </tr>
+  <tr class="oddrow">
+    <td>550</td>
+    <td>scut-cyl-repeat-turn</td>
+    <td><a href="00-cross-s.html#scut-cyl-repeat-turn"><small>X</small></a></td>
+    <td>Cylinder repeat turned cutter</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cylinder repeat turned cutter</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>index1</td>
+    <td>P       </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cutref (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>index10</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-label (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-down (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cutref (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>index11</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-label (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-flatbed (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cut-location (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-across (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-down (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cutref (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>index12</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-label (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-flatbed (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-across (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-down (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cutref (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>index13</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-label (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-flatbed (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-down (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cutref (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>index14</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-label (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-flat-turn (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cut-location (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-across (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-down (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cutref (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>index15</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-label (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-flat-turn (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-across (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-down (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cutref (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>index16</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-label (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-flat-turn (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-down (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cutref (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>index2</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cut-location (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>index3</td>
+    <td>        </td>
+    <td>k-flatbed (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-label (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-shape (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cut-location (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-across (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-down (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="oddrow">
+    <td>index4</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-flat-turn (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-label (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-shape (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cut-location (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-across (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-down (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="evenrow">
+    <td>index5</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-label (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-flatbed (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-shape (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cut-location (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-across (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-down (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cutref (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>index6</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-label (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-flat-turn (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-shape (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cut-location (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-across (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-down (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cutref (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>index7</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-label (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-shape (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cut-location (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-across (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-down (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cutref (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>index8</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-label (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cut-location (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-across (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-down (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cutref (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>index9</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-label (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-across (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>scut-size-down (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-cutref (+)</td>
+    <td>character</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 11-4-2016 13:05</small></i></td></tr>
+</table>
+</body>
+</html>

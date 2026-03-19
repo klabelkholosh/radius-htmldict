@@ -1,0 +1,2120 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_JobStep</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="costjobstc.html">PV_JobStatusCode</a></td>
+    <td class="navbar" style="width:20%;">  <a href="pv_jobstepdevcap.html">PV_JobStepDevCap</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_JobStep</h1>
+<p>Job production route steps</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> costjobstep      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> Job Steps      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>AccUCP</td>
+    <td><a href="00-cross-a.html#AccUCP"><small>X</small></a></td>
+    <td>Accumulated UCP</td>
+    <td>decimal-6</td>
+    <td>zzz,zzz,zzz,zz9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> 'Accumulated Unit Cost Price':T99<br>D: Accumulated Unit Cost Price, includes all costs up to and including this step</td>
+  </tr>
+  <tr class="evenrow">
+    <td>740</td>
+    <td>AIGoodCopy</td>
+    <td><a href="00-cross-a.html#AIGoodCopy"><small>X</small></a></td>
+    <td>AI Good Copy</td>
+    <td>decimal-3</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto issue - good copy quantity processed":T99<br>D: Auto issue - Good copy quantity processed</td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>AutoActual</td>
+    <td><a href="00-cross-a.html#AutoActual"><small>X</small></a></td>
+    <td>Auto post actual</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> 
+"No             ",0,
+"Cost           ",1,
+"Inventory      ",2
+<i>tt</i> "Automatically Post Actual Cost":T99<br>D: Automatically post actual costs:
+0 = No
+1 = Yes Post Cost Only
+2 = Yes Downdate Inventory</td>
+  </tr>
+  <tr class="evenrow">
+    <td>520</td>
+    <td>CmpType</td>
+    <td><a href="00-cross-c.html#CmpType"><small>X</small></a></td>
+    <td>Component type</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Step Component Type":T99<br>D: Component type indicator for this step
+01 = Pre-press total
+02 = Pre-press profile
+03 = Pre-press impression
+04 = Made Material
+05 = Die Making
+06 = Multi-web
+07 = Impression
+08 = Sub-Component finishing
+09 = Component finishing
+10 = Assembly
+11 = Non Manufacturing</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>890</td>
+    <td>ConsumptionRatio</td>
+    <td><a href="00-cross-c.html#ConsumptionRatio"><small>X</small></a></td>
+    <td>Consumption ratio</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Ratio the non labour step is consumed by the labour step":T99<br>D: Consumption ratio of non labour step to associated labour step</td>
+  </tr>
+  <tr class="oddrow">
+    <td>590</td>
+    <td>CutOff</td>
+    <td><a href="00-cross-c.html#CutOff"><small>X</small></a></td>
+    <td>Cut off</td>
+    <td>decimal-4</td>
+    <td>zzz,zz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Cut off":T99<br>D: Cut off for this step</td>
+  </tr>
+  <tr class="evenrow">
+    <td>870</td>
+    <td>DCUTrimWidth</td>
+    <td><a href="00-cross-d.html#DCUTrimWidth"><small>X</small></a></td>
+    <td>Trim width</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The trim width produced on the DCU</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>DimA</td>
+    <td><a href="00-cross-d.html#DimA"><small>X</small></a></td>
+    <td>Size</td>
+    <td>decimal-4</td>
+    <td>zzzzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 13 BY 1
+ <i>tt</i> 'Dimension A':T99<br>D: Item dimension A</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>DimB</td>
+    <td><a href="00-cross-d.html#DimB"><small>X</small></a></td>
+    <td>x</td>
+    <td>decimal-4</td>
+    <td>zzzzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 13 BY 1
+<i>tt</i> 'Dimension B':T99<br>D: Item dimension B</td>
+  </tr>
+  <tr class="oddrow">
+    <td>510</td>
+    <td>DimC</td>
+    <td><a href="00-cross-d.html#DimC"><small>X</small></a></td>
+    <td>x</td>
+    <td>decimal-4</td>
+    <td>zzzzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 13 BY 1
+ <i>tt</i> 'Dimension C':T99<br>D: Item dimension C</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>est-cmp-no</td>
+    <td><a href="00-cross-e.html#est-cmp-no"><small>X</small></a></td>
+    <td>Estimate component num</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimate Component Number":T99<br>D: Link back to estimate - estroute component number </td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>est-route-seq</td>
+    <td><a href="00-cross-e.html#est-route-seq"><small>X</small></a></td>
+    <td>Estimate route sequence</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimate Route Sequence Number":T99<br>D: Link back to estimate - estroute sequence number </td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>est-route-sub-seq</td>
+    <td><a href="00-cross-e.html#est-route-sub-seq"><small>X</small></a></td>
+    <td>Estimate route sub sequence</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimate Route Sub Sequence Number":T99<br>D: Link back to estimate - estroute sub sequence number </td>
+  </tr>
+  <tr class="oddrow">
+    <td>540</td>
+    <td>EstCompDesc</td>
+    <td><a href="00-cross-e.html#EstCompDesc"><small>X</small></a></td>
+    <td>Component</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Component description":T99<br>D: Component description for this step</td>
+  </tr>
+  <tr class="evenrow">
+    <td>760</td>
+    <td>ExcludedQty</td>
+    <td><a href="00-cross-e.html#ExcludedQty"><small>X</small></a></td>
+    <td>Excluded quantity</td>
+    <td>decimal-3</td>
+    <td>zzz,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Excluded Quantity (in items)":T99<br>D: Excluded quantity (in items)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>HCStepNum</td>
+    <td><a href="00-cross-h.html#HCStepNum"><small>X</small></a></td>
+    <td>Handling step number</td>
+    <td>integer</td>
+    <td>zzzzzz</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Linked Non Labour Step":T99<br>D: Production route non labour step number this handling charge step is related to</td>
+  </tr>
+  <tr class="evenrow">
+    <td>600</td>
+    <td>InputQty</td>
+    <td><a href="00-cross-i.html#InputQty"><small>X</small></a></td>
+    <td>Input quantity</td>
+    <td>decimal-3</td>
+    <td>zzz,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Input Quantity (in items)":T99<br>D: Input quantity (in items)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>ItemCode</td>
+    <td><a href="00-cross-i.html#ItemCode"><small>X</small></a></td>
+    <td>Item</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Item":T99<br>D: Item Code.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>650</td>
+    <td>ItemQtyRatio</td>
+    <td><a href="00-cross-i.html#ItemQtyRatio"><small>X</small></a></td>
+    <td>Item qty ratio</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Ratio of item quantity to production items":T99<br>D: Ratio of item quantity to production items</td>
+  </tr>
+  <tr class="oddrow">
+    <td>660</td>
+    <td>JobCmpNum</td>
+    <td><a href="00-cross-j.html#JobCmpNum"><small>X</small></a></td>
+    <td>Job component num</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job Component Number":T99<br>D: Job component number </td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>JobCode</td>
+    <td><a href="00-cross-j.html#JobCode"><small>X</small></a></td>
+    <td>Job code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Job Code":T99<br>D: Job code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>500</td>
+    <td>JobLineNum</td>
+    <td><a href="00-cross-j.html#JobLineNum"><small>X</small></a></td>
+    <td>Job Line</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job Line Number":T99<br>D: The line number of this job line within the job.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>670</td>
+    <td>LabourSecs</td>
+    <td><a href="00-cross-l.html#LabourSecs"><small>X</small></a></td>
+    <td>Labour seconds</td>
+    <td>integer</td>
+    <td>zzzzz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Labour Time (Seconds)":T99<br>D: The labour time applied to this transaction (in seconds)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>LabStepNum</td>
+    <td><a href="00-cross-l.html#LabStepNum"><small>X</small></a></td>
+    <td>Labour step number</td>
+    <td>integer</td>
+    <td>zzzzzz</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Production Route Labour Step Number":T99<br>D: Production route labour step number used for flexing this step</td>
+  </tr>
+  <tr class="evenrow">
+    <td>680</td>
+    <td>LabTime</td>
+    <td><a href="00-cross-l.html#LabTime"><small>X</small></a></td>
+    <td>Labour time</td>
+    <td>decimal-2</td>
+    <td>z,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Labour Time":T99<br>D: Total labour time for this transaction </td>
+  </tr>
+  <tr class="oddrow">
+    <td>850</td>
+    <td>LastUpdatedDateTime</td>
+    <td><a href="00-cross-l.html#LastUpdatedDateTime"><small>X</small></a></td>
+    <td>Last updated date time</td>
+    <td>datetime-tz</td>
+    <td>99/99/9999 HH:MM:SS.SSS+HH:MM</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Last Updated Date Time with Time Zone</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>860</td>
+    <td>LikePieceMultiple</td>
+    <td><a href="00-cross-l.html#LikePieceMultiple"><small>X</small></a></td>
+    <td>Like Pieces</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of like pieces.":T99<br>D: Quantity multiplier for dealing with like pieces (eg. corrugated two like piece).</td>
+  </tr>
+  <tr class="evenrow">
+    <td>580</td>
+    <td>NumberUp</td>
+    <td><a href="00-cross-n.html#NumberUp"><small>X</small></a></td>
+    <td>Number up</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Number Up":T99<br>D: Number up for this step</td>
+  </tr>
+  <tr class="oddrow">
+    <td>640</td>
+    <td>NumPrintChanges</td>
+    <td><a href="00-cross-n.html#NumPrintChanges"><small>X</small></a></td>
+    <td>Print changes</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of print changes for this step":T99<br>D: Number of print changes for this step</td>
+  </tr>
+  <tr class="evenrow">
+    <td>620</td>
+    <td>OutputQty</td>
+    <td><a href="00-cross-o.html#OutputQty"><small>X</small></a></td>
+    <td>Output quantity</td>
+    <td>decimal-3</td>
+    <td>zzz,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Output Quantity (in items)":T99<br>D: Output quantity (in items)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>710</td>
+    <td>OutsourceStatus</td>
+    <td><a href="00-cross-o.html#OutsourceStatus"><small>X</small></a></td>
+    <td>Outsource status</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Outsource status":T99<br>D: Outsource status:
+0 - Outsource not required
+1 - Outsource created</td>
+  </tr>
+  <tr class="evenrow">
+    <td>800</td>
+    <td>PFTaskCode</td>
+    <td><a href="00-cross-p.html#PFTaskCode"><small>X</small></a></td>
+    <td>Printflow task code</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Printflow Task Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>810</td>
+    <td>PlanEndDate</td>
+    <td><a href="00-cross-p.html#PlanEndDate"><small>X</small></a></td>
+    <td>Planned end date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Planned end date for this step</td>
+  </tr>
+  <tr class="evenrow">
+    <td>820</td>
+    <td>PlanEndTime</td>
+    <td><a href="00-cross-p.html#PlanEndTime"><small>X</small></a></td>
+    <td>Planned end time</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Planned end time for this step (in seconds)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>550</td>
+    <td>PlanStartDate</td>
+    <td><a href="00-cross-p.html#PlanStartDate"><small>X</small></a></td>
+    <td>Planned start date</td>
+    <td>date</td>
+    <td>99/99/9999</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Planned start date":T99<br>D: Planned start date for this step</td>
+  </tr>
+  <tr class="evenrow">
+    <td>560</td>
+    <td>PlanStartTime</td>
+    <td><a href="00-cross-p.html#PlanStartTime"><small>X</small></a></td>
+    <td>Planned start time</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Planned start time (in seconds)":T99<br>D: Planned start time for this step (in seconds)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>20</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>700</td>
+    <td>PlanWorkcCode</td>
+    <td><a href="00-cross-p.html#PlanWorkcCode"><small>X</small></a></td>
+    <td>Planned work centre code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Work Centre Code":T99<br>D: Planned work centre code for this step, from PSA.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>730</td>
+    <td>ProdGSM</td>
+    <td><a href="00-cross-p.html#ProdGSM"><small>X</small></a></td>
+    <td>Prod. GSM</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Production GSM":T99<br>D: Production GSM</td>
+  </tr>
+  <tr class="evenrow">
+    <td>880</td>
+    <td>ProdStartStatus</td>
+    <td><a href="00-cross-p.html#ProdStartStatus"><small>X</small></a></td>
+    <td>Production started</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The production started status for the step:
+0 - Not started
+1 - Started</td>
+  </tr>
+  <tr class="oddrow">
+    <td>630</td>
+    <td>ProdUnit</td>
+    <td><a href="00-cross-p.html#ProdUnit"><small>X</small></a></td>
+    <td>Production unit</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Production unit for this step":T99<br>D: Production Unit for this step
+0 = No quantity
+1 = Length (Metres/Feet)
+2 = Impressions
+3 = Items
+4 = Weight (Kgs/Lbs)
+5 = Units</td>
+  </tr>
+  <tr class="evenrow">
+    <td>770</td>
+    <td>PSAPlannedMR</td>
+    <td><a href="00-cross-p.html#PSAPlannedMR"><small>X</small></a></td>
+    <td>Planned Labour Time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Planned Labour Time</td>
+  </tr>
+  <tr class="oddrow">
+    <td>790</td>
+    <td>ResinAccUCP</td>
+    <td><a href="00-cross-r.html#ResinAccUCP"><small>X</small></a></td>
+    <td>Resin accumulated UCP</td>
+    <td>decimal-6</td>
+    <td>zzz,zzz,zzz,zz9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> 'Resin Accumulated Unit Cost Price':T99<br>D: Resin Accumulated Unit Cost Price, includes all costs up to and including this step</td>
+  </tr>
+  <tr class="evenrow">
+    <td>780</td>
+    <td>RollLength</td>
+    <td><a href="00-cross-r.html#RollLength"><small>X</small></a></td>
+    <td>Roll length</td>
+    <td>integer</td>
+    <td>zzz,zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Roll Length":T99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>610</td>
+    <td>ScrapQty</td>
+    <td><a href="00-cross-s.html#ScrapQty"><small>X</small></a></td>
+    <td>Scrap quantity</td>
+    <td>decimal-3</td>
+    <td>zzz,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Scrap Quantity (in items)":T99<br>D: Scrap quantity (in items)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>StepDescrip</td>
+    <td><a href="00-cross-s.html#StepDescrip"><small>X</small></a></td>
+    <td>Step description</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Step Description":T99<br>D: Production route step description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>StepNum</td>
+    <td><a href="00-cross-s.html#StepNum"><small>X</small></a></td>
+    <td>Step number</td>
+    <td>integer</td>
+    <td>zzzzzz</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Production Route Step Number":T99<br>D: Production route step number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>StepStatus</td>
+    <td><a href="00-cross-s.html#StepStatus"><small>X</small></a></td>
+    <td>Step status</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Step Status":T99<br>D: Active,0
+Complete not processed,1
+Processed as complete,2
+Omitted (no costs),3
+Omitted (with costs),4
+Sub Contracted,5
+Inserted,6</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>StepType</td>
+    <td><a href="00-cross-s.html#StepType"><small>X</small></a></td>
+    <td>Type</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Step Type":T99<br>D: Origination,1
+Platemaking,2
+Route,3
+Sub Route,4
+Outsource,5
+Transfer to Other Plant,20
+Receipt at Other Plant,30
+Transfer to FGS (Profiles),50
+Transfer to FGS (Items),51
+Coatings,101
+Coat Mix,102
+Die Costs,103
+Foil,104
+Laminate,105
+Extrusion,106
+Lining,107
+Origination (Materials),108
+Origination (Details),109
+Packing,110
+Plates,111
+Pouch/Bag,112
+Substrate,113
+Sundry,114
+Window,115
+W/C Material,116
+Outwork,117
+Freight,118
+Order Charge,119
+Service Cost,120
+Handling Charges = Type + 200</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>720</td>
+    <td>ToolIssue</td>
+    <td><a href="00-cross-t.html#ToolIssue"><small>X</small></a></td>
+    <td>Issue tools</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tools":T99<br>D: Tool issues required for this job step:
+0 = Not Required
+1 = To Be Allocated
+2 = Allocated</td>
+  </tr>
+  <tr class="evenrow">
+    <td>690</td>
+    <td>ToolsAllocated</td>
+    <td><a href="00-cross-t.html#ToolsAllocated"><small>X</small></a></td>
+    <td>Tools allocated</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of tools allocated to this step":T99<br>D: Number of tools allocated to this step</td>
+  </tr>
+  <tr class="oddrow">
+    <td>750</td>
+    <td>TrfPlantCode</td>
+    <td><a href="00-cross-t.html#TrfPlantCode"><small>X</small></a></td>
+    <td>Transfer plant</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Transfer To/From Plant Code":T99<br>D: Transfer To/From Plant code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>UnitCost</td>
+    <td><a href="00-cross-u.html#UnitCost"><small>X</small></a></td>
+    <td>Unit cost price</td>
+    <td>decimal-6</td>
+    <td>zzz,zz9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> 'Unit Cost Price':T99<br>D: Unit cost price</td>
+  </tr>
+  <tr class="oddrow">
+    <td>480</td>
+    <td>VRType</td>
+    <td><a href="00-cross-v.html#VRType"><small>X</small></a></td>
+    <td>VR Type</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Fixed / Variable Cost Indicator for this step":T99<br>D: Fixed or Variable cost indicator for this step.
+1 = Make Ready
+2 = Run
+3 = Fixed Cost
+4 = Variable Cost
+5 = Substrate</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>WorkcCode</td>
+    <td><a href="00-cross-w.html#WorkcCode"><small>X</small></a></td>
+    <td>Work centre code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Work Centre Code":T99<br>D: Work centre code.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>570</td>
+    <td>WorkcTypeCode</td>
+    <td><a href="00-cross-w.html#WorkcTypeCode"><small>X</small></a></td>
+    <td>Work centre type</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Work Centre Type":T99<br>D: Work centre type code</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>JobCode</td>
+    <td><a href="00-cross-j.html#JobCode"><small>X</small></a></td>
+    <td>Job code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Job Code":T99<br>D: Job code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>StepNum</td>
+    <td><a href="00-cross-s.html#StepNum"><small>X</small></a></td>
+    <td>Step number</td>
+    <td>integer</td>
+    <td>zzzzzz</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Production Route Step Number":T99<br>D: Production route step number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>StepType</td>
+    <td><a href="00-cross-s.html#StepType"><small>X</small></a></td>
+    <td>Type</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Step Type":T99<br>D: Origination,1
+Platemaking,2
+Route,3
+Sub Route,4
+Outsource,5
+Transfer to Other Plant,20
+Receipt at Other Plant,30
+Transfer to FGS (Profiles),50
+Transfer to FGS (Items),51
+Coatings,101
+Coat Mix,102
+Die Costs,103
+Foil,104
+Laminate,105
+Extrusion,106
+Lining,107
+Origination (Materials),108
+Origination (Details),109
+Packing,110
+Plates,111
+Pouch/Bag,112
+Substrate,113
+Sundry,114
+Window,115
+W/C Material,116
+Outwork,117
+Freight,118
+Order Charge,119
+Service Cost,120
+Handling Charges = Type + 200</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>StepDescrip</td>
+    <td><a href="00-cross-s.html#StepDescrip"><small>X</small></a></td>
+    <td>Step description</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Step Description":T99<br>D: Production route step description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>WorkcCode</td>
+    <td><a href="00-cross-w.html#WorkcCode"><small>X</small></a></td>
+    <td>Work centre code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Work Centre Code":T99<br>D: Work centre code.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>ItemCode</td>
+    <td><a href="00-cross-i.html#ItemCode"><small>X</small></a></td>
+    <td>Item</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Item":T99<br>D: Item Code.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>DimA</td>
+    <td><a href="00-cross-d.html#DimA"><small>X</small></a></td>
+    <td>Size</td>
+    <td>decimal-4</td>
+    <td>zzzzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 13 BY 1
+ <i>tt</i> 'Dimension A':T99<br>D: Item dimension A</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>DimB</td>
+    <td><a href="00-cross-d.html#DimB"><small>X</small></a></td>
+    <td>x</td>
+    <td>decimal-4</td>
+    <td>zzzzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 13 BY 1
+<i>tt</i> 'Dimension B':T99<br>D: Item dimension B</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>est-cmp-no</td>
+    <td><a href="00-cross-e.html#est-cmp-no"><small>X</small></a></td>
+    <td>Estimate component num</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimate Component Number":T99<br>D: Link back to estimate - estroute component number </td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>est-route-seq</td>
+    <td><a href="00-cross-e.html#est-route-seq"><small>X</small></a></td>
+    <td>Estimate route sequence</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimate Route Sequence Number":T99<br>D: Link back to estimate - estroute sequence number </td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>est-route-sub-seq</td>
+    <td><a href="00-cross-e.html#est-route-sub-seq"><small>X</small></a></td>
+    <td>Estimate route sub sequence</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimate Route Sub Sequence Number":T99<br>D: Link back to estimate - estroute sub sequence number </td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>UnitCost</td>
+    <td><a href="00-cross-u.html#UnitCost"><small>X</small></a></td>
+    <td>Unit cost price</td>
+    <td>decimal-6</td>
+    <td>zzz,zz9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> 'Unit Cost Price':T99<br>D: Unit cost price</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>AccUCP</td>
+    <td><a href="00-cross-a.html#AccUCP"><small>X</small></a></td>
+    <td>Accumulated UCP</td>
+    <td>decimal-6</td>
+    <td>zzz,zzz,zzz,zz9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> 'Accumulated Unit Cost Price':T99<br>D: Accumulated Unit Cost Price, includes all costs up to and including this step</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>StepStatus</td>
+    <td><a href="00-cross-s.html#StepStatus"><small>X</small></a></td>
+    <td>Step status</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Step Status":T99<br>D: Active,0
+Complete not processed,1
+Processed as complete,2
+Omitted (no costs),3
+Omitted (with costs),4
+Sub Contracted,5
+Inserted,6</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>LabStepNum</td>
+    <td><a href="00-cross-l.html#LabStepNum"><small>X</small></a></td>
+    <td>Labour step number</td>
+    <td>integer</td>
+    <td>zzzzzz</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Production Route Labour Step Number":T99<br>D: Production route labour step number used for flexing this step</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>VRType</td>
+    <td><a href="00-cross-v.html#VRType"><small>X</small></a></td>
+    <td>VR Type</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Fixed / Variable Cost Indicator for this step":T99<br>D: Fixed or Variable cost indicator for this step.
+1 = Make Ready
+2 = Run
+3 = Fixed Cost
+4 = Variable Cost
+5 = Substrate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>AutoActual</td>
+    <td><a href="00-cross-a.html#AutoActual"><small>X</small></a></td>
+    <td>Auto post actual</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> 
+"No             ",0,
+"Cost           ",1,
+"Inventory      ",2
+<i>tt</i> "Automatically Post Actual Cost":T99<br>D: Automatically post actual costs:
+0 = No
+1 = Yes Post Cost Only
+2 = Yes Downdate Inventory</td>
+  </tr>
+  <tr class="evenrow">
+    <td>500</td>
+    <td>JobLineNum</td>
+    <td><a href="00-cross-j.html#JobLineNum"><small>X</small></a></td>
+    <td>Job Line</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job Line Number":T99<br>D: The line number of this job line within the job.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>510</td>
+    <td>DimC</td>
+    <td><a href="00-cross-d.html#DimC"><small>X</small></a></td>
+    <td>x</td>
+    <td>decimal-4</td>
+    <td>zzzzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 13 BY 1
+ <i>tt</i> 'Dimension C':T99<br>D: Item dimension C</td>
+  </tr>
+  <tr class="evenrow">
+    <td>520</td>
+    <td>CmpType</td>
+    <td><a href="00-cross-c.html#CmpType"><small>X</small></a></td>
+    <td>Component type</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Step Component Type":T99<br>D: Component type indicator for this step
+01 = Pre-press total
+02 = Pre-press profile
+03 = Pre-press impression
+04 = Made Material
+05 = Die Making
+06 = Multi-web
+07 = Impression
+08 = Sub-Component finishing
+09 = Component finishing
+10 = Assembly
+11 = Non Manufacturing</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>HCStepNum</td>
+    <td><a href="00-cross-h.html#HCStepNum"><small>X</small></a></td>
+    <td>Handling step number</td>
+    <td>integer</td>
+    <td>zzzzzz</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Linked Non Labour Step":T99<br>D: Production route non labour step number this handling charge step is related to</td>
+  </tr>
+  <tr class="evenrow">
+    <td>540</td>
+    <td>EstCompDesc</td>
+    <td><a href="00-cross-e.html#EstCompDesc"><small>X</small></a></td>
+    <td>Component</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Component description":T99<br>D: Component description for this step</td>
+  </tr>
+  <tr class="oddrow">
+    <td>550</td>
+    <td>PlanStartDate</td>
+    <td><a href="00-cross-p.html#PlanStartDate"><small>X</small></a></td>
+    <td>Planned start date</td>
+    <td>date</td>
+    <td>99/99/9999</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Planned start date":T99<br>D: Planned start date for this step</td>
+  </tr>
+  <tr class="evenrow">
+    <td>560</td>
+    <td>PlanStartTime</td>
+    <td><a href="00-cross-p.html#PlanStartTime"><small>X</small></a></td>
+    <td>Planned start time</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Planned start time (in seconds)":T99<br>D: Planned start time for this step (in seconds)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>570</td>
+    <td>WorkcTypeCode</td>
+    <td><a href="00-cross-w.html#WorkcTypeCode"><small>X</small></a></td>
+    <td>Work centre type</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Work Centre Type":T99<br>D: Work centre type code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>580</td>
+    <td>NumberUp</td>
+    <td><a href="00-cross-n.html#NumberUp"><small>X</small></a></td>
+    <td>Number up</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Number Up":T99<br>D: Number up for this step</td>
+  </tr>
+  <tr class="oddrow">
+    <td>590</td>
+    <td>CutOff</td>
+    <td><a href="00-cross-c.html#CutOff"><small>X</small></a></td>
+    <td>Cut off</td>
+    <td>decimal-4</td>
+    <td>zzz,zz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Cut off":T99<br>D: Cut off for this step</td>
+  </tr>
+  <tr class="evenrow">
+    <td>600</td>
+    <td>InputQty</td>
+    <td><a href="00-cross-i.html#InputQty"><small>X</small></a></td>
+    <td>Input quantity</td>
+    <td>decimal-3</td>
+    <td>zzz,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Input Quantity (in items)":T99<br>D: Input quantity (in items)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>610</td>
+    <td>ScrapQty</td>
+    <td><a href="00-cross-s.html#ScrapQty"><small>X</small></a></td>
+    <td>Scrap quantity</td>
+    <td>decimal-3</td>
+    <td>zzz,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Scrap Quantity (in items)":T99<br>D: Scrap quantity (in items)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>620</td>
+    <td>OutputQty</td>
+    <td><a href="00-cross-o.html#OutputQty"><small>X</small></a></td>
+    <td>Output quantity</td>
+    <td>decimal-3</td>
+    <td>zzz,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Output Quantity (in items)":T99<br>D: Output quantity (in items)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>630</td>
+    <td>ProdUnit</td>
+    <td><a href="00-cross-p.html#ProdUnit"><small>X</small></a></td>
+    <td>Production unit</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Production unit for this step":T99<br>D: Production Unit for this step
+0 = No quantity
+1 = Length (Metres/Feet)
+2 = Impressions
+3 = Items
+4 = Weight (Kgs/Lbs)
+5 = Units</td>
+  </tr>
+  <tr class="evenrow">
+    <td>640</td>
+    <td>NumPrintChanges</td>
+    <td><a href="00-cross-n.html#NumPrintChanges"><small>X</small></a></td>
+    <td>Print changes</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of print changes for this step":T99<br>D: Number of print changes for this step</td>
+  </tr>
+  <tr class="oddrow">
+    <td>650</td>
+    <td>ItemQtyRatio</td>
+    <td><a href="00-cross-i.html#ItemQtyRatio"><small>X</small></a></td>
+    <td>Item qty ratio</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Ratio of item quantity to production items":T99<br>D: Ratio of item quantity to production items</td>
+  </tr>
+  <tr class="evenrow">
+    <td>660</td>
+    <td>JobCmpNum</td>
+    <td><a href="00-cross-j.html#JobCmpNum"><small>X</small></a></td>
+    <td>Job component num</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job Component Number":T99<br>D: Job component number </td>
+  </tr>
+  <tr class="oddrow">
+    <td>670</td>
+    <td>LabourSecs</td>
+    <td><a href="00-cross-l.html#LabourSecs"><small>X</small></a></td>
+    <td>Labour seconds</td>
+    <td>integer</td>
+    <td>zzzzz9-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Labour Time (Seconds)":T99<br>D: The labour time applied to this transaction (in seconds)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>680</td>
+    <td>LabTime</td>
+    <td><a href="00-cross-l.html#LabTime"><small>X</small></a></td>
+    <td>Labour time</td>
+    <td>decimal-2</td>
+    <td>z,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Labour Time":T99<br>D: Total labour time for this transaction </td>
+  </tr>
+  <tr class="oddrow">
+    <td>690</td>
+    <td>ToolsAllocated</td>
+    <td><a href="00-cross-t.html#ToolsAllocated"><small>X</small></a></td>
+    <td>Tools allocated</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of tools allocated to this step":T99<br>D: Number of tools allocated to this step</td>
+  </tr>
+  <tr class="evenrow">
+    <td>700</td>
+    <td>PlanWorkcCode</td>
+    <td><a href="00-cross-p.html#PlanWorkcCode"><small>X</small></a></td>
+    <td>Planned work centre code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Work Centre Code":T99<br>D: Planned work centre code for this step, from PSA.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>710</td>
+    <td>OutsourceStatus</td>
+    <td><a href="00-cross-o.html#OutsourceStatus"><small>X</small></a></td>
+    <td>Outsource status</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Outsource status":T99<br>D: Outsource status:
+0 - Outsource not required
+1 - Outsource created</td>
+  </tr>
+  <tr class="evenrow">
+    <td>720</td>
+    <td>ToolIssue</td>
+    <td><a href="00-cross-t.html#ToolIssue"><small>X</small></a></td>
+    <td>Issue tools</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tools":T99<br>D: Tool issues required for this job step:
+0 = Not Required
+1 = To Be Allocated
+2 = Allocated</td>
+  </tr>
+  <tr class="oddrow">
+    <td>730</td>
+    <td>ProdGSM</td>
+    <td><a href="00-cross-p.html#ProdGSM"><small>X</small></a></td>
+    <td>Prod. GSM</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Production GSM":T99<br>D: Production GSM</td>
+  </tr>
+  <tr class="evenrow">
+    <td>740</td>
+    <td>AIGoodCopy</td>
+    <td><a href="00-cross-a.html#AIGoodCopy"><small>X</small></a></td>
+    <td>AI Good Copy</td>
+    <td>decimal-3</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto issue - good copy quantity processed":T99<br>D: Auto issue - Good copy quantity processed</td>
+  </tr>
+  <tr class="oddrow">
+    <td>750</td>
+    <td>TrfPlantCode</td>
+    <td><a href="00-cross-t.html#TrfPlantCode"><small>X</small></a></td>
+    <td>Transfer plant</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Transfer To/From Plant Code":T99<br>D: Transfer To/From Plant code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>760</td>
+    <td>ExcludedQty</td>
+    <td><a href="00-cross-e.html#ExcludedQty"><small>X</small></a></td>
+    <td>Excluded quantity</td>
+    <td>decimal-3</td>
+    <td>zzz,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Excluded Quantity (in items)":T99<br>D: Excluded quantity (in items)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>770</td>
+    <td>PSAPlannedMR</td>
+    <td><a href="00-cross-p.html#PSAPlannedMR"><small>X</small></a></td>
+    <td>Planned Labour Time</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Planned Labour Time</td>
+  </tr>
+  <tr class="evenrow">
+    <td>780</td>
+    <td>RollLength</td>
+    <td><a href="00-cross-r.html#RollLength"><small>X</small></a></td>
+    <td>Roll length</td>
+    <td>integer</td>
+    <td>zzz,zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Roll Length":T99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>790</td>
+    <td>ResinAccUCP</td>
+    <td><a href="00-cross-r.html#ResinAccUCP"><small>X</small></a></td>
+    <td>Resin accumulated UCP</td>
+    <td>decimal-6</td>
+    <td>zzz,zzz,zzz,zz9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> 'Resin Accumulated Unit Cost Price':T99<br>D: Resin Accumulated Unit Cost Price, includes all costs up to and including this step</td>
+  </tr>
+  <tr class="evenrow">
+    <td>800</td>
+    <td>PFTaskCode</td>
+    <td><a href="00-cross-p.html#PFTaskCode"><small>X</small></a></td>
+    <td>Printflow task code</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Printflow Task Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>810</td>
+    <td>PlanEndDate</td>
+    <td><a href="00-cross-p.html#PlanEndDate"><small>X</small></a></td>
+    <td>Planned end date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Planned end date for this step</td>
+  </tr>
+  <tr class="evenrow">
+    <td>820</td>
+    <td>PlanEndTime</td>
+    <td><a href="00-cross-p.html#PlanEndTime"><small>X</small></a></td>
+    <td>Planned end time</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Planned end time for this step (in seconds)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>850</td>
+    <td>LastUpdatedDateTime</td>
+    <td><a href="00-cross-l.html#LastUpdatedDateTime"><small>X</small></a></td>
+    <td>Last updated date time</td>
+    <td>datetime-tz</td>
+    <td>99/99/9999 HH:MM:SS.SSS+HH:MM</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Last Updated Date Time with Time Zone</td>
+  </tr>
+  <tr class="evenrow">
+    <td>860</td>
+    <td>LikePieceMultiple</td>
+    <td><a href="00-cross-l.html#LikePieceMultiple"><small>X</small></a></td>
+    <td>Like Pieces</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of like pieces.":T99<br>D: Quantity multiplier for dealing with like pieces (eg. corrugated two like piece).</td>
+  </tr>
+  <tr class="oddrow">
+    <td>870</td>
+    <td>DCUTrimWidth</td>
+    <td><a href="00-cross-d.html#DCUTrimWidth"><small>X</small></a></td>
+    <td>Trim width</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The trim width produced on the DCU</td>
+  </tr>
+  <tr class="evenrow">
+    <td>880</td>
+    <td>ProdStartStatus</td>
+    <td><a href="00-cross-p.html#ProdStartStatus"><small>X</small></a></td>
+    <td>Production started</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The production started status for the step:
+0 - Not started
+1 - Started</td>
+  </tr>
+  <tr class="oddrow">
+    <td>890</td>
+    <td>ConsumptionRatio</td>
+    <td><a href="00-cross-c.html#ConsumptionRatio"><small>X</small></a></td>
+    <td>Consumption ratio</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Ratio the non labour step is consumed by the labour step":T99<br>D: Consumption ratio of non labour step to associated labour step</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>JobStep</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>StepNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>CmpStep</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>CmpType (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>est-cmp-no (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>StepType (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>StepNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>DateTimeIdx</td>
+    <td>        </td>
+    <td>LastUpdatedDateTime (+)</td>
+    <td>datetime-tz</td>
+  </tr>
+  <tr class="evenrow">
+    <td>JobCmpIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCmpNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>CmpType (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>StepNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>JobEstCmp</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>est-cmp-no (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>est-route-seq (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>est-route-sub-seq (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>VRType (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>JobLabVR</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>LabStepNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>VRType (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>JobLine</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobLineNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>JobStepLineVar</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobLineNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>StepType (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>JobStepVar</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>StepType (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>VRType (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>est-cmp-no (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>JobType</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>StepType (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>LabStepNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>StepStatus (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>JobWCTypeVRType</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>WorkcTypeCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>VRType (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>MixTicket</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>StepType (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>CmpType (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>WorkcTypeCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>StepItem</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ItemCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>DimA (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>DimB (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>DimC (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>StepNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>ToolIssueIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ToolIssue (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>StepNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>WCTypePlanStart</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>WorkcTypeCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlanStartDate (+)</td>
+    <td>date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlanStartTime (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 8-7-2019 12:38</small></i></td></tr>
+</table>
+</body>
+</html>

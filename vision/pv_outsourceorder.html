@@ -1,0 +1,1096 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_OutsourceOrder</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="tooloutsrc.html">PV_Outsource</a></td>
+    <td class="navbar" style="width:20%;">  <a href="pv_outsourcepricechange.html">PV_Outsourcepricechange</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_OutsourceOrder</h1>
+<p>Outsource Orders</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> pv_outsourceorder      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> Outsource Orders      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>AFENumber</td>
+    <td><a href="00-cross-a.html#AFENumber"><small>X</small></a></td>
+    <td>AFE number</td>
+    <td>character</td>
+    <td>X(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "AFE Number":T99<br>D: AFE Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>AFENumberRequired</td>
+    <td><a href="00-cross-a.html#AFENumberRequired"><small>X</small></a></td>
+    <td>AFE number required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "AFE Number Required":T99<br>D: AFE Number Required-
+1 = No
+2 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>AutoEmailPO</td>
+    <td><a href="00-cross-a.html#AutoEmailPO"><small>X</small></a></td>
+    <td>Auto-Email PO</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>  <i>tt</i> "Auto-Email PO":t99<br>D: Auto-Email PO</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>CallOffStatus</td>
+    <td><a href="00-cross-c.html#CallOffStatus"><small>X</small></a></td>
+    <td>Call off status</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Call off status":T99<br>D: Defines whether or not the purchase order is for a call off. If the purchase order is for a call off, then so must all lines on the purchase order.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>CurrCode</td>
+    <td><a href="00-cross-c.html#CurrCode"><small>X</small></a></td>
+    <td>Currency code</td>
+    <td>character</td>
+    <td>X(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Currency Code":T99<br>D: Currency of the purchase order and all lines on it.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>DeliverySpec</td>
+    <td><a href="00-cross-d.html#DeliverySpec"><small>X</small></a></td>
+    <td>Delivery specification</td>
+    <td>character</td>
+    <td>X(500)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Delivery specifications":T99<br>D: Delivery specification allowing entry of details such as plant contact, receiving hours and dock location.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td><a href="systdeltrm.html">DeliveryTerms</a></td>
+    <td><a href="00-cross-d.html#DeliveryTerms"><small>X</small></a></td>
+    <td>Delivery terms</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Terms of delivery":T99<br>D: Terms of delivery</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>ItemSizeSurcharge</td>
+    <td><a href="00-cross-i.html#ItemSizeSurcharge"><small>X</small></a></td>
+    <td>Size surcharge</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Item <i>sz</i> surcharge status":T99<br>D: Item size surcharge status:
+0  =  Not set (No POrderLines defined)
+1 = Surcharges can't be used, only items with class &gt; 2 allowed on this POrder
+2 = Surcharges can't be used
+3 = Surcharges can be used, only items with class &lt; 3 allowed on this POrder</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>LastDateChange</td>
+    <td><a href="00-cross-l.html#LastDateChange"><small>X</small></a></td>
+    <td>Last date change</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "The date at which the supplier will not allow any amendments to the puchase order line":T99<br>D: The date at which the supplier will not allow any amendments to the puchase order line</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>LastUpdatedDateTime</td>
+    <td><a href="00-cross-l.html#LastUpdatedDateTime"><small>X</small></a></td>
+    <td>Last updated date time</td>
+    <td>datetime-tz</td>
+    <td>99/99/9999 HH:MM:SS.SSS+HH:MM</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Last Updated Date Time with Time Zone</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>MakeAndHold</td>
+    <td><a href="00-cross-m.html#MakeAndHold"><small>X</small></a></td>
+    <td>Make and hold</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Make and Hold":T99<br>D: Call off purchase order lines are considered to be on-hand and available for release.
+0 = No
+1 = Yes
+Only to be used by Free Stock Planning.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>OriginCountryCode</td>
+    <td><a href="00-cross-o.html#OriginCountryCode"><small>X</small></a></td>
+    <td>Country of origin</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Country Of Origin":T99<br>D: Country of origin</td>
+  </tr>
+  <tr class="oddrow">
+    <td>320</td>
+    <td>OSOrderNum</td>
+    <td><a href="00-cross-o.html#OSOrderNum"><small>X</small></a></td>
+    <td>Outsource order number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Purchase Order Number":T99<br>D: Outsource order number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>OurContact</td>
+    <td><a href="00-cross-o.html#OurContact"><small>X</small></a></td>
+    <td>Our contact</td>
+    <td>character</td>
+    <td>X(300)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Our Contact":T99<br>D: Our contact</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>POAddrNum</td>
+    <td><a href="00-cross-p.html#POAddrNum"><small>X</small></a></td>
+    <td>PO address number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "PO Address Number":T99<br>D: Identifies which of the supplier's addresses the purchase order should be sent to.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>POApprovalComments</td>
+    <td><a href="00-cross-p.html#POApprovalComments"><small>X</small></a></td>
+    <td>Approval comments</td>
+    <td>character</td>
+    <td>x(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Comments passed back from approval process (e.g. reason for rejection)":T99<br>D: Comments passed back from approval process (e.g. reason for rejection)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>POApprovalRef</td>
+    <td><a href="00-cross-p.html#POApprovalRef"><small>X</small></a></td>
+    <td>Approval reference</td>
+    <td>character</td>
+    <td>x(50)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Approval ref passed back from approval process (e.g. PO number raised in external system)":T99<br>D: Approval ref passed back from approval process (e.g. PO number raised in external approval system)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>POApprovalStatus</td>
+    <td><a href="00-cross-p.html#POApprovalStatus"><small>X</small></a></td>
+    <td>Approval status</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> 
+"Not sent for approval",0,
+"Amended - Waiting resend",1,
+"Sent - Pending approval",2,
+"Approved",3,
+"Declined",4
+<i>tt</i> "Has the order been approved?":T99<br>D: Has the order been approved?
+0 = Not sent for approval
+1 = Amended – Waiting resend
+2 = Sent - Pending approval
+3 = Approved
+4 = Declined</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>POAuthLevel</td>
+    <td><a href="00-cross-p.html#POAuthLevel"><small>X</small></a></td>
+    <td>PO Authorisation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> "OK",0,"Waiting",1
+<i>tt</i> "PO Authorisation Status":T99<br>D: PO authorisation status:-
+=   0 - N/A or Passed Authorisation Check
+&lt;&gt; 0 - Failed PO Auth Check - awaiting auth at higher level
+(Content represents warning message number)
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>POrderDate</td>
+    <td><a href="00-cross-p.html#POrderDate"><small>X</small></a></td>
+    <td>Purchase order date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>today</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Purchase Order Date":T99<br>D: Purchase order date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>POrderStat</td>
+    <td><a href="00-cross-p.html#POrderStat"><small>X</small></a></td>
+    <td>Status</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i> <i>tt</i> "Purchase Order Status":T99<br>D: Purchase order status.
+0 = On hold
+1 = Authorised
+2 = Confirmed
+4 = Not sent for approval
+5 = Pending approval
+8 = Complete
+9 = Cancelled
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>POrderText</td>
+    <td><a href="00-cross-p.html#POrderText"><small>X</small></a></td>
+    <td>Purchase order text</td>
+    <td>character</td>
+    <td>X(1000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>e</i> <i>sv</i> MAX-CHARS 750
+<i>sz</i> 45 BY 3.57 <i>tt</i> "Purchase Order <i>tx</i>":T99<br>D: Purchase order text</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>Printed</td>
+    <td><a href="00-cross-p.html#Printed"><small>X</small></a></td>
+    <td>Printed?</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i>
+<i>tt</i> "Has Purchase Order Been Printed":T99<br>D: set to yes if purchase order has been printed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td><a href="systlangdtal.html">PrintLang</a></td>
+    <td><a href="00-cross-p.html#PrintLang"><small>X</small></a></td>
+    <td>Language</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print Language":T99<br>D: Language code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>PrintStatus</td>
+    <td><a href="00-cross-p.html#PrintStatus"><small>X</small></a></td>
+    <td>Print status</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i> <i>lip</i> 
+"New Order                ", 0,
+"Amended Order            ", 1,
+"Printed                  ", 2
+<i>sz</i> 30 BY 1 <i>tt</i> "Print Status":T99<br>D: 0 - New Order not yet printed
+1 - Amended Order not yet printed
+2 - Printed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>ReqGroupCode</td>
+    <td><a href="00-cross-r.html#ReqGroupCode"><small>X</small></a></td>
+    <td>Requirement group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Requirement Group Code":T99<br>D: identifier for the requirement group.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>Suppcode</td>
+    <td><a href="00-cross-s.html#Suppcode"><small>X</small></a></td>
+    <td>Supplier code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Supplier Code":T99<br>D: Supplier code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>SuppContactCode</td>
+    <td><a href="00-cross-s.html#SuppContactCode"><small>X</small></a></td>
+    <td>Contact code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Contact Code":T99<br>D: Supplier contact code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>SuppRef</td>
+    <td><a href="00-cross-s.html#SuppRef"><small>X</small></a></td>
+    <td>Supplier reference</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Supplier Reference":T99<br>D: Supplier reference</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>TermsCode</td>
+    <td><a href="00-cross-t.html#TermsCode"><small>X</small></a></td>
+    <td>Terms code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Terms Code":T99<br>D: Terms Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>TraceabilityEnabled</td>
+    <td><a href="00-cross-t.html#TraceabilityEnabled"><small>X</small></a></td>
+    <td>Traceability enabled?</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i>
+<i>tt</i> "Is traceability enabled for the Outsource order":T99<br>D: set to no if traceability is not enabled for the Outsource order</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>VersionNumber</td>
+    <td><a href="00-cross-v.html#VersionNumber"><small>X</small></a></td>
+    <td>Version</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Order version number":T99<br>D: Order version number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>YourContact</td>
+    <td><a href="00-cross-y.html#YourContact"><small>X</small></a></td>
+    <td>Your contact</td>
+    <td>character</td>
+    <td>X(300)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Your Contact":T99<br>D: Your contact</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>POrderDate</td>
+    <td><a href="00-cross-p.html#POrderDate"><small>X</small></a></td>
+    <td>Purchase order date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>today</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Purchase Order Date":T99<br>D: Purchase order date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>Suppcode</td>
+    <td><a href="00-cross-s.html#Suppcode"><small>X</small></a></td>
+    <td>Supplier code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Supplier Code":T99<br>D: Supplier code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>POAddrNum</td>
+    <td><a href="00-cross-p.html#POAddrNum"><small>X</small></a></td>
+    <td>PO address number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "PO Address Number":T99<br>D: Identifies which of the supplier's addresses the purchase order should be sent to.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>OurContact</td>
+    <td><a href="00-cross-o.html#OurContact"><small>X</small></a></td>
+    <td>Our contact</td>
+    <td>character</td>
+    <td>X(300)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Our Contact":T99<br>D: Our contact</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>YourContact</td>
+    <td><a href="00-cross-y.html#YourContact"><small>X</small></a></td>
+    <td>Your contact</td>
+    <td>character</td>
+    <td>X(300)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Your Contact":T99<br>D: Your contact</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>SuppRef</td>
+    <td><a href="00-cross-s.html#SuppRef"><small>X</small></a></td>
+    <td>Supplier reference</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Supplier Reference":T99<br>D: Supplier reference</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>POrderText</td>
+    <td><a href="00-cross-p.html#POrderText"><small>X</small></a></td>
+    <td>Purchase order text</td>
+    <td>character</td>
+    <td>X(1000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>e</i> <i>sv</i> MAX-CHARS 750
+<i>sz</i> 45 BY 3.57 <i>tt</i> "Purchase Order <i>tx</i>":T99<br>D: Purchase order text</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>POrderStat</td>
+    <td><a href="00-cross-p.html#POrderStat"><small>X</small></a></td>
+    <td>Status</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i> <i>tt</i> "Purchase Order Status":T99<br>D: Purchase order status.
+0 = On hold
+1 = Authorised
+2 = Confirmed
+4 = Not sent for approval
+5 = Pending approval
+8 = Complete
+9 = Cancelled
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>Printed</td>
+    <td><a href="00-cross-p.html#Printed"><small>X</small></a></td>
+    <td>Printed?</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i>
+<i>tt</i> "Has Purchase Order Been Printed":T99<br>D: set to yes if purchase order has been printed</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>PrintStatus</td>
+    <td><a href="00-cross-p.html#PrintStatus"><small>X</small></a></td>
+    <td>Print status</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i> <i>lip</i> 
+"New Order                ", 0,
+"Amended Order            ", 1,
+"Printed                  ", 2
+<i>sz</i> 30 BY 1 <i>tt</i> "Print Status":T99<br>D: 0 - New Order not yet printed
+1 - Amended Order not yet printed
+2 - Printed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>VersionNumber</td>
+    <td><a href="00-cross-v.html#VersionNumber"><small>X</small></a></td>
+    <td>Version</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Order version number":T99<br>D: Order version number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td><a href="systlangdtal.html">PrintLang</a></td>
+    <td><a href="00-cross-p.html#PrintLang"><small>X</small></a></td>
+    <td>Language</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print Language":T99<br>D: Language code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td><a href="systdeltrm.html">DeliveryTerms</a></td>
+    <td><a href="00-cross-d.html#DeliveryTerms"><small>X</small></a></td>
+    <td>Delivery terms</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Terms of delivery":T99<br>D: Terms of delivery</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>TermsCode</td>
+    <td><a href="00-cross-t.html#TermsCode"><small>X</small></a></td>
+    <td>Terms code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Terms Code":T99<br>D: Terms Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>CurrCode</td>
+    <td><a href="00-cross-c.html#CurrCode"><small>X</small></a></td>
+    <td>Currency code</td>
+    <td>character</td>
+    <td>X(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Currency Code":T99<br>D: Currency of the purchase order and all lines on it.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>CallOffStatus</td>
+    <td><a href="00-cross-c.html#CallOffStatus"><small>X</small></a></td>
+    <td>Call off status</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Call off status":T99<br>D: Defines whether or not the purchase order is for a call off. If the purchase order is for a call off, then so must all lines on the purchase order.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>OriginCountryCode</td>
+    <td><a href="00-cross-o.html#OriginCountryCode"><small>X</small></a></td>
+    <td>Country of origin</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Country Of Origin":T99<br>D: Country of origin</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>LastDateChange</td>
+    <td><a href="00-cross-l.html#LastDateChange"><small>X</small></a></td>
+    <td>Last date change</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "The date at which the supplier will not allow any amendments to the puchase order line":T99<br>D: The date at which the supplier will not allow any amendments to the puchase order line</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>POAuthLevel</td>
+    <td><a href="00-cross-p.html#POAuthLevel"><small>X</small></a></td>
+    <td>PO Authorisation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> "OK",0,"Waiting",1
+<i>tt</i> "PO Authorisation Status":T99<br>D: PO authorisation status:-
+=   0 - N/A or Passed Authorisation Check
+&lt;&gt; 0 - Failed PO Auth Check - awaiting auth at higher level
+(Content represents warning message number)
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>DeliverySpec</td>
+    <td><a href="00-cross-d.html#DeliverySpec"><small>X</small></a></td>
+    <td>Delivery specification</td>
+    <td>character</td>
+    <td>X(500)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Delivery specifications":T99<br>D: Delivery specification allowing entry of details such as plant contact, receiving hours and dock location.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>ItemSizeSurcharge</td>
+    <td><a href="00-cross-i.html#ItemSizeSurcharge"><small>X</small></a></td>
+    <td>Size surcharge</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Item <i>sz</i> surcharge status":T99<br>D: Item size surcharge status:
+0  =  Not set (No POrderLines defined)
+1 = Surcharges can't be used, only items with class &gt; 2 allowed on this POrder
+2 = Surcharges can't be used
+3 = Surcharges can be used, only items with class &lt; 3 allowed on this POrder</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>ReqGroupCode</td>
+    <td><a href="00-cross-r.html#ReqGroupCode"><small>X</small></a></td>
+    <td>Requirement group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Requirement Group Code":T99<br>D: identifier for the requirement group.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>SuppContactCode</td>
+    <td><a href="00-cross-s.html#SuppContactCode"><small>X</small></a></td>
+    <td>Contact code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Contact Code":T99<br>D: Supplier contact code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>AutoEmailPO</td>
+    <td><a href="00-cross-a.html#AutoEmailPO"><small>X</small></a></td>
+    <td>Auto-Email PO</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>  <i>tt</i> "Auto-Email PO":t99<br>D: Auto-Email PO</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>AFENumber</td>
+    <td><a href="00-cross-a.html#AFENumber"><small>X</small></a></td>
+    <td>AFE number</td>
+    <td>character</td>
+    <td>X(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "AFE Number":T99<br>D: AFE Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>AFENumberRequired</td>
+    <td><a href="00-cross-a.html#AFENumberRequired"><small>X</small></a></td>
+    <td>AFE number required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "AFE Number Required":T99<br>D: AFE Number Required-
+1 = No
+2 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>310</td>
+    <td>MakeAndHold</td>
+    <td><a href="00-cross-m.html#MakeAndHold"><small>X</small></a></td>
+    <td>Make and hold</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Make and Hold":T99<br>D: Call off purchase order lines are considered to be on-hand and available for release.
+0 = No
+1 = Yes
+Only to be used by Free Stock Planning.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>320</td>
+    <td>OSOrderNum</td>
+    <td><a href="00-cross-o.html#OSOrderNum"><small>X</small></a></td>
+    <td>Outsource order number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Purchase Order Number":T99<br>D: Outsource order number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>POApprovalStatus</td>
+    <td><a href="00-cross-p.html#POApprovalStatus"><small>X</small></a></td>
+    <td>Approval status</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> 
+"Not sent for approval",0,
+"Amended - Waiting resend",1,
+"Sent - Pending approval",2,
+"Approved",3,
+"Declined",4
+<i>tt</i> "Has the order been approved?":T99<br>D: Has the order been approved?
+0 = Not sent for approval
+1 = Amended – Waiting resend
+2 = Sent - Pending approval
+3 = Approved
+4 = Declined</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>POApprovalRef</td>
+    <td><a href="00-cross-p.html#POApprovalRef"><small>X</small></a></td>
+    <td>Approval reference</td>
+    <td>character</td>
+    <td>x(50)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Approval ref passed back from approval process (e.g. PO number raised in external system)":T99<br>D: Approval ref passed back from approval process (e.g. PO number raised in external approval system)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>POApprovalComments</td>
+    <td><a href="00-cross-p.html#POApprovalComments"><small>X</small></a></td>
+    <td>Approval comments</td>
+    <td>character</td>
+    <td>x(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Comments passed back from approval process (e.g. reason for rejection)":T99<br>D: Comments passed back from approval process (e.g. reason for rejection)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>LastUpdatedDateTime</td>
+    <td><a href="00-cross-l.html#LastUpdatedDateTime"><small>X</small></a></td>
+    <td>Last updated date time</td>
+    <td>datetime-tz</td>
+    <td>99/99/9999 HH:MM:SS.SSS+HH:MM</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Last Updated Date Time with Time Zone</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>TraceabilityEnabled</td>
+    <td><a href="00-cross-t.html#TraceabilityEnabled"><small>X</small></a></td>
+    <td>Traceability enabled?</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i>
+<i>tt</i> "Is traceability enabled for the Outsource order":T99<br>D: set to no if traceability is not enabled for the Outsource order</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>MainIdx</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>OSOrderNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>ApprovalStatus</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>POApprovalStatus (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>OSOrderNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>DateTimeIdx</td>
+    <td>        </td>
+    <td>LastUpdatedDateTime (+)</td>
+    <td>datetime-tz</td>
+  </tr>
+  <tr class="evenrow">
+    <td>IdxDelTerms</td>
+    <td>        </td>
+    <td>DeliveryTerms (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>StatusOrder</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>POrderStat (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>OSOrderNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>SuppOrder</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Suppcode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>OSOrderNum (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 5-7-2019 10:10</small></i></td></tr>
+</table>
+</body>
+</html>

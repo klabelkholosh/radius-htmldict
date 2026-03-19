@@ -1,0 +1,940 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.BFStyles</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="pestbsfrmspt.html">BFStylePaper</a></td>
+    <td class="navbar" style="width:20%;">  <a href="pestbindmatl.html">bind-mat</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.BFStyles</h1>
+<p>Business Form Style</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Schema Area</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> pestbsfrmstl      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> Business Form Style      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>20</td>
+    <td>BFStyle</td>
+    <td><a href="00-cross-b.html#BFStyle"><small>X</small></a></td>
+    <td>Business form style</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Business form style</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>BFStyleVar</td>
+    <td><a href="00-cross-b.html#BFStyleVar"><small>X</small></a></td>
+    <td>Business form style sys var</td>
+    <td>decimal-2</td>
+    <td>99.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Business form style system variable</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>CarbonFeather</td>
+    <td><a href="00-cross-c.html#CarbonFeather"><small>X</small></a></td>
+    <td>Default feather edge size</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default feather edge size</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>CarbonInset</td>
+    <td><a href="00-cross-c.html#CarbonInset"><small>X</small></a></td>
+    <td>Default dim'n for carbon inset</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default dimension for carbon inset within form</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>CarbonPaper</td>
+    <td><a href="00-cross-c.html#CarbonPaper"><small>X</small></a></td>
+    <td>Interleave carbon</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Interleave carbon</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>CarbonStub</td>
+    <td><a href="00-cross-c.html#CarbonStub"><small>X</small></a></td>
+    <td>Default stub size on carbon</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default stub size on carbon paper</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>CoreWaste</td>
+    <td><a href="00-cross-c.html#CoreWaste"><small>X</small></a></td>
+    <td>Core waste percentage</td>
+    <td>decimal-2</td>
+    <td>z9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Core waste percentage</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>Desenz</td>
+    <td><a href="00-cross-d.html#Desenz"><small>X</small></a></td>
+    <td>Desensitise section active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Desensitise section active</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>Die</td>
+    <td><a href="00-cross-d.html#Die"><small>X</small></a></td>
+    <td>Die section active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Die section active</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>FinishBook</td>
+    <td><a href="00-cross-f.html#FinishBook"><small>X</small></a></td>
+    <td>Incl. book in finish drop down</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include book in finish drop down</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>FinishFan</td>
+    <td><a href="00-cross-f.html#FinishFan"><small>X</small></a></td>
+    <td>Incl. fanfold in fin drop down</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include fanfold in finish drop down</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>FinishForm</td>
+    <td><a href="00-cross-f.html#FinishForm"><small>X</small></a></td>
+    <td>Incl.form set in fin drop down</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include form set in finish drop down</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>FinishPad</td>
+    <td><a href="00-cross-f.html#FinishPad"><small>X</small></a></td>
+    <td>Incl. pad in finish drop down</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include pad in finish drop down</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>FinishRoll</td>
+    <td><a href="00-cross-f.html#FinishRoll"><small>X</small></a></td>
+    <td>Incl. roll in finish drop down</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include roll in finish drop down</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Company</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>Margin</td>
+    <td><a href="00-cross-m.html#Margin"><small>X</small></a></td>
+    <td>Margin on style</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin on style</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>MarginalWords</td>
+    <td><a href="00-cross-m.html#MarginalWords"><small>X</small></a></td>
+    <td>Marginal word section active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Marginal word section active</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>MarginSize</td>
+    <td><a href="00-cross-m.html#MarginSize"><small>X</small></a></td>
+    <td>Default margin size</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default margin size</td>
+  </tr>
+  <tr class="oddrow">
+    <td>340</td>
+    <td>MaxParts</td>
+    <td><a href="00-cross-m.html#MaxParts"><small>X</small></a></td>
+    <td>Max number of parts for style</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Maximum number of parts for style</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>MICR</td>
+    <td><a href="00-cross-m.html#MICR"><small>X</small></a></td>
+    <td>MICR section active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MICR section active</td>
+  </tr>
+  <tr class="oddrow">
+    <td>360</td>
+    <td>MinorProductGroup</td>
+    <td><a href="00-cross-m.html#MinorProductGroup"><small>X</small></a></td>
+    <td>Minor product group</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Minor Product Group":T99<br>D: Minor Product Group</td>
+  </tr>
+  <tr class="evenrow">
+    <td>330</td>
+    <td>NextStdPaperRec</td>
+    <td><a href="00-cross-n.html#NextStdPaperRec"><small>X</small></a></td>
+    <td>Next Std Paper Unique No.</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Next Standard Paper Unique Record number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>Numbered</td>
+    <td><a href="00-cross-n.html#Numbered"><small>X</small></a></td>
+    <td>Numbering section active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Numbering section active</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>Perforation</td>
+    <td><a href="00-cross-p.html#Perforation"><small>X</small></a></td>
+    <td>Perforation section active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Perforation section active</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>Pocket</td>
+    <td><a href="00-cross-p.html#Pocket"><small>X</small></a></td>
+    <td>Pocket check active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pocket check active</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>RedStripe</td>
+    <td><a href="00-cross-r.html#RedStripe"><small>X</small></a></td>
+    <td>End red stripe check active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: End red stripe check active</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>RollOD</td>
+    <td><a href="00-cross-r.html#RollOD"><small>X</small></a></td>
+    <td>Default fin roll outside diam</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default finished roll outside diameter</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>Rollprint</td>
+    <td><a href="00-cross-r.html#Rollprint"><small>X</small></a></td>
+    <td>Roll fed printing</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Roll fed printing</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>RoundCorner</td>
+    <td><a href="00-cross-r.html#RoundCorner"><small>X</small></a></td>
+    <td>Round corner check active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Round corner check active</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>Security</td>
+    <td><a href="00-cross-s.html#Security"><small>X</small></a></td>
+    <td>Security section active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Security section active</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>SheetPrint</td>
+    <td><a href="00-cross-s.html#SheetPrint"><small>X</small></a></td>
+    <td>Sheet fed printing</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sheet fed printing</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>SpotCarbon</td>
+    <td><a href="00-cross-s.html#SpotCarbon"><small>X</small></a></td>
+    <td>Spot carbonise section active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Spot carbonise section active</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>Stub</td>
+    <td><a href="00-cross-s.html#Stub"><small>X</small></a></td>
+    <td>Stub on style</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Stub on style</td>
+  </tr>
+  <tr class="evenrow">
+    <td>350</td>
+    <td>StubNoHoles</td>
+    <td><a href="00-cross-s.html#StubNoHoles"><small>X</small></a></td>
+    <td>Addit'l web width if no holes</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Additional web width if no holes allowed</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>StubSize</td>
+    <td><a href="00-cross-s.html#StubSize"><small>X</small></a></td>
+    <td>Default stub size</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default stub size</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>Tape</td>
+    <td><a href="00-cross-t.html#Tape"><small>X</small></a></td>
+    <td>Tape check active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Tape check active</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Company</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>BFStyle</td>
+    <td><a href="00-cross-b.html#BFStyle"><small>X</small></a></td>
+    <td>Business form style</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Business form style</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>BFStyleVar</td>
+    <td><a href="00-cross-b.html#BFStyleVar"><small>X</small></a></td>
+    <td>Business form style sys var</td>
+    <td>decimal-2</td>
+    <td>99.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Business form style system variable</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>Rollprint</td>
+    <td><a href="00-cross-r.html#Rollprint"><small>X</small></a></td>
+    <td>Roll fed printing</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Roll fed printing</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>CoreWaste</td>
+    <td><a href="00-cross-c.html#CoreWaste"><small>X</small></a></td>
+    <td>Core waste percentage</td>
+    <td>decimal-2</td>
+    <td>z9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Core waste percentage</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>SheetPrint</td>
+    <td><a href="00-cross-s.html#SheetPrint"><small>X</small></a></td>
+    <td>Sheet fed printing</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sheet fed printing</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>CarbonPaper</td>
+    <td><a href="00-cross-c.html#CarbonPaper"><small>X</small></a></td>
+    <td>Interleave carbon</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Interleave carbon</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>CarbonStub</td>
+    <td><a href="00-cross-c.html#CarbonStub"><small>X</small></a></td>
+    <td>Default stub size on carbon</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default stub size on carbon paper</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>CarbonInset</td>
+    <td><a href="00-cross-c.html#CarbonInset"><small>X</small></a></td>
+    <td>Default dim'n for carbon inset</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default dimension for carbon inset within form</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>CarbonFeather</td>
+    <td><a href="00-cross-c.html#CarbonFeather"><small>X</small></a></td>
+    <td>Default feather edge size</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default feather edge size</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>Stub</td>
+    <td><a href="00-cross-s.html#Stub"><small>X</small></a></td>
+    <td>Stub on style</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Stub on style</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>StubSize</td>
+    <td><a href="00-cross-s.html#StubSize"><small>X</small></a></td>
+    <td>Default stub size</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default stub size</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>Margin</td>
+    <td><a href="00-cross-m.html#Margin"><small>X</small></a></td>
+    <td>Margin on style</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin on style</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>MarginSize</td>
+    <td><a href="00-cross-m.html#MarginSize"><small>X</small></a></td>
+    <td>Default margin size</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default margin size</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>RoundCorner</td>
+    <td><a href="00-cross-r.html#RoundCorner"><small>X</small></a></td>
+    <td>Round corner check active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Round corner check active</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>MarginalWords</td>
+    <td><a href="00-cross-m.html#MarginalWords"><small>X</small></a></td>
+    <td>Marginal word section active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Marginal word section active</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>Security</td>
+    <td><a href="00-cross-s.html#Security"><small>X</small></a></td>
+    <td>Security section active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Security section active</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>Desenz</td>
+    <td><a href="00-cross-d.html#Desenz"><small>X</small></a></td>
+    <td>Desensitise section active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Desensitise section active</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>SpotCarbon</td>
+    <td><a href="00-cross-s.html#SpotCarbon"><small>X</small></a></td>
+    <td>Spot carbonise section active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Spot carbonise section active</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>Numbered</td>
+    <td><a href="00-cross-n.html#Numbered"><small>X</small></a></td>
+    <td>Numbering section active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Numbering section active</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>MICR</td>
+    <td><a href="00-cross-m.html#MICR"><small>X</small></a></td>
+    <td>MICR section active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MICR section active</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>Perforation</td>
+    <td><a href="00-cross-p.html#Perforation"><small>X</small></a></td>
+    <td>Perforation section active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Perforation section active</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>Die</td>
+    <td><a href="00-cross-d.html#Die"><small>X</small></a></td>
+    <td>Die section active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Die section active</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>Pocket</td>
+    <td><a href="00-cross-p.html#Pocket"><small>X</small></a></td>
+    <td>Pocket check active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pocket check active</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>Tape</td>
+    <td><a href="00-cross-t.html#Tape"><small>X</small></a></td>
+    <td>Tape check active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Tape check active</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>RedStripe</td>
+    <td><a href="00-cross-r.html#RedStripe"><small>X</small></a></td>
+    <td>End red stripe check active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: End red stripe check active</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>FinishRoll</td>
+    <td><a href="00-cross-f.html#FinishRoll"><small>X</small></a></td>
+    <td>Incl. roll in finish drop down</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include roll in finish drop down</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>RollOD</td>
+    <td><a href="00-cross-r.html#RollOD"><small>X</small></a></td>
+    <td>Default fin roll outside diam</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default finished roll outside diameter</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>FinishFan</td>
+    <td><a href="00-cross-f.html#FinishFan"><small>X</small></a></td>
+    <td>Incl. fanfold in fin drop down</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include fanfold in finish drop down</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>FinishForm</td>
+    <td><a href="00-cross-f.html#FinishForm"><small>X</small></a></td>
+    <td>Incl.form set in fin drop down</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include form set in finish drop down</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>FinishPad</td>
+    <td><a href="00-cross-f.html#FinishPad"><small>X</small></a></td>
+    <td>Incl. pad in finish drop down</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include pad in finish drop down</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>FinishBook</td>
+    <td><a href="00-cross-f.html#FinishBook"><small>X</small></a></td>
+    <td>Incl. book in finish drop down</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include book in finish drop down</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>NextStdPaperRec</td>
+    <td><a href="00-cross-n.html#NextStdPaperRec"><small>X</small></a></td>
+    <td>Next Std Paper Unique No.</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Next Standard Paper Unique Record number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>MaxParts</td>
+    <td><a href="00-cross-m.html#MaxParts"><small>X</small></a></td>
+    <td>Max number of parts for style</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Maximum number of parts for style</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>StubNoHoles</td>
+    <td><a href="00-cross-s.html#StubNoHoles"><small>X</small></a></td>
+    <td>Addit'l web width if no holes</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Additional web width if no holes allowed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>MinorProductGroup</td>
+    <td><a href="00-cross-m.html#MinorProductGroup"><small>X</small></a></td>
+    <td>Minor product group</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Minor Product Group":T99<br>D: Minor Product Group</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>Style</td>
+    <td>P U     </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>BFStyle (+)</td>
+    <td>character</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 11-4-2016 13:05</small></i></td></tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,157 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<link rel="stylesheet" type="text/css" href="visio.css"/>
+<title>
+Radius 16.1
+</title>
+<script type="text/javascript" language="javascript">
+function UpdateTooltip(){};
+function OnShapeClick(){};
+</script>
+
+<script src="jpg_1.js" type="text/javascript" language="javascript"></script>
+<script type="text/javascript" language="javascript">
+	if( (parent.isSVG) || 
+		(parent.isVML && parent.vmlSupported) || 
+		(parent.isXAML && parent.isUpLevel)) 
+	{
+		location.replace(parent.g_FileList[parent.g_CurPageIndex].PriImage);
+	}
+</script>
+
+
+<script type="text/javascript" language="javascript">
+var pageID = 19;
+var isUpLevel = parent.isUpLevel;
+var OnShapeClick = null;
+if (!parent.isMac)
+{
+	OnShapeClick = parent.OnShapeClick;
+}
+
+var OnShapeKey = parent.OnShapeKey;
+var UpdateTooltip = parent.UpdateTooltip;
+var clickMenu = parent.clickMenu;
+var toggleMenuDiv = parent.toggleMenuDiv;
+var toggleMenuLink = parent.toggleMenuLink;
+var GoToPage = parent.GoToPage;
+
+
+if (parent.isUpLevel)
+{
+
+	if (parent.g_FirstPageToLoad != null && parent.g_FirstPageToLoad.length > 0)
+	{
+		if (parent.g_FileList[parent.g_CurPageIndex].PageID != pageID)
+		{
+			var fileEntry = parent.g_FileList[parent.g_CurPageIndex];
+			var fileToLoad = fileToLoad = fileEntry.PriImage;
+			if (fileEntry.SecImage.length > 0)
+			{
+				fileToLoad = fileEntry.SecImage;
+			}
+
+			location.replace(fileToLoad);
+		}
+
+		parent.g_FirstPageToLoad = null;
+	}
+
+
+	var viewMgr = new parent.CViewMgr();
+	parent.viewMgr = viewMgr;
+
+	viewMgr.SupportsDetails = true;
+	viewMgr.SupportsSearch = true;
+
+	viewMgr.put_Location = ViewMgrSetRasterLocation;
+	viewMgr.visBBoxLeft = 0.388492;
+	viewMgr.visBBoxRight = 6.851382;
+	viewMgr.visBBoxBottom = 4.100242;
+	viewMgr.visBBoxTop = 11.028830;
+	viewMgr.highlightDiv = null;
+}
+
+function load ()
+{
+	if(isUpLevel)
+	{
+		arrowdiv.innerHTML = '<img id="arrowgif" alt="Shows the location of the selected shape" src="arrow.gif"/>';
+
+		var pageIndex = parent.PageIndexFromID (pageID);
+		parent.CurPageUpdate (pageIndex);
+	}
+}
+
+function unload()
+{
+	if(isUpLevel)
+	{
+		viewMgr = null;
+		parent.viewMgr = null;
+	}
+}
+
+window.onload = load;
+window.onunload = unload;
+document.onclick = clickMenu;
+
+</script>
+<style type="text/css"> 
+body {
+	background:url(foo) fixed;
+	padding: 10px;
+}
+div.banner {
+	position: fixed;
+	_position: absolute;
+	top: 0;
+	left: 0;
+	_top: expression(eval(document.body.scrollTop));
+	_left: expression(eval(document.body.scrollLeft));
+	width: 100%;
+	_width: expression(eval(document.body.clientWidth));
+	margin: 0;
+	padding: 3px;
+	padding-left: 6px;
+	background:lime;
+	background-color: #FFFFC6;
+	font: 11px tahoma,arial,serif;
+	border-bottom: 2px ridge #FFFFC6;
+}
+</style>
+</head>
+
+<body class="pageView" bgcolor="#FFFFFF" style="margin: 0px">
+
+
+
+<div id="arrowdiv" style="position:absolute;top:0;left:0;visibility:hidden;z-index:5">
+</div>
+
+<div id="menu1" onclick="clickMenu()" class="hlMenu">
+</div>
+<DIV id="RasterDiv" style="margin:10px">
+
+<center>
+  <IMG id="ConvertedImage" SRC="jpg_18.jpg" ALT="Styles – Business Forms" name=RasterImage BORDER="0" USEMAP="#visImageMap">
+</center>
+
+<MAP NAME="visImageMap">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/pestbsfrmpcd.html" target="_blank" COORDS="506,558,506,665,514,665,514,558,506,558" onmouseover="UpdateTooltip(this,19,15,event)" onfocus="UpdateTooltip(this,19,15,event)" onclick="return OnShapeClick(19,15,event);" onkeyup="OnShapeKey(19,15,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/pestbsfrmpcd.html" target="_blank" COORDS="620,558,620,532,458,532,458,558,458,665,620,665,620,558" onmouseover="UpdateTooltip(this,19,15,event)" onfocus="UpdateTooltip(this,19,15,event)" onclick="return OnShapeClick(19,15,event);" onkeyup="OnShapeKey(19,15,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/pestbsfrmphd.html" target="_blank" COORDS="393,333,393,456,401,456,401,333,393,333" onmouseover="UpdateTooltip(this,19,11,event)" onfocus="UpdateTooltip(this,19,11,event)" onclick="return OnShapeClick(19,11,event);" onkeyup="OnShapeKey(19,11,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/pestbsfrmphd.html" target="_blank" COORDS="508,333,508,307,332,307,332,333,332,456,508,456,508,333" onmouseover="UpdateTooltip(this,19,11,event)" onfocus="UpdateTooltip(this,19,11,event)" onclick="return OnShapeClick(19,11,event);" onkeyup="OnShapeKey(19,11,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/pestbsfrmspt.html" target="_blank" COORDS="280,172,280,231,288,231,288,172,280,172" onmouseover="UpdateTooltip(this,19,7,event)" onfocus="UpdateTooltip(this,19,7,event)" onclick="return OnShapeClick(19,7,event);" onkeyup="OnShapeKey(19,7,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/pestbsfrmspt.html" target="_blank" COORDS="356,172,356,146,231,146,231,172,231,231,356,231,356,172" onmouseover="UpdateTooltip(this,19,7,event)" onfocus="UpdateTooltip(this,19,7,event)" onclick="return OnShapeClick(19,7,event);" onkeyup="OnShapeKey(19,7,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/pestbsfrmstl.html" target="_blank" COORDS="177,27,177,70,185,70,185,27,177,27" onmouseover="UpdateTooltip(this,19,4,event)" onfocus="UpdateTooltip(this,19,4,event)" onclick="return OnShapeClick(19,4,event);" onkeyup="OnShapeKey(19,4,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/pestbsfrmstl.html" target="_blank" COORDS="236,27,236,1,152,1,152,27,152,70,236,70,236,27" onmouseover="UpdateTooltip(this,19,4,event)" onfocus="UpdateTooltip(this,19,4,event)" onclick="return OnShapeClick(19,4,event);" onkeyup="OnShapeKey(19,4,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/pestbsfrmpar.html" target="_blank" COORDS="26,27,26,54,34,54,34,27,26,27" onmouseover="UpdateTooltip(this,19,1,event)" onfocus="UpdateTooltip(this,19,1,event)" onclick="return OnShapeClick(19,1,event);" onkeyup="OnShapeKey(19,1,event);">
+  <AREA shape="POLYGON" tabindex="1" ALT="" origTitle="" TITLE="" HREF="../vision/pestbsfrmpar.html" target="_blank" COORDS="101,27,101,1,1,1,1,27,1,54,101,54,101,27" onmouseover="UpdateTooltip(this,19,1,event)" onfocus="UpdateTooltip(this,19,1,event)" onclick="return OnShapeClick(19,1,event);" onkeyup="OnShapeKey(19,1,event);">
+</MAP>
+
+
+</DIV>
+</body>
+</html>

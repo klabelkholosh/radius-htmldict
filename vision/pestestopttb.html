@@ -1,0 +1,3304 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.estoptions</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="pestestvnarr.html">estnarr</a></td>
+    <td class="navbar" style="width:20%;">  <a href="pestestpchhd.html">estpouch-handles</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.estoptions</h1>
+<p>Estimate options table</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Estimating</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> pestestopttb      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> estoptions      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>1240</td>
+    <td>AutoCalcRePrice</td>
+    <td><a href="00-cross-a.html#AutoCalcRePrice"><small>X</small></a></td>
+    <td>Auto re-price on estimate calculation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Re-apply the current estimate price settings when the estimate is calculated":T99<br>D: Auto re-price this estimate when calculated, will re-apply the current estimate price settings
+0 = No
+1 = Auto re-price when estimate is calculated</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1390</td>
+    <td>AutoPricingLevel</td>
+    <td><a href="00-cross-a.html#AutoPricingLevel"><small>X</small></a></td>
+    <td>Automatic pricing level</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Default
+1 = Version
+2 = Profile/Set
+3 = Set-up/Run Costs
+4 = Item</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1150</td>
+    <td>BatchingTolerance</td>
+    <td><a href="00-cross-b.html#BatchingTolerance"><small>X</small></a></td>
+    <td>Batching tolerance</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Batching Tolerance %":T99<br>D: Percentage Tolerance Allowed for batching of similar items on a print change.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1110</td>
+    <td>DefSheetsPerPallet</td>
+    <td><a href="00-cross-d.html#DefSheetsPerPallet"><small>X</small></a></td>
+    <td>Sheets/Pallet</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default number of sheets per pallet</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>estop-app-master</td>
+    <td><a href="00-cross-e.html#estop-app-master"><small>X</small></a></td>
+    <td>Approval req'd of master est</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Approval required of master estimate yes/no</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>estop-auto-calc</td>
+    <td><a href="00-cross-e.html#estop-auto-calc"><small>X</small></a></td>
+    <td>Auto Calc</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Automatic calculation</td>
+  </tr>
+  <tr class="oddrow">
+    <td>510</td>
+    <td>estop-blue-pencil-cpl</td>
+    <td><a href="00-cross-e.html#estop-blue-pencil-cpl"><small>X</small></a></td>
+    <td>Blue pencil cpl</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>80</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Blue pencil narrative maximum number of characters per line</td>
+  </tr>
+  <tr class="evenrow">
+    <td>450</td>
+    <td>estop-blue-pencil-narr</td>
+    <td><a href="00-cross-e.html#estop-blue-pencil-narr"><small>X</small></a></td>
+    <td>Narrative options</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Narrative options. 1=component, 2=version - std text, 3=none</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>estop-calc-type</td>
+    <td><a href="00-cross-e.html#estop-calc-type"><small>X</small></a></td>
+    <td>Calc type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Calculation type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>estop-coating-calc</td>
+    <td><a href="00-cross-e.html#estop-coating-calc"><small>X</small></a></td>
+    <td>Method of calc'ing cover area</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Method of calc'ing cover area. 0=substrate, 1=profile, 2=item</td>
+  </tr>
+  <tr class="oddrow">
+    <td>440</td>
+    <td>estop-cost-summary</td>
+    <td><a href="00-cross-e.html#estop-cost-summary"><small>X</small></a></td>
+    <td>Display summary sub-totals</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Display summary sub-totals:0=None,1=Materials+Labour,3=All 4</td>
+  </tr>
+  <tr class="evenrow">
+    <td>640</td>
+    <td>estop-cutter-search-limit</td>
+    <td><a href="00-cross-e.html#estop-cutter-search-limit"><small>X</small></a></td>
+    <td>Cutter search limit</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cutter search limit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>680</td>
+    <td>estop-cutter-search-limit-number</td>
+    <td><a href="00-cross-e.html#estop-cutter-search-limit-number"><small>X</small></a></td>
+    <td>Cutter search limit number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cutter search limit number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1100</td>
+    <td>estop-del-prod-job</td>
+    <td><a href="00-cross-e.html#estop-del-prod-job"><small>X</small></a></td>
+    <td>Allow deletion of estimate</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow deletion of estimate if used to create production job 0=No, 1=Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>estop-dual-rate-price</td>
+    <td><a href="00-cross-e.html#estop-dual-rate-price"><small>X</small></a></td>
+    <td>Dual rate pricing</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Enable/disable dual rate pricing</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>estop-est-label</td>
+    <td><a href="00-cross-e.html#estop-est-label"><small>X</small></a></td>
+    <td>Estimate type label</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate type label</td>
+  </tr>
+  <tr class="oddrow">
+    <td>800</td>
+    <td>estop-est-new-status</td>
+    <td><a href="00-cross-e.html#estop-est-new-status"><small>X</small></a></td>
+    <td>New estimate status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: New estimate status</td>
+  </tr>
+  <tr class="evenrow">
+    <td>820</td>
+    <td>estop-est-order-status</td>
+    <td><a href="00-cross-e.html#estop-est-order-status"><small>X</small></a></td>
+    <td>Estimate order received status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate order received status</td>
+  </tr>
+  <tr class="oddrow">
+    <td>320</td>
+    <td>estop-est-prefix</td>
+    <td><a href="00-cross-e.html#estop-est-prefix"><small>X</small></a></td>
+    <td>Prefix for estimate number</td>
+    <td>character</td>
+    <td>x(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Prefix for estimate number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>810</td>
+    <td>estop-est-quote-status</td>
+    <td><a href="00-cross-e.html#estop-est-quote-status"><small>X</small></a></td>
+    <td>Estimate quote sent status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate quote sent status</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>estop-est-search</td>
+    <td><a href="00-cross-e.html#estop-est-search"><small>X</small></a></td>
+    <td>Estimate search window</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate search window</td>
+  </tr>
+  <tr class="evenrow">
+    <td>620</td>
+    <td>estop-est-search-limit</td>
+    <td><a href="00-cross-e.html#estop-est-search-limit"><small>X</small></a></td>
+    <td>Estimate search limit</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate search limit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>660</td>
+    <td>estop-est-search-limit-number</td>
+    <td><a href="00-cross-e.html#estop-est-search-limit-number"><small>X</small></a></td>
+    <td>Estimate search limit number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate search limit number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>700</td>
+    <td>estop-est-status-desc-0</td>
+    <td><a href="00-cross-e.html#estop-est-status-desc-0"><small>X</small></a></td>
+    <td>Estimate status 0 description</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate status 0 description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>710</td>
+    <td>estop-est-status-desc-1</td>
+    <td><a href="00-cross-e.html#estop-est-status-desc-1"><small>X</small></a></td>
+    <td>Estimate status 1 description</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate status 1 description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>720</td>
+    <td>estop-est-status-desc-2</td>
+    <td><a href="00-cross-e.html#estop-est-status-desc-2"><small>X</small></a></td>
+    <td>Estimate status 2 description</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate status 2 description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>730</td>
+    <td>estop-est-status-desc-3</td>
+    <td><a href="00-cross-e.html#estop-est-status-desc-3"><small>X</small></a></td>
+    <td>Estimate status 3 description</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate status 3 description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>740</td>
+    <td>estop-est-status-desc-4</td>
+    <td><a href="00-cross-e.html#estop-est-status-desc-4"><small>X</small></a></td>
+    <td>Estimate status 4 description</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate status 4 description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>750</td>
+    <td>estop-est-status-desc-5</td>
+    <td><a href="00-cross-e.html#estop-est-status-desc-5"><small>X</small></a></td>
+    <td>Estimate status 5 description</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate status 5 description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>760</td>
+    <td>estop-est-status-desc-6</td>
+    <td><a href="00-cross-e.html#estop-est-status-desc-6"><small>X</small></a></td>
+    <td>Estimate status 6 description</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate status 6 description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>770</td>
+    <td>estop-est-status-desc-7</td>
+    <td><a href="00-cross-e.html#estop-est-status-desc-7"><small>X</small></a></td>
+    <td>Estimate status 7 description</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate status 7 description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>780</td>
+    <td>estop-est-status-desc-8</td>
+    <td><a href="00-cross-e.html#estop-est-status-desc-8"><small>X</small></a></td>
+    <td>Estimate status 8 description</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate status 8 description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>790</td>
+    <td>estop-est-status-desc-9</td>
+    <td><a href="00-cross-e.html#estop-est-status-desc-9"><small>X</small></a></td>
+    <td>Estimate status 9 description</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate status 9 description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>estop-esth-code1-label</td>
+    <td><a href="00-cross-e.html#estop-esth-code1-label"><small>X</small></a></td>
+    <td>Label for est hd srch filter 1</td>
+    <td>character</td>
+    <td>x(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: User label for estimate header search filter code 1</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>estop-esth-code1-size</td>
+    <td><a href="00-cross-e.html#estop-esth-code1-size"><small>X</small></a></td>
+    <td>Size for est hd srch filter 1</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Entry size for estimate header search filter code 1</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>estop-esth-code2-label</td>
+    <td><a href="00-cross-e.html#estop-esth-code2-label"><small>X</small></a></td>
+    <td>Label for est hd srch filter 2</td>
+    <td>character</td>
+    <td>x(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: User label for estimate header search filter code 2</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>estop-esth-code2-size</td>
+    <td><a href="00-cross-e.html#estop-esth-code2-size"><small>X</small></a></td>
+    <td>Size for est hd srch filter 2</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Entry size for estimate header search filter code 2</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>estop-esth-code3-label</td>
+    <td><a href="00-cross-e.html#estop-esth-code3-label"><small>X</small></a></td>
+    <td>Label for est hd srch filter 2</td>
+    <td>character</td>
+    <td>x(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: User label for estimate header search filter code 3</td>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>estop-esth-code3-size</td>
+    <td><a href="00-cross-e.html#estop-esth-code3-size"><small>X</small></a></td>
+    <td>Size for est hd srch filter 2</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Entry size for estimate header search filter code 3</td>
+  </tr>
+  <tr class="evenrow">
+    <td>560</td>
+    <td>estop-estimate-change-details</td>
+    <td><a href="00-cross-e.html#estop-estimate-change-details"><small>X</small></a></td>
+    <td>Estimate change details</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate change details (Yes/No)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>840</td>
+    <td>estop-estimate-numbering-method</td>
+    <td><a href="00-cross-e.html#estop-estimate-numbering-method"><small>X</small></a></td>
+    <td>Estimate numbering method</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=Manual, 1=Standard auto, 2=Manual/auto, 3=Prefix +9 and +5/V</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1260</td>
+    <td>estop-expiration-days</td>
+    <td><a href="00-cross-e.html#estop-expiration-days"><small>X</small></a></td>
+    <td>Default days to expiration</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default number of days to estimate expiration</td>
+  </tr>
+  <tr class="oddrow">
+    <td>930</td>
+    <td>estop-fixed-cost-analysis</td>
+    <td><a href="00-cross-e.html#estop-fixed-cost-analysis"><small>X</small></a></td>
+    <td>Fixed cost analysis</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cost group pricing fixed cost analysis label code":T99<br>D: Cost group pricing fixed cost analysis label code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1010</td>
+    <td>estop-freight-cost-group</td>
+    <td><a href="00-cross-e.html#estop-freight-cost-group"><small>X</small></a></td>
+    <td>Freight cost group</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default cost group for freight":T99<br>D: Default cost group for freight</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1020</td>
+    <td>estop-freight-cost-group-line</td>
+    <td><a href="00-cross-e.html#estop-freight-cost-group-line"><small>X</small></a></td>
+    <td>Freight cost group line</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default cost group line for freight":T99<br>D: Default cost group line for freight</td>
+  </tr>
+  <tr class="evenrow">
+    <td>860</td>
+    <td>estop-increment-estimate-number</td>
+    <td><a href="00-cross-e.html#estop-increment-estimate-number"><small>X</small></a></td>
+    <td>Increment estimate number by</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Increment next estimate number by</td>
+  </tr>
+  <tr class="oddrow">
+    <td>420</td>
+    <td>estop-init-item-seq</td>
+    <td><a href="00-cross-e.html#estop-init-item-seq"><small>X</small></a></td>
+    <td>?</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Initial item sequence</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>estop-ink-alloc</td>
+    <td><a href="00-cross-e.html#estop-ink-alloc"><small>X</small></a></td>
+    <td>Allocate inks from item</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allocate inks from item 0 = no, 1 = yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>estop-invoice-customer</td>
+    <td><a href="00-cross-e.html#estop-invoice-customer"><small>X</small></a></td>
+    <td>Dual rate pricing</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Enable/disable if an invoice customer can be used in estimating</td>
+  </tr>
+  <tr class="evenrow">
+    <td>890</td>
+    <td>estop-item-search</td>
+    <td><a href="00-cross-e.html#estop-item-search"><small>X</small></a></td>
+    <td>Item search</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 1=Code, 2=Description, 3=Reference, 4=All three</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1060</td>
+    <td>estop-item-seq</td>
+    <td><a href="00-cross-e.html#estop-item-seq"><small>X</small></a></td>
+    <td>Profile Item sequence</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sequence of items attached to profile
+1 = Item code sequence
+2 = Customer item reference sequence</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1030</td>
+    <td>estop-labour-cost-analysis</td>
+    <td><a href="00-cross-e.html#estop-labour-cost-analysis"><small>X</small></a></td>
+    <td>Labour sub-cost code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cost group pricing labour sub cost label code":T99<br>D: Cost group pricing labour sub cost code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>590</td>
+    <td>estop-load-current-mat-prices</td>
+    <td><a href="00-cross-e.html#estop-load-current-mat-prices"><small>X</small></a></td>
+    <td>Load current material prices</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Only load current material effective date prices,0=No,1=Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>580</td>
+    <td>estop-load-local-standards</td>
+    <td><a href="00-cross-e.html#estop-load-local-standards"><small>X</small></a></td>
+    <td>Load local standards</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Load standards from local database,0=No,1=Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>520</td>
+    <td>estop-mandy-anal-codes</td>
+    <td><a href="00-cross-e.html#estop-mandy-anal-codes"><small>X</small></a></td>
+    <td>Mand Anal Codes</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Mandatory Analysis codes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>estop-master-est</td>
+    <td><a href="00-cross-e.html#estop-master-est"><small>X</small></a></td>
+    <td>Master estimates in use</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Master estimate in use yes/no</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>estop-master-label</td>
+    <td><a href="00-cross-e.html#estop-master-label"><small>X</small></a></td>
+    <td>Master estimate type label</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Master estimate type label</td>
+  </tr>
+  <tr class="evenrow">
+    <td>310</td>
+    <td>estop-master-prefix</td>
+    <td><a href="00-cross-e.html#estop-master-prefix"><small>X</small></a></td>
+    <td>Prefix for master est number</td>
+    <td>character</td>
+    <td>x(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Prefix for master estimate number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>estop-master-status</td>
+    <td><a href="00-cross-e.html#estop-master-status"><small>X</small></a></td>
+    <td>Master status</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Master status</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>estop-mat-code-search</td>
+    <td><a href="00-cross-e.html#estop-mat-code-search"><small>X</small></a></td>
+    <td>Use codes</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Use codes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>910</td>
+    <td>estop-material-markup</td>
+    <td><a href="00-cross-e.html#estop-material-markup"><small>X</small></a></td>
+    <td>Material cost markup</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Material cost markup":T99<br>D: Material cost markup - 0 = No , 1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1090</td>
+    <td>estop-mi-auto-next-number</td>
+    <td><a href="00-cross-e.html#estop-mi-auto-next-number"><small>X</small></a></td>
+    <td>Master item auto numbering next number</td>
+    <td>integer</td>
+    <td>99999</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Master item auto numbering next number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1070</td>
+    <td>estop-mi-auto-number</td>
+    <td><a href="00-cross-e.html#estop-mi-auto-number"><small>X</small></a></td>
+    <td>Master item auto numbering</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Master item auto numbering 0=Off, 1=On</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1080</td>
+    <td>estop-mi-auto-prefix</td>
+    <td><a href="00-cross-e.html#estop-mi-auto-prefix"><small>X</small></a></td>
+    <td>Master item auto numbering prefix</td>
+    <td>character</td>
+    <td>X</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Master item auto numbering prefix</td>
+  </tr>
+  <tr class="oddrow">
+    <td>630</td>
+    <td>estop-mi-search-limit</td>
+    <td><a href="00-cross-e.html#estop-mi-search-limit"><small>X</small></a></td>
+    <td>Master item search limit</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Master item search limit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>670</td>
+    <td>estop-mi-search-limit-number</td>
+    <td><a href="00-cross-e.html#estop-mi-search-limit-number"><small>X</small></a></td>
+    <td>Master item search limit no.</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Master item search limit number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>estop-min-mat-charge</td>
+    <td><a href="00-cross-e.html#estop-min-mat-charge"><small>X</small></a></td>
+    <td>Minimum material charge</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Minimum material charge - 0=No,1=Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>estop-multi-rate-report</td>
+    <td><a href="00-cross-e.html#estop-multi-rate-report"><small>X</small></a></td>
+    <td>Multi-rate estimate report</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print multiple price rates on the estimate report</td>
+  </tr>
+  <tr class="oddrow">
+    <td>850</td>
+    <td>estop-next-estimate-number</td>
+    <td><a href="00-cross-e.html#estop-next-estimate-number"><small>X</small></a></td>
+    <td>Next estimate number</td>
+    <td>integer</td>
+    <td>999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Next estimate number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>490</td>
+    <td>estop-next-stdtext-no</td>
+    <td><a href="00-cross-e.html#estop-next-stdtext-no"><small>X</small></a></td>
+    <td>Next standard text no.</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Next standard text number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>estop-order-charge</td>
+    <td><a href="00-cross-e.html#estop-order-charge"><small>X</small></a></td>
+    <td>Order charge apply</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Apply order charge</td>
+  </tr>
+  <tr class="evenrow">
+    <td>950</td>
+    <td>estop-outwork-cost-group</td>
+    <td><a href="00-cross-e.html#estop-outwork-cost-group"><small>X</small></a></td>
+    <td>Outsource cost group</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default cost group for outwork":T99<br>D: Default cost group for outsource</td>
+  </tr>
+  <tr class="oddrow">
+    <td>960</td>
+    <td>estop-outwork-cost-group-line</td>
+    <td><a href="00-cross-e.html#estop-outwork-cost-group-line"><small>X</small></a></td>
+    <td>Outsource  cost group line</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default cost group line for outwork":T99<br>D: Default cost group line for outsource</td>
+  </tr>
+  <tr class="evenrow">
+    <td>500</td>
+    <td>estop-p5-next-number</td>
+    <td><a href="00-cross-e.html#estop-p5-next-number"><small>X</small></a></td>
+    <td>Prefix +5/Ver next number</td>
+    <td>integer</td>
+    <td>99999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Prefix +5/Ver next number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>400</td>
+    <td>estop-p9-next-number</td>
+    <td><a href="00-cross-e.html#estop-p9-next-number"><small>X</small></a></td>
+    <td>Prefix +9 next number</td>
+    <td>integer</td>
+    <td>999999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Prefix +9 next number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>470</td>
+    <td>estop-packing-narr</td>
+    <td><a href="00-cross-e.html#estop-packing-narr"><small>X</small></a></td>
+    <td>Work centre narrative</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Work centre narrative. 1=none, 2=Standard text</td>
+  </tr>
+  <tr class="oddrow">
+    <td>600</td>
+    <td>estop-paper-size</td>
+    <td><a href="00-cross-e.html#estop-paper-size"><small>X</small></a></td>
+    <td>Paper size</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Paper size,0=Not set,1=A4,2=Letter</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>estop-pe-autotitle</td>
+    <td><a href="00-cross-e.html#estop-pe-autotitle"><small>X</small></a></td>
+    <td>Auto create prod est title</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Automatically create the production estimate title yes/no</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>estop-pe-title</td>
+    <td><a href="00-cross-e.html#estop-pe-title"><small>X</small></a></td>
+    <td>Sys code for title gen methods</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: System codes for different methods of generating title. 0 = none</td>
+  </tr>
+  <tr class="evenrow">
+    <td>540</td>
+    <td>estop-pm-next-number</td>
+    <td><a href="00-cross-e.html#estop-pm-next-number"><small>X</small></a></td>
+    <td>Next proof method number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>101</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Next proof method number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>estop-prepress-total</td>
+    <td><a href="00-cross-e.html#estop-prepress-total"><small>X</small></a></td>
+    <td>Total</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pre press total only</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>estop-prepress-version</td>
+    <td><a href="00-cross-e.html#estop-prepress-version"><small>X</small></a></td>
+    <td>Prepress</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pre press version control</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>estop-price-narr</td>
+    <td><a href="00-cross-e.html#estop-price-narr"><small>X</small></a></td>
+    <td>Pricing narrative</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pricing narrative:0=None,1=Estimate,2=Version</td>
+  </tr>
+  <tr class="evenrow">
+    <td>920</td>
+    <td>estop-pricing-method</td>
+    <td><a href="00-cross-e.html#estop-pricing-method"><small>X</small></a></td>
+    <td>Pricing method</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i> <i>lip</i>
+"Standard":T99, 0,
+"Cost Group":T99, 1<br>D: Pricing method - 0 = Standard , 1 = Cost Group</td>
+  </tr>
+  <tr class="oddrow">
+    <td>870</td>
+    <td>estop-prod-estimate-version</td>
+    <td><a href="00-cross-e.html#estop-prod-estimate-version"><small>X</small></a></td>
+    <td>Production est. start version</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Start production estimate version number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>390</td>
+    <td>estop-prod-label</td>
+    <td><a href="00-cross-e.html#estop-prod-label"><small>X</small></a></td>
+    <td>Production est type label</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Production estimate type label</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>estop-prod-prefix</td>
+    <td><a href="00-cross-e.html#estop-prod-prefix"><small>X</small></a></td>
+    <td>Prefix for prod'n est number</td>
+    <td>character</td>
+    <td>x(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Prefix for production estimate number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>estop-production-only</td>
+    <td><a href="00-cross-e.html#estop-production-only"><small>X</small></a></td>
+    <td>Production only</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sets the estimate to production type automatically</td>
+  </tr>
+  <tr class="oddrow">
+    <td>880</td>
+    <td>estop-prospective-customer</td>
+    <td><a href="00-cross-e.html#estop-prospective-customer"><small>X</small></a></td>
+    <td>Prospective customers</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Prospective customers allowed.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>estop-rate-1</td>
+    <td><a href="00-cross-e.html#estop-rate-1"><small>X</small></a></td>
+    <td>Alternate rate 1</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Alternate rate 1 indicator</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>estop-rate-2</td>
+    <td><a href="00-cross-e.html#estop-rate-2"><small>X</small></a></td>
+    <td>Alternate rate 2</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Alternate rate 2 indicator</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>estop-rate-3</td>
+    <td><a href="00-cross-e.html#estop-rate-3"><small>X</small></a></td>
+    <td>Alternate rate 3</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Alternate rate 3 indicator</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>estop-rate-4</td>
+    <td><a href="00-cross-e.html#estop-rate-4"><small>X</small></a></td>
+    <td>Alternate rate 4</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Alternate rate 4 indicator</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>estop-rate-5</td>
+    <td><a href="00-cross-e.html#estop-rate-5"><small>X</small></a></td>
+    <td>Alternate rate 5</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Alternate rate 5 indicator</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>estop-rate-multi</td>
+    <td><a href="00-cross-e.html#estop-rate-multi"><small>X</small></a></td>
+    <td>Multi rate enabl/disable</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow multiple rates</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>estop-rate-price</td>
+    <td><a href="00-cross-e.html#estop-rate-price"><small>X</small></a></td>
+    <td>Price rate indicator</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Price rate indicator</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>estop-rate-price-2</td>
+    <td><a href="00-cross-e.html#estop-rate-price-2"><small>X</small></a></td>
+    <td>Dual price rate</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Rate used in dual rate pricing = mfg</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>estop-remove-run-waste</td>
+    <td><a href="00-cross-e.html#estop-remove-run-waste"><small>X</small></a></td>
+    <td>Remove run waste</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>1040</td>
+    <td>estop-report-cut-off</td>
+    <td><a href="00-cross-e.html#estop-report-cut-off"><small>X</small></a></td>
+    <td>Cut-off</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Display cut-off on estimate report</td>
+  </tr>
+  <tr class="evenrow">
+    <td>570</td>
+    <td>estop-reset-effective-dates</td>
+    <td><a href="00-cross-e.html#estop-reset-effective-dates"><small>X</small></a></td>
+    <td>Reset effective dates</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=Reset to todays date,1=Retain,2=Ask</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1050</td>
+    <td>estop-sales-person-type</td>
+    <td><a href="00-cross-e.html#estop-sales-person-type"><small>X</small></a></td>
+    <td>Sales person type</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Analysis type used for sales person</td>
+  </tr>
+  <tr class="evenrow">
+    <td>550</td>
+    <td>estop-scan-next-number</td>
+    <td><a href="00-cross-e.html#estop-scan-next-number"><small>X</small></a></td>
+    <td>Next scan type number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Next scan type number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1230</td>
+    <td>estop-srch-incl-archived</td>
+    <td><a href="00-cross-e.html#estop-srch-incl-archived"><small>X</small></a></td>
+    <td>Archived</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include archived estimates in search results</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1210</td>
+    <td>estop-srch-incl-priced</td>
+    <td><a href="00-cross-e.html#estop-srch-incl-priced"><small>X</small></a></td>
+    <td>Priced</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include priced estimates in search results</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1200</td>
+    <td>estop-srch-incl-streamlined</td>
+    <td><a href="00-cross-e.html#estop-srch-incl-streamlined"><small>X</small></a></td>
+    <td>Streamlined</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include streamlined estimates in search results</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1220</td>
+    <td>estop-srch-incl-unpriced</td>
+    <td><a href="00-cross-e.html#estop-srch-incl-unpriced"><small>X</small></a></td>
+    <td>Unpriced</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include unpriced estimates in search results</td>
+  </tr>
+  <tr class="oddrow">
+    <td>830</td>
+    <td>estop-standard-cost-rate</td>
+    <td><a href="00-cross-e.html#estop-standard-cost-rate"><small>X</small></a></td>
+    <td>Standard cost rate</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Standard cost rate</td>
+  </tr>
+  <tr class="evenrow">
+    <td>990</td>
+    <td>estop-substrate-cost-group</td>
+    <td><a href="00-cross-e.html#estop-substrate-cost-group"><small>X</small></a></td>
+    <td>Substrate cost group</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default cost group for substrate":T99<br>D: Default cost group for substrate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1000</td>
+    <td>estop-substrate-cost-group-line</td>
+    <td><a href="00-cross-e.html#estop-substrate-cost-group-line"><small>X</small></a></td>
+    <td>Substrate cost group line</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default cost group line for substrate":T99<br>D: Default cost group line for substrate</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>estop-summary</td>
+    <td><a href="00-cross-e.html#estop-summary"><small>X</small></a></td>
+    <td>Summary</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Summary detail</td>
+  </tr>
+  <tr class="oddrow">
+    <td>970</td>
+    <td>estop-sundry-cost-group</td>
+    <td><a href="00-cross-e.html#estop-sundry-cost-group"><small>X</small></a></td>
+    <td>Sundry cost group</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default cost group for sundries":T99<br>D: Default cost group for sundries</td>
+  </tr>
+  <tr class="evenrow">
+    <td>980</td>
+    <td>estop-sundry-cost-group-line</td>
+    <td><a href="00-cross-e.html#estop-sundry-cost-group-line"><small>X</small></a></td>
+    <td>Sundry cost group line</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default cost group line for sundries":T99<br>D: Default cost group line for sundries</td>
+  </tr>
+  <tr class="oddrow">
+    <td>940</td>
+    <td>estop-variable-cost-analysis</td>
+    <td><a href="00-cross-e.html#estop-variable-cost-analysis"><small>X</small></a></td>
+    <td>Variable cost analysis</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cost group pricing variable cost analysis label code":T99<br>D: Cost group pricing variable cost analysis label code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>900</td>
+    <td>estop-wages-cost-rate</td>
+    <td><a href="00-cross-e.html#estop-wages-cost-rate"><small>X</small></a></td>
+    <td>Wages cost rate</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Wages cost rate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>650</td>
+    <td>estop-wi-search-limit</td>
+    <td><a href="00-cross-e.html#estop-wi-search-limit"><small>X</small></a></td>
+    <td>Works instruction search limit</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Works instruction search limit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>690</td>
+    <td>estop-wi-search-limit-number</td>
+    <td><a href="00-cross-e.html#estop-wi-search-limit-number"><small>X</small></a></td>
+    <td>WI search limit number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: WI search limit number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>460</td>
+    <td>estop-work-centre-narr</td>
+    <td><a href="00-cross-e.html#estop-work-centre-narr"><small>X</small></a></td>
+    <td>Work centre narrative</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Work centre narrative. 1=200 characters, 2=Standard text, 3=none</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1270</td>
+    <td>ExpiryActionStatus0</td>
+    <td><a href="00-cross-e.html#ExpiryActionStatus0"><small>X</small></a></td>
+    <td>Expiry Action Status 0</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Expiration date calculation action to be taken when estimate changed to this status
+0 - Not used
+1 - Reset
+2 - Always calculate
+3 - Calculate if not set</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1280</td>
+    <td>ExpiryActionStatus1</td>
+    <td><a href="00-cross-e.html#ExpiryActionStatus1"><small>X</small></a></td>
+    <td>Expiry Action Status 1</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Expiration date calculation action to be taken when estimate changed to this status
+0 - Not used
+1 - Reset
+2 - Always calculate
+3 - Calculate if not set</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1290</td>
+    <td>ExpiryActionStatus2</td>
+    <td><a href="00-cross-e.html#ExpiryActionStatus2"><small>X</small></a></td>
+    <td>Expiry Action Status 2</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Expiration date calculation action to be taken when estimate changed to this status
+0 - Not used
+1 - Reset
+2 - Always calculate
+3 - Calculate if not set</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1300</td>
+    <td>ExpiryActionStatus3</td>
+    <td><a href="00-cross-e.html#ExpiryActionStatus3"><small>X</small></a></td>
+    <td>Expiry Action Status 3</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Expiration date calculation action to be taken when estimate changed to this status
+0 - Not used
+1 - Reset
+2 - Always calculate
+3 - Calculate if not set</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1310</td>
+    <td>ExpiryActionStatus4</td>
+    <td><a href="00-cross-e.html#ExpiryActionStatus4"><small>X</small></a></td>
+    <td>Expiry Action Status 4</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Expiration date calculation action to be taken when estimate changed to this status
+0 - Not used
+1 - Reset
+2 - Always calculate
+3 - Calculate if not set</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1320</td>
+    <td>ExpiryActionStatus5</td>
+    <td><a href="00-cross-e.html#ExpiryActionStatus5"><small>X</small></a></td>
+    <td>Expiry Action Status 5</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Expiration date calculation action to be taken when estimate changed to this status
+0 - Not used
+1 - Reset
+2 - Always calculate
+3 - Calculate if not set</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1330</td>
+    <td>ExpiryActionStatus6</td>
+    <td><a href="00-cross-e.html#ExpiryActionStatus6"><small>X</small></a></td>
+    <td>Expiry Action Status 6</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Expiration date calculation action to be taken when estimate changed to this status
+0 - Not used
+1 - Reset
+2 - Always calculate
+3 - Calculate if not set</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1340</td>
+    <td>ExpiryActionStatus7</td>
+    <td><a href="00-cross-e.html#ExpiryActionStatus7"><small>X</small></a></td>
+    <td>Expiry Action Status 7</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Expiration date calculation action to be taken when estimate changed to this status
+0 - Not used
+1 - Reset
+2 - Always calculate
+3 - Calculate if not set</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1350</td>
+    <td>ExpiryActionStatus8</td>
+    <td><a href="00-cross-e.html#ExpiryActionStatus8"><small>X</small></a></td>
+    <td>Expiry Action Status 8</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Expiration date calculation action to be taken when estimate changed to this status
+0 - Not used
+1 - Reset
+2 - Always calculate
+3 - Calculate if not set</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1360</td>
+    <td>ExpiryActionStatus9</td>
+    <td><a href="00-cross-e.html#ExpiryActionStatus9"><small>X</small></a></td>
+    <td>Expiry Action Status 9</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Expiration date calculation action to be taken when estimate changed to this status
+0 - Not used
+1 - Reset
+2 - Always calculate
+3 - Calculate if not set</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1250</td>
+    <td>ExpiryDatesInUse</td>
+    <td><a href="00-cross-e.html#ExpiryDatesInUse"><small>X</small></a></td>
+    <td>Expiration dates in use</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Indicates if expiration dates are used within estimating</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1160</td>
+    <td>HistoryInUse</td>
+    <td><a href="00-cross-h.html#HistoryInUse"><small>X</small></a></td>
+    <td>History changes in use</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: History changes in use:-
+0 = No, 1 = Yes.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1400</td>
+    <td>InvBreakDownControl</td>
+    <td><a href="00-cross-i.html#InvBreakDownControl"><small>X</small></a></td>
+    <td>Default Control for Inv breakdown</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: To setup default control for inventory breakdown
+0 - Allow breakdown, 
+1 - Restrict breakdown</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1140</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1180</td>
+    <td>OuterRoundThreshold</td>
+    <td><a href="00-cross-o.html#OuterRoundThreshold"><small>X</small></a></td>
+    <td>Outer rounding</td>
+    <td>decimal-4</td>
+    <td>9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Outer level packing material quantity rounding threshold.
+Expressed as a value between 0 and 0.9999
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1190</td>
+    <td>PalletRoundThreshold</td>
+    <td><a href="00-cross-p.html#PalletRoundThreshold"><small>X</small></a></td>
+    <td>Pallet rounding</td>
+    <td>decimal-4</td>
+    <td>9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pallet level packing material quantity rounding threshold.
+Expressed as a value between 0 and 0.9999
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1370</td>
+    <td>RestrictSubstrateLookup</td>
+    <td><a href="00-cross-r.html#RestrictSubstrateLookup"><small>X</small></a></td>
+    <td>Product Group Restriction</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Restrict the substrate lookup to show substrates linked to product group
+0 = Not Restricted - User may not override lookup restriction
+1 = Not Restricted - User may override lookup restriction
+2 = Automatically Restricted - User may not override lookup restriction
+3 = Automatically Restricted - User may override lookup restriction</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1130</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1120</td>
+    <td>WarnOuterWeight</td>
+    <td><a href="00-cross-w.html#WarnOuterWeight"><small>X</small></a></td>
+    <td>Outer weight</td>
+    <td>decimal-3</td>
+    <td>-&gt;&gt;,&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Show warning if outer weight exceeds this value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1170</td>
+    <td>WicketRoundThreshold</td>
+    <td><a href="00-cross-w.html#WicketRoundThreshold"><small>X</small></a></td>
+    <td>Wicket rounding</td>
+    <td>decimal-4</td>
+    <td>9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Wicket level packing material quantity rounding threshold.
+Expressed as a value between 0 and 0.9999
+</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>estop-auto-calc</td>
+    <td><a href="00-cross-e.html#estop-auto-calc"><small>X</small></a></td>
+    <td>Auto Calc</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Automatic calculation</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>estop-calc-type</td>
+    <td><a href="00-cross-e.html#estop-calc-type"><small>X</small></a></td>
+    <td>Calc type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Calculation type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>estop-summary</td>
+    <td><a href="00-cross-e.html#estop-summary"><small>X</small></a></td>
+    <td>Summary</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Summary detail</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>estop-prepress-version</td>
+    <td><a href="00-cross-e.html#estop-prepress-version"><small>X</small></a></td>
+    <td>Prepress</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pre press version control</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>estop-prepress-total</td>
+    <td><a href="00-cross-e.html#estop-prepress-total"><small>X</small></a></td>
+    <td>Total</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pre press total only</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>estop-rate-multi</td>
+    <td><a href="00-cross-e.html#estop-rate-multi"><small>X</small></a></td>
+    <td>Multi rate enabl/disable</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow multiple rates</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>estop-rate-price</td>
+    <td><a href="00-cross-e.html#estop-rate-price"><small>X</small></a></td>
+    <td>Price rate indicator</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Price rate indicator</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>estop-rate-1</td>
+    <td><a href="00-cross-e.html#estop-rate-1"><small>X</small></a></td>
+    <td>Alternate rate 1</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Alternate rate 1 indicator</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>estop-rate-2</td>
+    <td><a href="00-cross-e.html#estop-rate-2"><small>X</small></a></td>
+    <td>Alternate rate 2</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Alternate rate 2 indicator</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>estop-rate-3</td>
+    <td><a href="00-cross-e.html#estop-rate-3"><small>X</small></a></td>
+    <td>Alternate rate 3</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Alternate rate 3 indicator</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>estop-rate-4</td>
+    <td><a href="00-cross-e.html#estop-rate-4"><small>X</small></a></td>
+    <td>Alternate rate 4</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Alternate rate 4 indicator</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>estop-rate-5</td>
+    <td><a href="00-cross-e.html#estop-rate-5"><small>X</small></a></td>
+    <td>Alternate rate 5</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Alternate rate 5 indicator</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>estop-production-only</td>
+    <td><a href="00-cross-e.html#estop-production-only"><small>X</small></a></td>
+    <td>Production only</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sets the estimate to production type automatically</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>estop-dual-rate-price</td>
+    <td><a href="00-cross-e.html#estop-dual-rate-price"><small>X</small></a></td>
+    <td>Dual rate pricing</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Enable/disable dual rate pricing</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>estop-rate-price-2</td>
+    <td><a href="00-cross-e.html#estop-rate-price-2"><small>X</small></a></td>
+    <td>Dual price rate</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Rate used in dual rate pricing = mfg</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>estop-mat-code-search</td>
+    <td><a href="00-cross-e.html#estop-mat-code-search"><small>X</small></a></td>
+    <td>Use codes</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Use codes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>estop-invoice-customer</td>
+    <td><a href="00-cross-e.html#estop-invoice-customer"><small>X</small></a></td>
+    <td>Dual rate pricing</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Enable/disable if an invoice customer can be used in estimating</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>estop-master-status</td>
+    <td><a href="00-cross-e.html#estop-master-status"><small>X</small></a></td>
+    <td>Master status</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Master status</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>estop-order-charge</td>
+    <td><a href="00-cross-e.html#estop-order-charge"><small>X</small></a></td>
+    <td>Order charge apply</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Apply order charge</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>estop-remove-run-waste</td>
+    <td><a href="00-cross-e.html#estop-remove-run-waste"><small>X</small></a></td>
+    <td>Remove run waste</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>estop-multi-rate-report</td>
+    <td><a href="00-cross-e.html#estop-multi-rate-report"><small>X</small></a></td>
+    <td>Multi-rate estimate report</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print multiple price rates on the estimate report</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>estop-master-est</td>
+    <td><a href="00-cross-e.html#estop-master-est"><small>X</small></a></td>
+    <td>Master estimates in use</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Master estimate in use yes/no</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>estop-app-master</td>
+    <td><a href="00-cross-e.html#estop-app-master"><small>X</small></a></td>
+    <td>Approval req'd of master est</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Approval required of master estimate yes/no</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>estop-esth-code1-label</td>
+    <td><a href="00-cross-e.html#estop-esth-code1-label"><small>X</small></a></td>
+    <td>Label for est hd srch filter 1</td>
+    <td>character</td>
+    <td>x(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: User label for estimate header search filter code 1</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>estop-esth-code2-label</td>
+    <td><a href="00-cross-e.html#estop-esth-code2-label"><small>X</small></a></td>
+    <td>Label for est hd srch filter 2</td>
+    <td>character</td>
+    <td>x(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: User label for estimate header search filter code 2</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>estop-esth-code3-label</td>
+    <td><a href="00-cross-e.html#estop-esth-code3-label"><small>X</small></a></td>
+    <td>Label for est hd srch filter 2</td>
+    <td>character</td>
+    <td>x(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: User label for estimate header search filter code 3</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>estop-esth-code1-size</td>
+    <td><a href="00-cross-e.html#estop-esth-code1-size"><small>X</small></a></td>
+    <td>Size for est hd srch filter 1</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Entry size for estimate header search filter code 1</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>estop-esth-code2-size</td>
+    <td><a href="00-cross-e.html#estop-esth-code2-size"><small>X</small></a></td>
+    <td>Size for est hd srch filter 2</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Entry size for estimate header search filter code 2</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>estop-esth-code3-size</td>
+    <td><a href="00-cross-e.html#estop-esth-code3-size"><small>X</small></a></td>
+    <td>Size for est hd srch filter 2</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Entry size for estimate header search filter code 3</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>estop-master-prefix</td>
+    <td><a href="00-cross-e.html#estop-master-prefix"><small>X</small></a></td>
+    <td>Prefix for master est number</td>
+    <td>character</td>
+    <td>x(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Prefix for master estimate number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>estop-est-prefix</td>
+    <td><a href="00-cross-e.html#estop-est-prefix"><small>X</small></a></td>
+    <td>Prefix for estimate number</td>
+    <td>character</td>
+    <td>x(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Prefix for estimate number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>estop-prod-prefix</td>
+    <td><a href="00-cross-e.html#estop-prod-prefix"><small>X</small></a></td>
+    <td>Prefix for prod'n est number</td>
+    <td>character</td>
+    <td>x(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Prefix for production estimate number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>estop-pe-autotitle</td>
+    <td><a href="00-cross-e.html#estop-pe-autotitle"><small>X</small></a></td>
+    <td>Auto create prod est title</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Automatically create the production estimate title yes/no</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>estop-pe-title</td>
+    <td><a href="00-cross-e.html#estop-pe-title"><small>X</small></a></td>
+    <td>Sys code for title gen methods</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: System codes for different methods of generating title. 0 = none</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>estop-ink-alloc</td>
+    <td><a href="00-cross-e.html#estop-ink-alloc"><small>X</small></a></td>
+    <td>Allocate inks from item</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allocate inks from item 0 = no, 1 = yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>estop-master-label</td>
+    <td><a href="00-cross-e.html#estop-master-label"><small>X</small></a></td>
+    <td>Master estimate type label</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Master estimate type label</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>estop-est-label</td>
+    <td><a href="00-cross-e.html#estop-est-label"><small>X</small></a></td>
+    <td>Estimate type label</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate type label</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>estop-prod-label</td>
+    <td><a href="00-cross-e.html#estop-prod-label"><small>X</small></a></td>
+    <td>Production est type label</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Production estimate type label</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>estop-p9-next-number</td>
+    <td><a href="00-cross-e.html#estop-p9-next-number"><small>X</small></a></td>
+    <td>Prefix +9 next number</td>
+    <td>integer</td>
+    <td>999999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Prefix +9 next number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>estop-est-search</td>
+    <td><a href="00-cross-e.html#estop-est-search"><small>X</small></a></td>
+    <td>Estimate search window</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate search window</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>estop-init-item-seq</td>
+    <td><a href="00-cross-e.html#estop-init-item-seq"><small>X</small></a></td>
+    <td>?</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Initial item sequence</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>estop-price-narr</td>
+    <td><a href="00-cross-e.html#estop-price-narr"><small>X</small></a></td>
+    <td>Pricing narrative</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pricing narrative:0=None,1=Estimate,2=Version</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>estop-cost-summary</td>
+    <td><a href="00-cross-e.html#estop-cost-summary"><small>X</small></a></td>
+    <td>Display summary sub-totals</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Display summary sub-totals:0=None,1=Materials+Labour,3=All 4</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>estop-blue-pencil-narr</td>
+    <td><a href="00-cross-e.html#estop-blue-pencil-narr"><small>X</small></a></td>
+    <td>Narrative options</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Narrative options. 1=component, 2=version - std text, 3=none</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>estop-work-centre-narr</td>
+    <td><a href="00-cross-e.html#estop-work-centre-narr"><small>X</small></a></td>
+    <td>Work centre narrative</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Work centre narrative. 1=200 characters, 2=Standard text, 3=none</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>estop-packing-narr</td>
+    <td><a href="00-cross-e.html#estop-packing-narr"><small>X</small></a></td>
+    <td>Work centre narrative</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Work centre narrative. 1=none, 2=Standard text</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>estop-coating-calc</td>
+    <td><a href="00-cross-e.html#estop-coating-calc"><small>X</small></a></td>
+    <td>Method of calc'ing cover area</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Method of calc'ing cover area. 0=substrate, 1=profile, 2=item</td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>estop-next-stdtext-no</td>
+    <td><a href="00-cross-e.html#estop-next-stdtext-no"><small>X</small></a></td>
+    <td>Next standard text no.</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Next standard text number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>500</td>
+    <td>estop-p5-next-number</td>
+    <td><a href="00-cross-e.html#estop-p5-next-number"><small>X</small></a></td>
+    <td>Prefix +5/Ver next number</td>
+    <td>integer</td>
+    <td>99999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Prefix +5/Ver next number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>510</td>
+    <td>estop-blue-pencil-cpl</td>
+    <td><a href="00-cross-e.html#estop-blue-pencil-cpl"><small>X</small></a></td>
+    <td>Blue pencil cpl</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>80</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Blue pencil narrative maximum number of characters per line</td>
+  </tr>
+  <tr class="evenrow">
+    <td>520</td>
+    <td>estop-mandy-anal-codes</td>
+    <td><a href="00-cross-e.html#estop-mandy-anal-codes"><small>X</small></a></td>
+    <td>Mand Anal Codes</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Mandatory Analysis codes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>estop-min-mat-charge</td>
+    <td><a href="00-cross-e.html#estop-min-mat-charge"><small>X</small></a></td>
+    <td>Minimum material charge</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Minimum material charge - 0=No,1=Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>540</td>
+    <td>estop-pm-next-number</td>
+    <td><a href="00-cross-e.html#estop-pm-next-number"><small>X</small></a></td>
+    <td>Next proof method number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>101</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Next proof method number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>550</td>
+    <td>estop-scan-next-number</td>
+    <td><a href="00-cross-e.html#estop-scan-next-number"><small>X</small></a></td>
+    <td>Next scan type number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Next scan type number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>560</td>
+    <td>estop-estimate-change-details</td>
+    <td><a href="00-cross-e.html#estop-estimate-change-details"><small>X</small></a></td>
+    <td>Estimate change details</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate change details (Yes/No)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>570</td>
+    <td>estop-reset-effective-dates</td>
+    <td><a href="00-cross-e.html#estop-reset-effective-dates"><small>X</small></a></td>
+    <td>Reset effective dates</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=Reset to todays date,1=Retain,2=Ask</td>
+  </tr>
+  <tr class="evenrow">
+    <td>580</td>
+    <td>estop-load-local-standards</td>
+    <td><a href="00-cross-e.html#estop-load-local-standards"><small>X</small></a></td>
+    <td>Load local standards</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Load standards from local database,0=No,1=Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>590</td>
+    <td>estop-load-current-mat-prices</td>
+    <td><a href="00-cross-e.html#estop-load-current-mat-prices"><small>X</small></a></td>
+    <td>Load current material prices</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Only load current material effective date prices,0=No,1=Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>600</td>
+    <td>estop-paper-size</td>
+    <td><a href="00-cross-e.html#estop-paper-size"><small>X</small></a></td>
+    <td>Paper size</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Paper size,0=Not set,1=A4,2=Letter</td>
+  </tr>
+  <tr class="oddrow">
+    <td>620</td>
+    <td>estop-est-search-limit</td>
+    <td><a href="00-cross-e.html#estop-est-search-limit"><small>X</small></a></td>
+    <td>Estimate search limit</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate search limit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>630</td>
+    <td>estop-mi-search-limit</td>
+    <td><a href="00-cross-e.html#estop-mi-search-limit"><small>X</small></a></td>
+    <td>Master item search limit</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Master item search limit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>640</td>
+    <td>estop-cutter-search-limit</td>
+    <td><a href="00-cross-e.html#estop-cutter-search-limit"><small>X</small></a></td>
+    <td>Cutter search limit</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cutter search limit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>650</td>
+    <td>estop-wi-search-limit</td>
+    <td><a href="00-cross-e.html#estop-wi-search-limit"><small>X</small></a></td>
+    <td>Works instruction search limit</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Works instruction search limit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>660</td>
+    <td>estop-est-search-limit-number</td>
+    <td><a href="00-cross-e.html#estop-est-search-limit-number"><small>X</small></a></td>
+    <td>Estimate search limit number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate search limit number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>670</td>
+    <td>estop-mi-search-limit-number</td>
+    <td><a href="00-cross-e.html#estop-mi-search-limit-number"><small>X</small></a></td>
+    <td>Master item search limit no.</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Master item search limit number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>680</td>
+    <td>estop-cutter-search-limit-number</td>
+    <td><a href="00-cross-e.html#estop-cutter-search-limit-number"><small>X</small></a></td>
+    <td>Cutter search limit number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cutter search limit number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>690</td>
+    <td>estop-wi-search-limit-number</td>
+    <td><a href="00-cross-e.html#estop-wi-search-limit-number"><small>X</small></a></td>
+    <td>WI search limit number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: WI search limit number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>700</td>
+    <td>estop-est-status-desc-0</td>
+    <td><a href="00-cross-e.html#estop-est-status-desc-0"><small>X</small></a></td>
+    <td>Estimate status 0 description</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate status 0 description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>710</td>
+    <td>estop-est-status-desc-1</td>
+    <td><a href="00-cross-e.html#estop-est-status-desc-1"><small>X</small></a></td>
+    <td>Estimate status 1 description</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate status 1 description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>720</td>
+    <td>estop-est-status-desc-2</td>
+    <td><a href="00-cross-e.html#estop-est-status-desc-2"><small>X</small></a></td>
+    <td>Estimate status 2 description</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate status 2 description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>730</td>
+    <td>estop-est-status-desc-3</td>
+    <td><a href="00-cross-e.html#estop-est-status-desc-3"><small>X</small></a></td>
+    <td>Estimate status 3 description</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate status 3 description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>740</td>
+    <td>estop-est-status-desc-4</td>
+    <td><a href="00-cross-e.html#estop-est-status-desc-4"><small>X</small></a></td>
+    <td>Estimate status 4 description</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate status 4 description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>750</td>
+    <td>estop-est-status-desc-5</td>
+    <td><a href="00-cross-e.html#estop-est-status-desc-5"><small>X</small></a></td>
+    <td>Estimate status 5 description</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate status 5 description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>760</td>
+    <td>estop-est-status-desc-6</td>
+    <td><a href="00-cross-e.html#estop-est-status-desc-6"><small>X</small></a></td>
+    <td>Estimate status 6 description</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate status 6 description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>770</td>
+    <td>estop-est-status-desc-7</td>
+    <td><a href="00-cross-e.html#estop-est-status-desc-7"><small>X</small></a></td>
+    <td>Estimate status 7 description</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate status 7 description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>780</td>
+    <td>estop-est-status-desc-8</td>
+    <td><a href="00-cross-e.html#estop-est-status-desc-8"><small>X</small></a></td>
+    <td>Estimate status 8 description</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate status 8 description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>790</td>
+    <td>estop-est-status-desc-9</td>
+    <td><a href="00-cross-e.html#estop-est-status-desc-9"><small>X</small></a></td>
+    <td>Estimate status 9 description</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate status 9 description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>800</td>
+    <td>estop-est-new-status</td>
+    <td><a href="00-cross-e.html#estop-est-new-status"><small>X</small></a></td>
+    <td>New estimate status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: New estimate status</td>
+  </tr>
+  <tr class="evenrow">
+    <td>810</td>
+    <td>estop-est-quote-status</td>
+    <td><a href="00-cross-e.html#estop-est-quote-status"><small>X</small></a></td>
+    <td>Estimate quote sent status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate quote sent status</td>
+  </tr>
+  <tr class="oddrow">
+    <td>820</td>
+    <td>estop-est-order-status</td>
+    <td><a href="00-cross-e.html#estop-est-order-status"><small>X</small></a></td>
+    <td>Estimate order received status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate order received status</td>
+  </tr>
+  <tr class="evenrow">
+    <td>830</td>
+    <td>estop-standard-cost-rate</td>
+    <td><a href="00-cross-e.html#estop-standard-cost-rate"><small>X</small></a></td>
+    <td>Standard cost rate</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Standard cost rate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>840</td>
+    <td>estop-estimate-numbering-method</td>
+    <td><a href="00-cross-e.html#estop-estimate-numbering-method"><small>X</small></a></td>
+    <td>Estimate numbering method</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=Manual, 1=Standard auto, 2=Manual/auto, 3=Prefix +9 and +5/V</td>
+  </tr>
+  <tr class="evenrow">
+    <td>850</td>
+    <td>estop-next-estimate-number</td>
+    <td><a href="00-cross-e.html#estop-next-estimate-number"><small>X</small></a></td>
+    <td>Next estimate number</td>
+    <td>integer</td>
+    <td>999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Next estimate number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>860</td>
+    <td>estop-increment-estimate-number</td>
+    <td><a href="00-cross-e.html#estop-increment-estimate-number"><small>X</small></a></td>
+    <td>Increment estimate number by</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Increment next estimate number by</td>
+  </tr>
+  <tr class="evenrow">
+    <td>870</td>
+    <td>estop-prod-estimate-version</td>
+    <td><a href="00-cross-e.html#estop-prod-estimate-version"><small>X</small></a></td>
+    <td>Production est. start version</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Start production estimate version number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>880</td>
+    <td>estop-prospective-customer</td>
+    <td><a href="00-cross-e.html#estop-prospective-customer"><small>X</small></a></td>
+    <td>Prospective customers</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Prospective customers allowed.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>890</td>
+    <td>estop-item-search</td>
+    <td><a href="00-cross-e.html#estop-item-search"><small>X</small></a></td>
+    <td>Item search</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 1=Code, 2=Description, 3=Reference, 4=All three</td>
+  </tr>
+  <tr class="oddrow">
+    <td>900</td>
+    <td>estop-wages-cost-rate</td>
+    <td><a href="00-cross-e.html#estop-wages-cost-rate"><small>X</small></a></td>
+    <td>Wages cost rate</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Wages cost rate</td>
+  </tr>
+  <tr class="evenrow">
+    <td>910</td>
+    <td>estop-material-markup</td>
+    <td><a href="00-cross-e.html#estop-material-markup"><small>X</small></a></td>
+    <td>Material cost markup</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Material cost markup":T99<br>D: Material cost markup - 0 = No , 1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>920</td>
+    <td>estop-pricing-method</td>
+    <td><a href="00-cross-e.html#estop-pricing-method"><small>X</small></a></td>
+    <td>Pricing method</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i> <i>lip</i>
+"Standard":T99, 0,
+"Cost Group":T99, 1<br>D: Pricing method - 0 = Standard , 1 = Cost Group</td>
+  </tr>
+  <tr class="evenrow">
+    <td>930</td>
+    <td>estop-fixed-cost-analysis</td>
+    <td><a href="00-cross-e.html#estop-fixed-cost-analysis"><small>X</small></a></td>
+    <td>Fixed cost analysis</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cost group pricing fixed cost analysis label code":T99<br>D: Cost group pricing fixed cost analysis label code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>940</td>
+    <td>estop-variable-cost-analysis</td>
+    <td><a href="00-cross-e.html#estop-variable-cost-analysis"><small>X</small></a></td>
+    <td>Variable cost analysis</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cost group pricing variable cost analysis label code":T99<br>D: Cost group pricing variable cost analysis label code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>950</td>
+    <td>estop-outwork-cost-group</td>
+    <td><a href="00-cross-e.html#estop-outwork-cost-group"><small>X</small></a></td>
+    <td>Outsource cost group</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default cost group for outwork":T99<br>D: Default cost group for outsource</td>
+  </tr>
+  <tr class="oddrow">
+    <td>960</td>
+    <td>estop-outwork-cost-group-line</td>
+    <td><a href="00-cross-e.html#estop-outwork-cost-group-line"><small>X</small></a></td>
+    <td>Outsource  cost group line</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default cost group line for outwork":T99<br>D: Default cost group line for outsource</td>
+  </tr>
+  <tr class="evenrow">
+    <td>970</td>
+    <td>estop-sundry-cost-group</td>
+    <td><a href="00-cross-e.html#estop-sundry-cost-group"><small>X</small></a></td>
+    <td>Sundry cost group</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default cost group for sundries":T99<br>D: Default cost group for sundries</td>
+  </tr>
+  <tr class="oddrow">
+    <td>980</td>
+    <td>estop-sundry-cost-group-line</td>
+    <td><a href="00-cross-e.html#estop-sundry-cost-group-line"><small>X</small></a></td>
+    <td>Sundry cost group line</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default cost group line for sundries":T99<br>D: Default cost group line for sundries</td>
+  </tr>
+  <tr class="evenrow">
+    <td>990</td>
+    <td>estop-substrate-cost-group</td>
+    <td><a href="00-cross-e.html#estop-substrate-cost-group"><small>X</small></a></td>
+    <td>Substrate cost group</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default cost group for substrate":T99<br>D: Default cost group for substrate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1000</td>
+    <td>estop-substrate-cost-group-line</td>
+    <td><a href="00-cross-e.html#estop-substrate-cost-group-line"><small>X</small></a></td>
+    <td>Substrate cost group line</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default cost group line for substrate":T99<br>D: Default cost group line for substrate</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1010</td>
+    <td>estop-freight-cost-group</td>
+    <td><a href="00-cross-e.html#estop-freight-cost-group"><small>X</small></a></td>
+    <td>Freight cost group</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default cost group for freight":T99<br>D: Default cost group for freight</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1020</td>
+    <td>estop-freight-cost-group-line</td>
+    <td><a href="00-cross-e.html#estop-freight-cost-group-line"><small>X</small></a></td>
+    <td>Freight cost group line</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default cost group line for freight":T99<br>D: Default cost group line for freight</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1030</td>
+    <td>estop-labour-cost-analysis</td>
+    <td><a href="00-cross-e.html#estop-labour-cost-analysis"><small>X</small></a></td>
+    <td>Labour sub-cost code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cost group pricing labour sub cost label code":T99<br>D: Cost group pricing labour sub cost code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1040</td>
+    <td>estop-report-cut-off</td>
+    <td><a href="00-cross-e.html#estop-report-cut-off"><small>X</small></a></td>
+    <td>Cut-off</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Display cut-off on estimate report</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1050</td>
+    <td>estop-sales-person-type</td>
+    <td><a href="00-cross-e.html#estop-sales-person-type"><small>X</small></a></td>
+    <td>Sales person type</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Analysis type used for sales person</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1060</td>
+    <td>estop-item-seq</td>
+    <td><a href="00-cross-e.html#estop-item-seq"><small>X</small></a></td>
+    <td>Profile Item sequence</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sequence of items attached to profile
+1 = Item code sequence
+2 = Customer item reference sequence</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1070</td>
+    <td>estop-mi-auto-number</td>
+    <td><a href="00-cross-e.html#estop-mi-auto-number"><small>X</small></a></td>
+    <td>Master item auto numbering</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Master item auto numbering 0=Off, 1=On</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1080</td>
+    <td>estop-mi-auto-prefix</td>
+    <td><a href="00-cross-e.html#estop-mi-auto-prefix"><small>X</small></a></td>
+    <td>Master item auto numbering prefix</td>
+    <td>character</td>
+    <td>X</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Master item auto numbering prefix</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1090</td>
+    <td>estop-mi-auto-next-number</td>
+    <td><a href="00-cross-e.html#estop-mi-auto-next-number"><small>X</small></a></td>
+    <td>Master item auto numbering next number</td>
+    <td>integer</td>
+    <td>99999</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Master item auto numbering next number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1100</td>
+    <td>estop-del-prod-job</td>
+    <td><a href="00-cross-e.html#estop-del-prod-job"><small>X</small></a></td>
+    <td>Allow deletion of estimate</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow deletion of estimate if used to create production job 0=No, 1=Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1110</td>
+    <td>DefSheetsPerPallet</td>
+    <td><a href="00-cross-d.html#DefSheetsPerPallet"><small>X</small></a></td>
+    <td>Sheets/Pallet</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default number of sheets per pallet</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1120</td>
+    <td>WarnOuterWeight</td>
+    <td><a href="00-cross-w.html#WarnOuterWeight"><small>X</small></a></td>
+    <td>Outer weight</td>
+    <td>decimal-3</td>
+    <td>-&gt;&gt;,&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Show warning if outer weight exceeds this value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1130</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1140</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1150</td>
+    <td>BatchingTolerance</td>
+    <td><a href="00-cross-b.html#BatchingTolerance"><small>X</small></a></td>
+    <td>Batching tolerance</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Batching Tolerance %":T99<br>D: Percentage Tolerance Allowed for batching of similar items on a print change.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1160</td>
+    <td>HistoryInUse</td>
+    <td><a href="00-cross-h.html#HistoryInUse"><small>X</small></a></td>
+    <td>History changes in use</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: History changes in use:-
+0 = No, 1 = Yes.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1170</td>
+    <td>WicketRoundThreshold</td>
+    <td><a href="00-cross-w.html#WicketRoundThreshold"><small>X</small></a></td>
+    <td>Wicket rounding</td>
+    <td>decimal-4</td>
+    <td>9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Wicket level packing material quantity rounding threshold.
+Expressed as a value between 0 and 0.9999
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1180</td>
+    <td>OuterRoundThreshold</td>
+    <td><a href="00-cross-o.html#OuterRoundThreshold"><small>X</small></a></td>
+    <td>Outer rounding</td>
+    <td>decimal-4</td>
+    <td>9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Outer level packing material quantity rounding threshold.
+Expressed as a value between 0 and 0.9999
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1190</td>
+    <td>PalletRoundThreshold</td>
+    <td><a href="00-cross-p.html#PalletRoundThreshold"><small>X</small></a></td>
+    <td>Pallet rounding</td>
+    <td>decimal-4</td>
+    <td>9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pallet level packing material quantity rounding threshold.
+Expressed as a value between 0 and 0.9999
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1200</td>
+    <td>estop-srch-incl-streamlined</td>
+    <td><a href="00-cross-e.html#estop-srch-incl-streamlined"><small>X</small></a></td>
+    <td>Streamlined</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include streamlined estimates in search results</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1210</td>
+    <td>estop-srch-incl-priced</td>
+    <td><a href="00-cross-e.html#estop-srch-incl-priced"><small>X</small></a></td>
+    <td>Priced</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include priced estimates in search results</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1220</td>
+    <td>estop-srch-incl-unpriced</td>
+    <td><a href="00-cross-e.html#estop-srch-incl-unpriced"><small>X</small></a></td>
+    <td>Unpriced</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include unpriced estimates in search results</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1230</td>
+    <td>estop-srch-incl-archived</td>
+    <td><a href="00-cross-e.html#estop-srch-incl-archived"><small>X</small></a></td>
+    <td>Archived</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include archived estimates in search results</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1240</td>
+    <td>AutoCalcRePrice</td>
+    <td><a href="00-cross-a.html#AutoCalcRePrice"><small>X</small></a></td>
+    <td>Auto re-price on estimate calculation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Re-apply the current estimate price settings when the estimate is calculated":T99<br>D: Auto re-price this estimate when calculated, will re-apply the current estimate price settings
+0 = No
+1 = Auto re-price when estimate is calculated</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1250</td>
+    <td>ExpiryDatesInUse</td>
+    <td><a href="00-cross-e.html#ExpiryDatesInUse"><small>X</small></a></td>
+    <td>Expiration dates in use</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Indicates if expiration dates are used within estimating</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1260</td>
+    <td>estop-expiration-days</td>
+    <td><a href="00-cross-e.html#estop-expiration-days"><small>X</small></a></td>
+    <td>Default days to expiration</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default number of days to estimate expiration</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1270</td>
+    <td>ExpiryActionStatus0</td>
+    <td><a href="00-cross-e.html#ExpiryActionStatus0"><small>X</small></a></td>
+    <td>Expiry Action Status 0</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Expiration date calculation action to be taken when estimate changed to this status
+0 - Not used
+1 - Reset
+2 - Always calculate
+3 - Calculate if not set</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1280</td>
+    <td>ExpiryActionStatus1</td>
+    <td><a href="00-cross-e.html#ExpiryActionStatus1"><small>X</small></a></td>
+    <td>Expiry Action Status 1</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Expiration date calculation action to be taken when estimate changed to this status
+0 - Not used
+1 - Reset
+2 - Always calculate
+3 - Calculate if not set</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1290</td>
+    <td>ExpiryActionStatus2</td>
+    <td><a href="00-cross-e.html#ExpiryActionStatus2"><small>X</small></a></td>
+    <td>Expiry Action Status 2</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Expiration date calculation action to be taken when estimate changed to this status
+0 - Not used
+1 - Reset
+2 - Always calculate
+3 - Calculate if not set</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1300</td>
+    <td>ExpiryActionStatus3</td>
+    <td><a href="00-cross-e.html#ExpiryActionStatus3"><small>X</small></a></td>
+    <td>Expiry Action Status 3</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Expiration date calculation action to be taken when estimate changed to this status
+0 - Not used
+1 - Reset
+2 - Always calculate
+3 - Calculate if not set</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1310</td>
+    <td>ExpiryActionStatus4</td>
+    <td><a href="00-cross-e.html#ExpiryActionStatus4"><small>X</small></a></td>
+    <td>Expiry Action Status 4</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Expiration date calculation action to be taken when estimate changed to this status
+0 - Not used
+1 - Reset
+2 - Always calculate
+3 - Calculate if not set</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1320</td>
+    <td>ExpiryActionStatus5</td>
+    <td><a href="00-cross-e.html#ExpiryActionStatus5"><small>X</small></a></td>
+    <td>Expiry Action Status 5</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Expiration date calculation action to be taken when estimate changed to this status
+0 - Not used
+1 - Reset
+2 - Always calculate
+3 - Calculate if not set</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1330</td>
+    <td>ExpiryActionStatus6</td>
+    <td><a href="00-cross-e.html#ExpiryActionStatus6"><small>X</small></a></td>
+    <td>Expiry Action Status 6</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Expiration date calculation action to be taken when estimate changed to this status
+0 - Not used
+1 - Reset
+2 - Always calculate
+3 - Calculate if not set</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1340</td>
+    <td>ExpiryActionStatus7</td>
+    <td><a href="00-cross-e.html#ExpiryActionStatus7"><small>X</small></a></td>
+    <td>Expiry Action Status 7</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Expiration date calculation action to be taken when estimate changed to this status
+0 - Not used
+1 - Reset
+2 - Always calculate
+3 - Calculate if not set</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1350</td>
+    <td>ExpiryActionStatus8</td>
+    <td><a href="00-cross-e.html#ExpiryActionStatus8"><small>X</small></a></td>
+    <td>Expiry Action Status 8</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Expiration date calculation action to be taken when estimate changed to this status
+0 - Not used
+1 - Reset
+2 - Always calculate
+3 - Calculate if not set</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1360</td>
+    <td>ExpiryActionStatus9</td>
+    <td><a href="00-cross-e.html#ExpiryActionStatus9"><small>X</small></a></td>
+    <td>Expiry Action Status 9</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Expiration date calculation action to be taken when estimate changed to this status
+0 - Not used
+1 - Reset
+2 - Always calculate
+3 - Calculate if not set</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1370</td>
+    <td>RestrictSubstrateLookup</td>
+    <td><a href="00-cross-r.html#RestrictSubstrateLookup"><small>X</small></a></td>
+    <td>Product Group Restriction</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Restrict the substrate lookup to show substrates linked to product group
+0 = Not Restricted - User may not override lookup restriction
+1 = Not Restricted - User may override lookup restriction
+2 = Automatically Restricted - User may not override lookup restriction
+3 = Automatically Restricted - User may override lookup restriction</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1390</td>
+    <td>AutoPricingLevel</td>
+    <td><a href="00-cross-a.html#AutoPricingLevel"><small>X</small></a></td>
+    <td>Automatic pricing level</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Default
+1 = Version
+2 = Profile/Set
+3 = Set-up/Run Costs
+4 = Item</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1400</td>
+    <td>InvBreakDownControl</td>
+    <td><a href="00-cross-i.html#InvBreakDownControl"><small>X</small></a></td>
+    <td>Default Control for Inv breakdown</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: To setup default control for inventory breakdown
+0 - Allow breakdown, 
+1 - Restrict breakdown</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>estop-index1</td>
+    <td>P U     </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 21-1-2019 15:04</small></i></td></tr>
+</table>
+</body>
+</html>

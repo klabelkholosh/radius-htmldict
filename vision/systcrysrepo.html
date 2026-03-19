@@ -1,0 +1,638 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PM_CrystalReports</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="systcrysrpts.html">PM_CrystalAudit</a></td>
+    <td class="navbar" style="width:20%;">  <a href="systdboption.html">PM_DBOption</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PM_CrystalReports</h1>
+<p>Crystal Reports Settings</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> systcrysrepo      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>BackgroundProcessing</td>
+    <td><a href="00-cross-b.html#BackgroundProcessing"><small>X</small></a></td>
+    <td>Background processing</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Enable background report processing"</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>CrystalAudit</td>
+    <td><a href="00-cross-c.html#CrystalAudit"><small>X</small></a></td>
+    <td>Audit days</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Number of days to store audit details":T99<br>D: Number of days to store audit details</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>DataSource</td>
+    <td><a href="00-cross-d.html#DataSource"><small>X</small></a></td>
+    <td>Data source name</td>
+    <td>character</td>
+    <td>X(500)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Data Source Name":T99<br>D: Crystal Reports Data Source (ODBC) Name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>DataSrcPasswd</td>
+    <td><a href="00-cross-d.html#DataSrcPasswd"><small>X</small></a></td>
+    <td>Password</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Password":T99<br>D: The password needed to access this ODBC data source. Blank if no password has been set up for the data source.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>20</td>
+    <td>DataSrcUserID</td>
+    <td><a href="00-cross-d.html#DataSrcUserID"><small>X</small></a></td>
+    <td>User ID</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User ID":T99<br>D: User ID for this ODBC data source. Blank if no user ID has been set up for the ODBC data source.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>PrintDialogue</td>
+    <td><a href="00-cross-p.html#PrintDialogue"><small>X</small></a></td>
+    <td>Print dialogue</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Printer dialogue to used when running Crystal Reports"<br>D: Printer dialogue to used when running Crystal Reports
+
+0 - EFI
+1 - .Net
+2 - .Net Extended
+3 - SAP (PrintWithDialogue) not implimented
+4 - SAP (crysalviewer) not implimented</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>PSADataSource</td>
+    <td><a href="00-cross-p.html#PSADataSource"><small>X</small></a></td>
+    <td>PSA Data source name</td>
+    <td>character</td>
+    <td>X(500)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "PSA Data Source Name":T99<br>D: PSA Crystal Reports Data Source (ODBC) Name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>ReportDataSource</td>
+    <td><a href="00-cross-r.html#ReportDataSource"><small>X</small></a></td>
+    <td>Report data source name</td>
+    <td>character</td>
+    <td>X(5000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Report Data Source Name":T99<br>D: Crystal Reports Data Source (ODBC) Name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>SFDCDataSource</td>
+    <td><a href="00-cross-s.html#SFDCDataSource"><small>X</small></a></td>
+    <td>SFDC Data source name</td>
+    <td>character</td>
+    <td>X(500)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "SFDC Data Source Name":T99<br>D: SFDC Crystal Reports Data Source (ODBC) Name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>UserDataSource</td>
+    <td><a href="00-cross-u.html#UserDataSource"><small>X</small></a></td>
+    <td>User data source name</td>
+    <td>character</td>
+    <td>X(500)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Data Source Name":T99<br>D: Crystal Reports Data Source (ODBC) Name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>Version</td>
+    <td><a href="00-cross-v.html#Version"><small>X</small></a></td>
+    <td>Version</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Version":T99<br>D: The version of Crystal Reports in use
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>WindowDefault</td>
+    <td><a href="00-cross-w.html#WindowDefault"><small>X</small></a></td>
+    <td>Default window display</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+ <i>lip</i> "Normal         ",0,
+"Minimised      ",1,
+"Maximised      ",2
+<i>tt</i> "Default Window Display":T99<br>D: Default Crystal Reports window display.
+
+0 = Normal
+1 = Minimised
+2 = Maximised</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>WindowHeight</td>
+    <td><a href="00-cross-w.html#WindowHeight"><small>X</small></a></td>
+    <td>Window Height</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "<i>sz</i> of report window (height)":T99<br>D: Crystal Report Window Height</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>WindowLeft</td>
+    <td><a href="00-cross-w.html#WindowLeft"><small>X</small></a></td>
+    <td>Window Position (x axis)</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "postition of report window (x axis)":T99<br>D: Crystal Report Window Top Left Position (x axis)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>WindowTop</td>
+    <td><a href="00-cross-w.html#WindowTop"><small>X</small></a></td>
+    <td>Window Position (y axis)</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "postition of report window (y axis)":T99<br>D: Crystal Report Window Top Left Position (y axis)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>WindowWidth</td>
+    <td><a href="00-cross-w.html#WindowWidth"><small>X</small></a></td>
+    <td>Window Width</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "<i>sz</i> of report window (width)":T99<br>D: Crystal Report Window Width</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>XMLDataFolder</td>
+    <td><a href="00-cross-x.html#XMLDataFolder"><small>X</small></a></td>
+    <td>XML Data Folder</td>
+    <td>character</td>
+    <td>x(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Folder to store XML data files for use with Crystal Reports":T99<br>D: Folder to store XML data files for use with Crystal Reports</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>XMLDataSource</td>
+    <td><a href="00-cross-x.html#XMLDataSource"><small>X</small></a></td>
+    <td>XML Data source name</td>
+    <td>character</td>
+    <td>X(1000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "XML Data Source Name":T99<br>D: XML Crystal Reports Data Source (ODBC) Name</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>DataSource</td>
+    <td><a href="00-cross-d.html#DataSource"><small>X</small></a></td>
+    <td>Data source name</td>
+    <td>character</td>
+    <td>X(500)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Data Source Name":T99<br>D: Crystal Reports Data Source (ODBC) Name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>DataSrcUserID</td>
+    <td><a href="00-cross-d.html#DataSrcUserID"><small>X</small></a></td>
+    <td>User ID</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User ID":T99<br>D: User ID for this ODBC data source. Blank if no user ID has been set up for the ODBC data source.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>DataSrcPasswd</td>
+    <td><a href="00-cross-d.html#DataSrcPasswd"><small>X</small></a></td>
+    <td>Password</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Password":T99<br>D: The password needed to access this ODBC data source. Blank if no password has been set up for the data source.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>WindowDefault</td>
+    <td><a href="00-cross-w.html#WindowDefault"><small>X</small></a></td>
+    <td>Default window display</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+ <i>lip</i> "Normal         ",0,
+"Minimised      ",1,
+"Maximised      ",2
+<i>tt</i> "Default Window Display":T99<br>D: Default Crystal Reports window display.
+
+0 = Normal
+1 = Minimised
+2 = Maximised</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>WindowTop</td>
+    <td><a href="00-cross-w.html#WindowTop"><small>X</small></a></td>
+    <td>Window Position (y axis)</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "postition of report window (y axis)":T99<br>D: Crystal Report Window Top Left Position (y axis)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>WindowLeft</td>
+    <td><a href="00-cross-w.html#WindowLeft"><small>X</small></a></td>
+    <td>Window Position (x axis)</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "postition of report window (x axis)":T99<br>D: Crystal Report Window Top Left Position (x axis)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>WindowHeight</td>
+    <td><a href="00-cross-w.html#WindowHeight"><small>X</small></a></td>
+    <td>Window Height</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "<i>sz</i> of report window (height)":T99<br>D: Crystal Report Window Height</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>WindowWidth</td>
+    <td><a href="00-cross-w.html#WindowWidth"><small>X</small></a></td>
+    <td>Window Width</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "<i>sz</i> of report window (width)":T99<br>D: Crystal Report Window Width</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>Version</td>
+    <td><a href="00-cross-v.html#Version"><small>X</small></a></td>
+    <td>Version</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Version":T99<br>D: The version of Crystal Reports in use
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>ReportDataSource</td>
+    <td><a href="00-cross-r.html#ReportDataSource"><small>X</small></a></td>
+    <td>Report data source name</td>
+    <td>character</td>
+    <td>X(5000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Report Data Source Name":T99<br>D: Crystal Reports Data Source (ODBC) Name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>UserDataSource</td>
+    <td><a href="00-cross-u.html#UserDataSource"><small>X</small></a></td>
+    <td>User data source name</td>
+    <td>character</td>
+    <td>X(500)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Data Source Name":T99<br>D: Crystal Reports Data Source (ODBC) Name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>XMLDataSource</td>
+    <td><a href="00-cross-x.html#XMLDataSource"><small>X</small></a></td>
+    <td>XML Data source name</td>
+    <td>character</td>
+    <td>X(1000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "XML Data Source Name":T99<br>D: XML Crystal Reports Data Source (ODBC) Name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>XMLDataFolder</td>
+    <td><a href="00-cross-x.html#XMLDataFolder"><small>X</small></a></td>
+    <td>XML Data Folder</td>
+    <td>character</td>
+    <td>x(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Folder to store XML data files for use with Crystal Reports":T99<br>D: Folder to store XML data files for use with Crystal Reports</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>SFDCDataSource</td>
+    <td><a href="00-cross-s.html#SFDCDataSource"><small>X</small></a></td>
+    <td>SFDC Data source name</td>
+    <td>character</td>
+    <td>X(500)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "SFDC Data Source Name":T99<br>D: SFDC Crystal Reports Data Source (ODBC) Name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>PSADataSource</td>
+    <td><a href="00-cross-p.html#PSADataSource"><small>X</small></a></td>
+    <td>PSA Data source name</td>
+    <td>character</td>
+    <td>X(500)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "PSA Data Source Name":T99<br>D: PSA Crystal Reports Data Source (ODBC) Name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>CrystalAudit</td>
+    <td><a href="00-cross-c.html#CrystalAudit"><small>X</small></a></td>
+    <td>Audit days</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Number of days to store audit details":T99<br>D: Number of days to store audit details</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>BackgroundProcessing</td>
+    <td><a href="00-cross-b.html#BackgroundProcessing"><small>X</small></a></td>
+    <td>Background processing</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Enable background report processing"</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>PrintDialogue</td>
+    <td><a href="00-cross-p.html#PrintDialogue"><small>X</small></a></td>
+    <td>Print dialogue</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Printer dialogue to used when running Crystal Reports"<br>D: Printer dialogue to used when running Crystal Reports
+
+0 - EFI
+1 - .Net
+2 - .Net Extended
+3 - SAP (PrintWithDialogue) not implimented
+4 - SAP (crysalviewer) not implimented</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>DataSrcIdx</td>
+    <td>P U     </td>
+    <td>DataSource (+)</td>
+    <td>character</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 14-9-2018 12:05</small></i></td></tr>
+</table>
+</body>
+</html>

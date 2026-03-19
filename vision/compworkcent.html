@@ -1,0 +1,1502 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_WorkCentre</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="compwrkcrd.html">PV_WorkcCostRateDate</a></td>
+    <td class="navbar" style="width:20%;">  <a href="compworkclin.html">PV_WorkCentreLink</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_WorkCentre</h1>
+<p>Work centre details.</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> compworkcent      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> Work Centre      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>320</td>
+    <td>Active</td>
+    <td><a href="00-cross-a.html#Active"><small>X</small></a></td>
+    <td>Active</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>2</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Indicates active work centres and whether they may be used in estimating":T99<br>D: Active Indicator:
+0 - No
+1 - Estimating Only
+2 - Yes - Including Estimating
+3 - Yes - Excluding Estimating</td>
+  </tr>
+  <tr class="evenrow">
+    <td>410</td>
+    <td>Assembly</td>
+    <td><a href="00-cross-a.html#Assembly"><small>X</small></a></td>
+    <td>Assembly/Binding</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "This work centre can be used in an assembly or binding route":T99<br>D: Use in estimating assembly or binding route,
+0 - No,
+1 - Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>620</td>
+    <td>BinCode</td>
+    <td><a href="00-cross-b.html#BinCode"><small>X</small></a></td>
+    <td>Bin code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Warehouse Bin Code":T99<br>D: Bin code of the location to which the inventory was issued for Fiery workcenter.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>Cassette</td>
+    <td><a href="00-cross-c.html#Cassette"><small>X</small></a></td>
+    <td>Print cassettes</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print cassettes (yes/no)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>550</td>
+    <td>ClickChargeCostInd</td>
+    <td><a href="00-cross-c.html#ClickChargeCostInd"><small>X</small></a></td>
+    <td>Click cost</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Indicates if the click charge cost is to be included in the work centre labour cost or as a separate non labour cost.
+0 = Include in labour cost
+1 = Separate Non Labour cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>560</td>
+    <td>ClickChargeNonLabCat</td>
+    <td><a href="00-cross-c.html#ClickChargeNonLabCat"><small>X</small></a></td>
+    <td>Cost category</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The non labour cost category any click costs should be assigned to when the click cost indicates a separate non labour cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>570</td>
+    <td>ClickChargeNonLabSubCat</td>
+    <td><a href="00-cross-c.html#ClickChargeNonLabSubCat"><small>X</small></a></td>
+    <td>Cost sub category</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The non labour cost sub category any click costs should be assigned to when the click cost indicates a separate non labour cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>450</td>
+    <td>ClickChargesInUse</td>
+    <td><a href="00-cross-c.html#ClickChargesInUse"><small>X</small></a></td>
+    <td>Use Click charge rates</td>
+    <td>logical</td>
+    <td>True/False</td>
+    <td>False</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Indicates this work centre uses click charges to calculate costs rather than the standard hourly rate method.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>630</td>
+    <td>CoatingGroupCode</td>
+    <td><a href="00-cross-c.html#CoatingGroupCode"><small>X</small></a></td>
+    <td>Coating group code</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Coating group code":T99<br>D: Coating group code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>CostCatNum</td>
+    <td><a href="00-cross-c.html#CostCatNum"><small>X</small></a></td>
+    <td>Cost category</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Cost Category Number":T99<br>D: Cost category number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>CostCatSubNum</td>
+    <td><a href="00-cross-c.html#CostCatSubNum"><small>X</small></a></td>
+    <td>Sub category</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Cost Sub Category Number":T99<br>D: Cost sub category number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>CostGroupCode</td>
+    <td><a href="00-cross-c.html#CostGroupCode"><small>X</small></a></td>
+    <td>Cost group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cost group code":T99<br>D: Cost group code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>CostGroupLineCode</td>
+    <td><a href="00-cross-c.html#CostGroupLineCode"><small>X</small></a></td>
+    <td>Cost group line code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cost group line code":T99<br>D: Cost group line code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>CostRateLevel</td>
+    <td><a href="00-cross-c.html#CostRateLevel"><small>X</small></a></td>
+    <td>Cost rate level</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>  <i>lip</i> "Work Centre":L22,0,"Cost Centre":L22,1,"Configuration":L22,2 <i>tt</i> "Cost Rate Level":T99<br>D: Cost Rate Level
+
+0 = Work Centre
+1 = Cost Centre
+2 = Configuration</td>
+  </tr>
+  <tr class="evenrow">
+    <td>490</td>
+    <td>DelayTimeDef</td>
+    <td><a href="00-cross-d.html#DelayTimeDef"><small>X</small></a></td>
+    <td>Default delay time</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default Delay time in minutes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>EmissionControl</td>
+    <td><a href="00-cross-e.html#EmissionControl"><small>X</small></a></td>
+    <td>Emission control %</td>
+    <td>decimal-4</td>
+    <td>zz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Percentage of volatile compound removed before emission to the atmosphere":T99<br>D: Percentage of volatile compound removed before emission to the atmosphere</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>ExtruderTypeCode</td>
+    <td><a href="00-cross-e.html#ExtruderTypeCode"><small>X</small></a></td>
+    <td>Extruder type code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Number Type Code":T99<br>D: Extruder type code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>IncludeInContCalc</td>
+    <td><a href="00-cross-i.html#IncludeInContCalc"><small>X</small></a></td>
+    <td>Include in contribution per hour</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Include work centre in contribution per hour calculation?":T99<br>D: Include work centre in contribution per hour calculation?
+0 = Not included in Contribution Per Hour Calculation
+1 = Included in Contribution Per Hour Calculation</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>InputUnit</td>
+    <td><a href="00-cross-i.html#InputUnit"><small>X</small></a></td>
+    <td>Input unit</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i> <i>lip</i> "None":L12,0,"Metres(Feet)":L24,1,"Sheets":L18,2,"Items":L15,3 <i>tt</i> "Input Unit":T99<br>D: 0 = none
+1 = Metres (Feet)
+2 = Sheets
+3 = Items</td>
+  </tr>
+  <tr class="oddrow">
+    <td>540</td>
+    <td>ItemApprovStatusDesc</td>
+    <td><a href="00-cross-i.html#ItemApprovStatusDesc"><small>X</small></a></td>
+    <td>Description</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Item Approved Status Description":T99<br>D: Item Approval Status Description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>JDFReference</td>
+    <td><a href="00-cross-j.html#JDFReference"><small>X</small></a></td>
+    <td>JDF reference</td>
+    <td>character</td>
+    <td>x(40)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "JDF Reference":T99<br>D: JDF Reference</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>JDFUse</td>
+    <td><a href="00-cross-j.html#JDFUse"><small>X</small></a></td>
+    <td>JDF Use</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = None
+1 = Esko Milestone</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>LagTimeDef</td>
+    <td><a href="00-cross-l.html#LagTimeDef"><small>X</small></a></td>
+    <td>Default lag time</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default Lag time in minutes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>500</td>
+    <td>LinkedDevice</td>
+    <td><a href="00-cross-l.html#LinkedDevice"><small>X</small></a></td>
+    <td>LinkedDevice</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Links to PV_FieryXFDevice.DeviceID</td>
+  </tr>
+  <tr class="oddrow">
+    <td>640</td>
+    <td>LinkedDevicePressId</td>
+    <td><a href="00-cross-l.html#LinkedDevicePressId"><small>X</small></a></td>
+    <td>LinkedDevicePressId</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Press id for the Digital press to which the workcentre is linked to.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>LinkWC</td>
+    <td><a href="00-cross-l.html#LinkWC"><small>X</small></a></td>
+    <td>Linked work centre</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "This work centre can be lined as a subsidiary operation to another work centre":T99<br>D: Can be attached as a linked work centre,
+0 - No,
+1 - Platemaking,
+100 - Pre make-ready,
+200 - Assistant,
+300 - Follow-on process
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>MinimumCuringDays</td>
+    <td><a href="00-cross-m.html#MinimumCuringDays"><small>X</small></a></td>
+    <td>Minimum curing days</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Minimum number of days after receipt before inventory can be used (0 = no restriction)":T99<br>D: Minimum number of days after receipt before inventory can be used (0 = no restriction)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>580</td>
+    <td>Mounting</td>
+    <td><a href="00-cross-m.html#Mounting"><small>X</small></a></td>
+    <td>Mounting</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = False,
+1 = True</td>
+  </tr>
+  <tr class="oddrow">
+    <td>340</td>
+    <td>MROperationCode</td>
+    <td><a href="00-cross-m.html#MROperationCode"><small>X</small></a></td>
+    <td>MR Operation Code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Make ready operation code for time recording":T99<br>D: Make ready operation code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>OverheadPerc</td>
+    <td><a href="00-cross-o.html#OverheadPerc"><small>X</small></a></td>
+    <td>Overhead percentage</td>
+    <td>decimal-2</td>
+    <td>-zz9.99%</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Overhead Percentage":T99<br>D: Overhead Percentage</td>
+  </tr>
+  <tr class="oddrow">
+    <td>400</td>
+    <td>Part</td>
+    <td><a href="00-cross-p.html#Part"><small>X</small></a></td>
+    <td>Part</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "This is a work centre that can be used for processing single parts":T99<br>D: Use in estimating part route
+0 - No,
+1 - Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>PFRequired</td>
+    <td><a href="00-cross-p.html#PFRequired"><small>X</small></a></td>
+    <td>Printflow required</td>
+    <td>integer</td>
+    <td>Z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Is this required in printflow
+0 = Not required in printflow
+1 = Required in printflow</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>PFWCType</td>
+    <td><a href="00-cross-p.html#PFWCType"><small>X</small></a></td>
+    <td>Printflow work centre type</td>
+    <td>integer</td>
+    <td>Z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 1 - Normal
+3 – parallel</td>
+  </tr>
+  <tr class="evenrow">
+    <td>530</td>
+    <td>PlantManagerWorkCentre</td>
+    <td><a href="00-cross-p.html#PlantManagerWorkCentre"><small>X</small></a></td>
+    <td>Plant Manager Work Centre</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Is the Work Centre linked to Plant Manager?":T99<br>D: Yes - Work Centre is linked to Plant Manager
+No - Work Centre is not linked to Plant Manager</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>PrePress</td>
+    <td><a href="00-cross-p.html#PrePress"><small>X</small></a></td>
+    <td>Pre-press</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "This work centre can be selected in the estimating prepress section":T99<br>D: Use in estimating pre-press route
+0 - No,
+1 - Yes
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>330</td>
+    <td>PressFormat</td>
+    <td><a href="00-cross-p.html#PressFormat"><small>X</small></a></td>
+    <td>Press Format</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Optional entry to link the work centre with a press format":T99<br>D: Press format code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>600</td>
+    <td>RackCode</td>
+    <td><a href="00-cross-r.html#RackCode"><small>X</small></a></td>
+    <td>Rack code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Warehouse Rack Code":T99<br>D: Rack code of the location to which the inventory was issued for Fiery Workcenter.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>610</td>
+    <td>RowCode</td>
+    <td><a href="00-cross-r.html#RowCode"><small>X</small></a></td>
+    <td>Row code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Warehouse Row Code":T99<br>D: Row code of the location to which the inventory was issued for Fiery WorkCenter.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>RunOperationCode</td>
+    <td><a href="00-cross-r.html#RunOperationCode"><small>X</small></a></td>
+    <td>Run Operation Code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Run operation code for time recording":T99<br>D: Run Operation Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>ScrapUnit</td>
+    <td><a href="00-cross-s.html#ScrapUnit"><small>X</small></a></td>
+    <td>Scrap unit</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i> <i>lip</i> "None":L12,0,"Metres(Feet)":L24,1,"Sheets":L18,2,"Items":L15,3 <i>tt</i> "Scrap Unit":T99<br>D: 0 = none
+1 = Metres (Feet)
+2 = Sheets
+3 = Items</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>Sheet</td>
+    <td><a href="00-cross-s.html#Sheet"><small>X</small></a></td>
+    <td>Sheet</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "This is a sheet processing work centre":T99<br>D: Use in estimating sheet route
+0 - No,
+1 - Yes
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>ToolIssue</td>
+    <td><a href="00-cross-t.html#ToolIssue"><small>X</small></a></td>
+    <td>Issue tools</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tools":T99<br>D: Tool issues required for this workcentre:
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>Transfer</td>
+    <td><a href="00-cross-t.html#Transfer"><small>X</small></a></td>
+    <td>Plant transfer work centre</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Check if this is an inter-plant transfer work centre":T99<br>D: Inter-plant transfer work centre
+0 - No,
+1 - Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>520</td>
+    <td>UDGroup</td>
+    <td><a href="00-cross-u.html#UDGroup"><small>X</small></a></td>
+    <td>UD Group</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: User defined element group</td>
+  </tr>
+  <tr class="evenrow">
+    <td>510</td>
+    <td>VOCCleanUp</td>
+    <td><a href="00-cross-v.html#VOCCleanUp"><small>X</small></a></td>
+    <td>Clean up included in emissions calculation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No (Default)
+1 = Yes
+This workcentre requires all emissions either process or clean up to be accounted for as emissions.
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>380</td>
+    <td>Web</td>
+    <td><a href="00-cross-w.html#Web"><small>X</small></a></td>
+    <td>Web</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "This is a web processing work centre":T99<br>D: Use in estimating web route,
+0 - No,
+1 - Yes
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>590</td>
+    <td>WhouseCode</td>
+    <td><a href="00-cross-w.html#WhouseCode"><small>X</small></a></td>
+    <td>Warehouse code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Warehouse Code":T99<br>D: Warehouse code of the location to which the inventory was issued for Fiery WorkCenter.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>WorkcCode</td>
+    <td><a href="00-cross-w.html#WorkcCode"><small>X</small></a></td>
+    <td>Work centre code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Work Centre Code":T99<br>D: Work centre code.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>WorkcName</td>
+    <td><a href="00-cross-w.html#WorkcName"><small>X</small></a></td>
+    <td>Work centre</td>
+    <td>character</td>
+    <td>X(35)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Work Centre":T99<br>D: Work centre name.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>WorkcRequired</td>
+    <td><a href="00-cross-w.html#WorkcRequired"><small>X</small></a></td>
+    <td>Required</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Required":T99<br>D: Yes or no. No = Work centre is not available for selection but will still print on reports</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>WorkcType</td>
+    <td><a href="00-cross-w.html#WorkcType"><small>X</small></a></td>
+    <td>Work centre type</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Work Centre Type":T99<br>D: Work centre type</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>WorkcCode</td>
+    <td><a href="00-cross-w.html#WorkcCode"><small>X</small></a></td>
+    <td>Work centre code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Work Centre Code":T99<br>D: Work centre code.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>WorkcName</td>
+    <td><a href="00-cross-w.html#WorkcName"><small>X</small></a></td>
+    <td>Work centre</td>
+    <td>character</td>
+    <td>X(35)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Work Centre":T99<br>D: Work centre name.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>OverheadPerc</td>
+    <td><a href="00-cross-o.html#OverheadPerc"><small>X</small></a></td>
+    <td>Overhead percentage</td>
+    <td>decimal-2</td>
+    <td>-zz9.99%</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Overhead Percentage":T99<br>D: Overhead Percentage</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>WorkcType</td>
+    <td><a href="00-cross-w.html#WorkcType"><small>X</small></a></td>
+    <td>Work centre type</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Work Centre Type":T99<br>D: Work centre type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>WorkcRequired</td>
+    <td><a href="00-cross-w.html#WorkcRequired"><small>X</small></a></td>
+    <td>Required</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Required":T99<br>D: Yes or no. No = Work centre is not available for selection but will still print on reports</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>InputUnit</td>
+    <td><a href="00-cross-i.html#InputUnit"><small>X</small></a></td>
+    <td>Input unit</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i> <i>lip</i> "None":L12,0,"Metres(Feet)":L24,1,"Sheets":L18,2,"Items":L15,3 <i>tt</i> "Input Unit":T99<br>D: 0 = none
+1 = Metres (Feet)
+2 = Sheets
+3 = Items</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>ScrapUnit</td>
+    <td><a href="00-cross-s.html#ScrapUnit"><small>X</small></a></td>
+    <td>Scrap unit</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i> <i>lip</i> "None":L12,0,"Metres(Feet)":L24,1,"Sheets":L18,2,"Items":L15,3 <i>tt</i> "Scrap Unit":T99<br>D: 0 = none
+1 = Metres (Feet)
+2 = Sheets
+3 = Items</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>CostRateLevel</td>
+    <td><a href="00-cross-c.html#CostRateLevel"><small>X</small></a></td>
+    <td>Cost rate level</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>  <i>lip</i> "Work Centre":L22,0,"Cost Centre":L22,1,"Configuration":L22,2 <i>tt</i> "Cost Rate Level":T99<br>D: Cost Rate Level
+
+0 = Work Centre
+1 = Cost Centre
+2 = Configuration</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>CostCatNum</td>
+    <td><a href="00-cross-c.html#CostCatNum"><small>X</small></a></td>
+    <td>Cost category</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Cost Category Number":T99<br>D: Cost category number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>CostCatSubNum</td>
+    <td><a href="00-cross-c.html#CostCatSubNum"><small>X</small></a></td>
+    <td>Sub category</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Cost Sub Category Number":T99<br>D: Cost sub category number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>Cassette</td>
+    <td><a href="00-cross-c.html#Cassette"><small>X</small></a></td>
+    <td>Print cassettes</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print cassettes (yes/no)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>CostGroupCode</td>
+    <td><a href="00-cross-c.html#CostGroupCode"><small>X</small></a></td>
+    <td>Cost group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cost group code":T99<br>D: Cost group code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>CostGroupLineCode</td>
+    <td><a href="00-cross-c.html#CostGroupLineCode"><small>X</small></a></td>
+    <td>Cost group line code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cost group line code":T99<br>D: Cost group line code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>EmissionControl</td>
+    <td><a href="00-cross-e.html#EmissionControl"><small>X</small></a></td>
+    <td>Emission control %</td>
+    <td>decimal-4</td>
+    <td>zz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Percentage of volatile compound removed before emission to the atmosphere":T99<br>D: Percentage of volatile compound removed before emission to the atmosphere</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>MinimumCuringDays</td>
+    <td><a href="00-cross-m.html#MinimumCuringDays"><small>X</small></a></td>
+    <td>Minimum curing days</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Minimum number of days after receipt before inventory can be used (0 = no restriction)":T99<br>D: Minimum number of days after receipt before inventory can be used (0 = no restriction)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>ExtruderTypeCode</td>
+    <td><a href="00-cross-e.html#ExtruderTypeCode"><small>X</small></a></td>
+    <td>Extruder type code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Number Type Code":T99<br>D: Extruder type code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>ToolIssue</td>
+    <td><a href="00-cross-t.html#ToolIssue"><small>X</small></a></td>
+    <td>Issue tools</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tools":T99<br>D: Tool issues required for this workcentre:
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>IncludeInContCalc</td>
+    <td><a href="00-cross-i.html#IncludeInContCalc"><small>X</small></a></td>
+    <td>Include in contribution per hour</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Include work centre in contribution per hour calculation?":T99<br>D: Include work centre in contribution per hour calculation?
+0 = Not included in Contribution Per Hour Calculation
+1 = Included in Contribution Per Hour Calculation</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>Active</td>
+    <td><a href="00-cross-a.html#Active"><small>X</small></a></td>
+    <td>Active</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>2</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Indicates active work centres and whether they may be used in estimating":T99<br>D: Active Indicator:
+0 - No
+1 - Estimating Only
+2 - Yes - Including Estimating
+3 - Yes - Excluding Estimating</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>PressFormat</td>
+    <td><a href="00-cross-p.html#PressFormat"><small>X</small></a></td>
+    <td>Press Format</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Optional entry to link the work centre with a press format":T99<br>D: Press format code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>MROperationCode</td>
+    <td><a href="00-cross-m.html#MROperationCode"><small>X</small></a></td>
+    <td>MR Operation Code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Make ready operation code for time recording":T99<br>D: Make ready operation code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>RunOperationCode</td>
+    <td><a href="00-cross-r.html#RunOperationCode"><small>X</small></a></td>
+    <td>Run Operation Code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Run operation code for time recording":T99<br>D: Run Operation Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>Transfer</td>
+    <td><a href="00-cross-t.html#Transfer"><small>X</small></a></td>
+    <td>Plant transfer work centre</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Check if this is an inter-plant transfer work centre":T99<br>D: Inter-plant transfer work centre
+0 - No,
+1 - Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>PrePress</td>
+    <td><a href="00-cross-p.html#PrePress"><small>X</small></a></td>
+    <td>Pre-press</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "This work centre can be selected in the estimating prepress section":T99<br>D: Use in estimating pre-press route
+0 - No,
+1 - Yes
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>Web</td>
+    <td><a href="00-cross-w.html#Web"><small>X</small></a></td>
+    <td>Web</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "This is a web processing work centre":T99<br>D: Use in estimating web route,
+0 - No,
+1 - Yes
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>Sheet</td>
+    <td><a href="00-cross-s.html#Sheet"><small>X</small></a></td>
+    <td>Sheet</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "This is a sheet processing work centre":T99<br>D: Use in estimating sheet route
+0 - No,
+1 - Yes
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>Part</td>
+    <td><a href="00-cross-p.html#Part"><small>X</small></a></td>
+    <td>Part</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "This is a work centre that can be used for processing single parts":T99<br>D: Use in estimating part route
+0 - No,
+1 - Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>Assembly</td>
+    <td><a href="00-cross-a.html#Assembly"><small>X</small></a></td>
+    <td>Assembly/Binding</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "This work centre can be used in an assembly or binding route":T99<br>D: Use in estimating assembly or binding route,
+0 - No,
+1 - Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>LinkWC</td>
+    <td><a href="00-cross-l.html#LinkWC"><small>X</small></a></td>
+    <td>Linked work centre</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "This work centre can be lined as a subsidiary operation to another work centre":T99<br>D: Can be attached as a linked work centre,
+0 - No,
+1 - Platemaking,
+100 - Pre make-ready,
+200 - Assistant,
+300 - Follow-on process
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>JDFUse</td>
+    <td><a href="00-cross-j.html#JDFUse"><small>X</small></a></td>
+    <td>JDF Use</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = None
+1 = Esko Milestone</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>JDFReference</td>
+    <td><a href="00-cross-j.html#JDFReference"><small>X</small></a></td>
+    <td>JDF reference</td>
+    <td>character</td>
+    <td>x(40)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "JDF Reference":T99<br>D: JDF Reference</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>ClickChargesInUse</td>
+    <td><a href="00-cross-c.html#ClickChargesInUse"><small>X</small></a></td>
+    <td>Use Click charge rates</td>
+    <td>logical</td>
+    <td>True/False</td>
+    <td>False</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Indicates this work centre uses click charges to calculate costs rather than the standard hourly rate method.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>PFRequired</td>
+    <td><a href="00-cross-p.html#PFRequired"><small>X</small></a></td>
+    <td>Printflow required</td>
+    <td>integer</td>
+    <td>Z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Is this required in printflow
+0 = Not required in printflow
+1 = Required in printflow</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>PFWCType</td>
+    <td><a href="00-cross-p.html#PFWCType"><small>X</small></a></td>
+    <td>Printflow work centre type</td>
+    <td>integer</td>
+    <td>Z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 1 - Normal
+3 – parallel</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>LagTimeDef</td>
+    <td><a href="00-cross-l.html#LagTimeDef"><small>X</small></a></td>
+    <td>Default lag time</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default Lag time in minutes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>DelayTimeDef</td>
+    <td><a href="00-cross-d.html#DelayTimeDef"><small>X</small></a></td>
+    <td>Default delay time</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default Delay time in minutes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>500</td>
+    <td>LinkedDevice</td>
+    <td><a href="00-cross-l.html#LinkedDevice"><small>X</small></a></td>
+    <td>LinkedDevice</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Links to PV_FieryXFDevice.DeviceID</td>
+  </tr>
+  <tr class="oddrow">
+    <td>510</td>
+    <td>VOCCleanUp</td>
+    <td><a href="00-cross-v.html#VOCCleanUp"><small>X</small></a></td>
+    <td>Clean up included in emissions calculation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No (Default)
+1 = Yes
+This workcentre requires all emissions either process or clean up to be accounted for as emissions.
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>520</td>
+    <td>UDGroup</td>
+    <td><a href="00-cross-u.html#UDGroup"><small>X</small></a></td>
+    <td>UD Group</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: User defined element group</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>PlantManagerWorkCentre</td>
+    <td><a href="00-cross-p.html#PlantManagerWorkCentre"><small>X</small></a></td>
+    <td>Plant Manager Work Centre</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Is the Work Centre linked to Plant Manager?":T99<br>D: Yes - Work Centre is linked to Plant Manager
+No - Work Centre is not linked to Plant Manager</td>
+  </tr>
+  <tr class="evenrow">
+    <td>540</td>
+    <td>ItemApprovStatusDesc</td>
+    <td><a href="00-cross-i.html#ItemApprovStatusDesc"><small>X</small></a></td>
+    <td>Description</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Item Approved Status Description":T99<br>D: Item Approval Status Description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>550</td>
+    <td>ClickChargeCostInd</td>
+    <td><a href="00-cross-c.html#ClickChargeCostInd"><small>X</small></a></td>
+    <td>Click cost</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Indicates if the click charge cost is to be included in the work centre labour cost or as a separate non labour cost.
+0 = Include in labour cost
+1 = Separate Non Labour cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>560</td>
+    <td>ClickChargeNonLabCat</td>
+    <td><a href="00-cross-c.html#ClickChargeNonLabCat"><small>X</small></a></td>
+    <td>Cost category</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The non labour cost category any click costs should be assigned to when the click cost indicates a separate non labour cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>570</td>
+    <td>ClickChargeNonLabSubCat</td>
+    <td><a href="00-cross-c.html#ClickChargeNonLabSubCat"><small>X</small></a></td>
+    <td>Cost sub category</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The non labour cost sub category any click costs should be assigned to when the click cost indicates a separate non labour cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>580</td>
+    <td>Mounting</td>
+    <td><a href="00-cross-m.html#Mounting"><small>X</small></a></td>
+    <td>Mounting</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = False,
+1 = True</td>
+  </tr>
+  <tr class="oddrow">
+    <td>590</td>
+    <td>WhouseCode</td>
+    <td><a href="00-cross-w.html#WhouseCode"><small>X</small></a></td>
+    <td>Warehouse code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Warehouse Code":T99<br>D: Warehouse code of the location to which the inventory was issued for Fiery WorkCenter.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>600</td>
+    <td>RackCode</td>
+    <td><a href="00-cross-r.html#RackCode"><small>X</small></a></td>
+    <td>Rack code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Warehouse Rack Code":T99<br>D: Rack code of the location to which the inventory was issued for Fiery Workcenter.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>610</td>
+    <td>RowCode</td>
+    <td><a href="00-cross-r.html#RowCode"><small>X</small></a></td>
+    <td>Row code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Warehouse Row Code":T99<br>D: Row code of the location to which the inventory was issued for Fiery WorkCenter.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>620</td>
+    <td>BinCode</td>
+    <td><a href="00-cross-b.html#BinCode"><small>X</small></a></td>
+    <td>Bin code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Warehouse Bin Code":T99<br>D: Bin code of the location to which the inventory was issued for Fiery workcenter.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>630</td>
+    <td>CoatingGroupCode</td>
+    <td><a href="00-cross-c.html#CoatingGroupCode"><small>X</small></a></td>
+    <td>Coating group code</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Coating group code":T99<br>D: Coating group code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>640</td>
+    <td>LinkedDevicePressId</td>
+    <td><a href="00-cross-l.html#LinkedDevicePressId"><small>X</small></a></td>
+    <td>LinkedDevicePressId</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Press id for the Digital press to which the workcentre is linked to.</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>MainIdx</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>WorkcCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>LnkdDvcIdidx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>LinkedDevicePressId (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>LnkedDvceIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>LinkedDevice (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>NameIdx</td>
+    <td>  U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>WorkcName (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>TableRecidIdx</td>
+    <td>        </td>
+    <td>TableRecId (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 10-6-2020 13:05</small></i></td></tr>
+</table>
+</body>
+</html>

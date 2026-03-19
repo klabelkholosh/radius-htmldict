@@ -1,0 +1,4694 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PM_PlantOption</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="plantnumbers.html">PM_PlantNumbers</a></td>
+    <td class="navbar" style="width:20%;">  <a href="compprinters.html">PM_Printers</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PM_PlantOption</h1>
+<p>Plant level preference settings.</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> compplantopt      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>1081</td>
+    <td>AllowDuplicateLocDesc</td>
+    <td><a href="00-cross-a.html#AllowDuplicateLocDesc"><small>X</small></a></td>
+    <td>Duplicate location descriptions</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow duplicate descriptions on rack, row and bin locations?":T99<br>D: Allow duplicate descriptions on rack, row and bin location records? (0 = No ; 1 = Yes)
+Warehouse must always be unique within plant.
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1560</td>
+    <td>AllowJobMaterialTraceOR</td>
+    <td><a href="00-cross-a.html#AllowJobMaterialTraceOR"><small>X</small></a></td>
+    <td>Allow traceability level update on jobs</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow traceability level update on jobs":T99<br>D: Indicates if the traceability level on a job may be updated manaually:
+0 = Not Allowed
+1 = To Any Level
+2 = To Higher Level Only</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1120</td>
+    <td>AllowQuarantineXfer</td>
+    <td><a href="00-cross-a.html#AllowQuarantineXfer"><small>X</small></a></td>
+    <td>Transfer quarantined inventory</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> 
+<i>tt</i> "Can we transfer quarantined inventory between warehouses within this plant":T99<br>D: Can we transfer quarantined inventory between warehouses within this plant.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1320</td>
+    <td>AllowReplaceAll</td>
+    <td><a href="00-cross-a.html#AllowReplaceAll"><small>X</small></a></td>
+    <td>Allow replace of all details</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow replace of all details?":T99<br>D: Allow replace of all details (0 = No ; 1 = Yes)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1440</td>
+    <td>AllowReplaceEstimateStatus</td>
+    <td><a href="00-cross-a.html#AllowReplaceEstimateStatus"><small>X</small></a></td>
+    <td>Allow replace of estimate status details</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow replace of estimate status ?":T99<br>D: Allow replace of special instruction details (0 = No ; 1 = Yes)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1310</td>
+    <td>AllowReplaceFreight</td>
+    <td><a href="00-cross-a.html#AllowReplaceFreight"><small>X</small></a></td>
+    <td>Allow replace of freight details</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow replace of freight details?":T99<br>D: Allow replace of freight details (0 = No ; 1 = Yes)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1300</td>
+    <td>AllowReplaceMaterial</td>
+    <td><a href="00-cross-a.html#AllowReplaceMaterial"><small>X</small></a></td>
+    <td>Allow replace of material details</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow replace of material details?":T99<br>D: Allow replace of material details (0 = No ; 1 = Yes)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1330</td>
+    <td>AllowReplacePacking</td>
+    <td><a href="00-cross-a.html#AllowReplacePacking"><small>X</small></a></td>
+    <td>Allow replace of packing details</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow replace of packing details?":T99<br>D: Allow replace of packing details (0 = No ; 1 = Yes)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1340</td>
+    <td>AllowReplaceRoute</td>
+    <td><a href="00-cross-a.html#AllowReplaceRoute"><small>X</small></a></td>
+    <td>Allow replace of route details</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow replace of route details?":T99<br>D: Allow replace of route details (0 = No ; 1 = Yes)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1311</td>
+    <td>AllowReplaceSpecInst</td>
+    <td><a href="00-cross-a.html#AllowReplaceSpecInst"><small>X</small></a></td>
+    <td>Allow replace of special instruction details</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow replace of special instruction details?":T99<br>D: Allow replace of special instruction details (0 = No ; 1 = Yes)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1530</td>
+    <td>AllowShipRequestEdit</td>
+    <td><a href="00-cross-a.html#AllowShipRequestEdit"><small>X</small></a></td>
+    <td>Allow shipping request edit</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 - Prior to create pick only
+1 - Prior to confirm pick
+2 - prior to print shipping documents</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1600</td>
+    <td>AllowUpdateAllQACustTests</td>
+    <td><a href="00-cross-a.html#AllowUpdateAllQACustTests"><small>X</small></a></td>
+    <td>Allow acceptance of all QM Customer Tests</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 - No
+1 - Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>861</td>
+    <td>AutoCreateWeekend</td>
+    <td><a href="00-cross-a.html#AutoCreateWeekend"><small>X</small></a></td>
+    <td>Run autocreate pick lists at weekend</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Run autocreate picklists at weekends":t99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>AutoGenBol</td>
+    <td><a href="00-cross-a.html#AutoGenBol"><small>X</small></a></td>
+    <td>Automatically generate bill of lading</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Automatically Generate Bill Of Lading":T99<br>D: Determines the default value for situations where BOL's may be automatically generated. Current values are 0 - Do not automatically generate and 1 - Do automatically generate.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>820</td>
+    <td>AutoGenBolNum</td>
+    <td><a href="00-cross-a.html#AutoGenBolNum"><small>X</small></a></td>
+    <td>BOL Number Option</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Automatically Generate Bill Of Lading":T99<br>D: Determines the BOL Number to use for situations where BOL's may be automatically generated with shipping requests.
+Current values are:
+0 - Use shipping request number as BOL number
+1 - Use next BOL number from company options</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1540</td>
+    <td>AutoInvoice</td>
+    <td><a href="00-cross-a.html#AutoInvoice"><small>X</small></a></td>
+    <td>Auto invoice sales orders</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto invoice sales orders":T99<br>D: 0 = No,
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1071</td>
+    <td>AutoJobNumberByModule</td>
+    <td><a href="00-cross-a.html#AutoJobNumberByModule"><small>X</small></a></td>
+    <td>Job number by module</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job Number by Module":t99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>AutoJobNumbers</td>
+    <td><a href="00-cross-a.html#AutoJobNumbers"><small>X</small></a></td>
+    <td>Auto job numbering?</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> 
+<i>tt</i> "Automatic Job Numbering in use":T99<br>D: Are job numbers to be generated automatically.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>851</td>
+    <td>AutoPickDays</td>
+    <td><a href="00-cross-a.html#AutoPickDays"><small>X</small></a></td>
+    <td>Number of days to look ahead</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Number of days to look ahead for Auto Create Pick":t99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>105</td>
+    <td>AutoPONumbers</td>
+    <td><a href="00-cross-a.html#AutoPONumbers"><small>X</small></a></td>
+    <td>Auto purchase order numbering</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> 
+<i>tt</i> "Automatic Purchase Order Numbering in use":T99<br>D: Are purchase order numbers to be generated automatically.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>831</td>
+    <td>AutoProdReceiptForFGWIP</td>
+    <td><a href="00-cross-a.html#AutoProdReceiptForFGWIP"><small>X</small></a></td>
+    <td>Auto production receipt for FG WIP receipts</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Automatically perform Receipt From Production for WIP Receipts if finished goods?":T99<br>D: When receiving FG WIP inventory via the WIP Receipts program should the program also perform a Receipt From Production? </td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>AutoSONumbers</td>
+    <td><a href="00-cross-a.html#AutoSONumbers"><small>X</small></a></td>
+    <td>Auto sales order numbering?</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> 
+<i>tt</i> "Automatic Sales Order Numbering in use":T99<br>D: Are sales order numbers to be generated automatically.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>AutoToolAlloc</td>
+    <td><a href="00-cross-a.html#AutoToolAlloc"><small>X</small></a></td>
+    <td>Auto create tool allocations</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto create tool allocations":T99<br>D: 0 - Do not auto create tool allocations
+1 - Auto create die allocations</td>
+  </tr>
+  <tr class="evenrow">
+    <td>660</td>
+    <td>AutoTransferFromBinCode</td>
+    <td><a href="00-cross-a.html#AutoTransferFromBinCode"><small>X</small></a></td>
+    <td>Outbound auto transfers bin code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Default bin code for outbound automatic transfers":T99<br>D: Default bin code for outbound automatic transfers</td>
+  </tr>
+  <tr class="oddrow">
+    <td>640</td>
+    <td>AutoTransferFromRackCode</td>
+    <td><a href="00-cross-a.html#AutoTransferFromRackCode"><small>X</small></a></td>
+    <td>Outbound auto transfers rack code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Default rack code for outbound automatic transfers":T99<br>D: Default rack code for outbound automatic transfers</td>
+  </tr>
+  <tr class="evenrow">
+    <td>650</td>
+    <td>AutoTransferFromRowCode</td>
+    <td><a href="00-cross-a.html#AutoTransferFromRowCode"><small>X</small></a></td>
+    <td>Outbound auto transfers row code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Default row code for outbound automatic transfers":T99<br>D: Default row code for outbound automatic transfers</td>
+  </tr>
+  <tr class="oddrow">
+    <td>630</td>
+    <td>AutoTransferFromWhouseCode</td>
+    <td><a href="00-cross-a.html#AutoTransferFromWhouseCode"><small>X</small></a></td>
+    <td>Outbound auto transfers warehouse code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Default warehouse code for outbound automatic transfers":T99<br>D: Default warehouse code for outbound automatic transfers
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>700</td>
+    <td>AutoTransferInBinCode</td>
+    <td><a href="00-cross-a.html#AutoTransferInBinCode"><small>X</small></a></td>
+    <td>Inbound auto transfers bin code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Default bin code for inbound automatic transfers":T99<br>D: Default bin code for inbound automatic transfers</td>
+  </tr>
+  <tr class="oddrow">
+    <td>680</td>
+    <td>AutoTransferInRackCode</td>
+    <td><a href="00-cross-a.html#AutoTransferInRackCode"><small>X</small></a></td>
+    <td>Inbound auto transfers rack code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Default rack code for inbound automatic transfers":T99<br>D: Default rack code for inbound automatic transfers</td>
+  </tr>
+  <tr class="evenrow">
+    <td>690</td>
+    <td>AutoTransferInRowCode</td>
+    <td><a href="00-cross-a.html#AutoTransferInRowCode"><small>X</small></a></td>
+    <td>Inbound auto transfers row code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Default row code for inbound automatic transfers":T99<br>D: Default row code for inbound automatic transfers</td>
+  </tr>
+  <tr class="oddrow">
+    <td>670</td>
+    <td>AutoTransferInWhouseCode</td>
+    <td><a href="00-cross-a.html#AutoTransferInWhouseCode"><small>X</small></a></td>
+    <td>Inbound auto transfers warehouse code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Default warehouse code for inbound automatic transfers":T99<br>D: Default warehouse code for inbound automatic transfers
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>665</td>
+    <td>AutoTransferToPlantCode</td>
+    <td><a href="00-cross-a.html#AutoTransferToPlantCode"><small>X</small></a></td>
+    <td>Outbound auto transfers to plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Default destination plant code for outbound automatic transfers":T99<br>D: Default destination plant code for outbound automatic transfers</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>BarCodePrint</td>
+    <td><a href="00-cross-b.html#BarCodePrint"><small>X</small></a></td>
+    <td>Bar code print options</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> "Never          ", 0,
+                "Ask            ", 1,
+                "Always         ", 2
+<i>tt</i> "Bar Code Print Option":T99<br>D: Bar code print settings.  Determines bar code printing when transferring inventory.
+0 - Never print bar codes.
+1 - Ask if a bar codes are to be printed.
+2 - Always print bar codes.
+
+
+0 - Never</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>BinCodeLength</td>
+    <td><a href="00-cross-b.html#BinCodeLength"><small>X</small></a></td>
+    <td>Bin code length</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Bin code length":T99<br>D: Bin Code Length</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>BinCodePosition</td>
+    <td><a href="00-cross-b.html#BinCodePosition"><small>X</small></a></td>
+    <td>Bin code position</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Bin code position":T99<br>D: Bin Code Position</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1690</td>
+    <td>CartonDieCode</td>
+    <td><a href="00-cross-c.html#CartonDieCode"><small>X</small></a></td>
+    <td>Mandatory carton die code</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Carton die code is mandatory in single screen estimating
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>ClearInitialInputFields</td>
+    <td><a href="00-cross-c.html#ClearInitialInputFields"><small>X</small></a></td>
+    <td>Clear initial input fields</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Clear initial input fields":T99<br>D: Clear initial input fields</td>
+  </tr>
+  <tr class="evenrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1570</td>
+    <td>CustomerCISReturns</td>
+    <td><a href="00-cross-c.html#CustomerCISReturns"><small>X</small></a></td>
+    <td>Customer CIS Returns</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: How to handle customer return of CIS inventory:-
+0 - As Standard inventory
+1 - As CIS inventory</td>
+  </tr>
+  <tr class="evenrow">
+    <td>540</td>
+    <td>DefaultIssueToFirstReq</td>
+    <td><a href="00-cross-d.html#DefaultIssueToFirstReq"><small>X</small></a></td>
+    <td>Use first issue requirement as default</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Use first issue requirement for item and <i>sz</i> as default":T99<br>D: When issuing non-reserved inventory use the jobs first unsatisfied issue requirement for the inventorys item and size as the default requirement.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>710</td>
+    <td>DefaultJobStatusCode</td>
+    <td><a href="00-cross-d.html#DefaultJobStatusCode"><small>X</small></a></td>
+    <td>Default job status code</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Default Job Status Code":T99<br>D: Default job status code
+
+Maps to PV_JobStatusCode</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1290</td>
+    <td>DefaultPickInvResInd</td>
+    <td><a href="00-cross-d.html#DefaultPickInvResInd"><small>X</small></a></td>
+    <td>Default pick inventory selection method</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default pick inventory selection method":T99<br>D: Default inventory selection method to be used in Create Pick Lists and Automatically Create Pick List.
+0 = Reserved Only
+1 = Reserved or Free
+2 = Any</td>
+  </tr>
+  <tr class="oddrow">
+    <td>340</td>
+    <td>DefaultRcptQtyDisplay</td>
+    <td><a href="00-cross-d.html#DefaultRcptQtyDisplay"><small>X</small></a></td>
+    <td>Outstanding receipt quantity</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Determines whether the receipt quantity should default to the item packing quantity if it is set up, or the outstanding quantity.":T99<br>D: Determines whether the receipt quantity should default to the item packing quantity if it is set up, or the outstanding quantity.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1780</td>
+    <td>ExcludeQuarantine</td>
+    <td><a href="00-cross-e.html#ExcludeQuarantine"><small>X</small></a></td>
+    <td>Exclude quarantine in available inventory totals</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i>
+  <i>tt</i> "Exclude quarantine in available inventory totals":T99<br>D: Exclude quarantine in available inventory totals</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1860</td>
+    <td>ExportFGToExtWH</td>
+    <td><a href="00-cross-e.html#ExportFGToExtWH"><small>X</small></a></td>
+    <td>Export FG to ExtWH</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Export finished goods on receipt to external warehouse</td>
+  </tr>
+  <tr class="evenrow">
+    <td>760</td>
+    <td>FGActualWeightRequired</td>
+    <td><a href="00-cross-f.html#FGActualWeightRequired"><small>X</small></a></td>
+    <td>FG actual weight required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is the actual weight of FG inventory to be entered at receipt time?":T99<br>D: 0 = Never ; 1 =Optional ; 2 = Always</td>
+  </tr>
+  <tr class="oddrow">
+    <td>770</td>
+    <td>FGActualWeightTolerance</td>
+    <td><a href="00-cross-f.html#FGActualWeightTolerance"><small>X</small></a></td>
+    <td>FG actual weight tolerance</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "FG Actual Weight Tolerance %":T99<br>D: Allowed tolerance (%) between system calculated weight and actual weight entered</td>
+  </tr>
+  <tr class="evenrow">
+    <td>580</td>
+    <td>FGBinCode</td>
+    <td><a href="00-cross-f.html#FGBinCode"><small>X</small></a></td>
+    <td>Finished goods bin code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Finished Goods Bin Code":T99<br>D: Default Finished goods bin code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>560</td>
+    <td>FGRackCode</td>
+    <td><a href="00-cross-f.html#FGRackCode"><small>X</small></a></td>
+    <td>Finished goods rack code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Finished Goods Rack Code":T99<br>D: Default finished goods rack code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>570</td>
+    <td>FGRowCode</td>
+    <td><a href="00-cross-f.html#FGRowCode"><small>X</small></a></td>
+    <td>Finished goods row code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Finished Goods Row Code":T99<br>D: Default Finished Goods Row code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>550</td>
+    <td>FGWhouseCode</td>
+    <td><a href="00-cross-f.html#FGWhouseCode"><small>X</small></a></td>
+    <td>Finished goods warehouse code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Finished Goods Warehouse Code":T99<br>D: Default Finished Goods Warehouse code
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>InTransitBinCode</td>
+    <td><a href="00-cross-i.html#InTransitBinCode"><small>X</small></a></td>
+    <td>In transit bin code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "In Transit Bin Code":T99<br>D: Default In transit bin code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>InTransitRackCode</td>
+    <td><a href="00-cross-i.html#InTransitRackCode"><small>X</small></a></td>
+    <td>In transit rack code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "In Transit Rack Code":T99<br>D: Default In transit rack code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>InTransitRowCode</td>
+    <td><a href="00-cross-i.html#InTransitRowCode"><small>X</small></a></td>
+    <td>In transit row code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "In Transit Row Code":T99<br>D: Default In Transit Row code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>InTransitWhouseCode</td>
+    <td><a href="00-cross-i.html#InTransitWhouseCode"><small>X</small></a></td>
+    <td>In transit warehouse code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "In Transit Warehouse Code":T99<br>D: Default In Transit Warehouse code
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1790</td>
+    <td>InvBreakdownLineRefFormat</td>
+    <td><a href="00-cross-i.html#InvBreakdownLineRefFormat"><small>X</small></a></td>
+    <td>Inventory breakdown line reference format</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Job-OuterNum
+1 = Job-JobLine-OuterNum</td>
+  </tr>
+  <tr class="oddrow">
+    <td>990</td>
+    <td>InvoiceChkDisplayFieldsOnly</td>
+    <td><a href="00-cross-i.html#InvoiceChkDisplayFieldsOnly"><small>X</small></a></td>
+    <td>Display Price and Checked value fields</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>800</td>
+    <td>IssuePickListLevel</td>
+    <td><a href="00-cross-i.html#IssuePickListLevel"><small>X</small></a></td>
+    <td>Issue pick list level</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Issue Pick List Level (0 = No restriction ; 1 = Single job ; 2 = Single job step)":T99<br>D: 0 = No restriction ; 1 = Single work centre
+2 = Single job ; 3 = Single job step</td>
+  </tr>
+  <tr class="oddrow">
+    <td>590</td>
+    <td>ItemBreakdownReq</td>
+    <td><a href="00-cross-i.html#ItemBreakdownReq"><small>X</small></a></td>
+    <td>Item breakdown required</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Item breakdown required":T99<br>D: 0 : Item breakdown not required for Pre Press Job Steps
+1 : Item breakdown required for Pre Press Job Steps</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1230</td>
+    <td>ItemCodeGen</td>
+    <td><a href="00-cross-i.html#ItemCodeGen"><small>X</small></a></td>
+    <td>Item code format</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Item code generation:-
+0 = None
+1 = Sold Items: XXXXXXXX-99999
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1240</td>
+    <td>ItemCodeNextNumber</td>
+    <td><a href="00-cross-i.html#ItemCodeNextNumber"><small>X</small></a></td>
+    <td>Item code next number</td>
+    <td>integer</td>
+    <td>zzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Item code next number":T99<br>D: Item code next number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1250</td>
+    <td>ItemCodePrefix</td>
+    <td><a href="00-cross-i.html#ItemCodePrefix"><small>X</small></a></td>
+    <td>Item code prefix</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Item code prefix":T99<br>D: Item code prefix</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1550</td>
+    <td>JobCompleteFGCheck</td>
+    <td><a href="00-cross-j.html#JobCompleteFGCheck"><small>X</small></a></td>
+    <td>Job completion – Check production receipts?</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = None (default)
+1 = Yes
+2 = Yes with override
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1770</td>
+    <td>JobInvDelimiter</td>
+    <td><a href="00-cross-j.html#JobInvDelimiter"><small>X</small></a></td>
+    <td>Delimiter</td>
+    <td>character</td>
+    <td>X</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Delimiter used in Inventory numbered at job line level</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1760</td>
+    <td>JobLineInvRefNumbering</td>
+    <td><a href="00-cross-j.html#JobLineInvRefNumbering"><small>X</small></a></td>
+    <td>Inventory numbered at job line level</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No
+1 = Yes
+Is produced inv ref format to be based on job, job line and next inventory number held on job line record? (e.g. xxxxxx-999-9999).
+This excludes inventory produced by jobs linked to a contract batch which use an inventory number held on the contract batch record instead.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>931</td>
+    <td>LastPallRefDefault</td>
+    <td><a href="00-cross-l.html#LastPallRefDefault"><small>X</small></a></td>
+    <td>Use last pallet reference as default</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Use next inventory reference as default":T99<br>D: Use Last Pallet Reference as Default</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1380</td>
+    <td>LinkedMaterialUsage</td>
+    <td><a href="00-cross-l.html#LinkedMaterialUsage"><small>X</small></a></td>
+    <td>Linked material usage</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Manual issue
+1 = From linked inventory
+2 = FIFO basis from stock
+3 = External System</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>LocationBCFormat</td>
+    <td><a href="00-cross-l.html#LocationBCFormat"><small>X</small></a></td>
+    <td>Location barcode format</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Location barcode format: 0 = Separator; 1 = Fixed Position":T99<br>D: 0 = Separator; 1 = Fixed Position</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>LocationBCSeparator</td>
+    <td><a href="00-cross-l.html#LocationBCSeparator"><small>X</small></a></td>
+    <td>Location barcode separator</td>
+    <td>character</td>
+    <td>X</td>
+    <td>-</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Location barcode separator: Default = CHR(45) = Hyphen":T99<br>D: Default = CHR(45) = Hyphen</td>
+  </tr>
+  <tr class="oddrow">
+    <td>360</td>
+    <td>MaterialTraceLevel</td>
+    <td><a href="00-cross-m.html#MaterialTraceLevel"><small>X</small></a></td>
+    <td>Material traceability level</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Material traceability level":T99<br>D: 0=Off, 1=High, 2=From Item, 9=Low</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>MaximumLength</td>
+    <td><a href="00-cross-m.html#MaximumLength"><small>X</small></a></td>
+    <td>Maximum length</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Maximum length":T99<br>D: Maximum Length</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>MessageLevel1User</td>
+    <td><a href="00-cross-m.html#MessageLevel1User"><small>X</small></a></td>
+    <td>Notification of new sales order to planning</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code of Destination User for Notification of a New Sales Order to Planning.":T99<br>D: User code of destination user for notification of a new sales order to planning.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>MessageLevel2User</td>
+    <td><a href="00-cross-m.html#MessageLevel2User"><small>X</small></a></td>
+    <td>Notification of new sales order to materials man</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code of Destination User for Notification of a New Sales Order to Materials Management.":T115<br>D: User code of destination user for notification of a new sales order to materials management.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>MessageLevel3User</td>
+    <td><a href="00-cross-m.html#MessageLevel3User"><small>X</small></a></td>
+    <td>Notification of amended sales order to planning</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code of Destination User for Notification of an Amended Sales Order to Planning.":T99<br>D: User code of destination user for notification of an amended sales order to planning.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>MessageLevel4User</td>
+    <td><a href="00-cross-m.html#MessageLevel4User"><small>X</small></a></td>
+    <td>Notification of amended sales order to materials</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code of Destination User for Notification of an Amended Sales Order to Materials Management.":T115<br>D: User code of destination user for notification of an amended sales order to materials management.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>MessageLevel5User</td>
+    <td><a href="00-cross-m.html#MessageLevel5User"><small>X</small></a></td>
+    <td>Request for quality approval</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code of Destination User for a Request for Quality Approval":T99<br>D: User code of destination user for a request for quality approval</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>MessageLevel6User</td>
+    <td><a href="00-cross-m.html#MessageLevel6User"><small>X</small></a></td>
+    <td>Notification of customer return</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code of Destination User for a Notification of a Customer Return":T99<br>D: User code of destination user for a notification of customer return</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>MessageLevel7User</td>
+    <td><a href="00-cross-m.html#MessageLevel7User"><small>X</small></a></td>
+    <td>Notification of new release</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code of Destination User for a Notification of a New Release":T99<br>D: User code of destination user for a notification of new release </td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>MessageLevel8User</td>
+    <td><a href="00-cross-m.html#MessageLevel8User"><small>X</small></a></td>
+    <td>Notification of release change</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code of Destination User for a Notification of a Release Change":T99<br>D: User code of destination user for a notification of release change</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>MinimumLength</td>
+    <td><a href="00-cross-m.html#MinimumLength"><small>X</small></a></td>
+    <td>Minimum length</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Minimum length":T99<br>D: Minimum Length</td>
+  </tr>
+  <tr class="evenrow">
+    <td>910</td>
+    <td>MRPChangeQtyWip</td>
+    <td><a href="00-cross-m.html#MRPChangeQtyWip"><small>X</small></a></td>
+    <td>Change Quantity on WIP</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Change Quantity on WIP"<br>D: 1 = Never , 2 = Subject to Date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>860</td>
+    <td>MRPInclQuarantine</td>
+    <td><a href="00-cross-m.html#MRPInclQuarantine"><small>X</small></a></td>
+    <td>MRP include quarantined inventory</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> 
+"Include quarantined inventory in MRP, Supply/Demand and exceptions manager"<br>D: 0 = DO NOT include; 1 = Include All Quarantined.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1580</td>
+    <td>MRPIncludeConsignInv</td>
+    <td><a href="00-cross-m.html#MRPIncludeConsignInv"><small>X</small></a></td>
+    <td>MRP include consignment inventory</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Do Not Include ; 1 = Include - unless in excluded warehouse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>MRPJobCreateStatus</td>
+    <td><a href="00-cross-m.html#MRPJobCreateStatus"><small>X</small></a></td>
+    <td>MRP job creation status</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "MRP Job Creation Status":T99<br>D: MRP job creation status</td>
+  </tr>
+  <tr class="evenrow">
+    <td>900</td>
+    <td>MRPMaxProcessLevel</td>
+    <td><a href="00-cross-m.html#MRPMaxProcessLevel"><small>X</small></a></td>
+    <td>Maximum MRP Process level</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Maximum MRP Process level"<br>D: Maximum MRP Process level, level to which production demand will be extracted.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>870</td>
+    <td>MRPMode</td>
+    <td><a href="00-cross-m.html#MRPMode"><small>X</small></a></td>
+    <td>MRP Mode</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Mode in which the MRP calculation program is to be run"<br>D: MRP Mode
+0 = test
+1 = standard</td>
+  </tr>
+  <tr class="evenrow">
+    <td>880</td>
+    <td>MRPNoChangeDays</td>
+    <td><a href="00-cross-m.html#MRPNoChangeDays"><small>X</small></a></td>
+    <td>MRP no change to job quantity</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "No quantity change to jobs available in this date range from start of MRP run"<br>D: MRP no change to job quantity for these days from start of MRP run</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1410</td>
+    <td>MRPProcessingMode</td>
+    <td><a href="00-cross-m.html#MRPProcessingMode"><small>X</small></a></td>
+    <td>MRP processing mode</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MRP Processing mode:
+0 = Process as Jobs
+1 = Process as Requirements
+2 = Process as Jobs and Requirements</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1400</td>
+    <td>MRPReplenishDemandType</td>
+    <td><a href="00-cross-m.html#MRPReplenishDemandType"><small>X</small></a></td>
+    <td>MRP Replenishment demand type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MRP Replenishment calculation:
+0 = Replenishment combined with forecast demand
+1 = Replenishment separate from forecast demand</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1450</td>
+    <td>MRPReplenishmentCalc</td>
+    <td><a href="00-cross-m.html#MRPReplenishmentCalc"><small>X</small></a></td>
+    <td>Replenishment calculation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MRP Minimum Inventory Replenishment Calculation:
+0 = No calculation
+1 = Inventory Calculation
+2 = Inventory/Job Calculation
+3 = Inventory/Job/Requirement Calculation</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1150</td>
+    <td>MRPRunType</td>
+    <td><a href="00-cross-m.html#MRPRunType"><small>X</small></a></td>
+    <td>MRP run type</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "MRP Run Type":T99<br>D: 0 = Full MRP 
+1 = Process by Level</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1160</td>
+    <td>MRPSetWIPStatus</td>
+    <td><a href="00-cross-m.html#MRPSetWIPStatus"><small>X</small></a></td>
+    <td>MRP WIP status</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "MRP WIP Status":T99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>890</td>
+    <td>MRPTestMode</td>
+    <td><a href="00-cross-m.html#MRPTestMode"><small>X</small></a></td>
+    <td>MRP Test Mode</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "MRP being run in test or live mode"<br>D: Is MRP being run in test or live mode</td>
+  </tr>
+  <tr class="oddrow">
+    <td>510</td>
+    <td>NextInvRefDefault</td>
+    <td><a href="00-cross-n.html#NextInvRefDefault"><small>X</small></a></td>
+    <td>Use next inventory reference as default</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Use next inventory reference as default":T99<br>D: Use Next Inventory Reference as Default</td>
+  </tr>
+  <tr class="evenrow">
+    <td>921</td>
+    <td>NextPallRefDefault</td>
+    <td><a href="00-cross-n.html#NextPallRefDefault"><small>X</small></a></td>
+    <td>Use next pallet reference as default</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Use next inventory reference as default":T99<br>D: Use Next Pallet Reference as Default</td>
+  </tr>
+  <tr class="oddrow">
+    <td>500</td>
+    <td>NextRcptRefDefault</td>
+    <td><a href="00-cross-n.html#NextRcptRefDefault"><small>X</small></a></td>
+    <td>Use next receipt reference as default</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Use next receipt reference as default":T99<br>D: Use Next Receipt Reference as Default</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1010</td>
+    <td>NoCheckOnRedeliver</td>
+    <td><a href="00-cross-n.html#NoCheckOnRedeliver"><small>X</small></a></td>
+    <td>No check on Redeliver field</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>790</td>
+    <td>NonWIPScrapAuthCodeRequired</td>
+    <td><a href="00-cross-n.html#NonWIPScrapAuthCodeRequired"><small>X</small></a></td>
+    <td>Authorisation required to scrap Non-WIP</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is an authorisation code required when scrapping Non-WIP inventory?":T99<br>D: 0 = Never ; 1 =Optional ; 2 = Always</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1640</td>
+    <td>OrderPrcResFreeInv</td>
+    <td><a href="00-cross-o.html#OrderPrcResFreeInv"><small>X</small></a></td>
+    <td>Reserve free inv from order processing</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Reserve free inv from order processing </td>
+  </tr>
+  <tr class="oddrow">
+    <td>810</td>
+    <td>OutsourceManagement</td>
+    <td><a href="00-cross-o.html#OutsourceManagement"><small>X</small></a></td>
+    <td>Outsource management</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Outsource management":T99<br>D: Outsource management:
+0 = Inactive
+1 = Active</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1800</td>
+    <td>OutsourceTraceability</td>
+    <td><a href="00-cross-o.html#OutsourceTraceability"><small>X</small></a></td>
+    <td>Outsource traceability enabled</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> 
+"Plant level (Default)",0,
+"Always",1,
+"Optional (default Yes)",2,
+"Optional (default No)",3,
+"Never",4
+<i>tt</i> "Traceability level for Outsource orders":T99<br>D: 0 = Plant level (Default)
+1 = Always
+2 = Optional (default Yes)
+3 = Optional (default No)
+4 = Never</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1111</td>
+    <td>OverRecovery</td>
+    <td><a href="00-cross-o.html#OverRecovery"><small>X</small></a></td>
+    <td>Over Recovery %</td>
+    <td>decimal-2</td>
+    <td>z9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Over Recovery %</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>PalletisingBinCode</td>
+    <td><a href="00-cross-p.html#PalletisingBinCode"><small>X</small></a></td>
+    <td>Palletising bin code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Palletising Bin Code":T99<br>D: Palletising bin code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>PalletisingRackCode</td>
+    <td><a href="00-cross-p.html#PalletisingRackCode"><small>X</small></a></td>
+    <td>Palletising rack code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Palletising Rack Code":T99<br>D: Palletising rack code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>PalletisingRowCode</td>
+    <td><a href="00-cross-p.html#PalletisingRowCode"><small>X</small></a></td>
+    <td>Palletising row code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Palletising Row Code":T99<br>D: Palletising row code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>PalletisingWhouseCode</td>
+    <td><a href="00-cross-p.html#PalletisingWhouseCode"><small>X</small></a></td>
+    <td>Palletising warehouse code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Palletising Warehouse Code":T99<br>D: Palletising warehouse code
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1020</td>
+    <td>PalletsInUse</td>
+    <td><a href="00-cross-p.html#PalletsInUse"><small>X</small></a></td>
+    <td>Pallets in use</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Are Pallets in use at this plant.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1710</td>
+    <td>PickAndShipProcessing</td>
+    <td><a href="00-cross-p.html#PickAndShipProcessing"><small>X</small></a></td>
+    <td>Pick and ship processing</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Status of shipments will be set to:-
+0 = Shipped/Complete
+1 - Pick Confirmed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>970</td>
+    <td>PickingBinCode</td>
+    <td><a href="00-cross-p.html#PickingBinCode"><small>X</small></a></td>
+    <td>Picking bin code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Picking Bin Code":T99<br>D: Default Picking bin code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>980</td>
+    <td>PickingMoveReason</td>
+    <td><a href="00-cross-p.html#PickingMoveReason"><small>X</small></a></td>
+    <td>Default reason code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default reason code ":T99<br>D: Default reason code for picking movement transactions</td>
+  </tr>
+  <tr class="evenrow">
+    <td>950</td>
+    <td>PickingRackCode</td>
+    <td><a href="00-cross-p.html#PickingRackCode"><small>X</small></a></td>
+    <td>Picking rack code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Picking Rack Code":T99<br>D: Default Picking rack code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>960</td>
+    <td>PickingRowCode</td>
+    <td><a href="00-cross-p.html#PickingRowCode"><small>X</small></a></td>
+    <td>Picking row code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Picking Row Code":T99<br>D: Default Picking Row code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>940</td>
+    <td>PickingWhouseCode</td>
+    <td><a href="00-cross-p.html#PickingWhouseCode"><small>X</small></a></td>
+    <td>Picking warehouse code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Picking Warehouse Code":T99<br>D: Default Picking Warehouse code
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>POAuthInUse</td>
+    <td><a href="00-cross-p.html#POAuthInUse"><small>X</small></a></td>
+    <td>PO Authorisation levels in use</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i> <i>lip</i> 
+"In Use":T99,0,
+"Not in use":T99,1 <i>tt</i> "PO authorisation levels in use at this plant?":T99<br>D: Are PO Auth levels in use at this plant? (0 = No ; 1 = Yes)
+NB. Similar and overidding parameter at company level. 
+
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1680</td>
+    <td>POBinCode</td>
+    <td><a href="00-cross-p.html#POBinCode"><small>X</small></a></td>
+    <td>Purchase Order Bin Code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Purchase Order Bin Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1000</td>
+    <td>POOverOrderedQtyWarning</td>
+    <td><a href="00-cross-p.html#POOverOrderedQtyWarning"><small>X</small></a></td>
+    <td>PO over ordered quantity warning</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>1660</td>
+    <td>PORackCode</td>
+    <td><a href="00-cross-p.html#PORackCode"><small>X</small></a></td>
+    <td>Purchase Order Rack Code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Purchase Order Rack Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1670</td>
+    <td>PORowCode</td>
+    <td><a href="00-cross-p.html#PORowCode"><small>X</small></a></td>
+    <td>Purchase Order Row Code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Purchase Order Row Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1650</td>
+    <td>POWhouseCode</td>
+    <td><a href="00-cross-p.html#POWhouseCode"><small>X</small></a></td>
+    <td>Purchase Order Warehouse Code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Purchase Order Warehouse Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1470</td>
+    <td>PreProdLabelInUse</td>
+    <td><a href="00-cross-p.html#PreProdLabelInUse"><small>X</small></a></td>
+    <td>Pre-production labeling in use</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is the Pre-production labeling process being used?":T99<br>D: Is the Pre-production labeling process being used? 0 = No (default) ; 1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1480</td>
+    <td>PreProdLabelNumExtra</td>
+    <td><a href="00-cross-p.html#PreProdLabelNumExtra"><small>X</small></a></td>
+    <td>Extra Pre-production labels to print</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Extra Pre-production labels to print":T99 <br>D: How many extra labels are required for each label print run?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1130</td>
+    <td>ProdRcptPrcDisp</td>
+    <td><a href="00-cross-p.html#ProdRcptPrcDisp"><small>X</small></a></td>
+    <td>Production Receipt Display Cost Price</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Display Cost Price In Production Receipts":T50<br>D: 0 - No
+1 - Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>ProdRecBarCodePrint</td>
+    <td><a href="00-cross-p.html#ProdRecBarCodePrint"><small>X</small></a></td>
+    <td>Production receipt bar code print options</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> "Never          ", 0,
+                "Ask            ", 1,
+                "Always         ", 2
+<i>tt</i> "Bar Code Print Option":T99<br>D: Production receipt bar code print settings. Determines bar code printing when transferring inventory.
+0 - Never print bar codes.
+1 - Ask if a bar codes are to be printed.
+2 - Always print bar codes.
+
+
+0 - Never</td>
+  </tr>
+  <tr class="evenrow">
+    <td>830</td>
+    <td>PSADatabase</td>
+    <td><a href="00-cross-p.html#PSADatabase"><small>X</small></a></td>
+    <td>PSA Database</td>
+    <td>character</td>
+    <td>X(40)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "PSA Database":T99<br>D: PSA database name and full path
+
+eg  "-d dmy -L 200"</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1700</td>
+    <td>PurchReceiptOverReceiptAction</td>
+    <td><a href="00-cross-p.html#PurchReceiptOverReceiptAction"><small>X</small></a></td>
+    <td>Action for over receipts</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "What action to take when the maximum allowed receipt quantity is exceeded.":T99<br>D: What action to take when the maximum allowed receipt quantity is exceeded.
+0 = No warning - Over receipts are allowed
+1 = Warn if ordered quantity is exceeded
+2 = Warn if allowed overs are exceeded
+3 = Stop - Do not allow receipts greater than allowed overs</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1260</td>
+    <td>QuarantineReasonMode</td>
+    <td><a href="00-cross-q.html#QuarantineReasonMode"><small>X</small></a></td>
+    <td>Quarantine reason mode</td>
+    <td>integer</td>
+    <td>Z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Quarantine reason mode":t99<br>D: 0 = no reason code or quarantine
+1 = optional reason code
+2 = mandatory reason code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>420</td>
+    <td>RackCodeLength</td>
+    <td><a href="00-cross-r.html#RackCodeLength"><small>X</small></a></td>
+    <td>Rack code length</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Rack code length":T99<br>D: Rack Code Length</td>
+  </tr>
+  <tr class="evenrow">
+    <td>410</td>
+    <td>RackCodePosition</td>
+    <td><a href="00-cross-r.html#RackCodePosition"><small>X</small></a></td>
+    <td>Rack code position</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Rack code position":T99<br>D: Rack Code Position</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1720</td>
+    <td>ReasonGLCode</td>
+    <td><a href="00-cross-r.html#ReasonGLCode"><small>X</small></a></td>
+    <td>Allow GL code against reason codes</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 	
+0 = Disabled
+1 = Enabled.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1360</td>
+    <td>ReceiptPOOnHold</td>
+    <td><a href="00-cross-r.html#ReceiptPOOnHold"><small>X</small></a></td>
+    <td>Allow receipt against held PO</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>2</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow a user to receive against a PO that has not been authorised (On Hold):
+0 = Never
+1 = Always
+2 = Ask</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1430</td>
+    <td>recordSOonJobatResv</td>
+    <td><a href="00-cross-r.html#recordSOonJobatResv"><small>X</small></a></td>
+    <td>Stamp primary S/O on job line</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Should a sales order be recorded on the job line when it is manually reserved":T99<br>D: Should a sales order be recorded on the job line when it is manually reserved against the sales order (0 = Never, 1 = Ask, 2 = Always)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1270</td>
+    <td>ReleaseReqs</td>
+    <td><a href="00-cross-r.html#ReleaseReqs"><small>X</small></a></td>
+    <td>Release requirements</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Release Requirements":T99<br>D: Release Requirements.
+0 = Job status set to closed
+1 = Job status set to complete
+2 = Job step set to complete</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1420</td>
+    <td>ReturnOutworkAsRM</td>
+    <td><a href="00-cross-r.html#ReturnOutworkAsRM"><small>X</small></a></td>
+    <td>Return outsource as raw materials</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can outwork be returned as raw materials?":T99<br>D: Can outsource be returned as raw materials.
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1060</td>
+    <td>ReworkBinCode</td>
+    <td><a href="00-cross-r.html#ReworkBinCode"><small>X</small></a></td>
+    <td>Rework Bin Code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default Rework Bin Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1040</td>
+    <td>ReworkRackCode</td>
+    <td><a href="00-cross-r.html#ReworkRackCode"><small>X</small></a></td>
+    <td>Rework Rack Code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default Rework Rack Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1050</td>
+    <td>ReworkRowCode</td>
+    <td><a href="00-cross-r.html#ReworkRowCode"><small>X</small></a></td>
+    <td>Rework Row Code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default Rework Row Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1810</td>
+    <td>ReworkTraceIDs</td>
+    <td><a href="00-cross-r.html#ReworkTraceIDs"><small>X</small></a></td>
+    <td>Rework traceid's</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> 
+"Disabled",0,
+"Enabled",1
+<i>tt</i> "Create Rework TraceID's when finish goods are retuned to WIP":T99<br>D: 0 = Reuse the original TraceID's 
+1 = Create new rework TraceID's 
+
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1030</td>
+    <td>ReworkWHouseCode</td>
+    <td><a href="00-cross-r.html#ReworkWHouseCode"><small>X</small></a></td>
+    <td>Rework Warehouse</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default Rework Warehouse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1091</td>
+    <td>RiskStock</td>
+    <td><a href="00-cross-r.html#RiskStock"><small>X</small></a></td>
+    <td>Risk Stock %</td>
+    <td>decimal-2</td>
+    <td>z9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Risk Stock %</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>RowCodeLength</td>
+    <td><a href="00-cross-r.html#RowCodeLength"><small>X</small></a></td>
+    <td>Row code length</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Row code length":T99<br>D: Row Code Length</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>RowCodePosition</td>
+    <td><a href="00-cross-r.html#RowCodePosition"><small>X</small></a></td>
+    <td>Row code position</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Row code position":T99<br>D: Row Code Position</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1590</td>
+    <td>SetSOAckPrntOnAuth</td>
+    <td><a href="00-cross-s.html#SetSOAckPrntOnAuth"><small>X</small></a></td>
+    <td>Set so acknowledgement printed on authorization</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Set SO Acknowledgement printed on authorization
+0 - Never
+1 - For Portal Orders
+2 - For All Orders</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>SFDCConnectParam</td>
+    <td><a href="00-cross-s.html#SFDCConnectParam"><small>X</small></a></td>
+    <td>Other connection parameters</td>
+    <td>character</td>
+    <td>X(100)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Other Connection Parameters":T99<br>D: Any other connection parameters specified in the correct format.
+
+eg  "-d dmy -L 200"</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>SFDCHostName</td>
+    <td><a href="00-cross-s.html#SFDCHostName"><small>X</small></a></td>
+    <td>Host name (-H)</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Host Name":T99<br>D: Host Name (-H)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1850</td>
+    <td>SFDCODBCDSN</td>
+    <td><a href="00-cross-s.html#SFDCODBCDSN"><small>X</small></a></td>
+    <td>SFDC ODBC DSN</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: SFDC ODBC Datasource Name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>SFDCService</td>
+    <td><a href="00-cross-s.html#SFDCService"><small>X</small></a></td>
+    <td>SFDC service name</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "SFDC Service Name":T99<br>D: SFDC  service name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1840</td>
+    <td>SFDCSSHConnectParam</td>
+    <td><a href="00-cross-s.html#SFDCSSHConnectParam"><small>X</small></a></td>
+    <td>Other SFDC SSH connection parameters</td>
+    <td>character</td>
+    <td>x(100)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Any other connection parameters specified in the correct format.
+eg "-d dmy -L 200"</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1820</td>
+    <td>SFDCSSHHostName</td>
+    <td><a href="00-cross-s.html#SFDCSSHHostName"><small>X</small></a></td>
+    <td>SFDC SSH host name (-H)</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: SFDC SSH Host name (-H)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1880</td>
+    <td>SFDCSSHPassword</td>
+    <td><a href="00-cross-s.html#SFDCSSHPassword"><small>X</small></a></td>
+    <td>SFDC SSH password (-P)</td>
+    <td>character</td>
+    <td>x(16)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: SFDC SSH Password (-P)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1830</td>
+    <td>SFDCSSHService</td>
+    <td><a href="00-cross-s.html#SFDCSSHService"><small>X</small></a></td>
+    <td>SFDC SSH service name</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: SFDC schema holder service name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1870</td>
+    <td>SFDCSSHUserName</td>
+    <td><a href="00-cross-s.html#SFDCSSHUserName"><small>X</small></a></td>
+    <td>SFDC SSH username (-U)</td>
+    <td>character</td>
+    <td>x(40)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: SFDC SSH username (-U)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1740</td>
+    <td>ShippingNotePrintStatusUpdAction</td>
+    <td><a href="00-cross-s.html#ShippingNotePrintStatusUpdAction"><small>X</small></a></td>
+    <td>Shipping note print status update action</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>2</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shipping note print status update action":T99<br>D: Shipping note print status update action:
+0 = Never
+1 = Ask
+2 = Always</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1460</td>
+    <td>ShippingTagsInUse</td>
+    <td><a href="00-cross-s.html#ShippingTagsInUse"><small>X</small></a></td>
+    <td>Shipping tags in use</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shipping tags in use":T99<br>D: Are shipping tags in use at this plany?
+0 = No
+1 = yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>930</td>
+    <td>SLIntCrdGLCode</td>
+    <td><a href="00-cross-s.html#SLIntCrdGLCode"><small>X</small></a></td>
+    <td>Internal credit GL code</td>
+    <td>character</td>
+    <td>x(35)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Internal credit GL code"</td>
+  </tr>
+  <tr class="oddrow">
+    <td>920</td>
+    <td>SLIntInvGLCode</td>
+    <td><a href="00-cross-s.html#SLIntInvGLCode"><small>X</small></a></td>
+    <td>Internal invoice GL code</td>
+    <td>character</td>
+    <td>x(35)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Internal invoice GL code"</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1490</td>
+    <td>SmartLincActive</td>
+    <td><a href="00-cross-s.html#SmartLincActive"><small>X</small></a></td>
+    <td>SmartLinc Active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Determines whether any interface to a SmartLinc application is active</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1510</td>
+    <td>SmartLincApp</td>
+    <td><a href="00-cross-s.html#SmartLincApp"><small>X</small></a></td>
+    <td>Application</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: SmartLinc application in use:
+0 = SmartWare
+1 = Process Shipper</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1500</td>
+    <td>SmartLincBillCode</td>
+    <td><a href="00-cross-s.html#SmartLincBillCode"><small>X</small></a></td>
+    <td>Freight Bill Code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: A code used to identify the billing code/reason associated with all SmartLinc generated freight billing requirements</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1730</td>
+    <td>SmartLincImportShipWeight</td>
+    <td><a href="00-cross-s.html#SmartLincImportShipWeight"><small>X</small></a></td>
+    <td>Import shipping weight</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Import shipping weight from smart linc
+0 - No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1350</td>
+    <td>SOAutoComplete</td>
+    <td><a href="00-cross-s.html#SOAutoComplete"><small>X</small></a></td>
+    <td>Auto complete sales orders</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>   <i>tt</i> "Auto complete sales orders":t99<br>D: 0 = No auto completion
+1 = Auto complete if fully shipped and billed
+2 = Auto complete if fully shipped and billed and no reservations exist
+3 = Auto complete if fully shipped
+4 = Auto complete if fully shipped and no reservations exist</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1101</td>
+    <td>SSAP9</td>
+    <td><a href="00-cross-s.html#SSAP9"><small>X</small></a></td>
+    <td>SSAP9 %</td>
+    <td>decimal-2</td>
+    <td>z9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: SSAP9 %</td>
+  </tr>
+  <tr class="evenrow">
+    <td>520</td>
+    <td>SuppressInvBreakdown</td>
+    <td><a href="00-cross-s.html#SuppressInvBreakdown"><small>X</small></a></td>
+    <td>Suppress inventory breakdown screen</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Suppress inventory breakdown screen":T99<br>D: Suppress inventory breakdown screen</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1750</td>
+    <td>TimeZoneID</td>
+    <td><a href="00-cross-t.html#TimeZoneID"><small>X</small></a></td>
+    <td>Time Zone</td>
+    <td>character</td>
+    <td>x(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Time Zone for the Plant</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1180</td>
+    <td>UpdateBlueTextFromWI</td>
+    <td><a href="00-cross-u.html#UpdateBlueTextFromWI"><small>X</small></a></td>
+    <td>Update blue text from WI</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Update estimate with blue <i>tx</i> from works instruction":T99<br>D: Update estimate with text from works instruction (0=No ; 1=Yes)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1200</td>
+    <td>UpdateGreenTextFromWI</td>
+    <td><a href="00-cross-u.html#UpdateGreenTextFromWI"><small>X</small></a></td>
+    <td>Update green text from WI</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Update estimate with green <i>tx</i> from works instruction":T99<br>D: Update estimate with text from works instruction (0=No ; 1=Yes)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1210</td>
+    <td>UpdateMagentaTextFromWI</td>
+    <td><a href="00-cross-u.html#UpdateMagentaTextFromWI"><small>X</small></a></td>
+    <td>Update magenta text from WI</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Update estimate with magenta <i>tx</i> from works instruction":T99<br>D: Update estimate with text from works instruction (0=No ; 1=Yes)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1280</td>
+    <td>UpdatePrimaryEstFromMast</td>
+    <td><a href="00-cross-u.html#UpdatePrimaryEstFromMast"><small>X</small></a></td>
+    <td>Update item primary estimate code</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Update item primary estimate code with estimate created from master":T99<br>D: Update item primary estimate code with production estimate when created from master
+0 = Don?t update item primary estimate
+1 = Update item primary estimate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1170</td>
+    <td>UpdateRedTextFromWI</td>
+    <td><a href="00-cross-u.html#UpdateRedTextFromWI"><small>X</small></a></td>
+    <td>Update red text from WI</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Update estimate with red <i>tx</i> from works instruction":T99<br>D: Update estimate with text from works instruction (0=No ; 1=Yes)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1190</td>
+    <td>UpdateYellowTextFromWI</td>
+    <td><a href="00-cross-u.html#UpdateYellowTextFromWI"><small>X</small></a></td>
+    <td>Update yellow text from WI</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Update estimate with yellow <i>tx</i> from works instruction":T99<br>D: Update estimate with text from works instruction (0=No ; 1=Yes)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1620</td>
+    <td>UpdExtraCmnts</td>
+    <td><a href="00-cross-u.html#UpdExtraCmnts"><small>X</small></a></td>
+    <td>When bill code changed</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Available options would be:
+Replace the Extra comments- 0 (Default)
+Append the Extra Comments - 1
+No Action - 2</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1610</td>
+    <td>UpdJobNameReconfrm</td>
+    <td><a href="00-cross-u.html#UpdJobNameReconfrm"><small>X</small></a></td>
+    <td>Update job name on reconfirm:</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Available options would be:
+Never - 0 (Default)
+Always- 1
+Prompt User - 2</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1630</td>
+    <td>UpdProNumChdRec</td>
+    <td><a href="00-cross-u.html#UpdProNumChdRec"><small>X</small></a></td>
+    <td>Update PRO number on child records</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Available options would be:
+Never - 0 (Default)
+Always- 1
+Prompt User - 2</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1140</td>
+    <td>UseTraceAsOuterRef</td>
+    <td><a href="00-cross-u.html#UseTraceAsOuterRef"><small>X</small></a></td>
+    <td>Trace as outer ref</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Use Trace Id (if available) as outer reference?":T99<br>D: Determines where the outer line ref is from:
+False - Use job code + sequential number
+True - Use trace id (If available).</td>
+  </tr>
+  <tr class="oddrow">
+    <td>400</td>
+    <td>WHCodeLength</td>
+    <td><a href="00-cross-w.html#WHCodeLength"><small>X</small></a></td>
+    <td>Warehouse code length</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Warehouse code length":T99<br>D: Warehouse Code Length</td>
+  </tr>
+  <tr class="evenrow">
+    <td>390</td>
+    <td>WHCodePosition</td>
+    <td><a href="00-cross-w.html#WHCodePosition"><small>X</small></a></td>
+    <td>Warehouse code position</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Warehouse code position":T99<br>D: Warehouse Code Position</td>
+  </tr>
+  <tr class="oddrow">
+    <td>610</td>
+    <td>WIComponentNarrative</td>
+    <td><a href="00-cross-w.html#WIComponentNarrative"><small>X</small></a></td>
+    <td>Over-write component narrative</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Over-write component narrative when the job is reconfirmed (Blue pencil <i>tx</i>)":T99<br>D: Over-write component narrative when the job is reconfirmed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>740</td>
+    <td>WIPActualWeightRequired</td>
+    <td><a href="00-cross-w.html#WIPActualWeightRequired"><small>X</small></a></td>
+    <td>WIP actual weight required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is the actual weight of WIP inventory to be entered at receipt time?":T99<br>D: 0 = Never ; 1 =Optional ; 2 = Always</td>
+  </tr>
+  <tr class="oddrow">
+    <td>750</td>
+    <td>WIPActualWeightTolerance</td>
+    <td><a href="00-cross-w.html#WIPActualWeightTolerance"><small>X</small></a></td>
+    <td>WIP actual weight tolerance</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "WIP Actual Weight Tolerance %":T99<br>D: Allowed tolerance (%) between system calculated weight and actual weight entered</td>
+  </tr>
+  <tr class="evenrow">
+    <td>730</td>
+    <td>WIPReceiptsQuarantined</td>
+    <td><a href="00-cross-w.html#WIPReceiptsQuarantined"><small>X</small></a></td>
+    <td>WIP receipts quarantined</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Should WIP Receipts Be Quarantined?":T99<br>D: 0 = Never ; 1 = Ask ; 2 = Always</td>
+  </tr>
+  <tr class="oddrow">
+    <td>600</td>
+    <td>WIProductNarrative</td>
+    <td><a href="00-cross-w.html#WIProductNarrative"><small>X</small></a></td>
+    <td>Over-write product narrative</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Over-write product narrative when the job is reconfirmed (Red pencil <i>tx</i>)":T99<br>D: Over-write product narrative when the job is reconfirmed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>780</td>
+    <td>WIPScrapAuthCodeRequired</td>
+    <td><a href="00-cross-w.html#WIPScrapAuthCodeRequired"><small>X</small></a></td>
+    <td>Authorisation code required to scrap WIP</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is an authorisation code required when scrapping WIP inventory?":T99<br>D: 0 = Never ; 1 =Optional ; 2 = Always</td>
+  </tr>
+  <tr class="oddrow">
+    <td>720</td>
+    <td>WIPTrackingInUse</td>
+    <td><a href="00-cross-w.html#WIPTrackingInUse"><small>X</small></a></td>
+    <td>WIP tracking in use</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "WIP Tracking In Use":T99<br>D: 0 = No ; 1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>620</td>
+    <td>WIWorkCentreNarrative</td>
+    <td><a href="00-cross-w.html#WIWorkCentreNarrative"><small>X</small></a></td>
+    <td>Over-write work centre narrative</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Over-write work centre narrative when the job is reconfirmed (Green pencil <i>tx</i>)":T99<br>D: Over-write work centre narrative when the job is reconfirmed</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>BarCodePrint</td>
+    <td><a href="00-cross-b.html#BarCodePrint"><small>X</small></a></td>
+    <td>Bar code print options</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> "Never          ", 0,
+                "Ask            ", 1,
+                "Always         ", 2
+<i>tt</i> "Bar Code Print Option":T99<br>D: Bar code print settings.  Determines bar code printing when transferring inventory.
+0 - Never print bar codes.
+1 - Ask if a bar codes are to be printed.
+2 - Always print bar codes.
+
+
+0 - Never</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>AutoSONumbers</td>
+    <td><a href="00-cross-a.html#AutoSONumbers"><small>X</small></a></td>
+    <td>Auto sales order numbering?</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> 
+<i>tt</i> "Automatic Sales Order Numbering in use":T99<br>D: Are sales order numbers to be generated automatically.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>AutoJobNumbers</td>
+    <td><a href="00-cross-a.html#AutoJobNumbers"><small>X</small></a></td>
+    <td>Auto job numbering?</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> 
+<i>tt</i> "Automatic Job Numbering in use":T99<br>D: Are job numbers to be generated automatically.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>105</td>
+    <td>AutoPONumbers</td>
+    <td><a href="00-cross-a.html#AutoPONumbers"><small>X</small></a></td>
+    <td>Auto purchase order numbering</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> 
+<i>tt</i> "Automatic Purchase Order Numbering in use":T99<br>D: Are purchase order numbers to be generated automatically.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>MessageLevel1User</td>
+    <td><a href="00-cross-m.html#MessageLevel1User"><small>X</small></a></td>
+    <td>Notification of new sales order to planning</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code of Destination User for Notification of a New Sales Order to Planning.":T99<br>D: User code of destination user for notification of a new sales order to planning.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>MessageLevel2User</td>
+    <td><a href="00-cross-m.html#MessageLevel2User"><small>X</small></a></td>
+    <td>Notification of new sales order to materials man</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code of Destination User for Notification of a New Sales Order to Materials Management.":T115<br>D: User code of destination user for notification of a new sales order to materials management.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>MessageLevel3User</td>
+    <td><a href="00-cross-m.html#MessageLevel3User"><small>X</small></a></td>
+    <td>Notification of amended sales order to planning</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code of Destination User for Notification of an Amended Sales Order to Planning.":T99<br>D: User code of destination user for notification of an amended sales order to planning.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>MessageLevel4User</td>
+    <td><a href="00-cross-m.html#MessageLevel4User"><small>X</small></a></td>
+    <td>Notification of amended sales order to materials</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code of Destination User for Notification of an Amended Sales Order to Materials Management.":T115<br>D: User code of destination user for notification of an amended sales order to materials management.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>MessageLevel5User</td>
+    <td><a href="00-cross-m.html#MessageLevel5User"><small>X</small></a></td>
+    <td>Request for quality approval</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code of Destination User for a Request for Quality Approval":T99<br>D: User code of destination user for a request for quality approval</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>MessageLevel6User</td>
+    <td><a href="00-cross-m.html#MessageLevel6User"><small>X</small></a></td>
+    <td>Notification of customer return</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code of Destination User for a Notification of a Customer Return":T99<br>D: User code of destination user for a notification of customer return</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>MessageLevel7User</td>
+    <td><a href="00-cross-m.html#MessageLevel7User"><small>X</small></a></td>
+    <td>Notification of new release</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code of Destination User for a Notification of a New Release":T99<br>D: User code of destination user for a notification of new release </td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>MessageLevel8User</td>
+    <td><a href="00-cross-m.html#MessageLevel8User"><small>X</small></a></td>
+    <td>Notification of release change</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code of Destination User for a Notification of a Release Change":T99<br>D: User code of destination user for a notification of release change</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>SFDCHostName</td>
+    <td><a href="00-cross-s.html#SFDCHostName"><small>X</small></a></td>
+    <td>Host name (-H)</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Host Name":T99<br>D: Host Name (-H)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>SFDCService</td>
+    <td><a href="00-cross-s.html#SFDCService"><small>X</small></a></td>
+    <td>SFDC service name</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "SFDC Service Name":T99<br>D: SFDC  service name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>AutoGenBol</td>
+    <td><a href="00-cross-a.html#AutoGenBol"><small>X</small></a></td>
+    <td>Automatically generate bill of lading</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Automatically Generate Bill Of Lading":T99<br>D: Determines the default value for situations where BOL's may be automatically generated. Current values are 0 - Do not automatically generate and 1 - Do automatically generate.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>SFDCConnectParam</td>
+    <td><a href="00-cross-s.html#SFDCConnectParam"><small>X</small></a></td>
+    <td>Other connection parameters</td>
+    <td>character</td>
+    <td>X(100)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Other Connection Parameters":T99<br>D: Any other connection parameters specified in the correct format.
+
+eg  "-d dmy -L 200"</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>InTransitWhouseCode</td>
+    <td><a href="00-cross-i.html#InTransitWhouseCode"><small>X</small></a></td>
+    <td>In transit warehouse code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "In Transit Warehouse Code":T99<br>D: Default In Transit Warehouse code
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>InTransitRackCode</td>
+    <td><a href="00-cross-i.html#InTransitRackCode"><small>X</small></a></td>
+    <td>In transit rack code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "In Transit Rack Code":T99<br>D: Default In transit rack code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>InTransitRowCode</td>
+    <td><a href="00-cross-i.html#InTransitRowCode"><small>X</small></a></td>
+    <td>In transit row code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "In Transit Row Code":T99<br>D: Default In Transit Row code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>InTransitBinCode</td>
+    <td><a href="00-cross-i.html#InTransitBinCode"><small>X</small></a></td>
+    <td>In transit bin code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "In Transit Bin Code":T99<br>D: Default In transit bin code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>PalletisingWhouseCode</td>
+    <td><a href="00-cross-p.html#PalletisingWhouseCode"><small>X</small></a></td>
+    <td>Palletising warehouse code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Palletising Warehouse Code":T99<br>D: Palletising warehouse code
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>PalletisingRackCode</td>
+    <td><a href="00-cross-p.html#PalletisingRackCode"><small>X</small></a></td>
+    <td>Palletising rack code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Palletising Rack Code":T99<br>D: Palletising rack code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>PalletisingRowCode</td>
+    <td><a href="00-cross-p.html#PalletisingRowCode"><small>X</small></a></td>
+    <td>Palletising row code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Palletising Row Code":T99<br>D: Palletising row code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>PalletisingBinCode</td>
+    <td><a href="00-cross-p.html#PalletisingBinCode"><small>X</small></a></td>
+    <td>Palletising bin code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Palletising Bin Code":T99<br>D: Palletising bin code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>MRPJobCreateStatus</td>
+    <td><a href="00-cross-m.html#MRPJobCreateStatus"><small>X</small></a></td>
+    <td>MRP job creation status</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "MRP Job Creation Status":T99<br>D: MRP job creation status</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>POAuthInUse</td>
+    <td><a href="00-cross-p.html#POAuthInUse"><small>X</small></a></td>
+    <td>PO Authorisation levels in use</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i> <i>lip</i> 
+"In Use":T99,0,
+"Not in use":T99,1 <i>tt</i> "PO authorisation levels in use at this plant?":T99<br>D: Are PO Auth levels in use at this plant? (0 = No ; 1 = Yes)
+NB. Similar and overidding parameter at company level. 
+
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>340</td>
+    <td>DefaultRcptQtyDisplay</td>
+    <td><a href="00-cross-d.html#DefaultRcptQtyDisplay"><small>X</small></a></td>
+    <td>Outstanding receipt quantity</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Determines whether the receipt quantity should default to the item packing quantity if it is set up, or the outstanding quantity.":T99<br>D: Determines whether the receipt quantity should default to the item packing quantity if it is set up, or the outstanding quantity.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>350</td>
+    <td>ProdRecBarCodePrint</td>
+    <td><a href="00-cross-p.html#ProdRecBarCodePrint"><small>X</small></a></td>
+    <td>Production receipt bar code print options</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> "Never          ", 0,
+                "Ask            ", 1,
+                "Always         ", 2
+<i>tt</i> "Bar Code Print Option":T99<br>D: Production receipt bar code print settings. Determines bar code printing when transferring inventory.
+0 - Never print bar codes.
+1 - Ask if a bar codes are to be printed.
+2 - Always print bar codes.
+
+
+0 - Never</td>
+  </tr>
+  <tr class="oddrow">
+    <td>360</td>
+    <td>MaterialTraceLevel</td>
+    <td><a href="00-cross-m.html#MaterialTraceLevel"><small>X</small></a></td>
+    <td>Material traceability level</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Material traceability level":T99<br>D: 0=Off, 1=High, 2=From Item, 9=Low</td>
+  </tr>
+  <tr class="evenrow">
+    <td>370</td>
+    <td>LocationBCFormat</td>
+    <td><a href="00-cross-l.html#LocationBCFormat"><small>X</small></a></td>
+    <td>Location barcode format</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Location barcode format: 0 = Separator; 1 = Fixed Position":T99<br>D: 0 = Separator; 1 = Fixed Position</td>
+  </tr>
+  <tr class="oddrow">
+    <td>380</td>
+    <td>LocationBCSeparator</td>
+    <td><a href="00-cross-l.html#LocationBCSeparator"><small>X</small></a></td>
+    <td>Location barcode separator</td>
+    <td>character</td>
+    <td>X</td>
+    <td>-</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Location barcode separator: Default = CHR(45) = Hyphen":T99<br>D: Default = CHR(45) = Hyphen</td>
+  </tr>
+  <tr class="evenrow">
+    <td>390</td>
+    <td>WHCodePosition</td>
+    <td><a href="00-cross-w.html#WHCodePosition"><small>X</small></a></td>
+    <td>Warehouse code position</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Warehouse code position":T99<br>D: Warehouse Code Position</td>
+  </tr>
+  <tr class="oddrow">
+    <td>400</td>
+    <td>WHCodeLength</td>
+    <td><a href="00-cross-w.html#WHCodeLength"><small>X</small></a></td>
+    <td>Warehouse code length</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Warehouse code length":T99<br>D: Warehouse Code Length</td>
+  </tr>
+  <tr class="evenrow">
+    <td>410</td>
+    <td>RackCodePosition</td>
+    <td><a href="00-cross-r.html#RackCodePosition"><small>X</small></a></td>
+    <td>Rack code position</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Rack code position":T99<br>D: Rack Code Position</td>
+  </tr>
+  <tr class="oddrow">
+    <td>420</td>
+    <td>RackCodeLength</td>
+    <td><a href="00-cross-r.html#RackCodeLength"><small>X</small></a></td>
+    <td>Rack code length</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Rack code length":T99<br>D: Rack Code Length</td>
+  </tr>
+  <tr class="evenrow">
+    <td>430</td>
+    <td>RowCodePosition</td>
+    <td><a href="00-cross-r.html#RowCodePosition"><small>X</small></a></td>
+    <td>Row code position</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Row code position":T99<br>D: Row Code Position</td>
+  </tr>
+  <tr class="oddrow">
+    <td>440</td>
+    <td>RowCodeLength</td>
+    <td><a href="00-cross-r.html#RowCodeLength"><small>X</small></a></td>
+    <td>Row code length</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Row code length":T99<br>D: Row Code Length</td>
+  </tr>
+  <tr class="evenrow">
+    <td>450</td>
+    <td>BinCodePosition</td>
+    <td><a href="00-cross-b.html#BinCodePosition"><small>X</small></a></td>
+    <td>Bin code position</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Bin code position":T99<br>D: Bin Code Position</td>
+  </tr>
+  <tr class="oddrow">
+    <td>460</td>
+    <td>BinCodeLength</td>
+    <td><a href="00-cross-b.html#BinCodeLength"><small>X</small></a></td>
+    <td>Bin code length</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Bin code length":T99<br>D: Bin Code Length</td>
+  </tr>
+  <tr class="evenrow">
+    <td>470</td>
+    <td>MinimumLength</td>
+    <td><a href="00-cross-m.html#MinimumLength"><small>X</small></a></td>
+    <td>Minimum length</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Minimum length":T99<br>D: Minimum Length</td>
+  </tr>
+  <tr class="oddrow">
+    <td>480</td>
+    <td>MaximumLength</td>
+    <td><a href="00-cross-m.html#MaximumLength"><small>X</small></a></td>
+    <td>Maximum length</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Maximum length":T99<br>D: Maximum Length</td>
+  </tr>
+  <tr class="evenrow">
+    <td>490</td>
+    <td>AutoToolAlloc</td>
+    <td><a href="00-cross-a.html#AutoToolAlloc"><small>X</small></a></td>
+    <td>Auto create tool allocations</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto create tool allocations":T99<br>D: 0 - Do not auto create tool allocations
+1 - Auto create die allocations</td>
+  </tr>
+  <tr class="oddrow">
+    <td>500</td>
+    <td>NextRcptRefDefault</td>
+    <td><a href="00-cross-n.html#NextRcptRefDefault"><small>X</small></a></td>
+    <td>Use next receipt reference as default</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Use next receipt reference as default":T99<br>D: Use Next Receipt Reference as Default</td>
+  </tr>
+  <tr class="evenrow">
+    <td>510</td>
+    <td>NextInvRefDefault</td>
+    <td><a href="00-cross-n.html#NextInvRefDefault"><small>X</small></a></td>
+    <td>Use next inventory reference as default</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Use next inventory reference as default":T99<br>D: Use Next Inventory Reference as Default</td>
+  </tr>
+  <tr class="oddrow">
+    <td>520</td>
+    <td>SuppressInvBreakdown</td>
+    <td><a href="00-cross-s.html#SuppressInvBreakdown"><small>X</small></a></td>
+    <td>Suppress inventory breakdown screen</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Suppress inventory breakdown screen":T99<br>D: Suppress inventory breakdown screen</td>
+  </tr>
+  <tr class="evenrow">
+    <td>530</td>
+    <td>ClearInitialInputFields</td>
+    <td><a href="00-cross-c.html#ClearInitialInputFields"><small>X</small></a></td>
+    <td>Clear initial input fields</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Clear initial input fields":T99<br>D: Clear initial input fields</td>
+  </tr>
+  <tr class="oddrow">
+    <td>540</td>
+    <td>DefaultIssueToFirstReq</td>
+    <td><a href="00-cross-d.html#DefaultIssueToFirstReq"><small>X</small></a></td>
+    <td>Use first issue requirement as default</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Use first issue requirement for item and <i>sz</i> as default":T99<br>D: When issuing non-reserved inventory use the jobs first unsatisfied issue requirement for the inventorys item and size as the default requirement.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>550</td>
+    <td>FGWhouseCode</td>
+    <td><a href="00-cross-f.html#FGWhouseCode"><small>X</small></a></td>
+    <td>Finished goods warehouse code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Finished Goods Warehouse Code":T99<br>D: Default Finished Goods Warehouse code
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>560</td>
+    <td>FGRackCode</td>
+    <td><a href="00-cross-f.html#FGRackCode"><small>X</small></a></td>
+    <td>Finished goods rack code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Finished Goods Rack Code":T99<br>D: Default finished goods rack code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>570</td>
+    <td>FGRowCode</td>
+    <td><a href="00-cross-f.html#FGRowCode"><small>X</small></a></td>
+    <td>Finished goods row code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Finished Goods Row Code":T99<br>D: Default Finished Goods Row code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>580</td>
+    <td>FGBinCode</td>
+    <td><a href="00-cross-f.html#FGBinCode"><small>X</small></a></td>
+    <td>Finished goods bin code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Finished Goods Bin Code":T99<br>D: Default Finished goods bin code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>590</td>
+    <td>ItemBreakdownReq</td>
+    <td><a href="00-cross-i.html#ItemBreakdownReq"><small>X</small></a></td>
+    <td>Item breakdown required</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Item breakdown required":T99<br>D: 0 : Item breakdown not required for Pre Press Job Steps
+1 : Item breakdown required for Pre Press Job Steps</td>
+  </tr>
+  <tr class="oddrow">
+    <td>600</td>
+    <td>WIProductNarrative</td>
+    <td><a href="00-cross-w.html#WIProductNarrative"><small>X</small></a></td>
+    <td>Over-write product narrative</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Over-write product narrative when the job is reconfirmed (Red pencil <i>tx</i>)":T99<br>D: Over-write product narrative when the job is reconfirmed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>610</td>
+    <td>WIComponentNarrative</td>
+    <td><a href="00-cross-w.html#WIComponentNarrative"><small>X</small></a></td>
+    <td>Over-write component narrative</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Over-write component narrative when the job is reconfirmed (Blue pencil <i>tx</i>)":T99<br>D: Over-write component narrative when the job is reconfirmed</td>
+  </tr>
+  <tr class="oddrow">
+    <td>620</td>
+    <td>WIWorkCentreNarrative</td>
+    <td><a href="00-cross-w.html#WIWorkCentreNarrative"><small>X</small></a></td>
+    <td>Over-write work centre narrative</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Over-write work centre narrative when the job is reconfirmed (Green pencil <i>tx</i>)":T99<br>D: Over-write work centre narrative when the job is reconfirmed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>630</td>
+    <td>AutoTransferFromWhouseCode</td>
+    <td><a href="00-cross-a.html#AutoTransferFromWhouseCode"><small>X</small></a></td>
+    <td>Outbound auto transfers warehouse code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Default warehouse code for outbound automatic transfers":T99<br>D: Default warehouse code for outbound automatic transfers
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>640</td>
+    <td>AutoTransferFromRackCode</td>
+    <td><a href="00-cross-a.html#AutoTransferFromRackCode"><small>X</small></a></td>
+    <td>Outbound auto transfers rack code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Default rack code for outbound automatic transfers":T99<br>D: Default rack code for outbound automatic transfers</td>
+  </tr>
+  <tr class="evenrow">
+    <td>650</td>
+    <td>AutoTransferFromRowCode</td>
+    <td><a href="00-cross-a.html#AutoTransferFromRowCode"><small>X</small></a></td>
+    <td>Outbound auto transfers row code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Default row code for outbound automatic transfers":T99<br>D: Default row code for outbound automatic transfers</td>
+  </tr>
+  <tr class="oddrow">
+    <td>660</td>
+    <td>AutoTransferFromBinCode</td>
+    <td><a href="00-cross-a.html#AutoTransferFromBinCode"><small>X</small></a></td>
+    <td>Outbound auto transfers bin code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Default bin code for outbound automatic transfers":T99<br>D: Default bin code for outbound automatic transfers</td>
+  </tr>
+  <tr class="evenrow">
+    <td>665</td>
+    <td>AutoTransferToPlantCode</td>
+    <td><a href="00-cross-a.html#AutoTransferToPlantCode"><small>X</small></a></td>
+    <td>Outbound auto transfers to plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Default destination plant code for outbound automatic transfers":T99<br>D: Default destination plant code for outbound automatic transfers</td>
+  </tr>
+  <tr class="oddrow">
+    <td>670</td>
+    <td>AutoTransferInWhouseCode</td>
+    <td><a href="00-cross-a.html#AutoTransferInWhouseCode"><small>X</small></a></td>
+    <td>Inbound auto transfers warehouse code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Default warehouse code for inbound automatic transfers":T99<br>D: Default warehouse code for inbound automatic transfers
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>680</td>
+    <td>AutoTransferInRackCode</td>
+    <td><a href="00-cross-a.html#AutoTransferInRackCode"><small>X</small></a></td>
+    <td>Inbound auto transfers rack code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Default rack code for inbound automatic transfers":T99<br>D: Default rack code for inbound automatic transfers</td>
+  </tr>
+  <tr class="oddrow">
+    <td>690</td>
+    <td>AutoTransferInRowCode</td>
+    <td><a href="00-cross-a.html#AutoTransferInRowCode"><small>X</small></a></td>
+    <td>Inbound auto transfers row code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Default row code for inbound automatic transfers":T99<br>D: Default row code for inbound automatic transfers</td>
+  </tr>
+  <tr class="evenrow">
+    <td>700</td>
+    <td>AutoTransferInBinCode</td>
+    <td><a href="00-cross-a.html#AutoTransferInBinCode"><small>X</small></a></td>
+    <td>Inbound auto transfers bin code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Default bin code for inbound automatic transfers":T99<br>D: Default bin code for inbound automatic transfers</td>
+  </tr>
+  <tr class="oddrow">
+    <td>710</td>
+    <td>DefaultJobStatusCode</td>
+    <td><a href="00-cross-d.html#DefaultJobStatusCode"><small>X</small></a></td>
+    <td>Default job status code</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Default Job Status Code":T99<br>D: Default job status code
+
+Maps to PV_JobStatusCode</td>
+  </tr>
+  <tr class="evenrow">
+    <td>720</td>
+    <td>WIPTrackingInUse</td>
+    <td><a href="00-cross-w.html#WIPTrackingInUse"><small>X</small></a></td>
+    <td>WIP tracking in use</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "WIP Tracking In Use":T99<br>D: 0 = No ; 1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>730</td>
+    <td>WIPReceiptsQuarantined</td>
+    <td><a href="00-cross-w.html#WIPReceiptsQuarantined"><small>X</small></a></td>
+    <td>WIP receipts quarantined</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Should WIP Receipts Be Quarantined?":T99<br>D: 0 = Never ; 1 = Ask ; 2 = Always</td>
+  </tr>
+  <tr class="evenrow">
+    <td>740</td>
+    <td>WIPActualWeightRequired</td>
+    <td><a href="00-cross-w.html#WIPActualWeightRequired"><small>X</small></a></td>
+    <td>WIP actual weight required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is the actual weight of WIP inventory to be entered at receipt time?":T99<br>D: 0 = Never ; 1 =Optional ; 2 = Always</td>
+  </tr>
+  <tr class="oddrow">
+    <td>750</td>
+    <td>WIPActualWeightTolerance</td>
+    <td><a href="00-cross-w.html#WIPActualWeightTolerance"><small>X</small></a></td>
+    <td>WIP actual weight tolerance</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "WIP Actual Weight Tolerance %":T99<br>D: Allowed tolerance (%) between system calculated weight and actual weight entered</td>
+  </tr>
+  <tr class="evenrow">
+    <td>760</td>
+    <td>FGActualWeightRequired</td>
+    <td><a href="00-cross-f.html#FGActualWeightRequired"><small>X</small></a></td>
+    <td>FG actual weight required</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is the actual weight of FG inventory to be entered at receipt time?":T99<br>D: 0 = Never ; 1 =Optional ; 2 = Always</td>
+  </tr>
+  <tr class="oddrow">
+    <td>770</td>
+    <td>FGActualWeightTolerance</td>
+    <td><a href="00-cross-f.html#FGActualWeightTolerance"><small>X</small></a></td>
+    <td>FG actual weight tolerance</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "FG Actual Weight Tolerance %":T99<br>D: Allowed tolerance (%) between system calculated weight and actual weight entered</td>
+  </tr>
+  <tr class="evenrow">
+    <td>780</td>
+    <td>WIPScrapAuthCodeRequired</td>
+    <td><a href="00-cross-w.html#WIPScrapAuthCodeRequired"><small>X</small></a></td>
+    <td>Authorisation code required to scrap WIP</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is an authorisation code required when scrapping WIP inventory?":T99<br>D: 0 = Never ; 1 =Optional ; 2 = Always</td>
+  </tr>
+  <tr class="oddrow">
+    <td>790</td>
+    <td>NonWIPScrapAuthCodeRequired</td>
+    <td><a href="00-cross-n.html#NonWIPScrapAuthCodeRequired"><small>X</small></a></td>
+    <td>Authorisation required to scrap Non-WIP</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is an authorisation code required when scrapping Non-WIP inventory?":T99<br>D: 0 = Never ; 1 =Optional ; 2 = Always</td>
+  </tr>
+  <tr class="evenrow">
+    <td>800</td>
+    <td>IssuePickListLevel</td>
+    <td><a href="00-cross-i.html#IssuePickListLevel"><small>X</small></a></td>
+    <td>Issue pick list level</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Issue Pick List Level (0 = No restriction ; 1 = Single job ; 2 = Single job step)":T99<br>D: 0 = No restriction ; 1 = Single work centre
+2 = Single job ; 3 = Single job step</td>
+  </tr>
+  <tr class="oddrow">
+    <td>810</td>
+    <td>OutsourceManagement</td>
+    <td><a href="00-cross-o.html#OutsourceManagement"><small>X</small></a></td>
+    <td>Outsource management</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Outsource management":T99<br>D: Outsource management:
+0 = Inactive
+1 = Active</td>
+  </tr>
+  <tr class="evenrow">
+    <td>820</td>
+    <td>AutoGenBolNum</td>
+    <td><a href="00-cross-a.html#AutoGenBolNum"><small>X</small></a></td>
+    <td>BOL Number Option</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Automatically Generate Bill Of Lading":T99<br>D: Determines the BOL Number to use for situations where BOL's may be automatically generated with shipping requests.
+Current values are:
+0 - Use shipping request number as BOL number
+1 - Use next BOL number from company options</td>
+  </tr>
+  <tr class="oddrow">
+    <td>830</td>
+    <td>PSADatabase</td>
+    <td><a href="00-cross-p.html#PSADatabase"><small>X</small></a></td>
+    <td>PSA Database</td>
+    <td>character</td>
+    <td>X(40)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "PSA Database":T99<br>D: PSA database name and full path
+
+eg  "-d dmy -L 200"</td>
+  </tr>
+  <tr class="evenrow">
+    <td>831</td>
+    <td>AutoProdReceiptForFGWIP</td>
+    <td><a href="00-cross-a.html#AutoProdReceiptForFGWIP"><small>X</small></a></td>
+    <td>Auto production receipt for FG WIP receipts</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Automatically perform Receipt From Production for WIP Receipts if finished goods?":T99<br>D: When receiving FG WIP inventory via the WIP Receipts program should the program also perform a Receipt From Production? </td>
+  </tr>
+  <tr class="oddrow">
+    <td>851</td>
+    <td>AutoPickDays</td>
+    <td><a href="00-cross-a.html#AutoPickDays"><small>X</small></a></td>
+    <td>Number of days to look ahead</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Number of days to look ahead for Auto Create Pick":t99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>860</td>
+    <td>MRPInclQuarantine</td>
+    <td><a href="00-cross-m.html#MRPInclQuarantine"><small>X</small></a></td>
+    <td>MRP include quarantined inventory</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> 
+"Include quarantined inventory in MRP, Supply/Demand and exceptions manager"<br>D: 0 = DO NOT include; 1 = Include All Quarantined.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>861</td>
+    <td>AutoCreateWeekend</td>
+    <td><a href="00-cross-a.html#AutoCreateWeekend"><small>X</small></a></td>
+    <td>Run autocreate pick lists at weekend</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Run autocreate picklists at weekends":t99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>870</td>
+    <td>MRPMode</td>
+    <td><a href="00-cross-m.html#MRPMode"><small>X</small></a></td>
+    <td>MRP Mode</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Mode in which the MRP calculation program is to be run"<br>D: MRP Mode
+0 = test
+1 = standard</td>
+  </tr>
+  <tr class="oddrow">
+    <td>880</td>
+    <td>MRPNoChangeDays</td>
+    <td><a href="00-cross-m.html#MRPNoChangeDays"><small>X</small></a></td>
+    <td>MRP no change to job quantity</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "No quantity change to jobs available in this date range from start of MRP run"<br>D: MRP no change to job quantity for these days from start of MRP run</td>
+  </tr>
+  <tr class="evenrow">
+    <td>890</td>
+    <td>MRPTestMode</td>
+    <td><a href="00-cross-m.html#MRPTestMode"><small>X</small></a></td>
+    <td>MRP Test Mode</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "MRP being run in test or live mode"<br>D: Is MRP being run in test or live mode</td>
+  </tr>
+  <tr class="oddrow">
+    <td>900</td>
+    <td>MRPMaxProcessLevel</td>
+    <td><a href="00-cross-m.html#MRPMaxProcessLevel"><small>X</small></a></td>
+    <td>Maximum MRP Process level</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Maximum MRP Process level"<br>D: Maximum MRP Process level, level to which production demand will be extracted.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>910</td>
+    <td>MRPChangeQtyWip</td>
+    <td><a href="00-cross-m.html#MRPChangeQtyWip"><small>X</small></a></td>
+    <td>Change Quantity on WIP</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Change Quantity on WIP"<br>D: 1 = Never , 2 = Subject to Date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>920</td>
+    <td>SLIntInvGLCode</td>
+    <td><a href="00-cross-s.html#SLIntInvGLCode"><small>X</small></a></td>
+    <td>Internal invoice GL code</td>
+    <td>character</td>
+    <td>x(35)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Internal invoice GL code"</td>
+  </tr>
+  <tr class="evenrow">
+    <td>921</td>
+    <td>NextPallRefDefault</td>
+    <td><a href="00-cross-n.html#NextPallRefDefault"><small>X</small></a></td>
+    <td>Use next pallet reference as default</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Use next inventory reference as default":T99<br>D: Use Next Pallet Reference as Default</td>
+  </tr>
+  <tr class="oddrow">
+    <td>930</td>
+    <td>SLIntCrdGLCode</td>
+    <td><a href="00-cross-s.html#SLIntCrdGLCode"><small>X</small></a></td>
+    <td>Internal credit GL code</td>
+    <td>character</td>
+    <td>x(35)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Internal credit GL code"</td>
+  </tr>
+  <tr class="evenrow">
+    <td>931</td>
+    <td>LastPallRefDefault</td>
+    <td><a href="00-cross-l.html#LastPallRefDefault"><small>X</small></a></td>
+    <td>Use last pallet reference as default</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Use next inventory reference as default":T99<br>D: Use Last Pallet Reference as Default</td>
+  </tr>
+  <tr class="oddrow">
+    <td>940</td>
+    <td>PickingWhouseCode</td>
+    <td><a href="00-cross-p.html#PickingWhouseCode"><small>X</small></a></td>
+    <td>Picking warehouse code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Picking Warehouse Code":T99<br>D: Default Picking Warehouse code
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>950</td>
+    <td>PickingRackCode</td>
+    <td><a href="00-cross-p.html#PickingRackCode"><small>X</small></a></td>
+    <td>Picking rack code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Picking Rack Code":T99<br>D: Default Picking rack code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>960</td>
+    <td>PickingRowCode</td>
+    <td><a href="00-cross-p.html#PickingRowCode"><small>X</small></a></td>
+    <td>Picking row code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Picking Row Code":T99<br>D: Default Picking Row code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>970</td>
+    <td>PickingBinCode</td>
+    <td><a href="00-cross-p.html#PickingBinCode"><small>X</small></a></td>
+    <td>Picking bin code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Picking Bin Code":T99<br>D: Default Picking bin code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>980</td>
+    <td>PickingMoveReason</td>
+    <td><a href="00-cross-p.html#PickingMoveReason"><small>X</small></a></td>
+    <td>Default reason code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default reason code ":T99<br>D: Default reason code for picking movement transactions</td>
+  </tr>
+  <tr class="evenrow">
+    <td>990</td>
+    <td>InvoiceChkDisplayFieldsOnly</td>
+    <td><a href="00-cross-i.html#InvoiceChkDisplayFieldsOnly"><small>X</small></a></td>
+    <td>Display Price and Checked value fields</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>1000</td>
+    <td>POOverOrderedQtyWarning</td>
+    <td><a href="00-cross-p.html#POOverOrderedQtyWarning"><small>X</small></a></td>
+    <td>PO over ordered quantity warning</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>1010</td>
+    <td>NoCheckOnRedeliver</td>
+    <td><a href="00-cross-n.html#NoCheckOnRedeliver"><small>X</small></a></td>
+    <td>No check on Redeliver field</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>1020</td>
+    <td>PalletsInUse</td>
+    <td><a href="00-cross-p.html#PalletsInUse"><small>X</small></a></td>
+    <td>Pallets in use</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Are Pallets in use at this plant.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1030</td>
+    <td>ReworkWHouseCode</td>
+    <td><a href="00-cross-r.html#ReworkWHouseCode"><small>X</small></a></td>
+    <td>Rework Warehouse</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default Rework Warehouse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1040</td>
+    <td>ReworkRackCode</td>
+    <td><a href="00-cross-r.html#ReworkRackCode"><small>X</small></a></td>
+    <td>Rework Rack Code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default Rework Rack Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1050</td>
+    <td>ReworkRowCode</td>
+    <td><a href="00-cross-r.html#ReworkRowCode"><small>X</small></a></td>
+    <td>Rework Row Code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default Rework Row Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1060</td>
+    <td>ReworkBinCode</td>
+    <td><a href="00-cross-r.html#ReworkBinCode"><small>X</small></a></td>
+    <td>Rework Bin Code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default Rework Bin Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1071</td>
+    <td>AutoJobNumberByModule</td>
+    <td><a href="00-cross-a.html#AutoJobNumberByModule"><small>X</small></a></td>
+    <td>Job number by module</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job Number by Module":t99</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1081</td>
+    <td>AllowDuplicateLocDesc</td>
+    <td><a href="00-cross-a.html#AllowDuplicateLocDesc"><small>X</small></a></td>
+    <td>Duplicate location descriptions</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow duplicate descriptions on rack, row and bin locations?":T99<br>D: Allow duplicate descriptions on rack, row and bin location records? (0 = No ; 1 = Yes)
+Warehouse must always be unique within plant.
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1091</td>
+    <td>RiskStock</td>
+    <td><a href="00-cross-r.html#RiskStock"><small>X</small></a></td>
+    <td>Risk Stock %</td>
+    <td>decimal-2</td>
+    <td>z9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Risk Stock %</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1101</td>
+    <td>SSAP9</td>
+    <td><a href="00-cross-s.html#SSAP9"><small>X</small></a></td>
+    <td>SSAP9 %</td>
+    <td>decimal-2</td>
+    <td>z9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: SSAP9 %</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1111</td>
+    <td>OverRecovery</td>
+    <td><a href="00-cross-o.html#OverRecovery"><small>X</small></a></td>
+    <td>Over Recovery %</td>
+    <td>decimal-2</td>
+    <td>z9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Over Recovery %</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1120</td>
+    <td>AllowQuarantineXfer</td>
+    <td><a href="00-cross-a.html#AllowQuarantineXfer"><small>X</small></a></td>
+    <td>Transfer quarantined inventory</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> 
+<i>tt</i> "Can we transfer quarantined inventory between warehouses within this plant":T99<br>D: Can we transfer quarantined inventory between warehouses within this plant.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1130</td>
+    <td>ProdRcptPrcDisp</td>
+    <td><a href="00-cross-p.html#ProdRcptPrcDisp"><small>X</small></a></td>
+    <td>Production Receipt Display Cost Price</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Display Cost Price In Production Receipts":T50<br>D: 0 - No
+1 - Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1140</td>
+    <td>UseTraceAsOuterRef</td>
+    <td><a href="00-cross-u.html#UseTraceAsOuterRef"><small>X</small></a></td>
+    <td>Trace as outer ref</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Use Trace Id (if available) as outer reference?":T99<br>D: Determines where the outer line ref is from:
+False - Use job code + sequential number
+True - Use trace id (If available).</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1150</td>
+    <td>MRPRunType</td>
+    <td><a href="00-cross-m.html#MRPRunType"><small>X</small></a></td>
+    <td>MRP run type</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "MRP Run Type":T99<br>D: 0 = Full MRP 
+1 = Process by Level</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1160</td>
+    <td>MRPSetWIPStatus</td>
+    <td><a href="00-cross-m.html#MRPSetWIPStatus"><small>X</small></a></td>
+    <td>MRP WIP status</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "MRP WIP Status":T99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1170</td>
+    <td>UpdateRedTextFromWI</td>
+    <td><a href="00-cross-u.html#UpdateRedTextFromWI"><small>X</small></a></td>
+    <td>Update red text from WI</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Update estimate with red <i>tx</i> from works instruction":T99<br>D: Update estimate with text from works instruction (0=No ; 1=Yes)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1180</td>
+    <td>UpdateBlueTextFromWI</td>
+    <td><a href="00-cross-u.html#UpdateBlueTextFromWI"><small>X</small></a></td>
+    <td>Update blue text from WI</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Update estimate with blue <i>tx</i> from works instruction":T99<br>D: Update estimate with text from works instruction (0=No ; 1=Yes)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1190</td>
+    <td>UpdateYellowTextFromWI</td>
+    <td><a href="00-cross-u.html#UpdateYellowTextFromWI"><small>X</small></a></td>
+    <td>Update yellow text from WI</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Update estimate with yellow <i>tx</i> from works instruction":T99<br>D: Update estimate with text from works instruction (0=No ; 1=Yes)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1200</td>
+    <td>UpdateGreenTextFromWI</td>
+    <td><a href="00-cross-u.html#UpdateGreenTextFromWI"><small>X</small></a></td>
+    <td>Update green text from WI</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Update estimate with green <i>tx</i> from works instruction":T99<br>D: Update estimate with text from works instruction (0=No ; 1=Yes)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1210</td>
+    <td>UpdateMagentaTextFromWI</td>
+    <td><a href="00-cross-u.html#UpdateMagentaTextFromWI"><small>X</small></a></td>
+    <td>Update magenta text from WI</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Update estimate with magenta <i>tx</i> from works instruction":T99<br>D: Update estimate with text from works instruction (0=No ; 1=Yes)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1230</td>
+    <td>ItemCodeGen</td>
+    <td><a href="00-cross-i.html#ItemCodeGen"><small>X</small></a></td>
+    <td>Item code format</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Item code generation:-
+0 = None
+1 = Sold Items: XXXXXXXX-99999
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1240</td>
+    <td>ItemCodeNextNumber</td>
+    <td><a href="00-cross-i.html#ItemCodeNextNumber"><small>X</small></a></td>
+    <td>Item code next number</td>
+    <td>integer</td>
+    <td>zzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Item code next number":T99<br>D: Item code next number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1250</td>
+    <td>ItemCodePrefix</td>
+    <td><a href="00-cross-i.html#ItemCodePrefix"><small>X</small></a></td>
+    <td>Item code prefix</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Item code prefix":T99<br>D: Item code prefix</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1260</td>
+    <td>QuarantineReasonMode</td>
+    <td><a href="00-cross-q.html#QuarantineReasonMode"><small>X</small></a></td>
+    <td>Quarantine reason mode</td>
+    <td>integer</td>
+    <td>Z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Quarantine reason mode":t99<br>D: 0 = no reason code or quarantine
+1 = optional reason code
+2 = mandatory reason code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1270</td>
+    <td>ReleaseReqs</td>
+    <td><a href="00-cross-r.html#ReleaseReqs"><small>X</small></a></td>
+    <td>Release requirements</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Release Requirements":T99<br>D: Release Requirements.
+0 = Job status set to closed
+1 = Job status set to complete
+2 = Job step set to complete</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1280</td>
+    <td>UpdatePrimaryEstFromMast</td>
+    <td><a href="00-cross-u.html#UpdatePrimaryEstFromMast"><small>X</small></a></td>
+    <td>Update item primary estimate code</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Update item primary estimate code with estimate created from master":T99<br>D: Update item primary estimate code with production estimate when created from master
+0 = Don?t update item primary estimate
+1 = Update item primary estimate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1290</td>
+    <td>DefaultPickInvResInd</td>
+    <td><a href="00-cross-d.html#DefaultPickInvResInd"><small>X</small></a></td>
+    <td>Default pick inventory selection method</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Default pick inventory selection method":T99<br>D: Default inventory selection method to be used in Create Pick Lists and Automatically Create Pick List.
+0 = Reserved Only
+1 = Reserved or Free
+2 = Any</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1300</td>
+    <td>AllowReplaceMaterial</td>
+    <td><a href="00-cross-a.html#AllowReplaceMaterial"><small>X</small></a></td>
+    <td>Allow replace of material details</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow replace of material details?":T99<br>D: Allow replace of material details (0 = No ; 1 = Yes)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1310</td>
+    <td>AllowReplaceFreight</td>
+    <td><a href="00-cross-a.html#AllowReplaceFreight"><small>X</small></a></td>
+    <td>Allow replace of freight details</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow replace of freight details?":T99<br>D: Allow replace of freight details (0 = No ; 1 = Yes)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1311</td>
+    <td>AllowReplaceSpecInst</td>
+    <td><a href="00-cross-a.html#AllowReplaceSpecInst"><small>X</small></a></td>
+    <td>Allow replace of special instruction details</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow replace of special instruction details?":T99<br>D: Allow replace of special instruction details (0 = No ; 1 = Yes)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1320</td>
+    <td>AllowReplaceAll</td>
+    <td><a href="00-cross-a.html#AllowReplaceAll"><small>X</small></a></td>
+    <td>Allow replace of all details</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow replace of all details?":T99<br>D: Allow replace of all details (0 = No ; 1 = Yes)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1330</td>
+    <td>AllowReplacePacking</td>
+    <td><a href="00-cross-a.html#AllowReplacePacking"><small>X</small></a></td>
+    <td>Allow replace of packing details</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow replace of packing details?":T99<br>D: Allow replace of packing details (0 = No ; 1 = Yes)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1340</td>
+    <td>AllowReplaceRoute</td>
+    <td><a href="00-cross-a.html#AllowReplaceRoute"><small>X</small></a></td>
+    <td>Allow replace of route details</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow replace of route details?":T99<br>D: Allow replace of route details (0 = No ; 1 = Yes)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1350</td>
+    <td>SOAutoComplete</td>
+    <td><a href="00-cross-s.html#SOAutoComplete"><small>X</small></a></td>
+    <td>Auto complete sales orders</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>   <i>tt</i> "Auto complete sales orders":t99<br>D: 0 = No auto completion
+1 = Auto complete if fully shipped and billed
+2 = Auto complete if fully shipped and billed and no reservations exist
+3 = Auto complete if fully shipped
+4 = Auto complete if fully shipped and no reservations exist</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1360</td>
+    <td>ReceiptPOOnHold</td>
+    <td><a href="00-cross-r.html#ReceiptPOOnHold"><small>X</small></a></td>
+    <td>Allow receipt against held PO</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>2</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allow a user to receive against a PO that has not been authorised (On Hold):
+0 = Never
+1 = Always
+2 = Ask</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1380</td>
+    <td>LinkedMaterialUsage</td>
+    <td><a href="00-cross-l.html#LinkedMaterialUsage"><small>X</small></a></td>
+    <td>Linked material usage</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Manual issue
+1 = From linked inventory
+2 = FIFO basis from stock
+3 = External System</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1400</td>
+    <td>MRPReplenishDemandType</td>
+    <td><a href="00-cross-m.html#MRPReplenishDemandType"><small>X</small></a></td>
+    <td>MRP Replenishment demand type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MRP Replenishment calculation:
+0 = Replenishment combined with forecast demand
+1 = Replenishment separate from forecast demand</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1410</td>
+    <td>MRPProcessingMode</td>
+    <td><a href="00-cross-m.html#MRPProcessingMode"><small>X</small></a></td>
+    <td>MRP processing mode</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MRP Processing mode:
+0 = Process as Jobs
+1 = Process as Requirements
+2 = Process as Jobs and Requirements</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1420</td>
+    <td>ReturnOutworkAsRM</td>
+    <td><a href="00-cross-r.html#ReturnOutworkAsRM"><small>X</small></a></td>
+    <td>Return outsource as raw materials</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can outwork be returned as raw materials?":T99<br>D: Can outsource be returned as raw materials.
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1430</td>
+    <td>recordSOonJobatResv</td>
+    <td><a href="00-cross-r.html#recordSOonJobatResv"><small>X</small></a></td>
+    <td>Stamp primary S/O on job line</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Should a sales order be recorded on the job line when it is manually reserved":T99<br>D: Should a sales order be recorded on the job line when it is manually reserved against the sales order (0 = Never, 1 = Ask, 2 = Always)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1440</td>
+    <td>AllowReplaceEstimateStatus</td>
+    <td><a href="00-cross-a.html#AllowReplaceEstimateStatus"><small>X</small></a></td>
+    <td>Allow replace of estimate status details</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow replace of estimate status ?":T99<br>D: Allow replace of special instruction details (0 = No ; 1 = Yes)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1450</td>
+    <td>MRPReplenishmentCalc</td>
+    <td><a href="00-cross-m.html#MRPReplenishmentCalc"><small>X</small></a></td>
+    <td>Replenishment calculation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: MRP Minimum Inventory Replenishment Calculation:
+0 = No calculation
+1 = Inventory Calculation
+2 = Inventory/Job Calculation
+3 = Inventory/Job/Requirement Calculation</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1460</td>
+    <td>ShippingTagsInUse</td>
+    <td><a href="00-cross-s.html#ShippingTagsInUse"><small>X</small></a></td>
+    <td>Shipping tags in use</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shipping tags in use":T99<br>D: Are shipping tags in use at this plany?
+0 = No
+1 = yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1470</td>
+    <td>PreProdLabelInUse</td>
+    <td><a href="00-cross-p.html#PreProdLabelInUse"><small>X</small></a></td>
+    <td>Pre-production labeling in use</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is the Pre-production labeling process being used?":T99<br>D: Is the Pre-production labeling process being used? 0 = No (default) ; 1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1480</td>
+    <td>PreProdLabelNumExtra</td>
+    <td><a href="00-cross-p.html#PreProdLabelNumExtra"><small>X</small></a></td>
+    <td>Extra Pre-production labels to print</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Extra Pre-production labels to print":T99 <br>D: How many extra labels are required for each label print run?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1490</td>
+    <td>SmartLincActive</td>
+    <td><a href="00-cross-s.html#SmartLincActive"><small>X</small></a></td>
+    <td>SmartLinc Active</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Determines whether any interface to a SmartLinc application is active</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1500</td>
+    <td>SmartLincBillCode</td>
+    <td><a href="00-cross-s.html#SmartLincBillCode"><small>X</small></a></td>
+    <td>Freight Bill Code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: A code used to identify the billing code/reason associated with all SmartLinc generated freight billing requirements</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1510</td>
+    <td>SmartLincApp</td>
+    <td><a href="00-cross-s.html#SmartLincApp"><small>X</small></a></td>
+    <td>Application</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: SmartLinc application in use:
+0 = SmartWare
+1 = Process Shipper</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1530</td>
+    <td>AllowShipRequestEdit</td>
+    <td><a href="00-cross-a.html#AllowShipRequestEdit"><small>X</small></a></td>
+    <td>Allow shipping request edit</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 - Prior to create pick only
+1 - Prior to confirm pick
+2 - prior to print shipping documents</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1540</td>
+    <td>AutoInvoice</td>
+    <td><a href="00-cross-a.html#AutoInvoice"><small>X</small></a></td>
+    <td>Auto invoice sales orders</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Auto invoice sales orders":T99<br>D: 0 = No,
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1550</td>
+    <td>JobCompleteFGCheck</td>
+    <td><a href="00-cross-j.html#JobCompleteFGCheck"><small>X</small></a></td>
+    <td>Job completion – Check production receipts?</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = None (default)
+1 = Yes
+2 = Yes with override
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1560</td>
+    <td>AllowJobMaterialTraceOR</td>
+    <td><a href="00-cross-a.html#AllowJobMaterialTraceOR"><small>X</small></a></td>
+    <td>Allow traceability level update on jobs</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Allow traceability level update on jobs":T99<br>D: Indicates if the traceability level on a job may be updated manaually:
+0 = Not Allowed
+1 = To Any Level
+2 = To Higher Level Only</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1570</td>
+    <td>CustomerCISReturns</td>
+    <td><a href="00-cross-c.html#CustomerCISReturns"><small>X</small></a></td>
+    <td>Customer CIS Returns</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: How to handle customer return of CIS inventory:-
+0 - As Standard inventory
+1 - As CIS inventory</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1580</td>
+    <td>MRPIncludeConsignInv</td>
+    <td><a href="00-cross-m.html#MRPIncludeConsignInv"><small>X</small></a></td>
+    <td>MRP include consignment inventory</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Do Not Include ; 1 = Include - unless in excluded warehouse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1590</td>
+    <td>SetSOAckPrntOnAuth</td>
+    <td><a href="00-cross-s.html#SetSOAckPrntOnAuth"><small>X</small></a></td>
+    <td>Set so acknowledgement printed on authorization</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Set SO Acknowledgement printed on authorization
+0 - Never
+1 - For Portal Orders
+2 - For All Orders</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1600</td>
+    <td>AllowUpdateAllQACustTests</td>
+    <td><a href="00-cross-a.html#AllowUpdateAllQACustTests"><small>X</small></a></td>
+    <td>Allow acceptance of all QM Customer Tests</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 - No
+1 - Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1610</td>
+    <td>UpdJobNameReconfrm</td>
+    <td><a href="00-cross-u.html#UpdJobNameReconfrm"><small>X</small></a></td>
+    <td>Update job name on reconfirm:</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Available options would be:
+Never - 0 (Default)
+Always- 1
+Prompt User - 2</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1620</td>
+    <td>UpdExtraCmnts</td>
+    <td><a href="00-cross-u.html#UpdExtraCmnts"><small>X</small></a></td>
+    <td>When bill code changed</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Available options would be:
+Replace the Extra comments- 0 (Default)
+Append the Extra Comments - 1
+No Action - 2</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1630</td>
+    <td>UpdProNumChdRec</td>
+    <td><a href="00-cross-u.html#UpdProNumChdRec"><small>X</small></a></td>
+    <td>Update PRO number on child records</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Available options would be:
+Never - 0 (Default)
+Always- 1
+Prompt User - 2</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1640</td>
+    <td>OrderPrcResFreeInv</td>
+    <td><a href="00-cross-o.html#OrderPrcResFreeInv"><small>X</small></a></td>
+    <td>Reserve free inv from order processing</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Reserve free inv from order processing </td>
+  </tr>
+  <tr class="oddrow">
+    <td>1650</td>
+    <td>POWhouseCode</td>
+    <td><a href="00-cross-p.html#POWhouseCode"><small>X</small></a></td>
+    <td>Purchase Order Warehouse Code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Purchase Order Warehouse Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1660</td>
+    <td>PORackCode</td>
+    <td><a href="00-cross-p.html#PORackCode"><small>X</small></a></td>
+    <td>Purchase Order Rack Code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Purchase Order Rack Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1670</td>
+    <td>PORowCode</td>
+    <td><a href="00-cross-p.html#PORowCode"><small>X</small></a></td>
+    <td>Purchase Order Row Code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Purchase Order Row Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1680</td>
+    <td>POBinCode</td>
+    <td><a href="00-cross-p.html#POBinCode"><small>X</small></a></td>
+    <td>Purchase Order Bin Code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Purchase Order Bin Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1690</td>
+    <td>CartonDieCode</td>
+    <td><a href="00-cross-c.html#CartonDieCode"><small>X</small></a></td>
+    <td>Mandatory carton die code</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Carton die code is mandatory in single screen estimating
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1700</td>
+    <td>PurchReceiptOverReceiptAction</td>
+    <td><a href="00-cross-p.html#PurchReceiptOverReceiptAction"><small>X</small></a></td>
+    <td>Action for over receipts</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "What action to take when the maximum allowed receipt quantity is exceeded.":T99<br>D: What action to take when the maximum allowed receipt quantity is exceeded.
+0 = No warning - Over receipts are allowed
+1 = Warn if ordered quantity is exceeded
+2 = Warn if allowed overs are exceeded
+3 = Stop - Do not allow receipts greater than allowed overs</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1710</td>
+    <td>PickAndShipProcessing</td>
+    <td><a href="00-cross-p.html#PickAndShipProcessing"><small>X</small></a></td>
+    <td>Pick and ship processing</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Status of shipments will be set to:-
+0 = Shipped/Complete
+1 - Pick Confirmed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1720</td>
+    <td>ReasonGLCode</td>
+    <td><a href="00-cross-r.html#ReasonGLCode"><small>X</small></a></td>
+    <td>Allow GL code against reason codes</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 	
+0 = Disabled
+1 = Enabled.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1730</td>
+    <td>SmartLincImportShipWeight</td>
+    <td><a href="00-cross-s.html#SmartLincImportShipWeight"><small>X</small></a></td>
+    <td>Import shipping weight</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Import shipping weight from smart linc
+0 - No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1740</td>
+    <td>ShippingNotePrintStatusUpdAction</td>
+    <td><a href="00-cross-s.html#ShippingNotePrintStatusUpdAction"><small>X</small></a></td>
+    <td>Shipping note print status update action</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>2</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shipping note print status update action":T99<br>D: Shipping note print status update action:
+0 = Never
+1 = Ask
+2 = Always</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1750</td>
+    <td>TimeZoneID</td>
+    <td><a href="00-cross-t.html#TimeZoneID"><small>X</small></a></td>
+    <td>Time Zone</td>
+    <td>character</td>
+    <td>x(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Time Zone for the Plant</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1760</td>
+    <td>JobLineInvRefNumbering</td>
+    <td><a href="00-cross-j.html#JobLineInvRefNumbering"><small>X</small></a></td>
+    <td>Inventory numbered at job line level</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No
+1 = Yes
+Is produced inv ref format to be based on job, job line and next inventory number held on job line record? (e.g. xxxxxx-999-9999).
+This excludes inventory produced by jobs linked to a contract batch which use an inventory number held on the contract batch record instead.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1770</td>
+    <td>JobInvDelimiter</td>
+    <td><a href="00-cross-j.html#JobInvDelimiter"><small>X</small></a></td>
+    <td>Delimiter</td>
+    <td>character</td>
+    <td>X</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Delimiter used in Inventory numbered at job line level</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1780</td>
+    <td>ExcludeQuarantine</td>
+    <td><a href="00-cross-e.html#ExcludeQuarantine"><small>X</small></a></td>
+    <td>Exclude quarantine in available inventory totals</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i>
+  <i>tt</i> "Exclude quarantine in available inventory totals":T99<br>D: Exclude quarantine in available inventory totals</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1790</td>
+    <td>InvBreakdownLineRefFormat</td>
+    <td><a href="00-cross-i.html#InvBreakdownLineRefFormat"><small>X</small></a></td>
+    <td>Inventory breakdown line reference format</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Job-OuterNum
+1 = Job-JobLine-OuterNum</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1800</td>
+    <td>OutsourceTraceability</td>
+    <td><a href="00-cross-o.html#OutsourceTraceability"><small>X</small></a></td>
+    <td>Outsource traceability enabled</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> 
+"Plant level (Default)",0,
+"Always",1,
+"Optional (default Yes)",2,
+"Optional (default No)",3,
+"Never",4
+<i>tt</i> "Traceability level for Outsource orders":T99<br>D: 0 = Plant level (Default)
+1 = Always
+2 = Optional (default Yes)
+3 = Optional (default No)
+4 = Never</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1810</td>
+    <td>ReworkTraceIDs</td>
+    <td><a href="00-cross-r.html#ReworkTraceIDs"><small>X</small></a></td>
+    <td>Rework traceid's</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> 
+"Disabled",0,
+"Enabled",1
+<i>tt</i> "Create Rework TraceID's when finish goods are retuned to WIP":T99<br>D: 0 = Reuse the original TraceID's 
+1 = Create new rework TraceID's 
+
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1820</td>
+    <td>SFDCSSHHostName</td>
+    <td><a href="00-cross-s.html#SFDCSSHHostName"><small>X</small></a></td>
+    <td>SFDC SSH host name (-H)</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: SFDC SSH Host name (-H)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1830</td>
+    <td>SFDCSSHService</td>
+    <td><a href="00-cross-s.html#SFDCSSHService"><small>X</small></a></td>
+    <td>SFDC SSH service name</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: SFDC schema holder service name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1840</td>
+    <td>SFDCSSHConnectParam</td>
+    <td><a href="00-cross-s.html#SFDCSSHConnectParam"><small>X</small></a></td>
+    <td>Other SFDC SSH connection parameters</td>
+    <td>character</td>
+    <td>x(100)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Any other connection parameters specified in the correct format.
+eg "-d dmy -L 200"</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1850</td>
+    <td>SFDCODBCDSN</td>
+    <td><a href="00-cross-s.html#SFDCODBCDSN"><small>X</small></a></td>
+    <td>SFDC ODBC DSN</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: SFDC ODBC Datasource Name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1860</td>
+    <td>ExportFGToExtWH</td>
+    <td><a href="00-cross-e.html#ExportFGToExtWH"><small>X</small></a></td>
+    <td>Export FG to ExtWH</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Export finished goods on receipt to external warehouse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1870</td>
+    <td>SFDCSSHUserName</td>
+    <td><a href="00-cross-s.html#SFDCSSHUserName"><small>X</small></a></td>
+    <td>SFDC SSH username (-U)</td>
+    <td>character</td>
+    <td>x(40)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: SFDC SSH username (-U)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1880</td>
+    <td>SFDCSSHPassword</td>
+    <td><a href="00-cross-s.html#SFDCSSHPassword"><small>X</small></a></td>
+    <td>SFDC SSH password (-P)</td>
+    <td>character</td>
+    <td>x(16)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: SFDC SSH Password (-P)</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>PlantOption</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 6-8-2020 11:50</small></i></td></tr>
+</table>
+</body>
+</html>

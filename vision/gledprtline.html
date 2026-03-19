@@ -1,0 +1,2054 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_GLPrintLine</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="gledprthead.html">PV_GLPrintHeader</a></td>
+    <td class="navbar" style="width:20%;">  <a href="gledreport.html">PV_GLReport</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_GLPrintLine</h1>
+<p>General ledger reporting line details for printing.</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> gledprtline      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>900</td>
+    <td>BatchNum</td>
+    <td><a href="00-cross-b.html#BatchNum"><small>X</small></a></td>
+    <td>Batch number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Batch Number":T99<br>D: Batch Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>560</td>
+    <td>BudgetPd</td>
+    <td><a href="00-cross-b.html#BudgetPd"><small>X</small></a></td>
+    <td>Period value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Period Value":T99<br>D: Period Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>570</td>
+    <td>BudgetYTD</td>
+    <td><a href="00-cross-b.html#BudgetYTD"><small>X</small></a></td>
+    <td>YTD</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "YTD Value":T99<br>D: YTD Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>890</td>
+    <td>CodeDescription</td>
+    <td><a href="00-cross-c.html#CodeDescription"><small>X</small></a></td>
+    <td>Description</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "GL Code Description":T99<br>D: Full Detail Code Description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>720</td>
+    <td>Column10CRDR</td>
+    <td><a href="00-cross-c.html#Column10CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>730</td>
+    <td>Column10SignValue</td>
+    <td><a href="00-cross-c.html#Column10SignValue"><small>X</small></a></td>
+    <td>Column 10</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 10 Value":T99<br>D: Column 10 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>710</td>
+    <td>Column10Value</td>
+    <td><a href="00-cross-c.html#Column10Value"><small>X</small></a></td>
+    <td>Column 10</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 10 Value":T99<br>D: Column 10 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>750</td>
+    <td>Column11CRDR</td>
+    <td><a href="00-cross-c.html#Column11CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>760</td>
+    <td>Column11SignValue</td>
+    <td><a href="00-cross-c.html#Column11SignValue"><small>X</small></a></td>
+    <td>Column 11</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 11 Value":T99<br>D: Column 11 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>740</td>
+    <td>Column11Value</td>
+    <td><a href="00-cross-c.html#Column11Value"><small>X</small></a></td>
+    <td>Column 11</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 11 Value":T99<br>D: Column 11 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>780</td>
+    <td>Column12CRDR</td>
+    <td><a href="00-cross-c.html#Column12CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>790</td>
+    <td>Column12SignValue</td>
+    <td><a href="00-cross-c.html#Column12SignValue"><small>X</small></a></td>
+    <td>Column 12</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 12 Value":T99<br>D: Column 12 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>770</td>
+    <td>Column12Value</td>
+    <td><a href="00-cross-c.html#Column12Value"><small>X</small></a></td>
+    <td>Column 12</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 12 Value":T99<br>D: Column 12 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>810</td>
+    <td>Column13CRDR</td>
+    <td><a href="00-cross-c.html#Column13CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>820</td>
+    <td>Column13SignValue</td>
+    <td><a href="00-cross-c.html#Column13SignValue"><small>X</small></a></td>
+    <td>Column 13</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 13 Value":T99<br>D: Column 13 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>800</td>
+    <td>Column13Value</td>
+    <td><a href="00-cross-c.html#Column13Value"><small>X</small></a></td>
+    <td>Column 13</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 13 Value":T99<br>D: Column 13 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>850</td>
+    <td>Column14CRDR</td>
+    <td><a href="00-cross-c.html#Column14CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>840</td>
+    <td>Column14SignValue</td>
+    <td><a href="00-cross-c.html#Column14SignValue"><small>X</small></a></td>
+    <td>Column 14</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 14 Value":T99<br>D: Column 14 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>830</td>
+    <td>Column14Value</td>
+    <td><a href="00-cross-c.html#Column14Value"><small>X</small></a></td>
+    <td>Column 14</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 14 Value":T99<br>D: Column 14 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>Column1CRDR</td>
+    <td><a href="00-cross-c.html#Column1CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>480</td>
+    <td>Column1SignValue</td>
+    <td><a href="00-cross-c.html#Column1SignValue"><small>X</small></a></td>
+    <td>Column 1</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 1 Value":T99<br>D: Column 1 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>Column1Value</td>
+    <td><a href="00-cross-c.html#Column1Value"><small>X</small></a></td>
+    <td>Column 1</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 1 Value":T99<br>D: Column 1 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>Column2CRDR</td>
+    <td><a href="00-cross-c.html#Column2CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>490</td>
+    <td>Column2SignValue</td>
+    <td><a href="00-cross-c.html#Column2SignValue"><small>X</small></a></td>
+    <td>Column 1</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 1 Value":T99<br>D: Column 1 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>Column2Value</td>
+    <td><a href="00-cross-c.html#Column2Value"><small>X</small></a></td>
+    <td>Column 2</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 2 Value":T99<br>D: Column 2 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>Column3CRDR</td>
+    <td><a href="00-cross-c.html#Column3CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>500</td>
+    <td>Column3SignValue</td>
+    <td><a href="00-cross-c.html#Column3SignValue"><small>X</small></a></td>
+    <td>Column 1</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 1 Value":T99<br>D: Column 1 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>Column3Value</td>
+    <td><a href="00-cross-c.html#Column3Value"><small>X</small></a></td>
+    <td>Column 3</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 3 Value":T99<br>D: Column 3 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>Column4CRDR</td>
+    <td><a href="00-cross-c.html#Column4CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>510</td>
+    <td>Column4SignValue</td>
+    <td><a href="00-cross-c.html#Column4SignValue"><small>X</small></a></td>
+    <td>Column 1</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 1 Value":T99<br>D: Column 1 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>Column4Value</td>
+    <td><a href="00-cross-c.html#Column4Value"><small>X</small></a></td>
+    <td>Column 4</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 4 Value":T99<br>D: Column 4 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>Column5CRDR</td>
+    <td><a href="00-cross-c.html#Column5CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>520</td>
+    <td>Column5SignValue</td>
+    <td><a href="00-cross-c.html#Column5SignValue"><small>X</small></a></td>
+    <td>Column 1</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 1 Value":T99<br>D: Column 1 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>Column5Value</td>
+    <td><a href="00-cross-c.html#Column5Value"><small>X</small></a></td>
+    <td>Column 5</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 5 Value":T99<br>D: Column 5 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>Column6CRDR</td>
+    <td><a href="00-cross-c.html#Column6CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>530</td>
+    <td>Column6SignValue</td>
+    <td><a href="00-cross-c.html#Column6SignValue"><small>X</small></a></td>
+    <td>Column 1</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 1 Value":T99<br>D: Column 1 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>Column6Value</td>
+    <td><a href="00-cross-c.html#Column6Value"><small>X</small></a></td>
+    <td>Column 6</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 6 Value":T99<br>D: Column 6 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>630</td>
+    <td>Column7CRDR</td>
+    <td><a href="00-cross-c.html#Column7CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>640</td>
+    <td>Column7SignValue</td>
+    <td><a href="00-cross-c.html#Column7SignValue"><small>X</small></a></td>
+    <td>Column 7</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 7 Value":T99<br>D: Column 7 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>620</td>
+    <td>Column7Value</td>
+    <td><a href="00-cross-c.html#Column7Value"><small>X</small></a></td>
+    <td>Column 7</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 7 Value":T99<br>D: Column 7 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>660</td>
+    <td>Column8CRDR</td>
+    <td><a href="00-cross-c.html#Column8CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>670</td>
+    <td>Column8SignValue</td>
+    <td><a href="00-cross-c.html#Column8SignValue"><small>X</small></a></td>
+    <td>Column 8</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 8 Value":T99<br>D: Column 8 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>650</td>
+    <td>Column8Value</td>
+    <td><a href="00-cross-c.html#Column8Value"><small>X</small></a></td>
+    <td>Column 8</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 8 Value":T99<br>D: Column 8 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>690</td>
+    <td>Column9CRDR</td>
+    <td><a href="00-cross-c.html#Column9CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>700</td>
+    <td>Column9SignValue</td>
+    <td><a href="00-cross-c.html#Column9SignValue"><small>X</small></a></td>
+    <td>Column 9</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 9 Value":T99<br>D: Column 9 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>680</td>
+    <td>Column9Value</td>
+    <td><a href="00-cross-c.html#Column9Value"><small>X</small></a></td>
+    <td>Column 9</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 9 Value":T99<br>D: Column 9 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>920</td>
+    <td>DocNum</td>
+    <td><a href="00-cross-d.html#DocNum"><small>X</small></a></td>
+    <td>Document</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Document Number":T99<br>D: Document Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>860</td>
+    <td>ForecastPd</td>
+    <td><a href="00-cross-f.html#ForecastPd"><small>X</small></a></td>
+    <td>Period value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Period Value":T99<br>D: Period Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>870</td>
+    <td>ForecastYTD</td>
+    <td><a href="00-cross-f.html#ForecastYTD"><small>X</small></a></td>
+    <td>YTD</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "YTD Value":T99<br>D: YTD Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>880</td>
+    <td>GLCode</td>
+    <td><a href="00-cross-g.html#GLCode"><small>X</small></a></td>
+    <td>G/L code</td>
+    <td>character</td>
+    <td>X(35)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "General Ledger Code":T99<br>D: General Ledger Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>20</td>
+    <td>GroupDetails</td>
+    <td><a href="00-cross-g.html#GroupDetails"><small>X</small></a></td>
+    <td>Group details</td>
+    <td>character</td>
+    <td>X(50)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Group Details for Printing":T99<br>D: Group details for printing purposes.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>580</td>
+    <td>LastYearPd</td>
+    <td><a href="00-cross-l.html#LastYearPd"><small>X</small></a></td>
+    <td>Period value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Period Value":T99<br>D: Period Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>590</td>
+    <td>LastYearYTD</td>
+    <td><a href="00-cross-l.html#LastYearYTD"><small>X</small></a></td>
+    <td>YTD</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "YTD Value":T99<br>D: YTD Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>Level3Code</td>
+    <td><a href="00-cross-l.html#Level3Code"><small>X</small></a></td>
+    <td>Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Level 3 Code":T99<br>D:  Level 3 Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>410</td>
+    <td>Level3CodeDescription</td>
+    <td><a href="00-cross-l.html#Level3CodeDescription"><small>X</small></a></td>
+    <td>Description</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "GL Code Description":T99<br>D: Code Description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>Level4Code</td>
+    <td><a href="00-cross-l.html#Level4Code"><small>X</small></a></td>
+    <td>Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Level 4 Code":T99<br>D:  Level 4 Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>Level4CodeDescription</td>
+    <td><a href="00-cross-l.html#Level4CodeDescription"><small>X</small></a></td>
+    <td>Description</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "GL Code Description":T99<br>D: Code Description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>LineDetails</td>
+    <td><a href="00-cross-l.html#LineDetails"><small>X</small></a></td>
+    <td>Line details</td>
+    <td>character</td>
+    <td>X(50)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Line Details":T99<br>D: Line Details</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>LineNum</td>
+    <td><a href="00-cross-l.html#LineNum"><small>X</small></a></td>
+    <td>Line number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Line Number":T99<br>D: Line Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>LineType</td>
+    <td><a href="00-cross-l.html#LineType"><small>X</small></a></td>
+    <td>Line Type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Line Type":T99<br>D: Line Type
+
+0 = Detail Line
+1 = Total Line
+2 = Created by total record
+3 = Budget Only</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>MainCode</td>
+    <td><a href="00-cross-m.html#MainCode"><small>X</small></a></td>
+    <td>Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Main Level Code":T99<br>D: Main Level Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>MainCodeDescription</td>
+    <td><a href="00-cross-m.html#MainCodeDescription"><small>X</small></a></td>
+    <td>Description</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "GL Code Description":T99<br>D: Code Description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>930</td>
+    <td>Narrative</td>
+    <td><a href="00-cross-n.html#Narrative"><small>X</small></a></td>
+    <td>Narrative</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Narrative":T99<br>D: Narrative</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>NewPage</td>
+    <td><a href="00-cross-n.html#NewPage"><small>X</small></a></td>
+    <td>New page</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Start New Page For This Group":T99<br>D: New Page</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>NewPageTotal</td>
+    <td><a href="00-cross-n.html#NewPageTotal"><small>X</small></a></td>
+    <td>New page</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Start New Page For This Total":T99<br>D: New Page</td>
+  </tr>
+  <tr class="oddrow">
+    <td>440</td>
+    <td>OverlineTotal</td>
+    <td><a href="00-cross-o.html#OverlineTotal"><small>X</small></a></td>
+    <td>Overline</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Overline":T99<br>D: Overline</td>
+  </tr>
+  <tr class="evenrow">
+    <td>10</td>
+    <td><a href="systcrysrpts.html">PrintId</a></td>
+    <td><a href="00-cross-p.html#PrintId"><small>X</small></a></td>
+    <td>Print ID</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print ID":T99<br>D: Print identifier.
+
+Unique ID (Sequence No) to make this report unique.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>PrintLevel</td>
+    <td><a href="00-cross-p.html#PrintLevel"><small>X</small></a></td>
+    <td>Print level</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i> 
+<i>lip</i> "High Level",0,"Main",1,"Main and Sub",2,"Main Sub and Level3",3,"Main Sub Level3 and Level4",4
+<i>tt</i> "Print Level":T99<br>D: Print Level
+
+0 = High Level
+1 = Main
+2 = Main and Sub
+3 = Main, Sub and Level 3
+4 = Main, Sub, Level3 and Level4</td>
+  </tr>
+  <tr class="evenrow">
+    <td>600</td>
+    <td>PrintType</td>
+    <td><a href="00-cross-p.html#PrintType"><small>X</small></a></td>
+    <td>Print type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>   
+<i>lip</i> "Value",0,"Percentage",1
+<i>tt</i> "Print Type":T99<br>D: Print Type
+
+0 = Value
+1 = Percentage
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>ReportCode</td>
+    <td><a href="00-cross-r.html#ReportCode"><small>X</small></a></td>
+    <td>Report code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Report Code":T99<br>D: Report Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>610</td>
+    <td>ReverseSigns</td>
+    <td><a href="00-cross-r.html#ReverseSigns"><small>X</small></a></td>
+    <td>Reverse signs</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Reverse Signs":T99<br>D: Reverse Signs</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>SequenceNo</td>
+    <td><a href="00-cross-s.html#SequenceNo"><small>X</small></a></td>
+    <td>Sequence</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Sequence Number":T99<br>D: Sequence Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>910</td>
+    <td>SourceLedger</td>
+    <td><a href="00-cross-s.html#SourceLedger"><small>X</small></a></td>
+    <td>Source</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Source Ledger":T99<br>D: Source Ledger
+
+1 = General Ledger
+2 =Sales Ledger
+3 = Purchase Ledger
+4 = Payroll",
+5 = Asset Register"
+6 = Materials
+7 = Costing
+8 = Order Handling</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>SubCode</td>
+    <td><a href="00-cross-s.html#SubCode"><small>X</small></a></td>
+    <td>Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Sub Level Code":T99<br>D: Sub Level Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>SubCodeDescription</td>
+    <td><a href="00-cross-s.html#SubCodeDescription"><small>X</small></a></td>
+    <td>Description</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "GL Code Description":T99<br>D: Code Description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>540</td>
+    <td>ThisYearPd</td>
+    <td><a href="00-cross-t.html#ThisYearPd"><small>X</small></a></td>
+    <td>Period value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Period Value":T99<br>D: Period Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>550</td>
+    <td>ThisYearYTD</td>
+    <td><a href="00-cross-t.html#ThisYearYTD"><small>X</small></a></td>
+    <td>YTD</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "YTD Value":T99<br>D: YTD Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>940</td>
+    <td>TransCode</td>
+    <td><a href="00-cross-t.html#TransCode"><small>X</small></a></td>
+    <td>Transaction code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transaction Code":T99<br>D: Transaction Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>950</td>
+    <td>TransDate</td>
+    <td><a href="00-cross-t.html#TransDate"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transaction Date":T99<br>D: Transaction Date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>450</td>
+    <td>UnderlineTotal</td>
+    <td><a href="00-cross-u.html#UnderlineTotal"><small>X</small></a></td>
+    <td>Underline</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Underline":T99<br>D: Underline</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="systcrysrpts.html">PrintId</a></td>
+    <td><a href="00-cross-p.html#PrintId"><small>X</small></a></td>
+    <td>Print ID</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print ID":T99<br>D: Print identifier.
+
+Unique ID (Sequence No) to make this report unique.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>GroupDetails</td>
+    <td><a href="00-cross-g.html#GroupDetails"><small>X</small></a></td>
+    <td>Group details</td>
+    <td>character</td>
+    <td>X(50)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Group Details for Printing":T99<br>D: Group details for printing purposes.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>MainCode</td>
+    <td><a href="00-cross-m.html#MainCode"><small>X</small></a></td>
+    <td>Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Main Level Code":T99<br>D: Main Level Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>SubCode</td>
+    <td><a href="00-cross-s.html#SubCode"><small>X</small></a></td>
+    <td>Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Sub Level Code":T99<br>D: Sub Level Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>Level3Code</td>
+    <td><a href="00-cross-l.html#Level3Code"><small>X</small></a></td>
+    <td>Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Level 3 Code":T99<br>D:  Level 3 Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>Level4Code</td>
+    <td><a href="00-cross-l.html#Level4Code"><small>X</small></a></td>
+    <td>Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Level 4 Code":T99<br>D:  Level 4 Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>Column1Value</td>
+    <td><a href="00-cross-c.html#Column1Value"><small>X</small></a></td>
+    <td>Column 1</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 1 Value":T99<br>D: Column 1 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>Column2Value</td>
+    <td><a href="00-cross-c.html#Column2Value"><small>X</small></a></td>
+    <td>Column 2</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 2 Value":T99<br>D: Column 2 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>Column3Value</td>
+    <td><a href="00-cross-c.html#Column3Value"><small>X</small></a></td>
+    <td>Column 3</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 3 Value":T99<br>D: Column 3 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>Column4Value</td>
+    <td><a href="00-cross-c.html#Column4Value"><small>X</small></a></td>
+    <td>Column 4</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 4 Value":T99<br>D: Column 4 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>Column5Value</td>
+    <td><a href="00-cross-c.html#Column5Value"><small>X</small></a></td>
+    <td>Column 5</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 5 Value":T99<br>D: Column 5 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>Column6Value</td>
+    <td><a href="00-cross-c.html#Column6Value"><small>X</small></a></td>
+    <td>Column 6</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 6 Value":T99<br>D: Column 6 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>LineDetails</td>
+    <td><a href="00-cross-l.html#LineDetails"><small>X</small></a></td>
+    <td>Line details</td>
+    <td>character</td>
+    <td>X(50)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Line Details":T99<br>D: Line Details</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>Column1CRDR</td>
+    <td><a href="00-cross-c.html#Column1CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>Column2CRDR</td>
+    <td><a href="00-cross-c.html#Column2CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>Column3CRDR</td>
+    <td><a href="00-cross-c.html#Column3CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>Column4CRDR</td>
+    <td><a href="00-cross-c.html#Column4CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>Column5CRDR</td>
+    <td><a href="00-cross-c.html#Column5CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>Column6CRDR</td>
+    <td><a href="00-cross-c.html#Column6CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>LineType</td>
+    <td><a href="00-cross-l.html#LineType"><small>X</small></a></td>
+    <td>Line Type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Line Type":T99<br>D: Line Type
+
+0 = Detail Line
+1 = Total Line
+2 = Created by total record
+3 = Budget Only</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>LineNum</td>
+    <td><a href="00-cross-l.html#LineNum"><small>X</small></a></td>
+    <td>Line number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Line Number":T99<br>D: Line Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>ReportCode</td>
+    <td><a href="00-cross-r.html#ReportCode"><small>X</small></a></td>
+    <td>Report code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Report Code":T99<br>D: Report Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>SequenceNo</td>
+    <td><a href="00-cross-s.html#SequenceNo"><small>X</small></a></td>
+    <td>Sequence</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Sequence Number":T99<br>D: Sequence Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>390</td>
+    <td>MainCodeDescription</td>
+    <td><a href="00-cross-m.html#MainCodeDescription"><small>X</small></a></td>
+    <td>Description</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "GL Code Description":T99<br>D: Code Description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>400</td>
+    <td>SubCodeDescription</td>
+    <td><a href="00-cross-s.html#SubCodeDescription"><small>X</small></a></td>
+    <td>Description</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "GL Code Description":T99<br>D: Code Description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>410</td>
+    <td>Level3CodeDescription</td>
+    <td><a href="00-cross-l.html#Level3CodeDescription"><small>X</small></a></td>
+    <td>Description</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "GL Code Description":T99<br>D: Code Description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>420</td>
+    <td>Level4CodeDescription</td>
+    <td><a href="00-cross-l.html#Level4CodeDescription"><small>X</small></a></td>
+    <td>Description</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "GL Code Description":T99<br>D: Code Description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>430</td>
+    <td>NewPage</td>
+    <td><a href="00-cross-n.html#NewPage"><small>X</small></a></td>
+    <td>New page</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Start New Page For This Group":T99<br>D: New Page</td>
+  </tr>
+  <tr class="oddrow">
+    <td>440</td>
+    <td>OverlineTotal</td>
+    <td><a href="00-cross-o.html#OverlineTotal"><small>X</small></a></td>
+    <td>Overline</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Overline":T99<br>D: Overline</td>
+  </tr>
+  <tr class="evenrow">
+    <td>450</td>
+    <td>UnderlineTotal</td>
+    <td><a href="00-cross-u.html#UnderlineTotal"><small>X</small></a></td>
+    <td>Underline</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Underline":T99<br>D: Underline</td>
+  </tr>
+  <tr class="oddrow">
+    <td>460</td>
+    <td>NewPageTotal</td>
+    <td><a href="00-cross-n.html#NewPageTotal"><small>X</small></a></td>
+    <td>New page</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Start New Page For This Total":T99<br>D: New Page</td>
+  </tr>
+  <tr class="evenrow">
+    <td>470</td>
+    <td>PrintLevel</td>
+    <td><a href="00-cross-p.html#PrintLevel"><small>X</small></a></td>
+    <td>Print level</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i> 
+<i>lip</i> "High Level",0,"Main",1,"Main and Sub",2,"Main Sub and Level3",3,"Main Sub Level3 and Level4",4
+<i>tt</i> "Print Level":T99<br>D: Print Level
+
+0 = High Level
+1 = Main
+2 = Main and Sub
+3 = Main, Sub and Level 3
+4 = Main, Sub, Level3 and Level4</td>
+  </tr>
+  <tr class="oddrow">
+    <td>480</td>
+    <td>Column1SignValue</td>
+    <td><a href="00-cross-c.html#Column1SignValue"><small>X</small></a></td>
+    <td>Column 1</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 1 Value":T99<br>D: Column 1 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>490</td>
+    <td>Column2SignValue</td>
+    <td><a href="00-cross-c.html#Column2SignValue"><small>X</small></a></td>
+    <td>Column 1</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 1 Value":T99<br>D: Column 1 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>500</td>
+    <td>Column3SignValue</td>
+    <td><a href="00-cross-c.html#Column3SignValue"><small>X</small></a></td>
+    <td>Column 1</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 1 Value":T99<br>D: Column 1 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>510</td>
+    <td>Column4SignValue</td>
+    <td><a href="00-cross-c.html#Column4SignValue"><small>X</small></a></td>
+    <td>Column 1</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 1 Value":T99<br>D: Column 1 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>520</td>
+    <td>Column5SignValue</td>
+    <td><a href="00-cross-c.html#Column5SignValue"><small>X</small></a></td>
+    <td>Column 1</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 1 Value":T99<br>D: Column 1 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>530</td>
+    <td>Column6SignValue</td>
+    <td><a href="00-cross-c.html#Column6SignValue"><small>X</small></a></td>
+    <td>Column 1</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 1 Value":T99<br>D: Column 1 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>540</td>
+    <td>ThisYearPd</td>
+    <td><a href="00-cross-t.html#ThisYearPd"><small>X</small></a></td>
+    <td>Period value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Period Value":T99<br>D: Period Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>550</td>
+    <td>ThisYearYTD</td>
+    <td><a href="00-cross-t.html#ThisYearYTD"><small>X</small></a></td>
+    <td>YTD</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "YTD Value":T99<br>D: YTD Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>560</td>
+    <td>BudgetPd</td>
+    <td><a href="00-cross-b.html#BudgetPd"><small>X</small></a></td>
+    <td>Period value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Period Value":T99<br>D: Period Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>570</td>
+    <td>BudgetYTD</td>
+    <td><a href="00-cross-b.html#BudgetYTD"><small>X</small></a></td>
+    <td>YTD</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "YTD Value":T99<br>D: YTD Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>580</td>
+    <td>LastYearPd</td>
+    <td><a href="00-cross-l.html#LastYearPd"><small>X</small></a></td>
+    <td>Period value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Period Value":T99<br>D: Period Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>590</td>
+    <td>LastYearYTD</td>
+    <td><a href="00-cross-l.html#LastYearYTD"><small>X</small></a></td>
+    <td>YTD</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "YTD Value":T99<br>D: YTD Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>600</td>
+    <td>PrintType</td>
+    <td><a href="00-cross-p.html#PrintType"><small>X</small></a></td>
+    <td>Print type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>   
+<i>lip</i> "Value",0,"Percentage",1
+<i>tt</i> "Print Type":T99<br>D: Print Type
+
+0 = Value
+1 = Percentage
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>610</td>
+    <td>ReverseSigns</td>
+    <td><a href="00-cross-r.html#ReverseSigns"><small>X</small></a></td>
+    <td>Reverse signs</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Reverse Signs":T99<br>D: Reverse Signs</td>
+  </tr>
+  <tr class="oddrow">
+    <td>620</td>
+    <td>Column7Value</td>
+    <td><a href="00-cross-c.html#Column7Value"><small>X</small></a></td>
+    <td>Column 7</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 7 Value":T99<br>D: Column 7 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>630</td>
+    <td>Column7CRDR</td>
+    <td><a href="00-cross-c.html#Column7CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>640</td>
+    <td>Column7SignValue</td>
+    <td><a href="00-cross-c.html#Column7SignValue"><small>X</small></a></td>
+    <td>Column 7</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 7 Value":T99<br>D: Column 7 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>650</td>
+    <td>Column8Value</td>
+    <td><a href="00-cross-c.html#Column8Value"><small>X</small></a></td>
+    <td>Column 8</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 8 Value":T99<br>D: Column 8 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>660</td>
+    <td>Column8CRDR</td>
+    <td><a href="00-cross-c.html#Column8CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>670</td>
+    <td>Column8SignValue</td>
+    <td><a href="00-cross-c.html#Column8SignValue"><small>X</small></a></td>
+    <td>Column 8</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 8 Value":T99<br>D: Column 8 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>680</td>
+    <td>Column9Value</td>
+    <td><a href="00-cross-c.html#Column9Value"><small>X</small></a></td>
+    <td>Column 9</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 9 Value":T99<br>D: Column 9 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>690</td>
+    <td>Column9CRDR</td>
+    <td><a href="00-cross-c.html#Column9CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>700</td>
+    <td>Column9SignValue</td>
+    <td><a href="00-cross-c.html#Column9SignValue"><small>X</small></a></td>
+    <td>Column 9</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 9 Value":T99<br>D: Column 9 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>710</td>
+    <td>Column10Value</td>
+    <td><a href="00-cross-c.html#Column10Value"><small>X</small></a></td>
+    <td>Column 10</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 10 Value":T99<br>D: Column 10 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>720</td>
+    <td>Column10CRDR</td>
+    <td><a href="00-cross-c.html#Column10CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>730</td>
+    <td>Column10SignValue</td>
+    <td><a href="00-cross-c.html#Column10SignValue"><small>X</small></a></td>
+    <td>Column 10</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 10 Value":T99<br>D: Column 10 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>740</td>
+    <td>Column11Value</td>
+    <td><a href="00-cross-c.html#Column11Value"><small>X</small></a></td>
+    <td>Column 11</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 11 Value":T99<br>D: Column 11 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>750</td>
+    <td>Column11CRDR</td>
+    <td><a href="00-cross-c.html#Column11CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>760</td>
+    <td>Column11SignValue</td>
+    <td><a href="00-cross-c.html#Column11SignValue"><small>X</small></a></td>
+    <td>Column 11</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 11 Value":T99<br>D: Column 11 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>770</td>
+    <td>Column12Value</td>
+    <td><a href="00-cross-c.html#Column12Value"><small>X</small></a></td>
+    <td>Column 12</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 12 Value":T99<br>D: Column 12 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>780</td>
+    <td>Column12CRDR</td>
+    <td><a href="00-cross-c.html#Column12CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>790</td>
+    <td>Column12SignValue</td>
+    <td><a href="00-cross-c.html#Column12SignValue"><small>X</small></a></td>
+    <td>Column 12</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 12 Value":T99<br>D: Column 12 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>800</td>
+    <td>Column13Value</td>
+    <td><a href="00-cross-c.html#Column13Value"><small>X</small></a></td>
+    <td>Column 13</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 13 Value":T99<br>D: Column 13 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>810</td>
+    <td>Column13CRDR</td>
+    <td><a href="00-cross-c.html#Column13CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>820</td>
+    <td>Column13SignValue</td>
+    <td><a href="00-cross-c.html#Column13SignValue"><small>X</small></a></td>
+    <td>Column 13</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 13 Value":T99<br>D: Column 13 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>830</td>
+    <td>Column14Value</td>
+    <td><a href="00-cross-c.html#Column14Value"><small>X</small></a></td>
+    <td>Column 14</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 14 Value":T99<br>D: Column 14 Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>840</td>
+    <td>Column14SignValue</td>
+    <td><a href="00-cross-c.html#Column14SignValue"><small>X</small></a></td>
+    <td>Column 14</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Column 14 Value":T99<br>D: Column 14 Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>850</td>
+    <td>Column14CRDR</td>
+    <td><a href="00-cross-c.html#Column14CRDR"><small>X</small></a></td>
+    <td>CR/DR</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Credit or Debit":T99<br>D: Credit or Debit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>860</td>
+    <td>ForecastPd</td>
+    <td><a href="00-cross-f.html#ForecastPd"><small>X</small></a></td>
+    <td>Period value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Period Value":T99<br>D: Period Value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>870</td>
+    <td>ForecastYTD</td>
+    <td><a href="00-cross-f.html#ForecastYTD"><small>X</small></a></td>
+    <td>YTD</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "YTD Value":T99<br>D: YTD Value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>880</td>
+    <td>GLCode</td>
+    <td><a href="00-cross-g.html#GLCode"><small>X</small></a></td>
+    <td>G/L code</td>
+    <td>character</td>
+    <td>X(35)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "General Ledger Code":T99<br>D: General Ledger Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>890</td>
+    <td>CodeDescription</td>
+    <td><a href="00-cross-c.html#CodeDescription"><small>X</small></a></td>
+    <td>Description</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "GL Code Description":T99<br>D: Full Detail Code Description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>900</td>
+    <td>BatchNum</td>
+    <td><a href="00-cross-b.html#BatchNum"><small>X</small></a></td>
+    <td>Batch number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Batch Number":T99<br>D: Batch Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>910</td>
+    <td>SourceLedger</td>
+    <td><a href="00-cross-s.html#SourceLedger"><small>X</small></a></td>
+    <td>Source</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Source Ledger":T99<br>D: Source Ledger
+
+1 = General Ledger
+2 =Sales Ledger
+3 = Purchase Ledger
+4 = Payroll",
+5 = Asset Register"
+6 = Materials
+7 = Costing
+8 = Order Handling</td>
+  </tr>
+  <tr class="oddrow">
+    <td>920</td>
+    <td>DocNum</td>
+    <td><a href="00-cross-d.html#DocNum"><small>X</small></a></td>
+    <td>Document</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Document Number":T99<br>D: Document Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>930</td>
+    <td>Narrative</td>
+    <td><a href="00-cross-n.html#Narrative"><small>X</small></a></td>
+    <td>Narrative</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Narrative":T99<br>D: Narrative</td>
+  </tr>
+  <tr class="oddrow">
+    <td>940</td>
+    <td>TransCode</td>
+    <td><a href="00-cross-t.html#TransCode"><small>X</small></a></td>
+    <td>Transaction code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transaction Code":T99<br>D: Transaction Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>950</td>
+    <td>TransDate</td>
+    <td><a href="00-cross-t.html#TransDate"><small>X</small></a></td>
+    <td>Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transaction Date":T99<br>D: Transaction Date</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>MainIdx</td>
+    <td>P U     </td>
+    <td>PrintId (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>LineNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>LineDetails</td>
+    <td>        </td>
+    <td>PrintId (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>LineDetails (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>MainLevel</td>
+    <td>        </td>
+    <td>PrintId (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>MainCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>SubCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Level3Code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Level4Code (+)</td>
+    <td>character</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 11-4-2016 13:05</small></i></td></tr>
+</table>
+</body>
+</html>

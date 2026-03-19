@@ -1,0 +1,237 @@
+<html xmlns:v="urn:schemas-microsoft-com:vml" 
+ xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<meta name="vs_targetSchema" content="http://schemas.microsoft.com/intellisense/ie5"/>
+<link rel="stylesheet" type="text/css" href="visio.css"/>
+<title>Radius 16.1</title>
+<style type="text/css">
+	 v\:* { behavior: url(#default#VML); }
+</style>
+
+<script src="vml_1.js" type="text/javascript" language="javascript"></script>
+
+<script type="text/javascript" language="javascript">
+
+	var pageID = 25;
+	var viewMgr = null;
+
+	if (parent.g_FirstPageToLoad != null && parent.g_FirstPageToLoad.length > 0)
+	{
+		if (parent.g_FileList[parent.g_CurPageIndex].PageID != pageID)
+		{
+			location.replace(parent.g_FileList[parent.g_CurPageIndex].PriImage);
+		}
+
+		parent.g_FirstPageToLoad = null;
+	}
+
+	function getPNZ()
+	{
+		var rawHTML = VMLDiv.innerHTML;
+		var strReturn = ""
+		
+		strReturn = rawHTML.slice( rawHTML.indexOf( '<v:group' ), rawHTML.indexOf( "</v:shape>" ) );
+		strReturn += "</v:shape></v:group>\n";
+				
+		return strReturn;
+	}
+	
+	function load()
+	{
+		viewMgr = new parent.CViewMgr("ConvertedImage", "arrowDiv");
+
+		viewMgr.put_Location = ViewMgrSetVMLLocation;
+
+
+		viewMgr.visBBoxLeft = 0.388492;
+		viewMgr.visBBoxRight = 25.822315;
+		viewMgr.visBBoxBottom = 10.714506;
+		viewMgr.visBBoxTop = 33.611508;
+
+		viewMgr.Zoom = VMLZoomChange;
+		viewMgr.setView= VMLSetView;
+
+		viewMgr.SupportsDetails = true;
+		viewMgr.SupportsSearch = true;
+
+		parent.viewMgr = viewMgr;
+
+		fit();
+	}
+
+	function unload()
+	{
+		viewMgr = null;
+		parent.viewMgr = null;
+	}
+
+	function fit()
+	{
+		if(parent.frmToolbar)
+		{
+			if (parent.g_WidgetsLoaded)
+			{
+				var zoom100 = parent.frmToolbar.document.getElementById('a100');
+				if (zoom100)
+				{
+					parent.viewMgr.PostZoomProcessing = PostZoomProcessing;
+					zoom100.click();
+				}
+				else
+				{
+					parent.viewMgr.PostZoomProcessing = PostZoomProcessing;
+					viewMgr.Zoom(100);
+				}
+			}
+			else
+			{
+				window.setTimeout("fit()", 500);
+			}
+		}	
+		else
+		{
+			parent.viewMgr.PostZoomProcessing = PostZoomProcessing;
+			viewMgr.Zoom(100);
+		}
+	}
+
+	function PostZoomProcessing (newZoomLevel)
+	{
+		parent.viewMgr.PostZoomProcessing = null;
+		var pageIndex = parent.PageIndexFromID (pageID);
+		parent.viewMgr.getPNZ = getPNZ;
+		parent.CurPageUpdate (pageIndex);
+	}
+
+
+	
+	var isUpLevel = parent.isUpLevel;
+	var OnShapeClick = parent.OnShapeClick;
+	var OnShapeKey = parent.OnShapeKey;
+	var UpdateTooltip = parent.UpdateTooltip;
+	var clickMenu = parent.clickMenu;
+	var toggleMenuDiv = parent.toggleMenuDiv;
+	var toggleMenuLink = parent.toggleMenuLink;
+	var GoToPage = parent.GoToPage;
+
+	window.onload = load;
+	window.onunload = unload;
+	document.onclick = clickMenu;
+
+
+
+
+</script>
+
+</head>
+
+<body style="MARGIN:10px" onresize="VMLOnResize();" onscroll="VMLOnScroll();">
+
+<div id="arrowdiv" style="position:absolute;top:0;left:0;visibility:hidden;z-index:5">
+<img id="arrowgif" alt="Shows the location of the selected shape" src="arrow.gif"/>
+</div>
+
+<div id="menu1" onclick="clickMenu()" class="hlMenu">
+</div>
+
+
+
+
+<div id="VMLDiv" >
+
+
+<v:group  id="ConvertedImage" style="width:4.443171in;height:4.000000in;position:absolute;visibility=hidden;" coordSize="2222,2000" coordOrigin="-1000,-1000" >
+
+<v:shapetype 
+  id="VISSHAPE"
+  target="_parent"
+  coordsize="2222,2000"
+  coordorigin="-1000,-1000"
+  stroked="f"
+  strokecolor="red"
+  filled="t"
+>
+<v:fill opacity="0.0"/>
+</v:shapetype>
+
+
+<v:shape style="top:-1000.0;left:-1000.0;width:2221.6;height:2000.0;position:absolute" coordSize="2222,2000" coordOrigin="-1000,-1000" >
+<v:imagedata src="vml_24.emz"/>
+</v:shape>
+
+<v:shape type="#VISSHAPE"  origHref="vision/costrunwip.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m -912,-974 l -912,-998 l -998,-998 l -998,-974 l -998,-921 l -912,-921 l -912,-974xe" onmouseover="UpdateTooltip(this,25,1)" onclick="OnShapeClick(25,1)" onfocus="UpdateTooltip(this,25,1);" onkeyup="OnShapeKey(25,1)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/costrunwip.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m -994,-974 l -994,-921 l -974,-921 l -974,-974 l -994,-974xe" onmouseover="UpdateTooltip(this,25,1)" onclick="OnShapeClick(25,1)" onfocus="UpdateTooltip(this,25,1);" onkeyup="OnShapeKey(25,1)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/costrnwipa.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m -785,-828 l -785,-852 l -921,-852 l -921,-828 l -921,-702 l -785,-702 l -785,-828xe" onmouseover="UpdateTooltip(this,25,4)" onclick="OnShapeClick(25,4)" onfocus="UpdateTooltip(this,25,4);" onkeyup="OnShapeKey(25,4)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/costrnwipa.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m -886,-828 l -886,-702 l -866,-702 l -866,-828 l -886,-828xe" onmouseover="UpdateTooltip(this,25,4)" onclick="OnShapeClick(25,4)" onfocus="UpdateTooltip(this,25,4);" onkeyup="OnShapeKey(25,4)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/costjobwip.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m -594,-828 l -594,-852 l -716,-852 l -716,-828 l -716,-760 l -594,-760 l -594,-828xe" onmouseover="UpdateTooltip(this,25,8)" onclick="OnShapeClick(25,8)" onfocus="UpdateTooltip(this,25,8);" onkeyup="OnShapeKey(25,8)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/costjobwip.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m -678,-828 l -678,-760 l -658,-760 l -658,-828 l -678,-828xe" onmouseover="UpdateTooltip(this,25,8)" onclick="OnShapeClick(25,8)" onfocus="UpdateTooltip(this,25,8);" onkeyup="OnShapeKey(25,8)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/costjbspvr.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m -515,-667 l -515,-691 l -621,-691 l -621,-667 l -621,-585 l -515,-585 l -515,-667xe" onmouseover="UpdateTooltip(this,25,12)" onclick="OnShapeClick(25,12)" onfocus="UpdateTooltip(this,25,12);" onkeyup="OnShapeKey(25,12)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/costjbspvr.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m -599,-667 l -599,-585 l -579,-585 l -579,-667 l -599,-667xe" onmouseover="UpdateTooltip(this,25,12)" onclick="OnShapeClick(25,12)" onfocus="UpdateTooltip(this,25,12);" onkeyup="OnShapeKey(25,12)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/costjobwiptr.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m -341,-667 l -341,-691 l -447,-691 l -447,-667 l -447,-585 l -341,-585 l -341,-667xe" onmouseover="UpdateTooltip(this,25,15)" onclick="OnShapeClick(25,15)" onfocus="UpdateTooltip(this,25,15);" onkeyup="OnShapeKey(25,15)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/costjobwiptr.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m -425,-667 l -425,-585 l -405,-585 l -405,-667 l -425,-667xe" onmouseover="UpdateTooltip(this,25,15)" onclick="OnShapeClick(25,15)" onfocus="UpdateTooltip(this,25,15);" onkeyup="OnShapeKey(25,15)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/costjobstep.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m 607,-417 l 607,-441 l 274,-441 l 274,-417 l 274,-87 l 607,-87 l 607,-417xe" onmouseover="UpdateTooltip(this,25,20)" onclick="OnShapeClick(25,20)" onfocus="UpdateTooltip(this,25,20);" onkeyup="OnShapeKey(25,20)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/costjobstep.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m 474,-417 l 474,-87 l 494,-87 l 494,-417 l 474,-417xe" onmouseover="UpdateTooltip(this,25,20)" onclick="OnShapeClick(25,20)" onfocus="UpdateTooltip(this,25,20);" onkeyup="OnShapeKey(25,20)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/sordsordln.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m -644,-402 l -644,-427 l -998,-427 l -998,-402 l -998,-87 l -644,-87 l -644,-402xe" onmouseover="UpdateTooltip(this,25,23)" onclick="OnShapeClick(25,23)" onfocus="UpdateTooltip(this,25,23);" onkeyup="OnShapeKey(25,23)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/sordsordln.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m -790,-402 l -790,-87 l -770,-87 l -770,-402 l -790,-402xe" onmouseover="UpdateTooltip(this,25,23)" onclick="OnShapeClick(25,23)" onfocus="UpdateTooltip(this,25,23);" onkeyup="OnShapeKey(25,23)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/purcrequir.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m 542,5 l 542,-19 l -41,-19 l -41,5 l -41,364 l 542,364 l 542,5xe" onmouseover="UpdateTooltip(this,25,26)" onclick="OnShapeClick(25,26)" onfocus="UpdateTooltip(this,25,26);" onkeyup="OnShapeKey(25,26)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/purcrequir.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m 409,5 l 409,364 l 429,364 l 429,5 l 409,5xe" onmouseover="UpdateTooltip(this,25,26)" onclick="OnShapeClick(25,26)" onfocus="UpdateTooltip(this,25,26);" onkeyup="OnShapeKey(25,26)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/userreqgrp.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m 425,457 l 425,433 l 285,433 l 285,457 l 285,496 l 425,496 l 425,457xe" onmouseover="UpdateTooltip(this,25,31)" onclick="OnShapeClick(25,31)" onfocus="UpdateTooltip(this,25,31);" onkeyup="OnShapeKey(25,31)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/userreqgrp.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m 328,457 l 328,496 l 348,496 l 348,457 l 328,457xe" onmouseover="UpdateTooltip(this,25,31)" onclick="OnShapeClick(25,31)" onfocus="UpdateTooltip(this,25,31);" onkeyup="OnShapeKey(25,31)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/costjobresv.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m 891,472 l 891,447 l 690,447 l 690,472 l 690,656 l 891,656 l 891,472xe" onmouseover="UpdateTooltip(this,25,35)" onclick="OnShapeClick(25,35)" onfocus="UpdateTooltip(this,25,35);" onkeyup="OnShapeKey(25,35)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/costjobresv.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m 771,472 l 771,656 l 791,656 l 791,472 l 771,472xe" onmouseover="UpdateTooltip(this,25,35)" onclick="OnShapeClick(25,35)" onfocus="UpdateTooltip(this,25,35);" onkeyup="OnShapeKey(25,35)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/costjobline.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m 1113,741 l 1113,717 l 804,717 l 804,741 l 804,998 l 1113,998 l 1113,741xe" onmouseover="UpdateTooltip(this,25,39)" onclick="OnShapeClick(25,39)" onfocus="UpdateTooltip(this,25,39);" onkeyup="OnShapeKey(25,39)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/costjobline.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m 1003,741 l 1003,998 l 1023,998 l 1023,741 l 1003,741xe" onmouseover="UpdateTooltip(this,25,39)" onclick="OnShapeClick(25,39)" onfocus="UpdateTooltip(this,25,39);" onkeyup="OnShapeKey(25,39)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/inv_invresrv.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m 1220,457 l 1220,433 l 982,433 l 982,457 l 982,656 l 1220,656 l 1220,457xe" onmouseover="UpdateTooltip(this,25,43)" onclick="OnShapeClick(25,43)" onfocus="UpdateTooltip(this,25,43);" onkeyup="OnShapeKey(25,43)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/inv_invresrv.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m 1122,457 l 1122,656 l 1142,656 l 1142,457 l 1122,457xe" onmouseover="UpdateTooltip(this,25,43)" onclick="OnShapeClick(25,43)" onfocus="UpdateTooltip(this,25,43);" onkeyup="OnShapeKey(25,43)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/purcporesv.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m 643,457 l 643,433 l 484,433 l 484,457 l 484,539 l 643,539 l 643,457xe" onmouseover="UpdateTooltip(this,25,48)" onclick="OnShapeClick(25,48)" onfocus="UpdateTooltip(this,25,48);" onkeyup="OnShapeKey(25,48)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/purcporesv.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m 539,457 l 539,539 l 559,539 l 559,457 l 539,457xe" onmouseover="UpdateTooltip(this,25,48)" onclick="OnShapeClick(25,48)" onfocus="UpdateTooltip(this,25,48);" onkeyup="OnShapeKey(25,48)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/gledforecast.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m -159,-476 l -159,-500 l -275,-500 l -275,-476 l -275,-379 l -159,-379 l -159,-476xe" onmouseover="UpdateTooltip(this,25,52)" onclick="OnShapeClick(25,52)" onfocus="UpdateTooltip(this,25,52);" onkeyup="OnShapeKey(25,52)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/gledforecast.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m -249,-476 l -249,-379 l -229,-379 l -229,-476 l -249,-476xe" onmouseover="UpdateTooltip(this,25,52)" onclick="OnShapeClick(25,52)" onfocus="UpdateTooltip(this,25,52);" onkeyup="OnShapeKey(25,52)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/gledfcstline.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m -205,-286 l -205,-310 l -414,-310 l -414,-286 l -414,-87 l -205,-87 l -205,-286xe" onmouseover="UpdateTooltip(this,25,55)" onclick="OnShapeClick(25,55)" onfocus="UpdateTooltip(this,25,55);" onkeyup="OnShapeKey(25,55)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/gledfcstline.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m -315,-286 l -315,-87 l -295,-87 l -295,-286 l -315,-286xe" onmouseover="UpdateTooltip(this,25,55)" onclick="OnShapeClick(25,55)" onfocus="UpdateTooltip(this,25,55);" onkeyup="OnShapeKey(25,55)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/itemitemdhtl.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m -222,-9 l -222,-33 l -674,-33 l -674,-9 l -674,466 l -222,466 l -222,-9xe" onmouseover="UpdateTooltip(this,25,59)" onclick="OnShapeClick(25,59)" onfocus="UpdateTooltip(this,25,59);" onkeyup="OnShapeKey(25,59)"/> 
+
+<v:shape type="#VISSHAPE"  origHref="vision/itemitemdhtl.html" origTarget="_blank" style="cursor: pointer;" tabindex="1" title="" origTitle=""  style="top:-1000;left:-1000;width:2222;height:2000;position:absolute" path=" m -354,-9 l -354,466 l -334,466 l -334,-9 l -354,-9xe" onmouseover="UpdateTooltip(this,25,59)" onclick="OnShapeClick(25,59)" onfocus="UpdateTooltip(this,25,59);" onkeyup="OnShapeKey(25,59)"/> 
+
+</v:group>
+
+
+
+</div>
+
+
+
+</body>
+</html>
+

@@ -1,0 +1,1402 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_XLSOrder</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="xlnkxlsoancd.html">PV_XLSOAnalCode</a></td>
+    <td class="navbar" style="width:20%;">  <a href="xlnkxlsordln.html">PV_XLSOrderLine</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_XLSOrder</h1>
+<p>XLink Sales Orders</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Small</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> xlnkxlsorder      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> Sales order      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>AckAddrNum</td>
+    <td><a href="00-cross-a.html#AckAddrNum"><small>X</small></a></td>
+    <td>Acknowledgement address number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Acknowledgement Address Number":T99<br>D: Identifies which of the customer's addresses should be used for
+Acknowledgements</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>AddtCustRef</td>
+    <td><a href="00-cross-a.html#AddtCustRef"><small>X</small></a></td>
+    <td>Addt. cust. ref.</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Additional customer reference":T99<br>D: Additional customer reference</td>
+  </tr>
+  <tr class="oddrow">
+    <td>590</td>
+    <td>BillAddressRef</td>
+    <td><a href="00-cross-b.html#BillAddressRef"><small>X</small></a></td>
+    <td>Bill Address reference</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Bill reference code for this address</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>BillAddrNum</td>
+    <td><a href="00-cross-b.html#BillAddrNum"><small>X</small></a></td>
+    <td>Bill address number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Billing Address Number":T99<br>D: Identifies which of the customer's addresses should be used for
+billing</td>
+  </tr>
+  <tr class="oddrow">
+    <td>510</td>
+    <td>BrokerOrder</td>
+    <td><a href="00-cross-b.html#BrokerOrder"><small>X</small></a></td>
+    <td>Broker order</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Broker Order":T99<br>D: If this a Broker Order; 0 - No; 1 - Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>610</td>
+    <td>CCAuthToken</td>
+    <td><a href="00-cross-c.html#CCAuthToken"><small>X</small></a></td>
+    <td></td>
+    <td>character</td>
+    <td>x(200)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>560</td>
+    <td>CreateShellJob</td>
+    <td><a href="00-cross-c.html#CreateShellJob"><small>X</small></a></td>
+    <td>Create Shell Job ?</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Set to 'Yes' if job is to be created consisting of only header and line records.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>CreationDate</td>
+    <td><a href="00-cross-c.html#CreationDate"><small>X</small></a></td>
+    <td>Creation date</td>
+    <td>date</td>
+    <td>99/99/9999</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Date record created":T99<br>D: Date record created</td>
+  </tr>
+  <tr class="evenrow">
+    <td>45</td>
+    <td>CreationTime</td>
+    <td><a href="00-cross-c.html#CreationTime"><small>X</small></a></td>
+    <td>Creation time</td>
+    <td>character</td>
+    <td>X(5)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Creation Time":T99<br>D: Creation time of day in HH:MM format</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>CreationTimeSecs</td>
+    <td><a href="00-cross-c.html#CreationTimeSecs"><small>X</small></a></td>
+    <td>Creation time seconds</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Creation Time":T99<br>D: Creation time of day in seconds after midnight format</td>
+  </tr>
+  <tr class="evenrow">
+    <td>570</td>
+    <td>CSRUserCode</td>
+    <td><a href="00-cross-c.html#CSRUserCode"><small>X</small></a></td>
+    <td>CSR</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Customer Services Representative Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>CurrCode</td>
+    <td><a href="00-cross-c.html#CurrCode"><small>X</small></a></td>
+    <td>Currency code</td>
+    <td>character</td>
+    <td>X(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Currency Code":T99<br>D: Currency code of this sales order and all lines on it.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>CustCode</td>
+    <td><a href="00-cross-c.html#CustCode"><small>X</small></a></td>
+    <td>Customer code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Customer Code":T99<br>D: Customer code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>540</td>
+    <td>CustOrderDate</td>
+    <td><a href="00-cross-c.html#CustOrderDate"><small>X</small></a></td>
+    <td>Customer order date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Customer's order date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>CustRef</td>
+    <td><a href="00-cross-c.html#CustRef"><small>X</small></a></td>
+    <td>Customer reference</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Customer Reference":T99<br>D: Customer reference</td>
+  </tr>
+  <tr class="oddrow">
+    <td>420</td>
+    <td>CustReqDate</td>
+    <td><a href="00-cross-c.html#CustReqDate"><small>X</small></a></td>
+    <td>Customer required date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Customer Required Date":T99<br>D: Customer required date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>DaysPrior</td>
+    <td><a href="00-cross-d.html#DaysPrior"><small>X</small></a></td>
+    <td>Days prior</td>
+    <td>integer</td>
+    <td>z,zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Days prior":T99<br>D: Days prior</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>Direction</td>
+    <td><a href="00-cross-d.html#Direction"><small>X</small></a></td>
+    <td>Direction</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Record direction":T99<br>D: 0 = Exported from Vision
+1 = For Import to Vision</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>ErrorMessage</td>
+    <td><a href="00-cross-e.html#ErrorMessage"><small>X</small></a></td>
+    <td>Error message</td>
+    <td>character</td>
+    <td>X(2000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>e</i> <i>sz</i> 40 BY 8 <i>tt</i> "Error Message":T99<br>D: Reason for rejection by target system.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>EstCode</td>
+    <td><a href="00-cross-e.html#EstCode"><small>X</small></a></td>
+    <td>Estimate code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimate Code":T99<br>D: Estimate Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>450</td>
+    <td>InterfaceOrderCode</td>
+    <td><a href="00-cross-i.html#InterfaceOrderCode"><small>X</small></a></td>
+    <td>Interface code</td>
+    <td>character</td>
+    <td>X(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Interface reference for third party system":T99<br>D: Interface system order code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>440</td>
+    <td>InterfaceOrderGroup</td>
+    <td><a href="00-cross-i.html#InterfaceOrderGroup"><small>X</small></a></td>
+    <td>Interface group</td>
+    <td>character</td>
+    <td>X(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Reference to print on a custom works instruction print":T99<br>D: Interface System Order Group</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>640</td>
+    <td>LinkCompDesc</td>
+    <td><a href="00-cross-l.html#LinkCompDesc"><small>X</small></a></td>
+    <td>company description</td>
+    <td>character</td>
+    <td>X(50)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "The company description which sent the inter company transfer request":T99<br>D: The company description which sent the inter company transfer request</td>
+  </tr>
+  <tr class="evenrow">
+    <td>620</td>
+    <td>LinkCompRef</td>
+    <td><a href="00-cross-l.html#LinkCompRef"><small>X</small></a></td>
+    <td>Received from company ref</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "The company reference which sent the inter company transfer request":T99<br>D: The company reference which sent the inter company transfer request</td>
+  </tr>
+  <tr class="oddrow">
+    <td>660</td>
+    <td>LinkedPOrderNum</td>
+    <td><a href="00-cross-l.html#LinkedPOrderNum"><small>X</small></a></td>
+    <td>Purchase order</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "The purchase order number which was sent to create this sales order":T99<br>D: The purchase order number which was sent to create this sales order</td>
+  </tr>
+  <tr class="evenrow">
+    <td>670</td>
+    <td>LinkedSOrderNum</td>
+    <td><a href="00-cross-l.html#LinkedSOrderNum"><small>X</small></a></td>
+    <td>Sales order</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "The Sales order number which started the inter company transfer":T99<br>D: The Sales order number which started the inter company transfer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>LinkingRef</td>
+    <td><a href="00-cross-l.html#LinkingRef"><small>X</small></a></td>
+    <td>Linking reference</td>
+    <td>character</td>
+    <td>X(50)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Linking Reference":T99<br>D: Unique identifier stamped on all XLink records associated to this sales order header to enable identification of complete record set for order</td>
+  </tr>
+  <tr class="evenrow">
+    <td>630</td>
+    <td>LinkPlantCode</td>
+    <td><a href="00-cross-l.html#LinkPlantCode"><small>X</small></a></td>
+    <td>Received from plant</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "The plant code which sent the inter company transfer request":T99<br>D: The plant code which sent the inter company transfer request</td>
+  </tr>
+  <tr class="oddrow">
+    <td>650</td>
+    <td>LinkPlantDesc</td>
+    <td><a href="00-cross-l.html#LinkPlantDesc"><small>X</small></a></td>
+    <td> plant description</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "The plant name which sent the inter company transfer request":T99<br>D: The plant name which sent the inter company transfer request</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>OurContact</td>
+    <td><a href="00-cross-o.html#OurContact"><small>X</small></a></td>
+    <td>Our contact</td>
+    <td>character</td>
+    <td>X(100)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Our Contact":T99<br>D: Our contact</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>PlannedAvailDate</td>
+    <td><a href="00-cross-p.html#PlannedAvailDate"><small>X</small></a></td>
+    <td>Planned available date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Planned Available Date":T99<br>D: Date job line is planned to be available by.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>460</td>
+    <td>PrevInterfaceOrderNum</td>
+    <td><a href="00-cross-p.html#PrevInterfaceOrderNum"><small>X</small></a></td>
+    <td>Previous order number</td>
+    <td>character</td>
+    <td>X(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Previous Sales Order number":T99<br>D: Previous interface system order number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td><a href="systlangdtal.html">PrintLang</a></td>
+    <td><a href="00-cross-p.html#PrintLang"><small>X</small></a></td>
+    <td>Language</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print Language":T99<br>D: Language code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>RecordStatus</td>
+    <td><a href="00-cross-r.html#RecordStatus"><small>X</small></a></td>
+    <td>Record status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Record status":T99<br>D: 0 = Not processed ; 1 = Processed OK ; 9 = Rejected</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>RecordType</td>
+    <td><a href="00-cross-r.html#RecordType"><small>X</small></a></td>
+    <td>Record type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Record type (Add/Modify/Delete)":T99<br>D: 0 = Add ; 1= Modify ; 2 = Delete</td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>RemitAddrNum</td>
+    <td><a href="00-cross-r.html#RemitAddrNum"><small>X</small></a></td>
+    <td>Remit to address number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Billing Address Number":T99<br>D: Identifies which of the customer's addresses should be used for Remit-To</td>
+  </tr>
+  <tr class="evenrow">
+    <td>580</td>
+    <td>RepUserCode</td>
+    <td><a href="00-cross-r.html#RepUserCode"><small>X</small></a></td>
+    <td>Rep</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sales Representative Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>550</td>
+    <td>RiskStock</td>
+    <td><a href="00-cross-r.html#RiskStock"><small>X</small></a></td>
+    <td>Risk Stock</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Indicates whether the order is at "risk stock" status.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>600</td>
+    <td>ShipAddressRef</td>
+    <td><a href="00-cross-s.html#ShipAddressRef"><small>X</small></a></td>
+    <td>Ship Address reference</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Ship reference code for this address</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>ShipAddrNum</td>
+    <td><a href="00-cross-s.html#ShipAddrNum"><small>X</small></a></td>
+    <td>Ship address number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shipping Address Number":T99<br>D: Identifies which of the customer's addresses should be used for
+shipping</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>SOrderDate</td>
+    <td><a href="00-cross-s.html#SOrderDate"><small>X</small></a></td>
+    <td>Sales order date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Sales Order Date":T99<br>D: Sales order date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>SOrderNum</td>
+    <td><a href="00-cross-s.html#SOrderNum"><small>X</small></a></td>
+    <td>Sales order number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Sales Order Number":T99<br>D: Sales order number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>310</td>
+    <td>SOrderStat</td>
+    <td><a href="00-cross-s.html#SOrderStat"><small>X</small></a></td>
+    <td>Status</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> "Authorised",0,"Held",1
+<i>tt</i> "Sales Order Status":T99<br>D: Sales order status.
+0 = Authorised
+1 = Held
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>SOrderText</td>
+    <td><a href="00-cross-s.html#SOrderText"><small>X</small></a></td>
+    <td>Comments</td>
+    <td>character</td>
+    <td>X(250)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>e</i> <i>sv</i>
+<i>sz</i> 45 BY 3.57 <i>tt</i> "Sales Order <i>tx</i>":T99<br>D: Sales order text</td>
+  </tr>
+  <tr class="evenrow">
+    <td>470</td>
+    <td>SOSourceCode</td>
+    <td><a href="00-cross-s.html#SOSourceCode"><small>X</small></a></td>
+    <td>Source code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Sales Order Source Code":T99<br>D: Sales order source code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>520</td>
+    <td>SubClientName</td>
+    <td><a href="00-cross-s.html#SubClientName"><small>X</small></a></td>
+    <td>Sub-client name</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Name of the Sub-Client":T99<br>D: Name of the Sub-Client</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>TermsCode</td>
+    <td><a href="00-cross-t.html#TermsCode"><small>X</small></a></td>
+    <td>Terms code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Terms Code":T99<br>D: Terms Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>500</td>
+    <td>TPBTaxCode</td>
+    <td><a href="00-cross-t.html#TPBTaxCode"><small>X</small></a></td>
+    <td>TPB tax code</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "TPB tax code for sales order":T99<br>D: TPB tax code for sales order</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>YourContact</td>
+    <td><a href="00-cross-y.html#YourContact"><small>X</small></a></td>
+    <td>Your contact</td>
+    <td>character</td>
+    <td>X(100)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Your Contact":T99<br>D: Your contact</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>Direction</td>
+    <td><a href="00-cross-d.html#Direction"><small>X</small></a></td>
+    <td>Direction</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Record direction":T99<br>D: 0 = Exported from Vision
+1 = For Import to Vision</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>RecordType</td>
+    <td><a href="00-cross-r.html#RecordType"><small>X</small></a></td>
+    <td>Record type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Record type (Add/Modify/Delete)":T99<br>D: 0 = Add ; 1= Modify ; 2 = Delete</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>CreationDate</td>
+    <td><a href="00-cross-c.html#CreationDate"><small>X</small></a></td>
+    <td>Creation date</td>
+    <td>date</td>
+    <td>99/99/9999</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Date record created":T99<br>D: Date record created</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>CreationTimeSecs</td>
+    <td><a href="00-cross-c.html#CreationTimeSecs"><small>X</small></a></td>
+    <td>Creation time seconds</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Creation Time":T99<br>D: Creation time of day in seconds after midnight format</td>
+  </tr>
+  <tr class="oddrow">
+    <td>45</td>
+    <td>CreationTime</td>
+    <td><a href="00-cross-c.html#CreationTime"><small>X</small></a></td>
+    <td>Creation time</td>
+    <td>character</td>
+    <td>X(5)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Creation Time":T99<br>D: Creation time of day in HH:MM format</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>RecordStatus</td>
+    <td><a href="00-cross-r.html#RecordStatus"><small>X</small></a></td>
+    <td>Record status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Record status":T99<br>D: 0 = Not processed ; 1 = Processed OK ; 9 = Rejected</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>ErrorMessage</td>
+    <td><a href="00-cross-e.html#ErrorMessage"><small>X</small></a></td>
+    <td>Error message</td>
+    <td>character</td>
+    <td>X(2000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>e</i> <i>sz</i> 40 BY 8 <i>tt</i> "Error Message":T99<br>D: Reason for rejection by target system.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>LinkingRef</td>
+    <td><a href="00-cross-l.html#LinkingRef"><small>X</small></a></td>
+    <td>Linking reference</td>
+    <td>character</td>
+    <td>X(50)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Linking Reference":T99<br>D: Unique identifier stamped on all XLink records associated to this sales order header to enable identification of complete record set for order</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>SOrderNum</td>
+    <td><a href="00-cross-s.html#SOrderNum"><small>X</small></a></td>
+    <td>Sales order number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Sales Order Number":T99<br>D: Sales order number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>SOrderDate</td>
+    <td><a href="00-cross-s.html#SOrderDate"><small>X</small></a></td>
+    <td>Sales order date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Sales Order Date":T99<br>D: Sales order date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>CustCode</td>
+    <td><a href="00-cross-c.html#CustCode"><small>X</small></a></td>
+    <td>Customer code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Customer Code":T99<br>D: Customer code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>BillAddrNum</td>
+    <td><a href="00-cross-b.html#BillAddrNum"><small>X</small></a></td>
+    <td>Bill address number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Billing Address Number":T99<br>D: Identifies which of the customer's addresses should be used for
+billing</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>ShipAddrNum</td>
+    <td><a href="00-cross-s.html#ShipAddrNum"><small>X</small></a></td>
+    <td>Ship address number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shipping Address Number":T99<br>D: Identifies which of the customer's addresses should be used for
+shipping</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>OurContact</td>
+    <td><a href="00-cross-o.html#OurContact"><small>X</small></a></td>
+    <td>Our contact</td>
+    <td>character</td>
+    <td>X(100)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Our Contact":T99<br>D: Our contact</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>YourContact</td>
+    <td><a href="00-cross-y.html#YourContact"><small>X</small></a></td>
+    <td>Your contact</td>
+    <td>character</td>
+    <td>X(100)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Your Contact":T99<br>D: Your contact</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>CustRef</td>
+    <td><a href="00-cross-c.html#CustRef"><small>X</small></a></td>
+    <td>Customer reference</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Customer Reference":T99<br>D: Customer reference</td>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>SOrderText</td>
+    <td><a href="00-cross-s.html#SOrderText"><small>X</small></a></td>
+    <td>Comments</td>
+    <td>character</td>
+    <td>X(250)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>e</i> <i>sv</i>
+<i>sz</i> 45 BY 3.57 <i>tt</i> "Sales Order <i>tx</i>":T99<br>D: Sales order text</td>
+  </tr>
+  <tr class="evenrow">
+    <td>310</td>
+    <td>SOrderStat</td>
+    <td><a href="00-cross-s.html#SOrderStat"><small>X</small></a></td>
+    <td>Status</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> "Authorised",0,"Held",1
+<i>tt</i> "Sales Order Status":T99<br>D: Sales order status.
+0 = Authorised
+1 = Held
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>EstCode</td>
+    <td><a href="00-cross-e.html#EstCode"><small>X</small></a></td>
+    <td>Estimate code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimate Code":T99<br>D: Estimate Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>350</td>
+    <td>PlannedAvailDate</td>
+    <td><a href="00-cross-p.html#PlannedAvailDate"><small>X</small></a></td>
+    <td>Planned available date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Planned Available Date":T99<br>D: Date job line is planned to be available by.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>380</td>
+    <td><a href="systlangdtal.html">PrintLang</a></td>
+    <td><a href="00-cross-p.html#PrintLang"><small>X</small></a></td>
+    <td>Language</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print Language":T99<br>D: Language code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>DaysPrior</td>
+    <td><a href="00-cross-d.html#DaysPrior"><small>X</small></a></td>
+    <td>Days prior</td>
+    <td>integer</td>
+    <td>z,zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Days prior":T99<br>D: Days prior</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>TermsCode</td>
+    <td><a href="00-cross-t.html#TermsCode"><small>X</small></a></td>
+    <td>Terms code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Terms Code":T99<br>D: Terms Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>CustReqDate</td>
+    <td><a href="00-cross-c.html#CustReqDate"><small>X</small></a></td>
+    <td>Customer required date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Customer Required Date":T99<br>D: Customer required date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>CurrCode</td>
+    <td><a href="00-cross-c.html#CurrCode"><small>X</small></a></td>
+    <td>Currency code</td>
+    <td>character</td>
+    <td>X(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Currency Code":T99<br>D: Currency code of this sales order and all lines on it.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>InterfaceOrderGroup</td>
+    <td><a href="00-cross-i.html#InterfaceOrderGroup"><small>X</small></a></td>
+    <td>Interface group</td>
+    <td>character</td>
+    <td>X(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Reference to print on a custom works instruction print":T99<br>D: Interface System Order Group</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>InterfaceOrderCode</td>
+    <td><a href="00-cross-i.html#InterfaceOrderCode"><small>X</small></a></td>
+    <td>Interface code</td>
+    <td>character</td>
+    <td>X(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Interface reference for third party system":T99<br>D: Interface system order code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>PrevInterfaceOrderNum</td>
+    <td><a href="00-cross-p.html#PrevInterfaceOrderNum"><small>X</small></a></td>
+    <td>Previous order number</td>
+    <td>character</td>
+    <td>X(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Previous Sales Order number":T99<br>D: Previous interface system order number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>SOSourceCode</td>
+    <td><a href="00-cross-s.html#SOSourceCode"><small>X</small></a></td>
+    <td>Source code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Sales Order Source Code":T99<br>D: Sales order source code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>AddtCustRef</td>
+    <td><a href="00-cross-a.html#AddtCustRef"><small>X</small></a></td>
+    <td>Addt. cust. ref.</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Additional customer reference":T99<br>D: Additional customer reference</td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>RemitAddrNum</td>
+    <td><a href="00-cross-r.html#RemitAddrNum"><small>X</small></a></td>
+    <td>Remit to address number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Billing Address Number":T99<br>D: Identifies which of the customer's addresses should be used for Remit-To</td>
+  </tr>
+  <tr class="evenrow">
+    <td>500</td>
+    <td>TPBTaxCode</td>
+    <td><a href="00-cross-t.html#TPBTaxCode"><small>X</small></a></td>
+    <td>TPB tax code</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "TPB tax code for sales order":T99<br>D: TPB tax code for sales order</td>
+  </tr>
+  <tr class="oddrow">
+    <td>510</td>
+    <td>BrokerOrder</td>
+    <td><a href="00-cross-b.html#BrokerOrder"><small>X</small></a></td>
+    <td>Broker order</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Broker Order":T99<br>D: If this a Broker Order; 0 - No; 1 - Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>520</td>
+    <td>SubClientName</td>
+    <td><a href="00-cross-s.html#SubClientName"><small>X</small></a></td>
+    <td>Sub-client name</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Name of the Sub-Client":T99<br>D: Name of the Sub-Client</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>AckAddrNum</td>
+    <td><a href="00-cross-a.html#AckAddrNum"><small>X</small></a></td>
+    <td>Acknowledgement address number</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Acknowledgement Address Number":T99<br>D: Identifies which of the customer's addresses should be used for
+Acknowledgements</td>
+  </tr>
+  <tr class="evenrow">
+    <td>540</td>
+    <td>CustOrderDate</td>
+    <td><a href="00-cross-c.html#CustOrderDate"><small>X</small></a></td>
+    <td>Customer order date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Customer's order date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>550</td>
+    <td>RiskStock</td>
+    <td><a href="00-cross-r.html#RiskStock"><small>X</small></a></td>
+    <td>Risk Stock</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Indicates whether the order is at "risk stock" status.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>560</td>
+    <td>CreateShellJob</td>
+    <td><a href="00-cross-c.html#CreateShellJob"><small>X</small></a></td>
+    <td>Create Shell Job ?</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Set to 'Yes' if job is to be created consisting of only header and line records.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>570</td>
+    <td>CSRUserCode</td>
+    <td><a href="00-cross-c.html#CSRUserCode"><small>X</small></a></td>
+    <td>CSR</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Customer Services Representative Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>580</td>
+    <td>RepUserCode</td>
+    <td><a href="00-cross-r.html#RepUserCode"><small>X</small></a></td>
+    <td>Rep</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sales Representative Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>590</td>
+    <td>BillAddressRef</td>
+    <td><a href="00-cross-b.html#BillAddressRef"><small>X</small></a></td>
+    <td>Bill Address reference</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Bill reference code for this address</td>
+  </tr>
+  <tr class="evenrow">
+    <td>600</td>
+    <td>ShipAddressRef</td>
+    <td><a href="00-cross-s.html#ShipAddressRef"><small>X</small></a></td>
+    <td>Ship Address reference</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Ship reference code for this address</td>
+  </tr>
+  <tr class="oddrow">
+    <td>610</td>
+    <td>CCAuthToken</td>
+    <td><a href="00-cross-c.html#CCAuthToken"><small>X</small></a></td>
+    <td></td>
+    <td>character</td>
+    <td>x(200)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>620</td>
+    <td>LinkCompRef</td>
+    <td><a href="00-cross-l.html#LinkCompRef"><small>X</small></a></td>
+    <td>Received from company ref</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "The company reference which sent the inter company transfer request":T99<br>D: The company reference which sent the inter company transfer request</td>
+  </tr>
+  <tr class="oddrow">
+    <td>630</td>
+    <td>LinkPlantCode</td>
+    <td><a href="00-cross-l.html#LinkPlantCode"><small>X</small></a></td>
+    <td>Received from plant</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "The plant code which sent the inter company transfer request":T99<br>D: The plant code which sent the inter company transfer request</td>
+  </tr>
+  <tr class="evenrow">
+    <td>640</td>
+    <td>LinkCompDesc</td>
+    <td><a href="00-cross-l.html#LinkCompDesc"><small>X</small></a></td>
+    <td>company description</td>
+    <td>character</td>
+    <td>X(50)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "The company description which sent the inter company transfer request":T99<br>D: The company description which sent the inter company transfer request</td>
+  </tr>
+  <tr class="oddrow">
+    <td>650</td>
+    <td>LinkPlantDesc</td>
+    <td><a href="00-cross-l.html#LinkPlantDesc"><small>X</small></a></td>
+    <td> plant description</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "The plant name which sent the inter company transfer request":T99<br>D: The plant name which sent the inter company transfer request</td>
+  </tr>
+  <tr class="evenrow">
+    <td>660</td>
+    <td>LinkedPOrderNum</td>
+    <td><a href="00-cross-l.html#LinkedPOrderNum"><small>X</small></a></td>
+    <td>Purchase order</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "The purchase order number which was sent to create this sales order":T99<br>D: The purchase order number which was sent to create this sales order</td>
+  </tr>
+  <tr class="oddrow">
+    <td>670</td>
+    <td>LinkedSOrderNum</td>
+    <td><a href="00-cross-l.html#LinkedSOrderNum"><small>X</small></a></td>
+    <td>Sales order</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "The Sales order number which started the inter company transfer":T99<br>D: The Sales order number which started the inter company transfer</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>MainIdx</td>
+    <td>P       </td>
+    <td>Direction (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>CreationDate (+)</td>
+    <td>date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>CreationTimeSecs (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>LinkRef</td>
+    <td>        </td>
+    <td>LinkingRef (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>SOrderIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>SOrderNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>StatusIdx</td>
+    <td>        </td>
+    <td>Direction (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>RecordStatus (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 1-9-2020 18:10</small></i></td></tr>
+</table>
+</body>
+</html>

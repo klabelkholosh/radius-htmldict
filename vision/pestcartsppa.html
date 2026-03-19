@@ -1,0 +1,766 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.carton-param</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="pestbindmatl.html">bind-mat</a></td>
+    <td class="navbar" style="width:20%;">  <a href="pestchgdetls.html">ChgDetails</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.carton-param</h1>
+<p>Carton specific parameters</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Estimating</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> pestcartsppa      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> Carton parameters      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>CartonDieCode</td>
+    <td><a href="00-cross-c.html#CartonDieCode"><small>X</small></a></td>
+    <td>Mandatory Carton Die Code</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Carton die code is mandatory in custom estimating</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>cparam-cart-def-style</td>
+    <td><a href="00-cross-c.html#cparam-cart-def-style"><small>X</small></a></td>
+    <td>Default carton style</td>
+    <td>character</td>
+    <td>x(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default carton style</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>cparam-core-waste</td>
+    <td><a href="00-cross-c.html#cparam-core-waste"><small>X</small></a></td>
+    <td>Core waste percentage</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>cparam-die-capability-used</td>
+    <td><a href="00-cross-c.html#cparam-die-capability-used"><small>X</small></a></td>
+    <td>Die capability used</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Is the die capability information used in the carton estimating system?</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>cparam-die-cost</td>
+    <td><a href="00-cross-c.html#cparam-die-cost"><small>X</small></a></td>
+    <td>Die Cost</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Die cost method (preferred) (Integer for radio set)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>cparam-die-include</td>
+    <td><a href="00-cross-c.html#cparam-die-include"><small>X</small></a></td>
+    <td>Die Include</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Die/Work Centre include/Exclude</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>cparam-gutter-depth</td>
+    <td><a href="00-cross-c.html#cparam-gutter-depth"><small>X</small></a></td>
+    <td>Gutter Depth</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Gutter depth</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>cparam-gutter-tol-depth</td>
+    <td><a href="00-cross-c.html#cparam-gutter-tol-depth"><small>X</small></a></td>
+    <td>Gutter Tol Depth</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Gutter Tolerance Depth</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>cparam-gutter-tol-width</td>
+    <td><a href="00-cross-c.html#cparam-gutter-tol-width"><small>X</small></a></td>
+    <td>Gutter Tol Width</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Gutter Tolerance Width</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>cparam-gutter-width</td>
+    <td><a href="00-cross-c.html#cparam-gutter-width"><small>X</small></a></td>
+    <td>Gutter Width</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Gutter Width</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>cparam-item-size-seq-num</td>
+    <td><a href="00-cross-c.html#cparam-item-size-seq-num"><small>X</small></a></td>
+    <td>Next item size seq number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Next item size sequence number, applies to items attached to a master it</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>cparam-item-size-seq-used</td>
+    <td><a href="00-cross-c.html#cparam-item-size-seq-used"><small>X</small></a></td>
+    <td>Use item size seq number</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Use item size sequence number, applies to items attached to a master ite</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>cparam-lab-def-style</td>
+    <td><a href="00-cross-c.html#cparam-lab-def-style"><small>X</small></a></td>
+    <td>Default label style</td>
+    <td>character</td>
+    <td>x(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default label style</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>cparam-link-to-die</td>
+    <td><a href="00-cross-c.html#cparam-link-to-die"><small>X</small></a></td>
+    <td>Link to die</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Link to die file</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>cparam-mat-code-search</td>
+    <td><a href="00-cross-c.html#cparam-mat-code-search"><small>X</small></a></td>
+    <td>Use codes</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Use codes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>cparam-mi-materials</td>
+    <td><a href="00-cross-c.html#cparam-mi-materials"><small>X</small></a></td>
+    <td>Approved Material Entry</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>2</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=Inactive, 1=Brand 2=Material code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>cparam-next-die-ref</td>
+    <td><a href="00-cross-c.html#cparam-next-die-ref"><small>X</small></a></td>
+    <td>Next die ref</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Next die ref</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>cparam-recovery</td>
+    <td><a href="00-cross-c.html#cparam-recovery"><small>X</small></a></td>
+    <td>Recovery</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;9.99%</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Recovery percentage</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>cparam-style-formulae</td>
+    <td><a href="00-cross-c.html#cparam-style-formulae"><small>X</small></a></td>
+    <td>Link to die</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Link to die file</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>CreateCuttingDie</td>
+    <td><a href="00-cross-c.html#CreateCuttingDie"><small>X</small></a></td>
+    <td>Create cutting die</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Tool library - Create cutting die link to item on production estimate save 0=No 1=Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>CuttingDieAllocation</td>
+    <td><a href="00-cross-c.html#CuttingDieAllocation"><small>X</small></a></td>
+    <td>Die allocation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Tool library cutting dies to be allocated to carton jobs:
+0 = No; 1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>CylinderAllocation</td>
+    <td><a href="00-cross-c.html#CylinderAllocation"><small>X</small></a></td>
+    <td>Cylinder allocation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Tool library cylinders to be allocated to carton jobs:
+0 = No; 1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>InkCalcMethod</td>
+    <td><a href="00-cross-i.html#InkCalcMethod"><small>X</small></a></td>
+    <td>Sheet label ink calculation method</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sheet label ink calculation method 0=Substrate area 1=Print area</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>ItemCustRef</td>
+    <td><a href="00-cross-i.html#ItemCustRef"><small>X</small></a></td>
+    <td>Show Customer item reference</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Show Customer item reference instead of description on Carton qty window and Print changes window.
+0 = show description
+1 = show customer item reference </td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Company</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>PrintChangeSplit</td>
+    <td><a href="00-cross-p.html#PrintChangeSplit"><small>X</small></a></td>
+    <td>Print change split</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = None, 1 = Create wi-route for each print change</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>Scoring</td>
+    <td><a href="00-cross-s.html#Scoring"><small>X</small></a></td>
+    <td>Scoring</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material scoring used: 0 = No, 1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>StampingAllocation</td>
+    <td><a href="00-cross-s.html#StampingAllocation"><small>X</small></a></td>
+    <td>Stamping allocation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Tool library stamping dies to be allocated to carton jobs:
+0 = No; 1 = Yes</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Company</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>cparam-die-capability-used</td>
+    <td><a href="00-cross-c.html#cparam-die-capability-used"><small>X</small></a></td>
+    <td>Die capability used</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Is the die capability information used in the carton estimating system?</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>cparam-item-size-seq-used</td>
+    <td><a href="00-cross-c.html#cparam-item-size-seq-used"><small>X</small></a></td>
+    <td>Use item size seq number</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Use item size sequence number, applies to items attached to a master ite</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>cparam-item-size-seq-num</td>
+    <td><a href="00-cross-c.html#cparam-item-size-seq-num"><small>X</small></a></td>
+    <td>Next item size seq number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Next item size sequence number, applies to items attached to a master it</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>cparam-mat-code-search</td>
+    <td><a href="00-cross-c.html#cparam-mat-code-search"><small>X</small></a></td>
+    <td>Use codes</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Use codes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>cparam-link-to-die</td>
+    <td><a href="00-cross-c.html#cparam-link-to-die"><small>X</small></a></td>
+    <td>Link to die</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Link to die file</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>cparam-next-die-ref</td>
+    <td><a href="00-cross-c.html#cparam-next-die-ref"><small>X</small></a></td>
+    <td>Next die ref</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Next die ref</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>cparam-style-formulae</td>
+    <td><a href="00-cross-c.html#cparam-style-formulae"><small>X</small></a></td>
+    <td>Link to die</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Link to die file</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>cparam-mi-materials</td>
+    <td><a href="00-cross-c.html#cparam-mi-materials"><small>X</small></a></td>
+    <td>Approved Material Entry</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>2</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0=Inactive, 1=Brand 2=Material code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>cparam-core-waste</td>
+    <td><a href="00-cross-c.html#cparam-core-waste"><small>X</small></a></td>
+    <td>Core waste percentage</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>cparam-cart-def-style</td>
+    <td><a href="00-cross-c.html#cparam-cart-def-style"><small>X</small></a></td>
+    <td>Default carton style</td>
+    <td>character</td>
+    <td>x(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default carton style</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>cparam-lab-def-style</td>
+    <td><a href="00-cross-c.html#cparam-lab-def-style"><small>X</small></a></td>
+    <td>Default label style</td>
+    <td>character</td>
+    <td>x(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default label style</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>cparam-die-include</td>
+    <td><a href="00-cross-c.html#cparam-die-include"><small>X</small></a></td>
+    <td>Die Include</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Die/Work Centre include/Exclude</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>cparam-die-cost</td>
+    <td><a href="00-cross-c.html#cparam-die-cost"><small>X</small></a></td>
+    <td>Die Cost</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Die cost method (preferred) (Integer for radio set)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>cparam-recovery</td>
+    <td><a href="00-cross-c.html#cparam-recovery"><small>X</small></a></td>
+    <td>Recovery</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;9.99%</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Recovery percentage</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>cparam-gutter-depth</td>
+    <td><a href="00-cross-c.html#cparam-gutter-depth"><small>X</small></a></td>
+    <td>Gutter Depth</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Gutter depth</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>cparam-gutter-width</td>
+    <td><a href="00-cross-c.html#cparam-gutter-width"><small>X</small></a></td>
+    <td>Gutter Width</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Gutter Width</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>cparam-gutter-tol-depth</td>
+    <td><a href="00-cross-c.html#cparam-gutter-tol-depth"><small>X</small></a></td>
+    <td>Gutter Tol Depth</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Gutter Tolerance Depth</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>cparam-gutter-tol-width</td>
+    <td><a href="00-cross-c.html#cparam-gutter-tol-width"><small>X</small></a></td>
+    <td>Gutter Tol Width</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Gutter Tolerance Width</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>PrintChangeSplit</td>
+    <td><a href="00-cross-p.html#PrintChangeSplit"><small>X</small></a></td>
+    <td>Print change split</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = None, 1 = Create wi-route for each print change</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>ItemCustRef</td>
+    <td><a href="00-cross-i.html#ItemCustRef"><small>X</small></a></td>
+    <td>Show Customer item reference</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Show Customer item reference instead of description on Carton qty window and Print changes window.
+0 = show description
+1 = show customer item reference </td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>CylinderAllocation</td>
+    <td><a href="00-cross-c.html#CylinderAllocation"><small>X</small></a></td>
+    <td>Cylinder allocation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Tool library cylinders to be allocated to carton jobs:
+0 = No; 1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>StampingAllocation</td>
+    <td><a href="00-cross-s.html#StampingAllocation"><small>X</small></a></td>
+    <td>Stamping allocation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Tool library stamping dies to be allocated to carton jobs:
+0 = No; 1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>CuttingDieAllocation</td>
+    <td><a href="00-cross-c.html#CuttingDieAllocation"><small>X</small></a></td>
+    <td>Die allocation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Tool library cutting dies to be allocated to carton jobs:
+0 = No; 1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>InkCalcMethod</td>
+    <td><a href="00-cross-i.html#InkCalcMethod"><small>X</small></a></td>
+    <td>Sheet label ink calculation method</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sheet label ink calculation method 0=Substrate area 1=Print area</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>CreateCuttingDie</td>
+    <td><a href="00-cross-c.html#CreateCuttingDie"><small>X</small></a></td>
+    <td>Create cutting die</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Tool library - Create cutting die link to item on production estimate save 0=No 1=Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>Scoring</td>
+    <td><a href="00-cross-s.html#Scoring"><small>X</small></a></td>
+    <td>Scoring</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material scoring used: 0 = No, 1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>CartonDieCode</td>
+    <td><a href="00-cross-c.html#CartonDieCode"><small>X</small></a></td>
+    <td>Mandatory Carton Die Code</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Carton die code is mandatory in custom estimating</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>cat-param-index1</td>
+    <td>P       </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 11-4-2016 13:05</small></i></td></tr>
+</table>
+</body>
+</html>

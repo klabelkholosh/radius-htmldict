@@ -1,0 +1,750 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema estimate.estfreight</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="estextra.html">estextracost</a></td>
+    <td class="navbar" style="width:20%;">  <a href="esthead.html">esthead</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>estimate.estfreight</h1>
+<p></p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Schema Area</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> estfreig      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>400</td>
+    <td>CostGroupCode</td>
+    <td><a href="00-cross-c.html#CostGroupCode"><small>X</small></a></td>
+    <td>Cost group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cost group code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>410</td>
+    <td>CostGroupLineCode</td>
+    <td><a href="00-cross-c.html#CostGroupLineCode"><small>X</small></a></td>
+    <td>Cost group line code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cost group line code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>320</td>
+    <td>estf-agentno</td>
+    <td><a href="00-cross-e.html#estf-agentno"><small>X</small></a></td>
+    <td>Freight agent</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Freight agent</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>estf-apply-cost</td>
+    <td><a href="00-cross-e.html#estf-apply-cost"><small>X</small></a></td>
+    <td>Apply fixed cost</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Apply fixed cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>estf-av-load</td>
+    <td><a href="00-cross-e.html#estf-av-load"><small>X</small></a></td>
+    <td>Average load</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Average load</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>estf-band</td>
+    <td><a href="00-cross-e.html#estf-band"><small>X</small></a></td>
+    <td>Shipping band</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Shipping band</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>estf-calc-cost</td>
+    <td><a href="00-cross-e.html#estf-calc-cost"><small>X</small></a></td>
+    <td>Cost</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>estf-calc-cost-or</td>
+    <td><a href="00-cross-e.html#estf-calc-cost-or"><small>X</small></a></td>
+    <td>Cost Override</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cost Override</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>estf-calc-cost-or-oh</td>
+    <td><a href="00-cross-e.html#estf-calc-cost-or-oh"><small>X</small></a></td>
+    <td>Cost Override overhead</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cost Override overhead value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>estf-calc-price</td>
+    <td><a href="00-cross-e.html#estf-calc-price"><small>X</small></a></td>
+    <td>Price</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Price</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>estf-calc-price-or</td>
+    <td><a href="00-cross-e.html#estf-calc-price-or"><small>X</small></a></td>
+    <td>Override Price</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Override Price
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>estf-calc-price-or-date</td>
+    <td><a href="00-cross-e.html#estf-calc-price-or-date"><small>X</small></a></td>
+    <td>Price O/R date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Price O/R date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>estf-co</td>
+    <td><a href="00-cross-e.html#estf-co"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Company</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>estf-est-code</td>
+    <td><a href="00-cross-e.html#estf-est-code"><small>X</small></a></td>
+    <td>Estimate-code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: estimate code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>estf-fixed-cost</td>
+    <td><a href="00-cross-e.html#estf-fixed-cost"><small>X</small></a></td>
+    <td>Fixed cost</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Fixed cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>estf-gross-weight</td>
+    <td><a href="00-cross-e.html#estf-gross-weight"><small>X</small></a></td>
+    <td>Gross Weight</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>340</td>
+    <td>estf-include</td>
+    <td><a href="00-cross-e.html#estf-include"><small>X</small></a></td>
+    <td>Include</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include</td>
+  </tr>
+  <tr class="evenrow">
+    <td>390</td>
+    <td>estf-include-perc</td>
+    <td><a href="00-cross-e.html#estf-include-perc"><small>X</small></a></td>
+    <td>Percentage included/excluded</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;9.99</td>
+    <td>100</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Percentage included/excluded</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>estf-mat-cost</td>
+    <td><a href="00-cross-e.html#estf-mat-cost"><small>X</small></a></td>
+    <td>Material cost</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>estf-mat-weight</td>
+    <td><a href="00-cross-e.html#estf-mat-weight"><small>X</small></a></td>
+    <td>Material weight</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material weight</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>estf-method</td>
+    <td><a href="00-cross-e.html#estf-method"><small>X</small></a></td>
+    <td>Calc method</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Calc method</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>estf-override</td>
+    <td><a href="00-cross-e.html#estf-override"><small>X</small></a></td>
+    <td>Override</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Override</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>estf-qty-pallets</td>
+    <td><a href="00-cross-e.html#estf-qty-pallets"><small>X</small></a></td>
+    <td>Number of pallets</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of pallets</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>estf-seq</td>
+    <td><a href="00-cross-e.html#estf-seq"><small>X</small></a></td>
+    <td>seq</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: estimate profile sequence</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>estf-tot-cost</td>
+    <td><a href="00-cross-e.html#estf-tot-cost"><small>X</small></a></td>
+    <td>Total Cost</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Total cost":t99<br>D: Total cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>estf-type</td>
+    <td><a href="00-cross-e.html#estf-type"><small>X</small></a></td>
+    <td>Freight type</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Freight type</td>
+  </tr>
+  <tr class="oddrow">
+    <td>420</td>
+    <td>SummarySubTotal</td>
+    <td><a href="00-cross-s.html#SummarySubTotal"><small>X</small></a></td>
+    <td>Summary sub total</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Summary sub total</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>estf-co</td>
+    <td><a href="00-cross-e.html#estf-co"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Company</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>estf-est-code</td>
+    <td><a href="00-cross-e.html#estf-est-code"><small>X</small></a></td>
+    <td>Estimate-code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: estimate code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>estf-seq</td>
+    <td><a href="00-cross-e.html#estf-seq"><small>X</small></a></td>
+    <td>seq</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: estimate profile sequence</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>estf-qty-pallets</td>
+    <td><a href="00-cross-e.html#estf-qty-pallets"><small>X</small></a></td>
+    <td>Number of pallets</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of pallets</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>estf-mat-weight</td>
+    <td><a href="00-cross-e.html#estf-mat-weight"><small>X</small></a></td>
+    <td>Material weight</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material weight</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>estf-calc-cost</td>
+    <td><a href="00-cross-e.html#estf-calc-cost"><small>X</small></a></td>
+    <td>Cost</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>estf-calc-cost-or</td>
+    <td><a href="00-cross-e.html#estf-calc-cost-or"><small>X</small></a></td>
+    <td>Cost Override</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cost Override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>estf-calc-price</td>
+    <td><a href="00-cross-e.html#estf-calc-price"><small>X</small></a></td>
+    <td>Price</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Price</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>estf-calc-price-or</td>
+    <td><a href="00-cross-e.html#estf-calc-price-or"><small>X</small></a></td>
+    <td>Override Price</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Override Price
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>estf-calc-price-or-date</td>
+    <td><a href="00-cross-e.html#estf-calc-price-or-date"><small>X</small></a></td>
+    <td>Price O/R date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Price O/R date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>estf-override</td>
+    <td><a href="00-cross-e.html#estf-override"><small>X</small></a></td>
+    <td>Override</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Override</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>estf-type</td>
+    <td><a href="00-cross-e.html#estf-type"><small>X</small></a></td>
+    <td>Freight type</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Freight type</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>estf-band</td>
+    <td><a href="00-cross-e.html#estf-band"><small>X</small></a></td>
+    <td>Shipping band</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Shipping band</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>estf-mat-cost</td>
+    <td><a href="00-cross-e.html#estf-mat-cost"><small>X</small></a></td>
+    <td>Material cost</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>estf-method</td>
+    <td><a href="00-cross-e.html#estf-method"><small>X</small></a></td>
+    <td>Calc method</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Calc method</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>estf-agentno</td>
+    <td><a href="00-cross-e.html#estf-agentno"><small>X</small></a></td>
+    <td>Freight agent</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Freight agent</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>estf-fixed-cost</td>
+    <td><a href="00-cross-e.html#estf-fixed-cost"><small>X</small></a></td>
+    <td>Fixed cost</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Fixed cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>estf-include</td>
+    <td><a href="00-cross-e.html#estf-include"><small>X</small></a></td>
+    <td>Include</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>estf-av-load</td>
+    <td><a href="00-cross-e.html#estf-av-load"><small>X</small></a></td>
+    <td>Average load</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Average load</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>estf-apply-cost</td>
+    <td><a href="00-cross-e.html#estf-apply-cost"><small>X</small></a></td>
+    <td>Apply fixed cost</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Apply fixed cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>estf-calc-cost-or-oh</td>
+    <td><a href="00-cross-e.html#estf-calc-cost-or-oh"><small>X</small></a></td>
+    <td>Cost Override overhead</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cost Override overhead value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>estf-gross-weight</td>
+    <td><a href="00-cross-e.html#estf-gross-weight"><small>X</small></a></td>
+    <td>Gross Weight</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>estf-include-perc</td>
+    <td><a href="00-cross-e.html#estf-include-perc"><small>X</small></a></td>
+    <td>Percentage included/excluded</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;9.99</td>
+    <td>100</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Percentage included/excluded</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>CostGroupCode</td>
+    <td><a href="00-cross-c.html#CostGroupCode"><small>X</small></a></td>
+    <td>Cost group code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cost group code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>CostGroupLineCode</td>
+    <td><a href="00-cross-c.html#CostGroupLineCode"><small>X</small></a></td>
+    <td>Cost group line code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cost group line code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>SummarySubTotal</td>
+    <td><a href="00-cross-s.html#SummarySubTotal"><small>X</small></a></td>
+    <td>Summary sub total</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Summary sub total</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>estf-tot-cost</td>
+    <td><a href="00-cross-e.html#estf-tot-cost"><small>X</small></a></td>
+    <td>Total Cost</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Total cost":t99<br>D: Total cost</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>estf-index1</td>
+    <td>P       </td>
+    <td>estf-seq (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>estf-type (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>estf-index2</td>
+    <td>        </td>
+    <td>estf-seq (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 11-4-2016 13:05</small></i></td></tr>
+</table>
+</body>
+</html>

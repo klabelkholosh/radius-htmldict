@@ -1,0 +1,920 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema sfdc.sfplan</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="sfpatter.html">sfpattern</a></td>
+    <td class="navbar" style="width:20%;">  <a href="sfqqeven.html">sfqqevents</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>sfdc.sfplan</h1>
+<p>Scheduling Job Plan</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Schema Area</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> sfplan      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> Job Plan      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>changeflag</td>
+    <td><a href="00-cross-c.html#changeflag"><small>X</small></a></td>
+    <td>Change Flag</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: SFDC change flag "M" = modified "N" = new</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>customer</td>
+    <td><a href="00-cross-c.html#customer"><small>X</small></a></td>
+    <td>Customer Short Name</td>
+    <td>character</td>
+    <td>X(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Customer Short Name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>description</td>
+    <td><a href="00-cross-d.html#description"><small>X</small></a></td>
+    <td>Component Description</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Component Description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>formno</td>
+    <td><a href="00-cross-f.html#formno"><small>X</small></a></td>
+    <td>Form Number</td>
+    <td>integer</td>
+    <td>999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Form Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>JobLockStatus</td>
+    <td><a href="00-cross-j.html#JobLockStatus"><small>X</small></a></td>
+    <td>Job lock status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: External lock status:
+0 - Not locked
+1 - Locked
+2 - Locked but acknowledgement received</td>
+  </tr>
+  <tr class="evenrow">
+    <td>10</td>
+    <td>kco</td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>&gt;&gt;9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Company number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>kcompno</td>
+    <td><a href="00-cross-k.html#kcompno"><small>X</small></a></td>
+    <td>Component Number</td>
+    <td>integer</td>
+    <td>ZZZ9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Component Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>kjobcode</td>
+    <td><a href="00-cross-k.html#kjobcode"><small>X</small></a></td>
+    <td>Job Number</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Works Order</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>kjobsn</td>
+    <td><a href="00-cross-k.html#kjobsn"><small>X</small></a></td>
+    <td>Job Description</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Job Description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>kprocno</td>
+    <td><a href="00-cross-k.html#kprocno"><small>X</small></a></td>
+    <td>Process Number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Process Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>kstarttime</td>
+    <td><a href="00-cross-k.html#kstarttime"><small>X</small></a></td>
+    <td>Sched. Start</td>
+    <td>integer</td>
+    <td>9999999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Scheduled Start Date/Time as minutes since 01/01/1995</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>kstatus</td>
+    <td><a href="00-cross-k.html#kstatus"><small>X</small></a></td>
+    <td>Status</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Job status</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>kstepno</td>
+    <td><a href="00-cross-k.html#kstepno"><small>X</small></a></td>
+    <td>Step Number</td>
+    <td>integer</td>
+    <td>999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Step Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>lateststart</td>
+    <td><a href="00-cross-l.html#lateststart"><small>X</small></a></td>
+    <td>Latest Start</td>
+    <td>integer</td>
+    <td>9999999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Latest Start Date/Time as minutes since 01/01/1995</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>machid</td>
+    <td><a href="00-cross-m.html#machid"><small>X</small></a></td>
+    <td>Work Centre</td>
+    <td>character</td>
+    <td>X(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: machine identification number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>miscQty</td>
+    <td><a href="00-cross-m.html#miscQty"><small>X</small></a></td>
+    <td>Misc. Plan Quantity</td>
+    <td>decimal-3</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Misc. Plan Quantity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>mrQuantity</td>
+    <td><a href="00-cross-m.html#mrQuantity"><small>X</small></a></td>
+    <td>Make Ready Qty</td>
+    <td>decimal-3</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Make Ready quantity required</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>mrtime</td>
+    <td><a href="00-cross-m.html#mrtime"><small>X</small></a></td>
+    <td>Make Ready Time</td>
+    <td>integer</td>
+    <td>9999999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Planned make ready time in seconds</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>noup</td>
+    <td><a href="00-cross-n.html#noup"><small>X</small></a></td>
+    <td>Number up</td>
+    <td>integer</td>
+    <td>9999</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number up</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>origmachid</td>
+    <td><a href="00-cross-o.html#origmachid"><small>X</small></a></td>
+    <td>Previous Work Centre</td>
+    <td>character</td>
+    <td>x(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Original machine identification number- This field gets updated with the previous workcenter id when plan changes to a new workcenter</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plant Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>quantity</td>
+    <td><a href="00-cross-q.html#quantity"><small>X</small></a></td>
+    <td>Quantity Required</td>
+    <td>decimal-3</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Quantity Required</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>runstat</td>
+    <td><a href="00-cross-r.html#runstat"><small>X</small></a></td>
+    <td>Run Status</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: G=good copy B=bad copy M=makeready S=sort</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>schedend</td>
+    <td><a href="00-cross-s.html#schedend"><small>X</small></a></td>
+    <td>Scheduled End Time</td>
+    <td>integer</td>
+    <td>9999999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Scheduled end date/time as minutes since 01/01/1995</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>schedspeed</td>
+    <td><a href="00-cross-s.html#schedspeed"><small>X</small></a></td>
+    <td>Scheduled Speed</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: SCheduled speed used to calculate finish time</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>taskdesc</td>
+    <td><a href="00-cross-t.html#taskdesc"><small>X</small></a></td>
+    <td>Task Description</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Task Description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>wastepercent</td>
+    <td><a href="00-cross-w.html#wastepercent"><small>X</small></a></td>
+    <td>Waste Percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: waste percentage allowance</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>kco</td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>&gt;&gt;9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Company number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>kjobcode</td>
+    <td><a href="00-cross-k.html#kjobcode"><small>X</small></a></td>
+    <td>Job Number</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Works Order</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>kcompno</td>
+    <td><a href="00-cross-k.html#kcompno"><small>X</small></a></td>
+    <td>Component Number</td>
+    <td>integer</td>
+    <td>ZZZ9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Component Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>kprocno</td>
+    <td><a href="00-cross-k.html#kprocno"><small>X</small></a></td>
+    <td>Process Number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Process Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>kjobsn</td>
+    <td><a href="00-cross-k.html#kjobsn"><small>X</small></a></td>
+    <td>Job Description</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Job Description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>description</td>
+    <td><a href="00-cross-d.html#description"><small>X</small></a></td>
+    <td>Component Description</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Component Description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>customer</td>
+    <td><a href="00-cross-c.html#customer"><small>X</small></a></td>
+    <td>Customer Short Name</td>
+    <td>character</td>
+    <td>X(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Customer Short Name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>kstatus</td>
+    <td><a href="00-cross-k.html#kstatus"><small>X</small></a></td>
+    <td>Status</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Job status</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>runstat</td>
+    <td><a href="00-cross-r.html#runstat"><small>X</small></a></td>
+    <td>Run Status</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: G=good copy B=bad copy M=makeready S=sort</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>machid</td>
+    <td><a href="00-cross-m.html#machid"><small>X</small></a></td>
+    <td>Work Centre</td>
+    <td>character</td>
+    <td>X(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: machine identification number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>lateststart</td>
+    <td><a href="00-cross-l.html#lateststart"><small>X</small></a></td>
+    <td>Latest Start</td>
+    <td>integer</td>
+    <td>9999999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Latest Start Date/Time as minutes since 01/01/1995</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>kstarttime</td>
+    <td><a href="00-cross-k.html#kstarttime"><small>X</small></a></td>
+    <td>Sched. Start</td>
+    <td>integer</td>
+    <td>9999999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Scheduled Start Date/Time as minutes since 01/01/1995</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>quantity</td>
+    <td><a href="00-cross-q.html#quantity"><small>X</small></a></td>
+    <td>Quantity Required</td>
+    <td>decimal-3</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Quantity Required</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>schedend</td>
+    <td><a href="00-cross-s.html#schedend"><small>X</small></a></td>
+    <td>Scheduled End Time</td>
+    <td>integer</td>
+    <td>9999999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Scheduled end date/time as minutes since 01/01/1995</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>mrQuantity</td>
+    <td><a href="00-cross-m.html#mrQuantity"><small>X</small></a></td>
+    <td>Make Ready Qty</td>
+    <td>decimal-3</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Make Ready quantity required</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>changeflag</td>
+    <td><a href="00-cross-c.html#changeflag"><small>X</small></a></td>
+    <td>Change Flag</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: SFDC change flag "M" = modified "N" = new</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>mrtime</td>
+    <td><a href="00-cross-m.html#mrtime"><small>X</small></a></td>
+    <td>Make Ready Time</td>
+    <td>integer</td>
+    <td>9999999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Planned make ready time in seconds</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>noup</td>
+    <td><a href="00-cross-n.html#noup"><small>X</small></a></td>
+    <td>Number up</td>
+    <td>integer</td>
+    <td>9999</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number up</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>formno</td>
+    <td><a href="00-cross-f.html#formno"><small>X</small></a></td>
+    <td>Form Number</td>
+    <td>integer</td>
+    <td>999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Form Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>kstepno</td>
+    <td><a href="00-cross-k.html#kstepno"><small>X</small></a></td>
+    <td>Step Number</td>
+    <td>integer</td>
+    <td>999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Step Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>schedspeed</td>
+    <td><a href="00-cross-s.html#schedspeed"><small>X</small></a></td>
+    <td>Scheduled Speed</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: SCheduled speed used to calculate finish time</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>taskdesc</td>
+    <td><a href="00-cross-t.html#taskdesc"><small>X</small></a></td>
+    <td>Task Description</td>
+    <td>character</td>
+    <td>X(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Task Description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>wastepercent</td>
+    <td><a href="00-cross-w.html#wastepercent"><small>X</small></a></td>
+    <td>Waste Percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: waste percentage allowance</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>miscQty</td>
+    <td><a href="00-cross-m.html#miscQty"><small>X</small></a></td>
+    <td>Misc. Plan Quantity</td>
+    <td>decimal-3</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Misc. Plan Quantity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plant Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>JobLockStatus</td>
+    <td><a href="00-cross-j.html#JobLockStatus"><small>X</small></a></td>
+    <td>Job lock status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: External lock status:
+0 - Not locked
+1 - Locked
+2 - Locked but acknowledgement received</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>origmachid</td>
+    <td><a href="00-cross-o.html#origmachid"><small>X</small></a></td>
+    <td>Previous Work Centre</td>
+    <td>character</td>
+    <td>x(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Original machine identification number- This field gets updated with the previous workcenter id when plan changes to a new workcenter</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>plan-plant-key</td>
+    <td>P U     </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kjobcode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kcompno (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kprocno (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>cust-plant-key</td>
+    <td>  U     </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>machid (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>customer (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kjobcode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kcompno (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kprocno (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>dept-plant-key</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kstarttime (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kjobcode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kcompno (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kprocno (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>prodc-plant-key</td>
+    <td>  U     </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>machid (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kjobcode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kcompno (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kprocno (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>start-plant-key</td>
+    <td>  U     </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>machid (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kstarttime (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kjobcode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kcompno (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>kprocno (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 1-6-2018 11:06</small></i></td></tr>
+</table>
+</body>
+</html>

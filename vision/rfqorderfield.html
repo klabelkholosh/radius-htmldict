@@ -1,0 +1,1114 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.RFQOrderField</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="compyearwt.html">PV_YearWeighting</a></td>
+    <td class="navbar" style="width:20%;">  <a href="pestsalctadi.html">sal-cut-assdie</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.RFQOrderField</h1>
+<p>For a particular project and field name, table contains OA field names and values for that project.  One record for each field name and value by project.  Records are added or changed each time the OA XML parser program is run.</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> rfqorderfield      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> RFQ Order Field      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>ComponentName</td>
+    <td><a href="00-cross-c.html#ComponentName"><small>X</small></a></td>
+    <td>Component Name</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: This field identifies which component this particular fields belongs to. Needed in order to handle multi-component projects.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>Created-By</td>
+    <td><a href="00-cross-c.html#Created-By"><small>X</small></a></td>
+    <td>Created By</td>
+    <td>character</td>
+    <td>X(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: User that created this record.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>Created-Date</td>
+    <td><a href="00-cross-c.html#Created-Date"><small>X</small></a></td>
+    <td>Created Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>Field-Instance</td>
+    <td><a href="00-cross-f.html#Field-Instance"><small>X</small></a></td>
+    <td>Field!Instance</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Instance of multiple Field Token IDs with the same name in the same section of the form.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>FieldConvertedName</td>
+    <td><a href="00-cross-f.html#FieldConvertedName"><small>X</small></a></td>
+    <td>Field Converted Name</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>FieldConvertedValue</td>
+    <td><a href="00-cross-f.html#FieldConvertedValue"><small>X</small></a></td>
+    <td>Field Converted Value</td>
+    <td>character</td>
+    <td>X(2000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>FieldEditedOrderValue</td>
+    <td><a href="00-cross-f.html#FieldEditedOrderValue"><small>X</small></a></td>
+    <td>Field Edited Order Value</td>
+    <td>character</td>
+    <td>x(2000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The value for the field when it is edited within the Hagen Tree View in Review Requests and Orders (not currently used in v9.0).</td>
+  </tr>
+  <tr class="oddrow">
+    <td>20</td>
+    <td>FieldGroup-ID</td>
+    <td><a href="00-cross-f.html#FieldGroup-ID"><small>X</small></a></td>
+    <td>Field Group ID</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>FieldLabel</td>
+    <td><a href="00-cross-f.html#FieldLabel"><small>X</small></a></td>
+    <td>Label</td>
+    <td>character [5]</td>
+    <td>X(50)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Label for User-defined Fields on Form</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>FieldOriginalName</td>
+    <td><a href="00-cross-f.html#FieldOriginalName"><small>X</small></a></td>
+    <td>Field Original Name</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: For forms, this is the Field Token ID</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>FieldOriginalOrderValue</td>
+    <td><a href="00-cross-f.html#FieldOriginalOrderValue"><small>X</small></a></td>
+    <td>Field Original Order Value</td>
+    <td>character</td>
+    <td>x(2000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The value for the field when it is entered on an Order Form from the website.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>FieldOriginalValue</td>
+    <td><a href="00-cross-f.html#FieldOriginalValue"><small>X</small></a></td>
+    <td>Field Original Value</td>
+    <td>character</td>
+    <td>X(2000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>310</td>
+    <td>FieldRelationShip-ID</td>
+    <td><a href="00-cross-f.html#FieldRelationShip-ID"><small>X</small></a></td>
+    <td>Field RelationShip ID</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: This field will store the relationship to another table's record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>Form-ID</td>
+    <td><a href="00-cross-f.html#Form-ID"><small>X</small></a></td>
+    <td>Form!ID</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>330</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>OrderForm-ID</td>
+    <td><a href="00-cross-o.html#OrderForm-ID"><small>X</small></a></td>
+    <td>Order Form ID</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: If the field is on an Order Form , the Order Form ID will be stored, otherwise, it will be blank.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>PCafeComponentID</td>
+    <td><a href="00-cross-p.html#PCafeComponentID"><small>X</small></a></td>
+    <td>Component ID</td>
+    <td>integer</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: printCafe component ID</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>PCafeRevisionID</td>
+    <td><a href="00-cross-p.html#PCafeRevisionID"><small>X</small></a></td>
+    <td>Revision ID</td>
+    <td>integer</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: printCafe revision ID</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>Prog-Name</td>
+    <td><a href="00-cross-p.html#Prog-Name"><small>X</small></a></td>
+    <td>Program Name</td>
+    <td>character</td>
+    <td>x(100)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Actual program name that last updated the record.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>Project-Type</td>
+    <td><a href="00-cross-p.html#Project-Type"><small>X</small></a></td>
+    <td>Project!Type</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: The value  will be "T" or "O" for PrinterSite RFQ/Orders. The value will be "R" (RFQ),  "J" (Order) or "B" (Both) for current  PrinterSite Internal Workflow (Forms based) .</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>RFQID</td>
+    <td><a href="00-cross-r.html#RFQID"><small>X</small></a></td>
+    <td>RFQ ID</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: RFQ ID</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>Section-ID</td>
+    <td><a href="00-cross-s.html#Section-ID"><small>X</small></a></td>
+    <td>Section!ID</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: ID for section that contains this field</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>Section-Instance</td>
+    <td><a href="00-cross-s.html#Section-Instance"><small>X</small></a></td>
+    <td>Section!Instance</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Instance of multiple Section Tokens with the same name in the same form.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>320</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Record Identifier":T99<br>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>Update-By</td>
+    <td><a href="00-cross-u.html#Update-By"><small>X</small></a></td>
+    <td>Last Update By</td>
+    <td>character</td>
+    <td>X(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: User that last updated this record.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>Update-Date</td>
+    <td><a href="00-cross-u.html#Update-Date"><small>X</small></a></td>
+    <td>Update Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>Update-Time</td>
+    <td><a href="00-cross-u.html#Update-Time"><small>X</small></a></td>
+    <td>Last Update Time</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Time this record was last updated.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>User-1</td>
+    <td><a href="00-cross-u.html#User-1"><small>X</small></a></td>
+    <td>User 1</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Clients can use this field for custom programming. The User-1 field is not used by standard HagenOA programs. The User-1 field is provided so that clients will not need a schema change if they want an additional field in this table.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>User-2</td>
+    <td><a href="00-cross-u.html#User-2"><small>X</small></a></td>
+    <td>User 2</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Clients can use this field for custom programming. The User-2 field is not used by standard HagenOA programs. The User-2 field is provided so that clients will not need a schema change if they want an additional field in this table.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>User-3</td>
+    <td><a href="00-cross-u.html#User-3"><small>X</small></a></td>
+    <td>User 3</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Clients can use this field for custom programming. The User-3 field is not used by standard HagenOA programs. The User-3 field is provided so that clients will not need a schema change if they want an additional field in this table.</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>FieldGroup-ID</td>
+    <td><a href="00-cross-f.html#FieldGroup-ID"><small>X</small></a></td>
+    <td>Field Group ID</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>FieldOriginalName</td>
+    <td><a href="00-cross-f.html#FieldOriginalName"><small>X</small></a></td>
+    <td>Field Original Name</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: For forms, this is the Field Token ID</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>FieldOriginalValue</td>
+    <td><a href="00-cross-f.html#FieldOriginalValue"><small>X</small></a></td>
+    <td>Field Original Value</td>
+    <td>character</td>
+    <td>X(2000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>FieldConvertedValue</td>
+    <td><a href="00-cross-f.html#FieldConvertedValue"><small>X</small></a></td>
+    <td>Field Converted Value</td>
+    <td>character</td>
+    <td>X(2000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>FieldConvertedName</td>
+    <td><a href="00-cross-f.html#FieldConvertedName"><small>X</small></a></td>
+    <td>Field Converted Name</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>Created-By</td>
+    <td><a href="00-cross-c.html#Created-By"><small>X</small></a></td>
+    <td>Created By</td>
+    <td>character</td>
+    <td>X(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: User that created this record.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>Created-Date</td>
+    <td><a href="00-cross-c.html#Created-Date"><small>X</small></a></td>
+    <td>Created Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>Update-By</td>
+    <td><a href="00-cross-u.html#Update-By"><small>X</small></a></td>
+    <td>Last Update By</td>
+    <td>character</td>
+    <td>X(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: User that last updated this record.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>Update-Date</td>
+    <td><a href="00-cross-u.html#Update-Date"><small>X</small></a></td>
+    <td>Update Date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>Update-Time</td>
+    <td><a href="00-cross-u.html#Update-Time"><small>X</small></a></td>
+    <td>Last Update Time</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Time this record was last updated.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>Prog-Name</td>
+    <td><a href="00-cross-p.html#Prog-Name"><small>X</small></a></td>
+    <td>Program Name</td>
+    <td>character</td>
+    <td>x(100)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Actual program name that last updated the record.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>PCafeComponentID</td>
+    <td><a href="00-cross-p.html#PCafeComponentID"><small>X</small></a></td>
+    <td>Component ID</td>
+    <td>integer</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: printCafe component ID</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>RFQID</td>
+    <td><a href="00-cross-r.html#RFQID"><small>X</small></a></td>
+    <td>RFQ ID</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: RFQ ID</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>PCafeRevisionID</td>
+    <td><a href="00-cross-p.html#PCafeRevisionID"><small>X</small></a></td>
+    <td>Revision ID</td>
+    <td>integer</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: printCafe revision ID</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>ComponentName</td>
+    <td><a href="00-cross-c.html#ComponentName"><small>X</small></a></td>
+    <td>Component Name</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: This field identifies which component this particular fields belongs to. Needed in order to handle multi-component projects.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>Project-Type</td>
+    <td><a href="00-cross-p.html#Project-Type"><small>X</small></a></td>
+    <td>Project!Type</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: The value  will be "T" or "O" for PrinterSite RFQ/Orders. The value will be "R" (RFQ),  "J" (Order) or "B" (Both) for current  PrinterSite Internal Workflow (Forms based) .</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>Section-ID</td>
+    <td><a href="00-cross-s.html#Section-ID"><small>X</small></a></td>
+    <td>Section!ID</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: ID for section that contains this field</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>Section-Instance</td>
+    <td><a href="00-cross-s.html#Section-Instance"><small>X</small></a></td>
+    <td>Section!Instance</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Instance of multiple Section Tokens with the same name in the same form.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>Field-Instance</td>
+    <td><a href="00-cross-f.html#Field-Instance"><small>X</small></a></td>
+    <td>Field!Instance</td>
+    <td>integer</td>
+    <td>99</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Instance of multiple Field Token IDs with the same name in the same section of the form.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>FieldLabel</td>
+    <td><a href="00-cross-f.html#FieldLabel"><small>X</small></a></td>
+    <td>Label</td>
+    <td>character [5]</td>
+    <td>X(50)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Label for User-defined Fields on Form</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>Form-ID</td>
+    <td><a href="00-cross-f.html#Form-ID"><small>X</small></a></td>
+    <td>Form!ID</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>User-1</td>
+    <td><a href="00-cross-u.html#User-1"><small>X</small></a></td>
+    <td>User 1</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Clients can use this field for custom programming. The User-1 field is not used by standard HagenOA programs. The User-1 field is provided so that clients will not need a schema change if they want an additional field in this table.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>User-2</td>
+    <td><a href="00-cross-u.html#User-2"><small>X</small></a></td>
+    <td>User 2</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Clients can use this field for custom programming. The User-2 field is not used by standard HagenOA programs. The User-2 field is provided so that clients will not need a schema change if they want an additional field in this table.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>User-3</td>
+    <td><a href="00-cross-u.html#User-3"><small>X</small></a></td>
+    <td>User 3</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Clients can use this field for custom programming. The User-3 field is not used by standard HagenOA programs. The User-3 field is provided so that clients will not need a schema change if they want an additional field in this table.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>OrderForm-ID</td>
+    <td><a href="00-cross-o.html#OrderForm-ID"><small>X</small></a></td>
+    <td>Order Form ID</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: If the field is on an Order Form , the Order Form ID will be stored, otherwise, it will be blank.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>FieldOriginalOrderValue</td>
+    <td><a href="00-cross-f.html#FieldOriginalOrderValue"><small>X</small></a></td>
+    <td>Field Original Order Value</td>
+    <td>character</td>
+    <td>x(2000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The value for the field when it is entered on an Order Form from the website.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>FieldEditedOrderValue</td>
+    <td><a href="00-cross-f.html#FieldEditedOrderValue"><small>X</small></a></td>
+    <td>Field Edited Order Value</td>
+    <td>character</td>
+    <td>x(2000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The value for the field when it is edited within the Hagen Tree View in Review Requests and Orders (not currently used in v9.0).</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>FieldRelationShip-ID</td>
+    <td><a href="00-cross-f.html#FieldRelationShip-ID"><small>X</small></a></td>
+    <td>Field RelationShip ID</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: This field will store the relationship to another table's record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Record Identifier":T99<br>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>Project-ProjectType-Group-Name</td>
+    <td>P       </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>RFQID (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PCafeRevisionID (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PCafeComponentID (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Project-Type (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>FieldGroup-ID (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>FieldOriginalName (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>FieldOriginalName-Idx</td>
+    <td>        </td>
+    <td>Section-ID (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>FieldOriginalName (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>FieldRelationShip-Idx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>FieldOriginalName (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>FieldRelationShip-ID (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>Form-Grp-Section-Field</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Form-ID (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>FieldGroup-ID (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Section-ID (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Section-Instance (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>FieldOriginalName (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Field-Instance (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>Project-Form-Grp-Section-Field</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>RFQID (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PCafeRevisionID (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Form-ID (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>FieldGroup-ID (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Section-ID (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Section-Instance (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>FieldOriginalName (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Field-Instance (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>Project-OrderForm-Field</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>RFQID (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PCafeRevisionID (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>OrderForm-ID (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>FieldOriginalName (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Field-Instance (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>Project-ProjectType-ConvName</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>RFQID (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PCafeRevisionID (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PCafeComponentID (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Project-Type (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>FieldConvertedName (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>Project-Type-Grp-Section-Field</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>RFQID (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PCafeRevisionID (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Project-Type (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>FieldGroup-ID (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Section-ID (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Section-Instance (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>FieldOriginalName (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Field-Instance (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 11-4-2016 13:05</small></i></td></tr>
+</table>
+</body>
+</html>

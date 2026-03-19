@@ -1,0 +1,678 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PM_EmailMsgs</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="systdbversid.html">PM_DBVersionID</a></td>
+    <td class="navbar" style="width:20%;">  <a href="pm_eventdetails.html">PM_EventDetails</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PM_EmailMsgs</h1>
+<p></p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Medium</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> systemailmsg      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>EmailId</td>
+    <td><a href="00-cross-e.html#EmailId"><small>X</small></a></td>
+    <td>Id</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Email identifier":T99<br>D: Unique Identifier of email message</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>EmailStatus</td>
+    <td><a href="00-cross-e.html#EmailStatus"><small>X</small></a></td>
+    <td>Status</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Status of email message":T99<br>D: Status of email:
+0 = Pending
+1 = Failed waiting retry
+2 = Failed 
+3 = Cancelled
+9 = Sent</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>EmailStatusMsg</td>
+    <td><a href="00-cross-e.html#EmailStatusMsg"><small>X</small></a></td>
+    <td>Status message</td>
+    <td>character</td>
+    <td>x(500)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Email status":T99<br>D: Status message</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>MsgBcc</td>
+    <td><a href="00-cross-m.html#MsgBcc"><small>X</small></a></td>
+    <td>Bcc</td>
+    <td>character</td>
+    <td>x(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Blind carbon copy email addresses":T99<br>D: Email blind carbon copy addresses</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>MsgBody</td>
+    <td><a href="00-cross-m.html#MsgBody"><small>X</small></a></td>
+    <td>Message</td>
+    <td>character</td>
+    <td>x(1000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Email message":T99<br>D: Email message</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>MsgCC</td>
+    <td><a href="00-cross-m.html#MsgCC"><small>X</small></a></td>
+    <td>Cc</td>
+    <td>character</td>
+    <td>x(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Carbon copy email addresses":T99<br>D: Email carbon copy addresses</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>MsgCreateDate</td>
+    <td><a href="00-cross-m.html#MsgCreateDate"><small>X</small></a></td>
+    <td>Created On</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Message created on":T99<br>D: Message created on</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>MsgCreatePoint</td>
+    <td><a href="00-cross-m.html#MsgCreatePoint"><small>X</small></a></td>
+    <td>Creation point</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Message creation point":T99<br>D: Message creation point</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>MsgCreateTime</td>
+    <td><a href="00-cross-m.html#MsgCreateTime"><small>X</small></a></td>
+    <td>Created at</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Message created at":T99<br>D: Message created at</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>MsgCreateUser</td>
+    <td><a href="00-cross-m.html#MsgCreateUser"><small>X</small></a></td>
+    <td>Created by user</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Message created by":T99<br>D: Message created by user code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>MsgFileDetails</td>
+    <td><a href="00-cross-m.html#MsgFileDetails"><small>X</small></a></td>
+    <td>Details</td>
+    <td>character</td>
+    <td>x(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Attachment file information":T99<br>D: Attachment file details</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>MsgFileName</td>
+    <td><a href="00-cross-m.html#MsgFileName"><small>X</small></a></td>
+    <td>Attachment</td>
+    <td>character</td>
+    <td>x(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Name of file attachment":T99<br>D: File attachment</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>MsgFrom</td>
+    <td><a href="00-cross-m.html#MsgFrom"><small>X</small></a></td>
+    <td>From</td>
+    <td>character</td>
+    <td>x(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "From email address":T99<br>D: Email from address</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>MsgImp</td>
+    <td><a href="00-cross-m.html#MsgImp"><small>X</small></a></td>
+    <td>Importance</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Importance level":T99<br>D: Importance 3 = high 2 = Normal 1 = Low</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>MsgPDFFile</td>
+    <td><a href="00-cross-m.html#MsgPDFFile"><small>X</small></a></td>
+    <td>?</td>
+    <td>blob</td>
+    <td>x(8)</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PDF file attachment</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>MsgSubject</td>
+    <td><a href="00-cross-m.html#MsgSubject"><small>X</small></a></td>
+    <td>Subject</td>
+    <td>character</td>
+    <td>x(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Email subject":T99<br>D: Email subject</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>MsgTo</td>
+    <td><a href="00-cross-m.html#MsgTo"><small>X</small></a></td>
+    <td>To</td>
+    <td>character</td>
+    <td>x(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "To email addresses":T99<br>D: Email to addresses</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>EmailStatus</td>
+    <td><a href="00-cross-e.html#EmailStatus"><small>X</small></a></td>
+    <td>Status</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Status of email message":T99<br>D: Status of email:
+0 = Pending
+1 = Failed waiting retry
+2 = Failed 
+3 = Cancelled
+9 = Sent</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>EmailId</td>
+    <td><a href="00-cross-e.html#EmailId"><small>X</small></a></td>
+    <td>Id</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Email identifier":T99<br>D: Unique Identifier of email message</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>MsgFrom</td>
+    <td><a href="00-cross-m.html#MsgFrom"><small>X</small></a></td>
+    <td>From</td>
+    <td>character</td>
+    <td>x(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "From email address":T99<br>D: Email from address</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>MsgTo</td>
+    <td><a href="00-cross-m.html#MsgTo"><small>X</small></a></td>
+    <td>To</td>
+    <td>character</td>
+    <td>x(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "To email addresses":T99<br>D: Email to addresses</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>MsgCC</td>
+    <td><a href="00-cross-m.html#MsgCC"><small>X</small></a></td>
+    <td>Cc</td>
+    <td>character</td>
+    <td>x(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Carbon copy email addresses":T99<br>D: Email carbon copy addresses</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>MsgBcc</td>
+    <td><a href="00-cross-m.html#MsgBcc"><small>X</small></a></td>
+    <td>Bcc</td>
+    <td>character</td>
+    <td>x(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Blind carbon copy email addresses":T99<br>D: Email blind carbon copy addresses</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>MsgSubject</td>
+    <td><a href="00-cross-m.html#MsgSubject"><small>X</small></a></td>
+    <td>Subject</td>
+    <td>character</td>
+    <td>x(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Email subject":T99<br>D: Email subject</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>MsgBody</td>
+    <td><a href="00-cross-m.html#MsgBody"><small>X</small></a></td>
+    <td>Message</td>
+    <td>character</td>
+    <td>x(1000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Email message":T99<br>D: Email message</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>MsgImp</td>
+    <td><a href="00-cross-m.html#MsgImp"><small>X</small></a></td>
+    <td>Importance</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Importance level":T99<br>D: Importance 3 = high 2 = Normal 1 = Low</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>MsgFileName</td>
+    <td><a href="00-cross-m.html#MsgFileName"><small>X</small></a></td>
+    <td>Attachment</td>
+    <td>character</td>
+    <td>x(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Name of file attachment":T99<br>D: File attachment</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>MsgFileDetails</td>
+    <td><a href="00-cross-m.html#MsgFileDetails"><small>X</small></a></td>
+    <td>Details</td>
+    <td>character</td>
+    <td>x(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Attachment file information":T99<br>D: Attachment file details</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>MsgCreatePoint</td>
+    <td><a href="00-cross-m.html#MsgCreatePoint"><small>X</small></a></td>
+    <td>Creation point</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Message creation point":T99<br>D: Message creation point</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>MsgCreateUser</td>
+    <td><a href="00-cross-m.html#MsgCreateUser"><small>X</small></a></td>
+    <td>Created by user</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Message created by":T99<br>D: Message created by user code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>MsgCreateDate</td>
+    <td><a href="00-cross-m.html#MsgCreateDate"><small>X</small></a></td>
+    <td>Created On</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Message created on":T99<br>D: Message created on</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>MsgCreateTime</td>
+    <td><a href="00-cross-m.html#MsgCreateTime"><small>X</small></a></td>
+    <td>Created at</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Message created at":T99<br>D: Message created at</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>MsgPDFFile</td>
+    <td><a href="00-cross-m.html#MsgPDFFile"><small>X</small></a></td>
+    <td>?</td>
+    <td>blob</td>
+    <td>x(8)</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: PDF file attachment</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>EmailStatusMsg</td>
+    <td><a href="00-cross-e.html#EmailStatusMsg"><small>X</small></a></td>
+    <td>Status message</td>
+    <td>character</td>
+    <td>x(500)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Email status":T99<br>D: Status message</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>EmailIdIdx</td>
+    <td>P U     </td>
+    <td>EmailId (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>CrtdByIdx</td>
+    <td>        </td>
+    <td>MsgCreateUser (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>MsgCreateDate (+)</td>
+    <td>date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>MsgCreateTime (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>EmailId (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>CrtdPintIdx</td>
+    <td>        </td>
+    <td>MsgCreatePoint (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>MsgCreateDate (+)</td>
+    <td>date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>MsgCreateTime (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>EmailId (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>StatusIdx</td>
+    <td>        </td>
+    <td>EmailStatus (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>EmailId (-)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 11-4-2016 13:05</small></i></td></tr>
+</table>
+</body>
+</html>

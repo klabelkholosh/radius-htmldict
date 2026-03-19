@@ -1,0 +1,1288 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.VE_WorkcConfig</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="vestusdefopa.html">VE_UDVarOperand</a></td>
+    <td class="navbar" style="width:20%;">  <a href="vestwrkccflk.html">VE_WorkcConfigLink</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.VE_WorkcConfig</h1>
+<p>Vision Estimating Work Centre Configuration Table</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> vestwrkcconf      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>460</td>
+    <td>Bound</td>
+    <td><a href="00-cross-b.html#Bound"><small>X</small></a></td>
+    <td>Bound copies</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can produce bound copies":T99<br>D: Can produce bound copies
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>CartonGlue</td>
+    <td><a href="00-cross-c.html#CartonGlue"><small>X</small></a></td>
+    <td>Carton gluing</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can glue cartons":T99<br>D: Can glue cartons
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>340</td>
+    <td>Collator</td>
+    <td><a href="00-cross-c.html#Collator"><small>X</small></a></td>
+    <td>Collator</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can collate sections or parts":T99<br>D: Can collate sections or parts
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>350</td>
+    <td>CollatorUnits</td>
+    <td><a href="00-cross-c.html#CollatorUnits"><small>X</small></a></td>
+    <td>Feed units</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Collator feed units":T99<br>D: Collator feed units</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Company number":T99<br>D: Company number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>ConfigName</td>
+    <td><a href="00-cross-c.html#ConfigName"><small>X</small></a></td>
+    <td>Configuration name</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Configuration name":T99<br>D: Configuration Name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>ConfigNum</td>
+    <td><a href="00-cross-c.html#ConfigNum"><small>X</small></a></td>
+    <td>Configuration number</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Configuration number":T99<br>D: Configuration Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>CutSingles</td>
+    <td><a href="00-cross-c.html#CutSingles"><small>X</small></a></td>
+    <td>Cut singles</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can cut to single parts":T99<br>D: Can cut to single parts
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>DieCut</td>
+    <td><a href="00-cross-d.html#DieCut"><small>X</small></a></td>
+    <td>Die cut</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can die cut":T99<br>D: Can die cut
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>DieDiam</td>
+    <td><a href="00-cross-d.html#DieDiam"><small>X</small></a></td>
+    <td>Die diameter</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Blown extrusion die diameter":T99<br>D: Blown extrusion die diameter
+Metric = mm; Imperial = inches</td>
+  </tr>
+  <tr class="oddrow">
+    <td>360</td>
+    <td>Document</td>
+    <td><a href="00-cross-d.html#Document"><small>X</small></a></td>
+    <td>Document print/bind</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can digital print and bind documents":T99<br>D: Can digital print and bind documents
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>DroolWaste</td>
+    <td><a href="00-cross-d.html#DroolWaste"><small>X</small></a></td>
+    <td>Drool waste</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cast extrusion drool waste":T99<br>D: Cast extrusion drool waste.
+Metric = KGS, Imperial = LBS.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>ExtrudeBlown</td>
+    <td><a href="00-cross-e.html#ExtrudeBlown"><small>X</small></a></td>
+    <td>Blown extrusion</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can blow extrude":T99<br>D: Can blow extrude
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>ExtrudeBlownUnits</td>
+    <td><a href="00-cross-e.html#ExtrudeBlownUnits"><small>X</small></a></td>
+    <td>Blown extrusion units</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of blown extrusion heads":T99<br>D: Number of blown extrusion heads</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>ExtrudeCast</td>
+    <td><a href="00-cross-e.html#ExtrudeCast"><small>X</small></a></td>
+    <td>Cast extrusion</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can cast extrude":T99<br>D: Can cast extrude
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>470</td>
+    <td>ExtrudeCastUnits</td>
+    <td><a href="00-cross-e.html#ExtrudeCastUnits"><small>X</small></a></td>
+    <td>Cast extrusion units</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of cast extruder heads":T99<br>D: Number of cast extruder heads</td>
+  </tr>
+  <tr class="oddrow">
+    <td>440</td>
+    <td>FanFold</td>
+    <td><a href="00-cross-f.html#FanFold"><small>X</small></a></td>
+    <td>Fanfold</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can deliver fanfolded web":T99<br>D: Can deliver fanfolded web
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>FeedGap</td>
+    <td><a href="00-cross-f.html#FeedGap"><small>X</small></a></td>
+    <td>Feed separation gap</td>
+    <td>decimal-4</td>
+    <td>-&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Separation gap between pieces on feeder, this may be negative":T99<br>D: Separation gap between pieces on feeder, this may be negative</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>FeedLengthVar</td>
+    <td><a href="00-cross-f.html#FeedLengthVar"><small>X</small></a></td>
+    <td>Feed length</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Feed length calculation variable":T99<br>D: Feed length calculation variable</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>FoilBands</td>
+    <td><a href="00-cross-f.html#FoilBands"><small>X</small></a></td>
+    <td>Bands</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Maximum number of foil bands":T99<br>D: Maximum number of foil bands</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>FoilStamp</td>
+    <td><a href="00-cross-f.html#FoilStamp"><small>X</small></a></td>
+    <td>Foil stamping</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can foil stamp":T99<br>D: Can foil stamp
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>450</td>
+    <td>Folded</td>
+    <td><a href="00-cross-f.html#Folded"><small>X</small></a></td>
+    <td>Folded sections</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can deliver folded sections":T99<br>D: Can deliver folded sections
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>FreightCostPallet</td>
+    <td><a href="00-cross-f.html#FreightCostPallet"><small>X</small></a></td>
+    <td>Pallet freight cost</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Price table for transfer cost per pallet":T99<br>D: Price table for transfer cost per pallet</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>FreightCostWeight</td>
+    <td><a href="00-cross-f.html#FreightCostWeight"><small>X</small></a></td>
+    <td>Weight freight cost</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Price table for transfer cost by weight":T99<br>D: Price table for transfer cost by weight</td>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>GlueStyle</td>
+    <td><a href="00-cross-g.html#GlueStyle"><small>X</small></a></td>
+    <td>Style</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Carton gluing style":T99<br>D: Carton gluing style
+0 = Not applicable
+2 = Straight line
+3 = Autolock
+4 = 4 corner
+5 = 6 corner</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>InLineSheeter</td>
+    <td><a href="00-cross-i.html#InLineSheeter"><small>X</small></a></td>
+    <td>In-line pre-press sheeting</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Work centre has in-line pre-press sheeting capability":T99<br>D: Work centre has in-line pre-press sheeting capability</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>Laminate</td>
+    <td><a href="00-cross-l.html#Laminate"><small>X</small></a></td>
+    <td>Laminate</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can laminate":T99<br>D: Can laminate
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>LaminateStrip</td>
+    <td><a href="00-cross-l.html#LaminateStrip"><small>X</small></a></td>
+    <td>Strip lamination</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can laminate strips to a web":T99<br>D: Can laminate strips to a web
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>LaminateUnits</td>
+    <td><a href="00-cross-l.html#LaminateUnits"><small>X</small></a></td>
+    <td>Laminate units</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of laminate units in addition to the primary feed":T99<br>D: Number of laminate units in addition to the primary feed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Last user to modify this record":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>Lining</td>
+    <td><a href="00-cross-l.html#Lining"><small>X</small></a></td>
+    <td>Lining</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Lining":T99<br>D: Lining
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>LiningMRWaste</td>
+    <td><a href="00-cross-l.html#LiningMRWaste"><small>X</small></a></td>
+    <td>MR waste</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Lining make ready waste additional to part waste":T99<br>D: Lining make ready waste additional to part waste
+Metric = Metres, Imperial = Feet</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>LiningRunWaste</td>
+    <td><a href="00-cross-l.html#LiningRunWaste"><small>X</small></a></td>
+    <td>Run waste %</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Lining run waste additional to part waste":T99<br>D: Lining run waste additional to part waste</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>MaxStreams</td>
+    <td><a href="00-cross-m.html#MaxStreams"><small>X</small></a></td>
+    <td>Max. stream</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Maximum number of slit streams":T99<br>D: Maximum number of slit streams</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>Patch</td>
+    <td><a href="00-cross-p.html#Patch"><small>X</small></a></td>
+    <td>Patch</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can apply window or other types of patches":T99<br>D: Can apply window or other types of patches
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>PatchUnits</td>
+    <td><a href="00-cross-p.html#PatchUnits"><small>X</small></a></td>
+    <td>Units</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of patch units":T99<br>D: Number of patch units</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>PPSheeter</td>
+    <td><a href="00-cross-p.html#PPSheeter"><small>X</small></a></td>
+    <td>Pre-press sheeter</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can be used as pre-press sheeter in a sheet route":T99<br>D: Can be used as pre-press sheeter in a sheet route
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>Print</td>
+    <td><a href="00-cross-p.html#Print"><small>X</small></a></td>
+    <td>Print/Coat</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can print and/or coat":T99<br>D: Can print and/or coat
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>RemoveRunWaste</td>
+    <td><a href="00-cross-r.html#RemoveRunWaste"><small>X</small></a></td>
+    <td>Remove run waste</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Run waste is removed before next operation":T99<br>D: Run waste is removed before next operation
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>430</td>
+    <td>Sheet</td>
+    <td><a href="00-cross-s.html#Sheet"><small>X</small></a></td>
+    <td>Sheet from web</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can sheet from web":T99<br>D: Can sheet from web
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>Slit</td>
+    <td><a href="00-cross-s.html#Slit"><small>X</small></a></td>
+    <td>Slit</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can slit web or sheet":T99<br>D: Can slit web or sheet
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>StackHeight</td>
+    <td><a href="00-cross-s.html#StackHeight"><small>X</small></a></td>
+    <td>Stack height</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Guillotine stack height":T99<br>D: Guillotine stack height
+Metric = mm, Imperial = inches</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>Stacks</td>
+    <td><a href="00-cross-s.html#Stacks"><small>X</small></a></td>
+    <td>Stack operation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Processes stacked material":T99<br>D: Processes stacked material
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record ID</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique table identifier for this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>ToPlantCode</td>
+    <td><a href="00-cross-t.html#ToPlantCode"><small>X</small></a></td>
+    <td>To plant</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Destination plant code for a transfer work centre":T99<br>D: Destination plant code for a transfer work centre</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>Webs</td>
+    <td><a href="00-cross-w.html#Webs"><small>X</small></a></td>
+    <td>Webs</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of webs, excluding laminate roll materials":T99<br>D: Number of webs, excluding laminate roll materials</td>
+  </tr>
+  <tr class="oddrow">
+    <td>20</td>
+    <td>WorkcCode</td>
+    <td><a href="00-cross-w.html#WorkcCode"><small>X</small></a></td>
+    <td>Work centre code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Work centre code":T99<br>D: Work centre code.</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Company number":T99<br>D: Company number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>WorkcCode</td>
+    <td><a href="00-cross-w.html#WorkcCode"><small>X</small></a></td>
+    <td>Work centre code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Work centre code":T99<br>D: Work centre code.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>ConfigNum</td>
+    <td><a href="00-cross-c.html#ConfigNum"><small>X</small></a></td>
+    <td>Configuration number</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Configuration number":T99<br>D: Configuration Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Last user to modify this record":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record ID</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique table identifier for this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>ConfigName</td>
+    <td><a href="00-cross-c.html#ConfigName"><small>X</small></a></td>
+    <td>Configuration name</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Configuration name":T99<br>D: Configuration Name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>ToPlantCode</td>
+    <td><a href="00-cross-t.html#ToPlantCode"><small>X</small></a></td>
+    <td>To plant</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Destination plant code for a transfer work centre":T99<br>D: Destination plant code for a transfer work centre</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>FreightCostPallet</td>
+    <td><a href="00-cross-f.html#FreightCostPallet"><small>X</small></a></td>
+    <td>Pallet freight cost</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Price table for transfer cost per pallet":T99<br>D: Price table for transfer cost per pallet</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>FreightCostWeight</td>
+    <td><a href="00-cross-f.html#FreightCostWeight"><small>X</small></a></td>
+    <td>Weight freight cost</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Price table for transfer cost by weight":T99<br>D: Price table for transfer cost by weight</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>Webs</td>
+    <td><a href="00-cross-w.html#Webs"><small>X</small></a></td>
+    <td>Webs</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of webs, excluding laminate roll materials":T99<br>D: Number of webs, excluding laminate roll materials</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>ExtrudeBlown</td>
+    <td><a href="00-cross-e.html#ExtrudeBlown"><small>X</small></a></td>
+    <td>Blown extrusion</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can blow extrude":T99<br>D: Can blow extrude
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>ExtrudeBlownUnits</td>
+    <td><a href="00-cross-e.html#ExtrudeBlownUnits"><small>X</small></a></td>
+    <td>Blown extrusion units</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of blown extrusion heads":T99<br>D: Number of blown extrusion heads</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>DieDiam</td>
+    <td><a href="00-cross-d.html#DieDiam"><small>X</small></a></td>
+    <td>Die diameter</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Blown extrusion die diameter":T99<br>D: Blown extrusion die diameter
+Metric = mm; Imperial = inches</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>ExtrudeCast</td>
+    <td><a href="00-cross-e.html#ExtrudeCast"><small>X</small></a></td>
+    <td>Cast extrusion</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can cast extrude":T99<br>D: Can cast extrude
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>DroolWaste</td>
+    <td><a href="00-cross-d.html#DroolWaste"><small>X</small></a></td>
+    <td>Drool waste</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Cast extrusion drool waste":T99<br>D: Cast extrusion drool waste.
+Metric = KGS, Imperial = LBS.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>PPSheeter</td>
+    <td><a href="00-cross-p.html#PPSheeter"><small>X</small></a></td>
+    <td>Pre-press sheeter</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can be used as pre-press sheeter in a sheet route":T99<br>D: Can be used as pre-press sheeter in a sheet route
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>InLineSheeter</td>
+    <td><a href="00-cross-i.html#InLineSheeter"><small>X</small></a></td>
+    <td>In-line pre-press sheeting</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Work centre has in-line pre-press sheeting capability":T99<br>D: Work centre has in-line pre-press sheeting capability</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>Print</td>
+    <td><a href="00-cross-p.html#Print"><small>X</small></a></td>
+    <td>Print/Coat</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can print and/or coat":T99<br>D: Can print and/or coat
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>Laminate</td>
+    <td><a href="00-cross-l.html#Laminate"><small>X</small></a></td>
+    <td>Laminate</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can laminate":T99<br>D: Can laminate
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>LaminateUnits</td>
+    <td><a href="00-cross-l.html#LaminateUnits"><small>X</small></a></td>
+    <td>Laminate units</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of laminate units in addition to the primary feed":T99<br>D: Number of laminate units in addition to the primary feed</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>LaminateStrip</td>
+    <td><a href="00-cross-l.html#LaminateStrip"><small>X</small></a></td>
+    <td>Strip lamination</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can laminate strips to a web":T99<br>D: Can laminate strips to a web
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>FoilStamp</td>
+    <td><a href="00-cross-f.html#FoilStamp"><small>X</small></a></td>
+    <td>Foil stamping</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can foil stamp":T99<br>D: Can foil stamp
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>FoilBands</td>
+    <td><a href="00-cross-f.html#FoilBands"><small>X</small></a></td>
+    <td>Bands</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Maximum number of foil bands":T99<br>D: Maximum number of foil bands</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>Stacks</td>
+    <td><a href="00-cross-s.html#Stacks"><small>X</small></a></td>
+    <td>Stack operation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Processes stacked material":T99<br>D: Processes stacked material
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>StackHeight</td>
+    <td><a href="00-cross-s.html#StackHeight"><small>X</small></a></td>
+    <td>Stack height</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Guillotine stack height":T99<br>D: Guillotine stack height
+Metric = mm, Imperial = inches</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>DieCut</td>
+    <td><a href="00-cross-d.html#DieCut"><small>X</small></a></td>
+    <td>Die cut</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can die cut":T99<br>D: Can die cut
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>Patch</td>
+    <td><a href="00-cross-p.html#Patch"><small>X</small></a></td>
+    <td>Patch</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can apply window or other types of patches":T99<br>D: Can apply window or other types of patches
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>PatchUnits</td>
+    <td><a href="00-cross-p.html#PatchUnits"><small>X</small></a></td>
+    <td>Units</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of patch units":T99<br>D: Number of patch units</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>CartonGlue</td>
+    <td><a href="00-cross-c.html#CartonGlue"><small>X</small></a></td>
+    <td>Carton gluing</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can glue cartons":T99<br>D: Can glue cartons
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>GlueStyle</td>
+    <td><a href="00-cross-g.html#GlueStyle"><small>X</small></a></td>
+    <td>Style</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Carton gluing style":T99<br>D: Carton gluing style
+0 = Not applicable
+2 = Straight line
+3 = Autolock
+4 = 4 corner
+5 = 6 corner</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>Lining</td>
+    <td><a href="00-cross-l.html#Lining"><small>X</small></a></td>
+    <td>Lining</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Lining":T99<br>D: Lining
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>LiningMRWaste</td>
+    <td><a href="00-cross-l.html#LiningMRWaste"><small>X</small></a></td>
+    <td>MR waste</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Lining make ready waste additional to part waste":T99<br>D: Lining make ready waste additional to part waste
+Metric = Metres, Imperial = Feet</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>LiningRunWaste</td>
+    <td><a href="00-cross-l.html#LiningRunWaste"><small>X</small></a></td>
+    <td>Run waste %</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Lining run waste additional to part waste":T99<br>D: Lining run waste additional to part waste</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>Collator</td>
+    <td><a href="00-cross-c.html#Collator"><small>X</small></a></td>
+    <td>Collator</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can collate sections or parts":T99<br>D: Can collate sections or parts
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>CollatorUnits</td>
+    <td><a href="00-cross-c.html#CollatorUnits"><small>X</small></a></td>
+    <td>Feed units</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Collator feed units":T99<br>D: Collator feed units</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>Document</td>
+    <td><a href="00-cross-d.html#Document"><small>X</small></a></td>
+    <td>Document print/bind</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can digital print and bind documents":T99<br>D: Can digital print and bind documents
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>FeedLengthVar</td>
+    <td><a href="00-cross-f.html#FeedLengthVar"><small>X</small></a></td>
+    <td>Feed length</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Feed length calculation variable":T99<br>D: Feed length calculation variable</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>FeedGap</td>
+    <td><a href="00-cross-f.html#FeedGap"><small>X</small></a></td>
+    <td>Feed separation gap</td>
+    <td>decimal-4</td>
+    <td>-&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Separation gap between pieces on feeder, this may be negative":T99<br>D: Separation gap between pieces on feeder, this may be negative</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>RemoveRunWaste</td>
+    <td><a href="00-cross-r.html#RemoveRunWaste"><small>X</small></a></td>
+    <td>Remove run waste</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Run waste is removed before next operation":T99<br>D: Run waste is removed before next operation
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>CutSingles</td>
+    <td><a href="00-cross-c.html#CutSingles"><small>X</small></a></td>
+    <td>Cut singles</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can cut to single parts":T99<br>D: Can cut to single parts
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>Slit</td>
+    <td><a href="00-cross-s.html#Slit"><small>X</small></a></td>
+    <td>Slit</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can slit web or sheet":T99<br>D: Can slit web or sheet
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>MaxStreams</td>
+    <td><a href="00-cross-m.html#MaxStreams"><small>X</small></a></td>
+    <td>Max. stream</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Maximum number of slit streams":T99<br>D: Maximum number of slit streams</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>Sheet</td>
+    <td><a href="00-cross-s.html#Sheet"><small>X</small></a></td>
+    <td>Sheet from web</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can sheet from web":T99<br>D: Can sheet from web
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>FanFold</td>
+    <td><a href="00-cross-f.html#FanFold"><small>X</small></a></td>
+    <td>Fanfold</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can deliver fanfolded web":T99<br>D: Can deliver fanfolded web
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>Folded</td>
+    <td><a href="00-cross-f.html#Folded"><small>X</small></a></td>
+    <td>Folded sections</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can deliver folded sections":T99<br>D: Can deliver folded sections
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>Bound</td>
+    <td><a href="00-cross-b.html#Bound"><small>X</small></a></td>
+    <td>Bound copies</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Can produce bound copies":T99<br>D: Can produce bound copies
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>ExtrudeCastUnits</td>
+    <td><a href="00-cross-e.html#ExtrudeCastUnits"><small>X</small></a></td>
+    <td>Cast extrusion units</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of cast extruder heads":T99<br>D: Number of cast extruder heads</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>MainIdx</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>WorkcCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ConfigNum (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 11-4-2016 13:05</small></i></td></tr>
+</table>
+</body>
+</html>

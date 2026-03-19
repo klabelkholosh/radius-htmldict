@@ -1,0 +1,1774 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.esthead</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="pestestfrict.html">estfreight</a></td>
+    <td class="navbar" style="width:20%;">  <a href="pestestilami.html">estlam</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.esthead</h1>
+<p>Estimate Header</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Estimating</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> pestestihead      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>APPExceptionDetails</td>
+    <td><a href="00-cross-a.html#APPExceptionDetails"><small>X</small></a></td>
+    <td>Exception Details</td>
+    <td>character</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: APP Exception Details</td>
+  </tr>
+  <tr class="evenrow">
+    <td>490</td>
+    <td>AutoCalcRePrice</td>
+    <td><a href="00-cross-a.html#AutoCalcRePrice"><small>X</small></a></td>
+    <td>Auto re-price on estimate calculation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Re-apply the current estimate price settings when the estimate is calculated":T99<br>D: Auto re-price this estimate when calculated, will re-apply the current estimate price settings
+0 = No
+1 = Auto re-price when estimate is calculated</td>
+  </tr>
+  <tr class="oddrow">
+    <td>460</td>
+    <td>CADXMLPath</td>
+    <td><a href="00-cross-c.html#CADXMLPath"><small>X</small></a></td>
+    <td>XML Path</td>
+    <td>character</td>
+    <td>x(200)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Path to CAD XML file</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>esth-amended-by</td>
+    <td><a href="00-cross-e.html#esth-amended-by"><small>X</small></a></td>
+    <td>Amended by</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Amended by</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>esth-approve-status</td>
+    <td><a href="00-cross-e.html#esth-approve-status"><small>X</small></a></td>
+    <td>Approved status flag</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Approved st'us: 0=approved,1=wait'g approv,2=not approved,3=W'king on</td>
+  </tr>
+  <tr class="evenrow">
+    <td>330</td>
+    <td>esth-AppType</td>
+    <td><a href="00-cross-e.html#esth-AppType"><small>X</small></a></td>
+    <td>Approval Type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Approval Type: 0 = None, 1 = Standard, 2 = Regulatory</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>esth-auto-recalc</td>
+    <td><a href="00-cross-e.html#esth-auto-recalc"><small>X</small></a></td>
+    <td>Auto Recalc</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Auto Recalc Flag</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>esth-calc-type</td>
+    <td><a href="00-cross-e.html#esth-calc-type"><small>X</small></a></td>
+    <td>Calc Type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Calculation Type (1 = std 2 = costrate 3 = costrate + material)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>esth-code1</td>
+    <td><a href="00-cross-e.html#esth-code1"><small>X</small></a></td>
+    <td>User labeled est search filter</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: User labelled estimate search filter 1</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>esth-code2</td>
+    <td><a href="00-cross-e.html#esth-code2"><small>X</small></a></td>
+    <td>User labeled est search filter</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: User labelled estimate search filter 2</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>esth-code3</td>
+    <td><a href="00-cross-e.html#esth-code3"><small>X</small></a></td>
+    <td>User labeled est search filter</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: User labelled estimate search filter 3</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>esth-copied-from</td>
+    <td><a href="00-cross-e.html#esth-copied-from"><small>X</small></a></td>
+    <td>Est ref estimate created from</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate reference this estimate was created from</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>esth-cost-rate</td>
+    <td><a href="00-cross-e.html#esth-cost-rate"><small>X</small></a></td>
+    <td>Cost rate</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cost rate used for estimate</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>esth-created-by</td>
+    <td><a href="00-cross-e.html#esth-created-by"><small>X</small></a></td>
+    <td>Created by</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Created by</td>
+  </tr>
+  <tr class="oddrow">
+    <td>320</td>
+    <td>esth-creating-prod-order</td>
+    <td><a href="00-cross-e.html#esth-creating-prod-order"><small>X</small></a></td>
+    <td>Creating production order</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: System creating production order</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>esth-creation-date</td>
+    <td><a href="00-cross-e.html#esth-creation-date"><small>X</small></a></td>
+    <td>Creation date</td>
+    <td>date</td>
+    <td>99/99/9999</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Creation date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>esth-enqref</td>
+    <td><a href="00-cross-e.html#esth-enqref"><small>X</small></a></td>
+    <td>estimate enquiry ref</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>esth-est-act-cent</td>
+    <td><a href="00-cross-e.html#esth-est-act-cent"><small>X</small></a></td>
+    <td>Estimating Activity Centre</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimating Activity Centre</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>esth-estimating</td>
+    <td><a href="00-cross-e.html#esth-estimating"><small>X</small></a></td>
+    <td>Estimate</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimating estimate</td>
+  </tr>
+  <tr class="evenrow">
+    <td>510</td>
+    <td>esth-expiration-date</td>
+    <td><a href="00-cross-e.html#esth-expiration-date"><small>X</small></a></td>
+    <td>Expiration date</td>
+    <td>date</td>
+    <td>99/99/9999</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Date after which this estimate has expired and its use is restricted</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>esth-inactive</td>
+    <td><a href="00-cross-e.html#esth-inactive"><small>X</small></a></td>
+    <td>Inactive flag</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Inactive flag: 0 = active, 1 = inactive</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>esth-lab-eff-date</td>
+    <td><a href="00-cross-e.html#esth-lab-eff-date"><small>X</small></a></td>
+    <td>Effective labour and overheads date</td>
+    <td>date</td>
+    <td>99/99/9999</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Effective labour and overheads date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>esth-last-amended-date</td>
+    <td><a href="00-cross-e.html#esth-last-amended-date"><small>X</small></a></td>
+    <td>Amended date</td>
+    <td>date</td>
+    <td>99/99/9999</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Amended date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>370</td>
+    <td>esth-last-coat-number</td>
+    <td><a href="00-cross-e.html#esth-last-coat-number"><small>X</small></a></td>
+    <td>Last coat no. on estprof-coat</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Last coating record number used on estprof-coat.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>esth-master</td>
+    <td><a href="00-cross-e.html#esth-master"><small>X</small></a></td>
+    <td>Master estimate</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Master estimate yes/no</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>esth-master-copied</td>
+    <td><a href="00-cross-e.html#esth-master-copied"><small>X</small></a></td>
+    <td>Master est this created from</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Master estimate this was created from</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>esth-mat-eff-date</td>
+    <td><a href="00-cross-e.html#esth-mat-eff-date"><small>X</small></a></td>
+    <td>Effective material date</td>
+    <td>date</td>
+    <td>99/99/9999</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Effective material price date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>450</td>
+    <td>esth-mode</td>
+    <td><a href="00-cross-e.html#esth-mode"><small>X</small></a></td>
+    <td>System used to create the estimate</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The system that was used to create the estimate.
+1 = V9 estimating
+2 = .NET estimating</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>esth-module</td>
+    <td><a href="00-cross-e.html#esth-module"><small>X</small></a></td>
+    <td>Estimate module</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate module</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>esth-no-records</td>
+    <td><a href="00-cross-e.html#esth-no-records"><small>X</small></a></td>
+    <td>Records</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of record in the estimate for guage</td>
+  </tr>
+  <tr class="oddrow">
+    <td>520</td>
+    <td>esth-or-expiration-date</td>
+    <td><a href="00-cross-e.html#esth-or-expiration-date"><small>X</small></a></td>
+    <td>Override expiration date</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: True if the user has manually overridden the expiration date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>esth-ord-proc-act-cent</td>
+    <td><a href="00-cross-e.html#esth-ord-proc-act-cent"><small>X</small></a></td>
+    <td>Order Processing Activity Cent</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Order Processing Activity Centre</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>esth-order-processing</td>
+    <td><a href="00-cross-e.html#esth-order-processing"><small>X</small></a></td>
+    <td>Order Processing</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Order processing estimate</td>
+  </tr>
+  <tr class="evenrow">
+    <td>350</td>
+    <td>esth-orig-include-perc</td>
+    <td><a href="00-cross-e.html#esth-orig-include-perc"><small>X</small></a></td>
+    <td>Percentage included/excluded</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;9.99</td>
+    <td>100</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Percentage included/excluded</td>
+  </tr>
+  <tr class="oddrow">
+    <td>360</td>
+    <td>esth-orig-include-price</td>
+    <td><a href="00-cross-e.html#esth-orig-include-price"><small>X</small></a></td>
+    <td>Include in cost summary</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include in cost summary</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>esth-prod-act-cent</td>
+    <td><a href="00-cross-e.html#esth-prod-act-cent"><small>X</small></a></td>
+    <td>Production Activity Centre</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Production Activity Centre</td>
+  </tr>
+  <tr class="oddrow">
+    <td>20</td>
+    <td>esth-product</td>
+    <td><a href="00-cross-e.html#esth-product"><small>X</small></a></td>
+    <td>Product type</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: estimate product type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>esth-production</td>
+    <td><a href="00-cross-e.html#esth-production"><small>X</small></a></td>
+    <td>Production</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Production Estimate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>380</td>
+    <td>esth-single-screen</td>
+    <td><a href="00-cross-e.html#esth-single-screen"><small>X</small></a></td>
+    <td>Create via single screen</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Created via single screen entry (yes/no)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>esth-status</td>
+    <td><a href="00-cross-e.html#esth-status"><small>X</small></a></td>
+    <td>Status</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate status</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>esth-title</td>
+    <td><a href="00-cross-e.html#esth-title"><small>X</small></a></td>
+    <td>est title</td>
+    <td>character</td>
+    <td>X(40)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: estimate title</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>esth-wait-prod-ord</td>
+    <td><a href="00-cross-e.html#esth-wait-prod-ord"><small>X</small></a></td>
+    <td>Wait creation production order</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Held waiting creation of a production order</td>
+  </tr>
+  <tr class="oddrow">
+    <td>500</td>
+    <td>ImpositionIntegration</td>
+    <td><a href="00-cross-i.html#ImpositionIntegration"><small>X</small></a></td>
+    <td>Imposition Integration</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Integration used to create imposition information":T99<br>D: Integration used to create imposition information:
+0 = Radius
+1 = Via Metrix Integration</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>k-est-code</td>
+    <td><a href="00-cross-k.html#k-est-code"><small>X</small></a></td>
+    <td>Estimate code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Estimate code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Company</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>keis-extract</td>
+    <td><a href="00-cross-k.html#keis-extract"><small>X</small></a></td>
+    <td>EIS extracted</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate been extracted into EIS system (yes/no)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>560</td>
+    <td>LastUpdatedDateTime</td>
+    <td><a href="00-cross-l.html#LastUpdatedDateTime"><small>X</small></a></td>
+    <td>Last updated date time</td>
+    <td>datetime-tz</td>
+    <td>99/99/9999 HH:MM:SS.SSS+HH:MM</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Last Updated Date Time with Time Zone</td>
+  </tr>
+  <tr class="evenrow">
+    <td>390</td>
+    <td>MinorProductGroup</td>
+    <td><a href="00-cross-m.html#MinorProductGroup"><small>X</small></a></td>
+    <td>Minor product group</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Minor Product Group":T99<br>D: Minor Product Group</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>PricingMatrix</td>
+    <td><a href="00-cross-p.html#PricingMatrix"><small>X</small></a></td>
+    <td>Pricing Matrix</td>
+    <td>integer</td>
+    <td>Z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Price Matrix":T99<br>D: Is this a pricing matrix
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>PrimaryEstimate</td>
+    <td><a href="00-cross-p.html#PrimaryEstimate"><small>X</small></a></td>
+    <td>Primary Estimate</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Primary estimate for single screen production estimate creation.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>570</td>
+    <td>QuoteStatus</td>
+    <td><a href="00-cross-q.html#QuoteStatus"><small>X</small></a></td>
+    <td>Quote status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Inactive, 1 = Pending 2 =  Active</td>
+  </tr>
+  <tr class="evenrow">
+    <td>580</td>
+    <td>RevisionID</td>
+    <td><a href="00-cross-r.html#RevisionID"><small>X</small></a></td>
+    <td>Revision ID</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: RFQ revision ID</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>RFQID</td>
+    <td><a href="00-cross-r.html#RFQID"><small>X</small></a></td>
+    <td>RFQ ID</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique identifier for the RFQ</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>RFQLineNum</td>
+    <td><a href="00-cross-r.html#RFQLineNum"><small>X</small></a></td>
+    <td>RFQ line number</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>540</td>
+    <td>SalesProgramCode</td>
+    <td><a href="00-cross-s.html#SalesProgramCode"><small>X</small></a></td>
+    <td>Program code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sales program code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>SetComponent</td>
+    <td><a href="00-cross-s.html#SetComponent"><small>X</small></a></td>
+    <td>Set Component</td>
+    <td>integer</td>
+    <td>Z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Set Component":T99<br>D: Is this a set component estimate
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>subesttype</td>
+    <td><a href="00-cross-s.html#subesttype"><small>X</small></a></td>
+    <td>Sub Estimate Type</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Sub-estimate type":t99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>550</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Table RecId</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique record identifier - used to link UDE's to estimate header</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td>esth-title</td>
+    <td><a href="00-cross-e.html#esth-title"><small>X</small></a></td>
+    <td>est title</td>
+    <td>character</td>
+    <td>X(40)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: estimate title</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>esth-product</td>
+    <td><a href="00-cross-e.html#esth-product"><small>X</small></a></td>
+    <td>Product type</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: estimate product type</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>esth-enqref</td>
+    <td><a href="00-cross-e.html#esth-enqref"><small>X</small></a></td>
+    <td>estimate enquiry ref</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Company</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>k-est-code</td>
+    <td><a href="00-cross-k.html#k-est-code"><small>X</small></a></td>
+    <td>Estimate code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Estimate code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>esth-no-records</td>
+    <td><a href="00-cross-e.html#esth-no-records"><small>X</small></a></td>
+    <td>Records</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number of record in the estimate for guage</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>esth-creation-date</td>
+    <td><a href="00-cross-e.html#esth-creation-date"><small>X</small></a></td>
+    <td>Creation date</td>
+    <td>date</td>
+    <td>99/99/9999</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Creation date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>esth-last-amended-date</td>
+    <td><a href="00-cross-e.html#esth-last-amended-date"><small>X</small></a></td>
+    <td>Amended date</td>
+    <td>date</td>
+    <td>99/99/9999</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Amended date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>esth-amended-by</td>
+    <td><a href="00-cross-e.html#esth-amended-by"><small>X</small></a></td>
+    <td>Amended by</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Amended by</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>esth-mat-eff-date</td>
+    <td><a href="00-cross-e.html#esth-mat-eff-date"><small>X</small></a></td>
+    <td>Effective material date</td>
+    <td>date</td>
+    <td>99/99/9999</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Effective material price date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>esth-lab-eff-date</td>
+    <td><a href="00-cross-e.html#esth-lab-eff-date"><small>X</small></a></td>
+    <td>Effective labour and overheads date</td>
+    <td>date</td>
+    <td>99/99/9999</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Effective labour and overheads date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>esth-module</td>
+    <td><a href="00-cross-e.html#esth-module"><small>X</small></a></td>
+    <td>Estimate module</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate module</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>esth-status</td>
+    <td><a href="00-cross-e.html#esth-status"><small>X</small></a></td>
+    <td>Status</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate status</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>esth-cost-rate</td>
+    <td><a href="00-cross-e.html#esth-cost-rate"><small>X</small></a></td>
+    <td>Cost rate</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Cost rate used for estimate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>esth-auto-recalc</td>
+    <td><a href="00-cross-e.html#esth-auto-recalc"><small>X</small></a></td>
+    <td>Auto Recalc</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Auto Recalc Flag</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>esth-calc-type</td>
+    <td><a href="00-cross-e.html#esth-calc-type"><small>X</small></a></td>
+    <td>Calc Type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Calculation Type (1 = std 2 = costrate 3 = costrate + material)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>esth-est-act-cent</td>
+    <td><a href="00-cross-e.html#esth-est-act-cent"><small>X</small></a></td>
+    <td>Estimating Activity Centre</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimating Activity Centre</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>esth-prod-act-cent</td>
+    <td><a href="00-cross-e.html#esth-prod-act-cent"><small>X</small></a></td>
+    <td>Production Activity Centre</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Production Activity Centre</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>esth-ord-proc-act-cent</td>
+    <td><a href="00-cross-e.html#esth-ord-proc-act-cent"><small>X</small></a></td>
+    <td>Order Processing Activity Cent</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Order Processing Activity Centre</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>esth-production</td>
+    <td><a href="00-cross-e.html#esth-production"><small>X</small></a></td>
+    <td>Production</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Production Estimate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>esth-estimating</td>
+    <td><a href="00-cross-e.html#esth-estimating"><small>X</small></a></td>
+    <td>Estimate</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimating estimate</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>esth-order-processing</td>
+    <td><a href="00-cross-e.html#esth-order-processing"><small>X</small></a></td>
+    <td>Order Processing</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Order processing estimate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>esth-master</td>
+    <td><a href="00-cross-e.html#esth-master"><small>X</small></a></td>
+    <td>Master estimate</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Master estimate yes/no</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>esth-wait-prod-ord</td>
+    <td><a href="00-cross-e.html#esth-wait-prod-ord"><small>X</small></a></td>
+    <td>Wait creation production order</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Held waiting creation of a production order</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>esth-approve-status</td>
+    <td><a href="00-cross-e.html#esth-approve-status"><small>X</small></a></td>
+    <td>Approved status flag</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Approved st'us: 0=approved,1=wait'g approv,2=not approved,3=W'king on</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>esth-code1</td>
+    <td><a href="00-cross-e.html#esth-code1"><small>X</small></a></td>
+    <td>User labeled est search filter</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: User labelled estimate search filter 1</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>esth-code2</td>
+    <td><a href="00-cross-e.html#esth-code2"><small>X</small></a></td>
+    <td>User labeled est search filter</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: User labelled estimate search filter 2</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>esth-code3</td>
+    <td><a href="00-cross-e.html#esth-code3"><small>X</small></a></td>
+    <td>User labeled est search filter</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: User labelled estimate search filter 3</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>esth-copied-from</td>
+    <td><a href="00-cross-e.html#esth-copied-from"><small>X</small></a></td>
+    <td>Est ref estimate created from</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate reference this estimate was created from</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>esth-master-copied</td>
+    <td><a href="00-cross-e.html#esth-master-copied"><small>X</small></a></td>
+    <td>Master est this created from</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Master estimate this was created from</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>esth-inactive</td>
+    <td><a href="00-cross-e.html#esth-inactive"><small>X</small></a></td>
+    <td>Inactive flag</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Inactive flag: 0 = active, 1 = inactive</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>esth-creating-prod-order</td>
+    <td><a href="00-cross-e.html#esth-creating-prod-order"><small>X</small></a></td>
+    <td>Creating production order</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: System creating production order</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>esth-AppType</td>
+    <td><a href="00-cross-e.html#esth-AppType"><small>X</small></a></td>
+    <td>Approval Type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Approval Type: 0 = None, 1 = Standard, 2 = Regulatory</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>keis-extract</td>
+    <td><a href="00-cross-k.html#keis-extract"><small>X</small></a></td>
+    <td>EIS extracted</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate been extracted into EIS system (yes/no)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>esth-orig-include-perc</td>
+    <td><a href="00-cross-e.html#esth-orig-include-perc"><small>X</small></a></td>
+    <td>Percentage included/excluded</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;9.99</td>
+    <td>100</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Percentage included/excluded</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>esth-orig-include-price</td>
+    <td><a href="00-cross-e.html#esth-orig-include-price"><small>X</small></a></td>
+    <td>Include in cost summary</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Include in cost summary</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>esth-last-coat-number</td>
+    <td><a href="00-cross-e.html#esth-last-coat-number"><small>X</small></a></td>
+    <td>Last coat no. on estprof-coat</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Last coating record number used on estprof-coat.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>esth-single-screen</td>
+    <td><a href="00-cross-e.html#esth-single-screen"><small>X</small></a></td>
+    <td>Create via single screen</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Created via single screen entry (yes/no)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>MinorProductGroup</td>
+    <td><a href="00-cross-m.html#MinorProductGroup"><small>X</small></a></td>
+    <td>Minor product group</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Minor Product Group":T99<br>D: Minor Product Group</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>PrimaryEstimate</td>
+    <td><a href="00-cross-p.html#PrimaryEstimate"><small>X</small></a></td>
+    <td>Primary Estimate</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Primary estimate for single screen production estimate creation.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>PricingMatrix</td>
+    <td><a href="00-cross-p.html#PricingMatrix"><small>X</small></a></td>
+    <td>Pricing Matrix</td>
+    <td>integer</td>
+    <td>Z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Price Matrix":T99<br>D: Is this a pricing matrix
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>SetComponent</td>
+    <td><a href="00-cross-s.html#SetComponent"><small>X</small></a></td>
+    <td>Set Component</td>
+    <td>integer</td>
+    <td>Z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Set Component":T99<br>D: Is this a set component estimate
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>subesttype</td>
+    <td><a href="00-cross-s.html#subesttype"><small>X</small></a></td>
+    <td>Sub Estimate Type</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Sub-estimate type":t99</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>esth-created-by</td>
+    <td><a href="00-cross-e.html#esth-created-by"><small>X</small></a></td>
+    <td>Created by</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Created by</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>esth-mode</td>
+    <td><a href="00-cross-e.html#esth-mode"><small>X</small></a></td>
+    <td>System used to create the estimate</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: The system that was used to create the estimate.
+1 = V9 estimating
+2 = .NET estimating</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>CADXMLPath</td>
+    <td><a href="00-cross-c.html#CADXMLPath"><small>X</small></a></td>
+    <td>XML Path</td>
+    <td>character</td>
+    <td>x(200)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Path to CAD XML file</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>RFQID</td>
+    <td><a href="00-cross-r.html#RFQID"><small>X</small></a></td>
+    <td>RFQ ID</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique identifier for the RFQ</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>RFQLineNum</td>
+    <td><a href="00-cross-r.html#RFQLineNum"><small>X</small></a></td>
+    <td>RFQ line number</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>AutoCalcRePrice</td>
+    <td><a href="00-cross-a.html#AutoCalcRePrice"><small>X</small></a></td>
+    <td>Auto re-price on estimate calculation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Re-apply the current estimate price settings when the estimate is calculated":T99<br>D: Auto re-price this estimate when calculated, will re-apply the current estimate price settings
+0 = No
+1 = Auto re-price when estimate is calculated</td>
+  </tr>
+  <tr class="evenrow">
+    <td>500</td>
+    <td>ImpositionIntegration</td>
+    <td><a href="00-cross-i.html#ImpositionIntegration"><small>X</small></a></td>
+    <td>Imposition Integration</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Integration used to create imposition information":T99<br>D: Integration used to create imposition information:
+0 = Radius
+1 = Via Metrix Integration</td>
+  </tr>
+  <tr class="oddrow">
+    <td>510</td>
+    <td>esth-expiration-date</td>
+    <td><a href="00-cross-e.html#esth-expiration-date"><small>X</small></a></td>
+    <td>Expiration date</td>
+    <td>date</td>
+    <td>99/99/9999</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Date after which this estimate has expired and its use is restricted</td>
+  </tr>
+  <tr class="evenrow">
+    <td>520</td>
+    <td>esth-or-expiration-date</td>
+    <td><a href="00-cross-e.html#esth-or-expiration-date"><small>X</small></a></td>
+    <td>Override expiration date</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: True if the user has manually overridden the expiration date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>APPExceptionDetails</td>
+    <td><a href="00-cross-a.html#APPExceptionDetails"><small>X</small></a></td>
+    <td>Exception Details</td>
+    <td>character</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: APP Exception Details</td>
+  </tr>
+  <tr class="evenrow">
+    <td>540</td>
+    <td>SalesProgramCode</td>
+    <td><a href="00-cross-s.html#SalesProgramCode"><small>X</small></a></td>
+    <td>Program code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sales program code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>550</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Table RecId</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique record identifier - used to link UDE's to estimate header</td>
+  </tr>
+  <tr class="evenrow">
+    <td>560</td>
+    <td>LastUpdatedDateTime</td>
+    <td><a href="00-cross-l.html#LastUpdatedDateTime"><small>X</small></a></td>
+    <td>Last updated date time</td>
+    <td>datetime-tz</td>
+    <td>99/99/9999 HH:MM:SS.SSS+HH:MM</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Last Updated Date Time with Time Zone</td>
+  </tr>
+  <tr class="oddrow">
+    <td>570</td>
+    <td>QuoteStatus</td>
+    <td><a href="00-cross-q.html#QuoteStatus"><small>X</small></a></td>
+    <td>Quote status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Inactive, 1 = Pending 2 =  Active</td>
+  </tr>
+  <tr class="evenrow">
+    <td>580</td>
+    <td>RevisionID</td>
+    <td><a href="00-cross-r.html#RevisionID"><small>X</small></a></td>
+    <td>Revision ID</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: RFQ revision ID</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>esth-index1</td>
+    <td>P U     </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-est-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>ActCentEstIdx</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>esth-est-act-cent (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>esth-creation-date (-)</td>
+    <td>date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-est-code (-)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>ActCentProdIdx</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>esth-prod-act-cent (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>esth-creation-date (-)</td>
+    <td>date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-est-code (-)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>AllCreatedIdx</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>esth-creation-date (-)</td>
+    <td>date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-est-code (-)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>AmendedByIdx</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>esth-amended-by (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>CreatedByIdx</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>esth-created-by (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>CreatedIdx</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>esth-mode (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>esth-creation-date (-)</td>
+    <td>date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-est-code (-)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>esth-index10</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>esth-order-processing (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-est-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>esth-index11</td>
+    <td>  U     </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-est-code (-)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>esth-index12</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>esth-master (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-est-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>esth-index13</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>keis-extract (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-est-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>esth-index14</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>esth-production (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>esth-master-copied (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-est-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>esth-index15</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>esth-mode (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-est-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>esth-index2</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>esth-title (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>esth-index4</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>esth-product (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>esth-index5</td>
+    <td>        </td>
+    <td>esth-est-act-cent (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-est-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>esth-index6</td>
+    <td>        </td>
+    <td>esth-ord-proc-act-cent (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-est-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>esth-index7</td>
+    <td>        </td>
+    <td>esth-prod-act-cent (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-est-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>esth-index8</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>esth-production (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-est-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>esth-index9</td>
+    <td>        </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>esth-estimating (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-est-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>LastUpdatedIdx</td>
+    <td>        </td>
+    <td>LastUpdatedDateTime (+)</td>
+    <td>datetime-tz</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 26-3-2020 12:39</small></i></td></tr>
+</table>
+</body>
+</html>

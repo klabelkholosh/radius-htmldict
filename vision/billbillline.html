@@ -1,0 +1,1818 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_BillLine</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="compbillgrp.html">PV_BillGroup</a></td>
+    <td class="navbar" style="width:20%;">  <a href="pv_billpayschedule.html">PV_BillPaySchedule</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_BillLine</h1>
+<p></p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> billbillline      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>550</td>
+    <td>BatchNum</td>
+    <td><a href="00-cross-b.html#BatchNum"><small>X</small></a></td>
+    <td>Batch number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Batch Number":T99<br>D: Batch Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>BillCode</td>
+    <td><a href="00-cross-b.html#BillCode"><small>X</small></a></td>
+    <td>Bill code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Billing Code":T99<br>D: A code used to identify the billing code/reason. Copied from the billing requirement line during requirement to bill generation. Enables printing of extra and sundry details on the bill without further reference to requirement.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>BillDate</td>
+    <td><a href="00-cross-b.html#BillDate"><small>X</small></a></td>
+    <td>Bill date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Bill Date":T99<br>D: The bill date (of the bill). Duplicated from PV_Bill for the purpose of processing CIS bill lines in chronological order.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>410</td>
+    <td>BillDiscValue</td>
+    <td><a href="00-cross-b.html#BillDiscValue"><small>X</small></a></td>
+    <td>Base Discount value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Discount Value (Base Currency)":T99<br>D: Discount value for this line in base currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>BillLineNum</td>
+    <td><a href="00-cross-b.html#BillLineNum"><small>X</small></a></td>
+    <td>Bill line</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Bill Line Number":T99<br>D: The bill line number within the bill header</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>BillNum</td>
+    <td><a href="00-cross-b.html#BillNum"><small>X</small></a></td>
+    <td>Bill number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Bill Number":T99<br>D: The actual bill or credit number to which this line belongs. </td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>BillPSTValue</td>
+    <td><a href="00-cross-b.html#BillPSTValue"><small>X</small></a></td>
+    <td>Base PST value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Line Tax Value (Base Currency)":T99<br>D: The PST value which applies to this invoice line in base currency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>BillQty</td>
+    <td><a href="00-cross-b.html#BillQty"><small>X</small></a></td>
+    <td>Quantity</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Quantity Billed":T99<br>D: Quantity billed on this bill line</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>BillReqId</td>
+    <td><a href="00-cross-b.html#BillReqId"><small>X</small></a></td>
+    <td>Requirement id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Requirement Identifier":T99<br>D: The ID of the billing requirement record from which this bill line was generated </td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>BillStyle</td>
+    <td><a href="00-cross-b.html#BillStyle"><small>X</small></a></td>
+    <td>Bill style</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+   <i>lip</i> 
+   "Final            ",1,
+   "Draft            ",2
+   <i>tt</i> "Billing Style":T99<br>D: Identifies whether this is a line of a final or draft invoice. 1 = Final, 2 = Draft.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>BillTaxPerc</td>
+    <td><a href="00-cross-b.html#BillTaxPerc"><small>X</small></a></td>
+    <td>Tax</td>
+    <td>decimal-3</td>
+    <td>z9.999%</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Bill Line Tax Percentage":T99<br>D: Percentage tax which applies to this bill line</td>
+  </tr>
+  <tr class="evenrow">
+    <td>370</td>
+    <td>BillTaxValue</td>
+    <td><a href="00-cross-b.html#BillTaxValue"><small>X</small></a></td>
+    <td>Base tax value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Line Tax Value (Base Currency)":T99<br>D: The tax value which applies to this invoice line in base currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>BillText</td>
+    <td><a href="00-cross-b.html#BillText"><small>X</small></a></td>
+    <td>Bill text</td>
+    <td>character</td>
+    <td>X(1000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>e</i> <i>sv</i>
+<i>sz</i> 45 BY 3.57 <i>tt</i> "Bill <i>tx</i>":T99<br>D: Any text pertinent to this billing line which should appear on the printed bill</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>BillTotalValue</td>
+    <td><a href="00-cross-b.html#BillTotalValue"><small>X</small></a></td>
+    <td>Base total value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Line Value Including Tax (Base Currency)":T99<br>D: Value of this invoice line including tax in base currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>360</td>
+    <td>BillValue</td>
+    <td><a href="00-cross-b.html#BillValue"><small>X</small></a></td>
+    <td>Base value</td>
+    <td>decimal-2</td>
+    <td>zz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Line Value Excluding Tax (Base Currency)":T99<br>D: Value of this bill line excluding tax in base currency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>560</td>
+    <td>CommStatus</td>
+    <td><a href="00-cross-c.html#CommStatus"><small>X</small></a></td>
+    <td>Commission status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Supplier commission status":T99<br>D: Identifies whether supplier commission has been processed for this bill line: 0 = Not Processed ; 1 = Processed but zero ; 2 = Processed and non-zero.
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>Credit</td>
+    <td><a href="00-cross-c.html#Credit"><small>X</small></a></td>
+    <td>Credit</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> 
+"Bill        ",FALSE,
+"Credit      ",TRUE
+<i>tt</i> "Bill or Credit Indicator":T99<br>D: Identifies whether or not this line is part of a credit note as opposed to a bill.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>DimA</td>
+    <td><a href="00-cross-d.html#DimA"><small>X</small></a></td>
+    <td>Size</td>
+    <td>decimal-4</td>
+    <td>zzzzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 13 BY 1
+ <i>tt</i> 'Dimension A':T99<br>D: Item dimension A</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>DimB</td>
+    <td><a href="00-cross-d.html#DimB"><small>X</small></a></td>
+    <td>x</td>
+    <td>decimal-4</td>
+    <td>zzzzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 13 BY 1
+<i>tt</i> 'Dimension B':T99<br>D: Item dimension B</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>DimC</td>
+    <td><a href="00-cross-d.html#DimC"><small>X</small></a></td>
+    <td>x</td>
+    <td>decimal-4</td>
+    <td>zzzzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 13 BY 1
+ <i>tt</i> 'Dimension C':T99<br>D: Item dimension C</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>DraftBillNum</td>
+    <td><a href="00-cross-d.html#DraftBillNum"><small>X</small></a></td>
+    <td>Draft bill number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Draft Bill Number":T99<br>D: The draft bill or credit number to which this line belongs. This remains populted even when a draft bill or credit is converted to a final one allowing the final bill to be traced to its draft version.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>400</td>
+    <td>FCBillDiscValue</td>
+    <td><a href="00-cross-f.html#FCBillDiscValue"><small>X</small></a></td>
+    <td>Discount value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Discount Value (Invoice Currency)":T99<br>D: Discount value for this line in invoice currency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>FCBillPSTValue</td>
+    <td><a href="00-cross-f.html#FCBillPSTValue"><small>X</small></a></td>
+    <td>Base PST value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Line Tax Value (Base Currency)":T99<br>D: The GST value which applies to this invoice line in base currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>FCBillTaxValue</td>
+    <td><a href="00-cross-f.html#FCBillTaxValue"><small>X</small></a></td>
+    <td>Tax Value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Line Tax Value (Invoice Currency)":T99<br>D: Tax value of this invoice line in invoice currency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>FCBillTotalValue</td>
+    <td><a href="00-cross-f.html#FCBillTotalValue"><small>X</small></a></td>
+    <td>Total Value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Line Value Including Tax (Invoice Currency)":T99<br>D: Value of this invoice line including tax in invoice currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>FCBillValue</td>
+    <td><a href="00-cross-f.html#FCBillValue"><small>X</small></a></td>
+    <td>Value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Bill Line Value Excluding Tax (Invoice Currency)":T99<br>D: Value of this invoice line excluding tax in invoice currency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>FCUnitPrice</td>
+    <td><a href="00-cross-f.html#FCUnitPrice"><small>X</small></a></td>
+    <td>Price</td>
+    <td>decimal-6</td>
+    <td>zzz,zz9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> 'Price (Invoice Currency)':T99<br>D: Unit price</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>GLCode</td>
+    <td><a href="00-cross-g.html#GLCode"><small>X</small></a></td>
+    <td>GL code</td>
+    <td>character</td>
+    <td>X(35)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "GL Code":T99<br>D: General ledger code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>510</td>
+    <td>GSTAmount</td>
+    <td><a href="00-cross-g.html#GSTAmount"><small>X</small></a></td>
+    <td>GST amount</td>
+    <td>decimal-2</td>
+    <td>zz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Canadian GST tax amount</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>HSTAmount</td>
+    <td><a href="00-cross-h.html#HSTAmount"><small>X</small></a></td>
+    <td>HST amount</td>
+    <td>decimal-2</td>
+    <td>zz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Canadian HST tax amount</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>ItemCode</td>
+    <td><a href="00-cross-i.html#ItemCode"><small>X</small></a></td>
+    <td>Item</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Item":T99<br>D: Item Code of item which is billed by this line</td>
+  </tr>
+  <tr class="oddrow">
+    <td>610</td>
+    <td>LastUpdatedDateTime</td>
+    <td><a href="00-cross-l.html#LastUpdatedDateTime"><small>X</small></a></td>
+    <td>Last updated date time</td>
+    <td>datetime-tz</td>
+    <td>99/99/9999 HH:MM:SS.SSS+HH:MM</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Last Updated Date Time with Time Zone</td>
+  </tr>
+  <tr class="evenrow">
+    <td>430</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>LineType</td>
+    <td><a href="00-cross-l.html#LineType"><small>X</small></a></td>
+    <td>Line type</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i>
+"Select Type              ",0,
+"Shipment                 ",1,
+"CIS                      ",2,
+"Pre-Billing              ",3,
+"Extra                    ",4,
+"Sundry                   ",5,
+"Return                   ",6
+<i>tt</i> "Bill Line Type":T99<br>D: Indicates the type of the billing requirement line that generated this billing line, e.g. Shipment, Pre-Shipment, Extra or Sundry. This field is copied from the billing requirement table to this one during bill/credit generation thus reducing the number of links required in the bill/credit print.
+1 = Shipment
+2 = CIS
+3 = Pre-Billing
+4 = Extra
+5 = Sundry
+6 = Return
+7 = Study
+8 = CIS Guarantor</td>
+  </tr>
+  <tr class="evenrow">
+    <td>540</td>
+    <td>OST_TransactionID</td>
+    <td><a href="00-cross-o.html#OST_TransactionID"><small>X</small></a></td>
+    <td>Transaction #</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Transaction #":T99<br>D: Transaction # </td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>PBType</td>
+    <td><a href="00-cross-p.html#PBType"><small>X</small></a></td>
+    <td>Pre-Billed type</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i>
+"                         ",0,
+"CIS                      ",1,
+"Pre-Billed               ",2
+<i>tt</i> "Pre-Billed Type":T99<br>D: Identifies whether this billing request (which must be of BillReqType 1 - Shipment) is a shipment of CIS inventory (1) or an offseting value in the case of a pre-billed invoice (2) or Neither (0).
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>POrderNum</td>
+    <td><a href="00-cross-p.html#POrderNum"><small>X</small></a></td>
+    <td>Purchase order number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Purchase Order Number":T99<br>D: The purchase order number billed by this billing line</td>
+  </tr>
+  <tr class="evenrow">
+    <td>330</td>
+    <td>PreShipBillLineNum</td>
+    <td><a href="00-cross-p.html#PreShipBillLineNum"><small>X</small></a></td>
+    <td>Pre-ship bill line number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Pre-Ship Bill Number":T99<br>D: If this bill line is free-of-charge, i.e. it is a bill line for a despatch line that has previously been CIS invoiced, then this field holds the bill line number of that CIS invoice. </td>
+  </tr>
+  <tr class="oddrow">
+    <td>320</td>
+    <td>PreShipBillNum</td>
+    <td><a href="00-cross-p.html#PreShipBillNum"><small>X</small></a></td>
+    <td>Pre-ship bill number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Pre-Ship Bill Number":T99<br>D: If this bill line is free-of-charge, i.e. it is a bill line for a despatch line that has previously been CIS invoiced, then this field holds the bill number of that CIS invoice. </td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>PriceUnitCode</td>
+    <td><a href="00-cross-p.html#PriceUnitCode"><small>X</small></a></td>
+    <td>Price unit</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Price Unit Code":T99<br>D: Price unit code
+Maps to PM_Units</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>PriceUnitConv</td>
+    <td><a href="00-cross-p.html#PriceUnitConv"><small>X</small></a></td>
+    <td>Price unit conversion</td>
+    <td>decimal-8</td>
+    <td>-&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.9999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Price Unit Conversion Factor":T99<br>D: Price unit conversion factor</td>
+  </tr>
+  <tr class="evenrow">
+    <td>520</td>
+    <td>PSTAmount</td>
+    <td><a href="00-cross-p.html#PSTAmount"><small>X</small></a></td>
+    <td>PST amount</td>
+    <td>decimal-2</td>
+    <td>zz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Canadian PST tax amount</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>PSTCode</td>
+    <td><a href="00-cross-p.html#PSTCode"><small>X</small></a></td>
+    <td>PST code</td>
+    <td>character</td>
+    <td>X(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "PST Code":T99<br>D: Provincial sales tax code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>PSTRate</td>
+    <td><a href="00-cross-p.html#PSTRate"><small>X</small></a></td>
+    <td>VAT rate</td>
+    <td>decimal-2</td>
+    <td>&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "VAT Rate":T99<br>D: Vat Rate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>QtyUnitCode</td>
+    <td><a href="00-cross-q.html#QtyUnitCode"><small>X</small></a></td>
+    <td>Quantity unit</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Quantity Unit":T99<br>D: The unit of quantity for this bill line.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>570</td>
+    <td>Rate1CommPerc</td>
+    <td><a href="00-cross-r.html#Rate1CommPerc"><small>X</small></a></td>
+    <td>Rate 1</td>
+    <td>decimal-3</td>
+    <td>zz9.99%</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Supplier commission percentage rate 1 for grade A supplier owned inventory":T99<br>D: Supplier commission percentage rate 1 for grade A supplier owned inventory</td>
+  </tr>
+  <tr class="oddrow">
+    <td>580</td>
+    <td>Rate1CommValue</td>
+    <td><a href="00-cross-r.html#Rate1CommValue"><small>X</small></a></td>
+    <td>Rate 1 commission</td>
+    <td>decimal-2</td>
+    <td>zz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Rate 1 supplier commission value (base currency)":T99<br>D: Rate 1 supplier commission value (base currency)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>590</td>
+    <td>Rate2CommPerc</td>
+    <td><a href="00-cross-r.html#Rate2CommPerc"><small>X</small></a></td>
+    <td>Rate 2</td>
+    <td>decimal-3</td>
+    <td>zz9.99%</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Supplier commission percentage rate 2 for grade B supplier owned inventory":T99<br>D: Supplier commission percentage rate 2 for grade B supplier owned inventory</td>
+  </tr>
+  <tr class="oddrow">
+    <td>600</td>
+    <td>Rate2CommValue</td>
+    <td><a href="00-cross-r.html#Rate2CommValue"><small>X</small></a></td>
+    <td>Rate 2 commission</td>
+    <td>decimal-2</td>
+    <td>zz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Rate 2 supplier commission value (base currency)":T99<br>D: Rate 2 supplier commission value (base currency)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>ShipDate</td>
+    <td><a href="00-cross-s.html#ShipDate"><small>X</small></a></td>
+    <td>Ship date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Actual ship date for goods on this bill line":T99<br>D: If this bill line is related to a shipment then this field contains the actual ship date for that shipment.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>ShipReqLineNum</td>
+    <td><a href="00-cross-s.html#ShipReqLineNum"><small>X</small></a></td>
+    <td>Shipping request line</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shipping Request Line":T99<br>D: The shipping request line number billed by this billing line</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>ShipReqNum</td>
+    <td><a href="00-cross-s.html#ShipReqNum"><small>X</small></a></td>
+    <td>Shipping request number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shipping Request Number":T99<br>D: The shipping request number billed by this billing line.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>500</td>
+    <td>ShipReqPlantCode</td>
+    <td><a href="00-cross-s.html#ShipReqPlantCode"><small>X</small></a></td>
+    <td>Ship req plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: The plant code of the shipping request which is to be billed on this billing requirement line</td>
+  </tr>
+  <tr class="evenrow">
+    <td>490</td>
+    <td>SOPlantCode</td>
+    <td><a href="00-cross-s.html#SOPlantCode"><small>X</small></a></td>
+    <td>Sales order plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Sales Order Plant Code":T99<br>D: The plant of the sales order which is to to billed by this billing requirement line</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>SOrderLineNum</td>
+    <td><a href="00-cross-s.html#SOrderLineNum"><small>X</small></a></td>
+    <td>Sales order line</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Sales Order Line":T99<br>D: The sales order number line billed by this billing line</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>SOrderNum</td>
+    <td><a href="00-cross-s.html#SOrderNum"><small>X</small></a></td>
+    <td>Sales order number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Sales Order Number":T99<br>D: The sales order number billed by this billing line</td>
+  </tr>
+  <tr class="oddrow">
+    <td>420</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>TaxCode</td>
+    <td><a href="00-cross-t.html#TaxCode"><small>X</small></a></td>
+    <td>Tax code</td>
+    <td>character</td>
+    <td>X(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tax Code applicable to this invoice line":T99<br>D: Tax Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>UnitPrice</td>
+    <td><a href="00-cross-u.html#UnitPrice"><small>X</small></a></td>
+    <td>Base price</td>
+    <td>decimal-6</td>
+    <td>zzz,zz9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> 'Price (Base Currency)':T99<br>D: Unit price in base currency</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>Credit</td>
+    <td><a href="00-cross-c.html#Credit"><small>X</small></a></td>
+    <td>Credit</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> 
+"Bill        ",FALSE,
+"Credit      ",TRUE
+<i>tt</i> "Bill or Credit Indicator":T99<br>D: Identifies whether or not this line is part of a credit note as opposed to a bill.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>BillStyle</td>
+    <td><a href="00-cross-b.html#BillStyle"><small>X</small></a></td>
+    <td>Bill style</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+   <i>lip</i> 
+   "Final            ",1,
+   "Draft            ",2
+   <i>tt</i> "Billing Style":T99<br>D: Identifies whether this is a line of a final or draft invoice. 1 = Final, 2 = Draft.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>BillNum</td>
+    <td><a href="00-cross-b.html#BillNum"><small>X</small></a></td>
+    <td>Bill number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Bill Number":T99<br>D: The actual bill or credit number to which this line belongs. </td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>DraftBillNum</td>
+    <td><a href="00-cross-d.html#DraftBillNum"><small>X</small></a></td>
+    <td>Draft bill number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Draft Bill Number":T99<br>D: The draft bill or credit number to which this line belongs. This remains populted even when a draft bill or credit is converted to a final one allowing the final bill to be traced to its draft version.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>BillLineNum</td>
+    <td><a href="00-cross-b.html#BillLineNum"><small>X</small></a></td>
+    <td>Bill line</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Bill Line Number":T99<br>D: The bill line number within the bill header</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>LineType</td>
+    <td><a href="00-cross-l.html#LineType"><small>X</small></a></td>
+    <td>Line type</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i>
+"Select Type              ",0,
+"Shipment                 ",1,
+"CIS                      ",2,
+"Pre-Billing              ",3,
+"Extra                    ",4,
+"Sundry                   ",5,
+"Return                   ",6
+<i>tt</i> "Bill Line Type":T99<br>D: Indicates the type of the billing requirement line that generated this billing line, e.g. Shipment, Pre-Shipment, Extra or Sundry. This field is copied from the billing requirement table to this one during bill/credit generation thus reducing the number of links required in the bill/credit print.
+1 = Shipment
+2 = CIS
+3 = Pre-Billing
+4 = Extra
+5 = Sundry
+6 = Return
+7 = Study
+8 = CIS Guarantor</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>BillQty</td>
+    <td><a href="00-cross-b.html#BillQty"><small>X</small></a></td>
+    <td>Quantity</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Quantity Billed":T99<br>D: Quantity billed on this bill line</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>QtyUnitCode</td>
+    <td><a href="00-cross-q.html#QtyUnitCode"><small>X</small></a></td>
+    <td>Quantity unit</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Quantity Unit":T99<br>D: The unit of quantity for this bill line.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>ItemCode</td>
+    <td><a href="00-cross-i.html#ItemCode"><small>X</small></a></td>
+    <td>Item</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Item":T99<br>D: Item Code of item which is billed by this line</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>DimA</td>
+    <td><a href="00-cross-d.html#DimA"><small>X</small></a></td>
+    <td>Size</td>
+    <td>decimal-4</td>
+    <td>zzzzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 13 BY 1
+ <i>tt</i> 'Dimension A':T99<br>D: Item dimension A</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>DimB</td>
+    <td><a href="00-cross-d.html#DimB"><small>X</small></a></td>
+    <td>x</td>
+    <td>decimal-4</td>
+    <td>zzzzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 13 BY 1
+<i>tt</i> 'Dimension B':T99<br>D: Item dimension B</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>DimC</td>
+    <td><a href="00-cross-d.html#DimC"><small>X</small></a></td>
+    <td>x</td>
+    <td>decimal-4</td>
+    <td>zzzzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 13 BY 1
+ <i>tt</i> 'Dimension C':T99<br>D: Item dimension C</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>FCUnitPrice</td>
+    <td><a href="00-cross-f.html#FCUnitPrice"><small>X</small></a></td>
+    <td>Price</td>
+    <td>decimal-6</td>
+    <td>zzz,zz9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> 'Price (Invoice Currency)':T99<br>D: Unit price</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>PriceUnitCode</td>
+    <td><a href="00-cross-p.html#PriceUnitCode"><small>X</small></a></td>
+    <td>Price unit</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Price Unit Code":T99<br>D: Price unit code
+Maps to PM_Units</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>PriceUnitConv</td>
+    <td><a href="00-cross-p.html#PriceUnitConv"><small>X</small></a></td>
+    <td>Price unit conversion</td>
+    <td>decimal-8</td>
+    <td>-&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.9999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Price Unit Conversion Factor":T99<br>D: Price unit conversion factor</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>FCBillValue</td>
+    <td><a href="00-cross-f.html#FCBillValue"><small>X</small></a></td>
+    <td>Value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Bill Line Value Excluding Tax (Invoice Currency)":T99<br>D: Value of this invoice line excluding tax in invoice currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>BillTaxPerc</td>
+    <td><a href="00-cross-b.html#BillTaxPerc"><small>X</small></a></td>
+    <td>Tax</td>
+    <td>decimal-3</td>
+    <td>z9.999%</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Bill Line Tax Percentage":T99<br>D: Percentage tax which applies to this bill line</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>FCBillTaxValue</td>
+    <td><a href="00-cross-f.html#FCBillTaxValue"><small>X</small></a></td>
+    <td>Tax Value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Line Tax Value (Invoice Currency)":T99<br>D: Tax value of this invoice line in invoice currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>FCBillTotalValue</td>
+    <td><a href="00-cross-f.html#FCBillTotalValue"><small>X</small></a></td>
+    <td>Total Value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Line Value Including Tax (Invoice Currency)":T99<br>D: Value of this invoice line including tax in invoice currency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>BillReqId</td>
+    <td><a href="00-cross-b.html#BillReqId"><small>X</small></a></td>
+    <td>Requirement id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Requirement Identifier":T99<br>D: The ID of the billing requirement record from which this bill line was generated </td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>BillText</td>
+    <td><a href="00-cross-b.html#BillText"><small>X</small></a></td>
+    <td>Bill text</td>
+    <td>character</td>
+    <td>X(1000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>e</i> <i>sv</i>
+<i>sz</i> 45 BY 3.57 <i>tt</i> "Bill <i>tx</i>":T99<br>D: Any text pertinent to this billing line which should appear on the printed bill</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>SOrderNum</td>
+    <td><a href="00-cross-s.html#SOrderNum"><small>X</small></a></td>
+    <td>Sales order number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Sales Order Number":T99<br>D: The sales order number billed by this billing line</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>SOrderLineNum</td>
+    <td><a href="00-cross-s.html#SOrderLineNum"><small>X</small></a></td>
+    <td>Sales order line</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Sales Order Line":T99<br>D: The sales order number line billed by this billing line</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>ShipReqNum</td>
+    <td><a href="00-cross-s.html#ShipReqNum"><small>X</small></a></td>
+    <td>Shipping request number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shipping Request Number":T99<br>D: The shipping request number billed by this billing line.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>ShipReqLineNum</td>
+    <td><a href="00-cross-s.html#ShipReqLineNum"><small>X</small></a></td>
+    <td>Shipping request line</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shipping Request Line":T99<br>D: The shipping request line number billed by this billing line</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>POrderNum</td>
+    <td><a href="00-cross-p.html#POrderNum"><small>X</small></a></td>
+    <td>Purchase order number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Purchase Order Number":T99<br>D: The purchase order number billed by this billing line</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>BillCode</td>
+    <td><a href="00-cross-b.html#BillCode"><small>X</small></a></td>
+    <td>Bill code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Billing Code":T99<br>D: A code used to identify the billing code/reason. Copied from the billing requirement line during requirement to bill generation. Enables printing of extra and sundry details on the bill without further reference to requirement.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>BillDate</td>
+    <td><a href="00-cross-b.html#BillDate"><small>X</small></a></td>
+    <td>Bill date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Bill Date":T99<br>D: The bill date (of the bill). Duplicated from PV_Bill for the purpose of processing CIS bill lines in chronological order.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>PBType</td>
+    <td><a href="00-cross-p.html#PBType"><small>X</small></a></td>
+    <td>Pre-Billed type</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i>
+"                         ",0,
+"CIS                      ",1,
+"Pre-Billed               ",2
+<i>tt</i> "Pre-Billed Type":T99<br>D: Identifies whether this billing request (which must be of BillReqType 1 - Shipment) is a shipment of CIS inventory (1) or an offseting value in the case of a pre-billed invoice (2) or Neither (0).
+</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>PreShipBillNum</td>
+    <td><a href="00-cross-p.html#PreShipBillNum"><small>X</small></a></td>
+    <td>Pre-ship bill number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Pre-Ship Bill Number":T99<br>D: If this bill line is free-of-charge, i.e. it is a bill line for a despatch line that has previously been CIS invoiced, then this field holds the bill number of that CIS invoice. </td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>PreShipBillLineNum</td>
+    <td><a href="00-cross-p.html#PreShipBillLineNum"><small>X</small></a></td>
+    <td>Pre-ship bill line number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Pre-Ship Bill Number":T99<br>D: If this bill line is free-of-charge, i.e. it is a bill line for a despatch line that has previously been CIS invoiced, then this field holds the bill line number of that CIS invoice. </td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>TaxCode</td>
+    <td><a href="00-cross-t.html#TaxCode"><small>X</small></a></td>
+    <td>Tax code</td>
+    <td>character</td>
+    <td>X(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tax Code applicable to this invoice line":T99<br>D: Tax Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>UnitPrice</td>
+    <td><a href="00-cross-u.html#UnitPrice"><small>X</small></a></td>
+    <td>Base price</td>
+    <td>decimal-6</td>
+    <td>zzz,zz9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> 'Price (Base Currency)':T99<br>D: Unit price in base currency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>BillValue</td>
+    <td><a href="00-cross-b.html#BillValue"><small>X</small></a></td>
+    <td>Base value</td>
+    <td>decimal-2</td>
+    <td>zz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Line Value Excluding Tax (Base Currency)":T99<br>D: Value of this bill line excluding tax in base currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>BillTaxValue</td>
+    <td><a href="00-cross-b.html#BillTaxValue"><small>X</small></a></td>
+    <td>Base tax value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Line Tax Value (Base Currency)":T99<br>D: The tax value which applies to this invoice line in base currency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>BillTotalValue</td>
+    <td><a href="00-cross-b.html#BillTotalValue"><small>X</small></a></td>
+    <td>Base total value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Line Value Including Tax (Base Currency)":T99<br>D: Value of this invoice line including tax in base currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>GLCode</td>
+    <td><a href="00-cross-g.html#GLCode"><small>X</small></a></td>
+    <td>GL code</td>
+    <td>character</td>
+    <td>X(35)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "GL Code":T99<br>D: General ledger code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>FCBillDiscValue</td>
+    <td><a href="00-cross-f.html#FCBillDiscValue"><small>X</small></a></td>
+    <td>Discount value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Discount Value (Invoice Currency)":T99<br>D: Discount value for this line in invoice currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>BillDiscValue</td>
+    <td><a href="00-cross-b.html#BillDiscValue"><small>X</small></a></td>
+    <td>Base Discount value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Discount Value (Base Currency)":T99<br>D: Discount value for this line in base currency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>ShipDate</td>
+    <td><a href="00-cross-s.html#ShipDate"><small>X</small></a></td>
+    <td>Ship date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Actual ship date for goods on this bill line":T99<br>D: If this bill line is related to a shipment then this field contains the actual ship date for that shipment.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>PSTCode</td>
+    <td><a href="00-cross-p.html#PSTCode"><small>X</small></a></td>
+    <td>PST code</td>
+    <td>character</td>
+    <td>X(4)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "PST Code":T99<br>D: Provincial sales tax code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>PSTRate</td>
+    <td><a href="00-cross-p.html#PSTRate"><small>X</small></a></td>
+    <td>VAT rate</td>
+    <td>decimal-2</td>
+    <td>&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "VAT Rate":T99<br>D: Vat Rate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>BillPSTValue</td>
+    <td><a href="00-cross-b.html#BillPSTValue"><small>X</small></a></td>
+    <td>Base PST value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Line Tax Value (Base Currency)":T99<br>D: The PST value which applies to this invoice line in base currency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>FCBillPSTValue</td>
+    <td><a href="00-cross-f.html#FCBillPSTValue"><small>X</small></a></td>
+    <td>Base PST value</td>
+    <td>decimal-2</td>
+    <td>zzz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Line Tax Value (Base Currency)":T99<br>D: The GST value which applies to this invoice line in base currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>SOPlantCode</td>
+    <td><a href="00-cross-s.html#SOPlantCode"><small>X</small></a></td>
+    <td>Sales order plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Sales Order Plant Code":T99<br>D: The plant of the sales order which is to to billed by this billing requirement line</td>
+  </tr>
+  <tr class="evenrow">
+    <td>500</td>
+    <td>ShipReqPlantCode</td>
+    <td><a href="00-cross-s.html#ShipReqPlantCode"><small>X</small></a></td>
+    <td>Ship req plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: The plant code of the shipping request which is to be billed on this billing requirement line</td>
+  </tr>
+  <tr class="oddrow">
+    <td>510</td>
+    <td>GSTAmount</td>
+    <td><a href="00-cross-g.html#GSTAmount"><small>X</small></a></td>
+    <td>GST amount</td>
+    <td>decimal-2</td>
+    <td>zz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Canadian GST tax amount</td>
+  </tr>
+  <tr class="evenrow">
+    <td>520</td>
+    <td>PSTAmount</td>
+    <td><a href="00-cross-p.html#PSTAmount"><small>X</small></a></td>
+    <td>PST amount</td>
+    <td>decimal-2</td>
+    <td>zz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Canadian PST tax amount</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>HSTAmount</td>
+    <td><a href="00-cross-h.html#HSTAmount"><small>X</small></a></td>
+    <td>HST amount</td>
+    <td>decimal-2</td>
+    <td>zz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Canadian HST tax amount</td>
+  </tr>
+  <tr class="evenrow">
+    <td>540</td>
+    <td>OST_TransactionID</td>
+    <td><a href="00-cross-o.html#OST_TransactionID"><small>X</small></a></td>
+    <td>Transaction #</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Transaction #":T99<br>D: Transaction # </td>
+  </tr>
+  <tr class="oddrow">
+    <td>550</td>
+    <td>BatchNum</td>
+    <td><a href="00-cross-b.html#BatchNum"><small>X</small></a></td>
+    <td>Batch number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Batch Number":T99<br>D: Batch Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>560</td>
+    <td>CommStatus</td>
+    <td><a href="00-cross-c.html#CommStatus"><small>X</small></a></td>
+    <td>Commission status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Supplier commission status":T99<br>D: Identifies whether supplier commission has been processed for this bill line: 0 = Not Processed ; 1 = Processed but zero ; 2 = Processed and non-zero.
+</td>
+  </tr>
+  <tr class="oddrow">
+    <td>570</td>
+    <td>Rate1CommPerc</td>
+    <td><a href="00-cross-r.html#Rate1CommPerc"><small>X</small></a></td>
+    <td>Rate 1</td>
+    <td>decimal-3</td>
+    <td>zz9.99%</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Supplier commission percentage rate 1 for grade A supplier owned inventory":T99<br>D: Supplier commission percentage rate 1 for grade A supplier owned inventory</td>
+  </tr>
+  <tr class="evenrow">
+    <td>580</td>
+    <td>Rate1CommValue</td>
+    <td><a href="00-cross-r.html#Rate1CommValue"><small>X</small></a></td>
+    <td>Rate 1 commission</td>
+    <td>decimal-2</td>
+    <td>zz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Rate 1 supplier commission value (base currency)":T99<br>D: Rate 1 supplier commission value (base currency)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>590</td>
+    <td>Rate2CommPerc</td>
+    <td><a href="00-cross-r.html#Rate2CommPerc"><small>X</small></a></td>
+    <td>Rate 2</td>
+    <td>decimal-3</td>
+    <td>zz9.99%</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Supplier commission percentage rate 2 for grade B supplier owned inventory":T99<br>D: Supplier commission percentage rate 2 for grade B supplier owned inventory</td>
+  </tr>
+  <tr class="evenrow">
+    <td>600</td>
+    <td>Rate2CommValue</td>
+    <td><a href="00-cross-r.html#Rate2CommValue"><small>X</small></a></td>
+    <td>Rate 2 commission</td>
+    <td>decimal-2</td>
+    <td>zz,zzz,zz9.99-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Rate 2 supplier commission value (base currency)":T99<br>D: Rate 2 supplier commission value (base currency)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>610</td>
+    <td>LastUpdatedDateTime</td>
+    <td><a href="00-cross-l.html#LastUpdatedDateTime"><small>X</small></a></td>
+    <td>Last updated date time</td>
+    <td>datetime-tz</td>
+    <td>99/99/9999 HH:MM:SS.SSS+HH:MM</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Last Updated Date Time with Time Zone</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>Indx1</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Credit (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>BillStyle (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>BillNum (-)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>DraftBillNum (-)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>BillLineNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>BillReqIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>BillReqId (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>BillStyle (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>CommStatusDate</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Credit (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>BillStyle (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>CommStatus (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>BillDate (+)</td>
+    <td>date</td>
+  </tr>
+  <tr class="evenrow">
+    <td>CompBatchBillIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>BatchNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>BillNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>CompBillNumIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>BillNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>DateTimeIdx</td>
+    <td>        </td>
+    <td>LastUpdatedDateTime (+)</td>
+    <td>datetime-tz</td>
+  </tr>
+  <tr class="oddrow">
+    <td>ShipReq</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Credit (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>BillStyle (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ShipReqNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ShipReqLineNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>SOIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Credit (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>BillStyle (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>SOrderNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>SOrderLineNum (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 23-5-2019 16:37</small></i></td></tr>
+</table>
+</body>
+</html>

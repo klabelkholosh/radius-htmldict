@@ -1,0 +1,796 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.VE_Materials</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="vestitems.html">VE_Items</a></td>
+    <td class="navbar" style="width:20%;">  <a href="vestparts.html">VE_Parts</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.VE_Materials</h1>
+<p></p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> vestmaterial      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>BW</td>
+    <td><a href="00-cross-b.html#BW"><small>X</small></a></td>
+    <td>BW</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Material basis weight":T99<br>D: Basis weight</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>BWCode</td>
+    <td><a href="00-cross-b.html#BWCode"><small>X</small></a></td>
+    <td>BW code</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Basis weight code":T99<br>D: Basis weight code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>Caliper</td>
+    <td><a href="00-cross-c.html#Caliper"><small>X</small></a></td>
+    <td>Caliper</td>
+    <td>decimal-4</td>
+    <td>&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Material caliper":T99<br>D: Material caliper
+Metric = micron
+Imperial = Thou</td>
+  </tr>
+  <tr class="evenrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Company number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>CorrugationType</td>
+    <td><a href="00-cross-c.html#CorrugationType"><small>X</small></a></td>
+    <td>Corrugation type</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Corrugation type code":T99<br>D: Corrugation type code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>DimA</td>
+    <td><a href="00-cross-d.html#DimA"><small>X</small></a></td>
+    <td>Size</td>
+    <td>decimal-4</td>
+    <td>&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "First <i>sz</i> dimension":T99<br>D: First Size Dimension</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>DimB</td>
+    <td><a href="00-cross-d.html#DimB"><small>X</small></a></td>
+    <td>x</td>
+    <td>decimal-4</td>
+    <td>&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Second <i>sz</i> dimension":T99<br>D: Second Size Dimension</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>Direction</td>
+    <td><a href="00-cross-d.html#Direction"><small>X</small></a></td>
+    <td>Direction</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Application direction":T99<br>D: Application direction
+0 = Not applicable
+1 = Across web
+2 = Web repeat
+3 = From long side of sheet
+4 = From short side of sheet</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>DryWeight</td>
+    <td><a href="00-cross-d.html#DryWeight"><small>X</small></a></td>
+    <td>Dry weight</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Residual weight of ink and coating after evaporation of solvents":T99<br>D: Residual weight of ink and coating after evaporation of solvents</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>EstCode</td>
+    <td><a href="00-cross-e.html#EstCode"><small>X</small></a></td>
+    <td>Estimate code</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimate code":T99<br>D: Estimate code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>GenericCode</td>
+    <td><a href="00-cross-g.html#GenericCode"><small>X</small></a></td>
+    <td>Generic Ink/Coating</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Generic Ink/Coating":T99<br>D: Generic Ink/Coating</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>GSM</td>
+    <td><a href="00-cross-g.html#GSM"><small>X</small></a></td>
+    <td>Weight</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Material weight":T99<br>D: Weight
+Metric = gm per sq. metre
+Imperial = lbs per 1000 sq. ft.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>ItemCode</td>
+    <td><a href="00-cross-i.html#ItemCode"><small>X</small></a></td>
+    <td>Item code</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Item code":T99<br>D: Item code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "User who last amended this record":T99<br>D: User who last amended this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>Level1</td>
+    <td><a href="00-cross-l.html#Level1"><small>X</small></a></td>
+    <td>Level 1</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Extrusion mix level 1":T99<br>D: Extrusion mix level 1</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>Level2</td>
+    <td><a href="00-cross-l.html#Level2"><small>X</small></a></td>
+    <td>Level 2</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Extrusion mix level 2":T99<br>D: Extrusion mix level 2</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>Level3</td>
+    <td><a href="00-cross-l.html#Level3"><small>X</small></a></td>
+    <td>Level 3</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Extrusion mix level 3":T99<br>D: Extrusion mix level 3</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>Level4</td>
+    <td><a href="00-cross-l.html#Level4"><small>X</small></a></td>
+    <td>Level 4</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Extrusion mix level 4":T99<br>D: Extrusion mix level 4</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>MatId</td>
+    <td><a href="00-cross-m.html#MatId"><small>X</small></a></td>
+    <td>Material Id</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Material identifier":T99<br>D: Unique identifier for this material </td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>MatType</td>
+    <td><a href="00-cross-m.html#MatType"><small>X</small></a></td>
+    <td>Type</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>10</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Material type":T99<br>D: Material type
+10 = Substrate
+11 = Carbon before part
+20 = Generic ink and coating
+21 = Ink and coating
+30 = Stamping foil
+40 = Window patch
+41 = Carton lining
+50 = Pouch/Bag attachments</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>ProductID</td>
+    <td><a href="00-cross-p.html#ProductID"><small>X</small></a></td>
+    <td>Product ID</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Product ID":T99<br>D: Product ID</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>Sequence</td>
+    <td><a href="00-cross-s.html#Sequence"><small>X</small></a></td>
+    <td>Sequence</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Application sequence":T99<br>D: Application sequence
+Substrate = Top down</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>Side</td>
+    <td><a href="00-cross-s.html#Side"><small>X</small></a></td>
+    <td>Side</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Application side":T99<br>D: Application side of substrate
+0 = Not applicable
+1 = Face side
+2 = Reverse side
+3 = Both sides</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>StructCode</td>
+    <td><a href="00-cross-s.html#StructCode"><small>X</small></a></td>
+    <td>Structure code</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Material created from part structure code":T99<br>D: Material record created from part structure code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Unique ID</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique identifier for this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>WetWeight</td>
+    <td><a href="00-cross-w.html#WetWeight"><small>X</small></a></td>
+    <td>Wet weight</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Ink and coating application weight":T99<br>D: Ink and coating application weight
+metric = gm per sq. metre
+Imperial = lbs per 1000 sq. ft.</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Company number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>EstCode</td>
+    <td><a href="00-cross-e.html#EstCode"><small>X</small></a></td>
+    <td>Estimate code</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimate code":T99<br>D: Estimate code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "User who last amended this record":T99<br>D: User who last amended this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Unique ID</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique identifier for this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>MatId</td>
+    <td><a href="00-cross-m.html#MatId"><small>X</small></a></td>
+    <td>Material Id</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Material identifier":T99<br>D: Unique identifier for this material </td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>MatType</td>
+    <td><a href="00-cross-m.html#MatType"><small>X</small></a></td>
+    <td>Type</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>10</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Material type":T99<br>D: Material type
+10 = Substrate
+11 = Carbon before part
+20 = Generic ink and coating
+21 = Ink and coating
+30 = Stamping foil
+40 = Window patch
+41 = Carton lining
+50 = Pouch/Bag attachments</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>Level1</td>
+    <td><a href="00-cross-l.html#Level1"><small>X</small></a></td>
+    <td>Level 1</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Extrusion mix level 1":T99<br>D: Extrusion mix level 1</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>Level2</td>
+    <td><a href="00-cross-l.html#Level2"><small>X</small></a></td>
+    <td>Level 2</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Extrusion mix level 2":T99<br>D: Extrusion mix level 2</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>Level3</td>
+    <td><a href="00-cross-l.html#Level3"><small>X</small></a></td>
+    <td>Level 3</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Extrusion mix level 3":T99<br>D: Extrusion mix level 3</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>Level4</td>
+    <td><a href="00-cross-l.html#Level4"><small>X</small></a></td>
+    <td>Level 4</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Extrusion mix level 4":T99<br>D: Extrusion mix level 4</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>StructCode</td>
+    <td><a href="00-cross-s.html#StructCode"><small>X</small></a></td>
+    <td>Structure code</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Material created from part structure code":T99<br>D: Material record created from part structure code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>GenericCode</td>
+    <td><a href="00-cross-g.html#GenericCode"><small>X</small></a></td>
+    <td>Generic Ink/Coating</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Generic Ink/Coating":T99<br>D: Generic Ink/Coating</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>ItemCode</td>
+    <td><a href="00-cross-i.html#ItemCode"><small>X</small></a></td>
+    <td>Item code</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Item code":T99<br>D: Item code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>Caliper</td>
+    <td><a href="00-cross-c.html#Caliper"><small>X</small></a></td>
+    <td>Caliper</td>
+    <td>decimal-4</td>
+    <td>&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Material caliper":T99<br>D: Material caliper
+Metric = micron
+Imperial = Thou</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>GSM</td>
+    <td><a href="00-cross-g.html#GSM"><small>X</small></a></td>
+    <td>Weight</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Material weight":T99<br>D: Weight
+Metric = gm per sq. metre
+Imperial = lbs per 1000 sq. ft.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>BW</td>
+    <td><a href="00-cross-b.html#BW"><small>X</small></a></td>
+    <td>BW</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Material basis weight":T99<br>D: Basis weight</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>BWCode</td>
+    <td><a href="00-cross-b.html#BWCode"><small>X</small></a></td>
+    <td>BW code</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Basis weight code":T99<br>D: Basis weight code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>Sequence</td>
+    <td><a href="00-cross-s.html#Sequence"><small>X</small></a></td>
+    <td>Sequence</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Application sequence":T99<br>D: Application sequence
+Substrate = Top down</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>Side</td>
+    <td><a href="00-cross-s.html#Side"><small>X</small></a></td>
+    <td>Side</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Application side":T99<br>D: Application side of substrate
+0 = Not applicable
+1 = Face side
+2 = Reverse side
+3 = Both sides</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>WetWeight</td>
+    <td><a href="00-cross-w.html#WetWeight"><small>X</small></a></td>
+    <td>Wet weight</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Ink and coating application weight":T99<br>D: Ink and coating application weight
+metric = gm per sq. metre
+Imperial = lbs per 1000 sq. ft.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>DryWeight</td>
+    <td><a href="00-cross-d.html#DryWeight"><small>X</small></a></td>
+    <td>Dry weight</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Residual weight of ink and coating after evaporation of solvents":T99<br>D: Residual weight of ink and coating after evaporation of solvents</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>DimA</td>
+    <td><a href="00-cross-d.html#DimA"><small>X</small></a></td>
+    <td>Size</td>
+    <td>decimal-4</td>
+    <td>&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "First <i>sz</i> dimension":T99<br>D: First Size Dimension</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>DimB</td>
+    <td><a href="00-cross-d.html#DimB"><small>X</small></a></td>
+    <td>x</td>
+    <td>decimal-4</td>
+    <td>&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Second <i>sz</i> dimension":T99<br>D: Second Size Dimension</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>Direction</td>
+    <td><a href="00-cross-d.html#Direction"><small>X</small></a></td>
+    <td>Direction</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Application direction":T99<br>D: Application direction
+0 = Not applicable
+1 = Across web
+2 = Web repeat
+3 = From long side of sheet
+4 = From short side of sheet</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>ProductID</td>
+    <td><a href="00-cross-p.html#ProductID"><small>X</small></a></td>
+    <td>Product ID</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Product ID":T99<br>D: Product ID</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>CorrugationType</td>
+    <td><a href="00-cross-c.html#CorrugationType"><small>X</small></a></td>
+    <td>Corrugation type</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Corrugation type code":T99<br>D: Corrugation type code</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>ProductMatIdx</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>EstCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ProductID (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>MatId (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>MatIDIdx</td>
+    <td>  U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>EstCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>MatId (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 11-4-2016 13:05</small></i></td></tr>
+</table>
+</body>
+</html>

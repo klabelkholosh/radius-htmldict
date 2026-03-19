@@ -1,0 +1,1638 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_InvBreakDown</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="inv_invadj.html">PV_InvAdjustment</a></td>
+    <td class="navbar" style="width:20%;">  <a href="inv_invcntdt.html">PV_InvCountDetail</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_InvBreakDown</h1>
+<p>Inventory breakdown details</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> inv_invbrk      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>320</td>
+    <td>ActualLength</td>
+    <td><a href="00-cross-a.html#ActualLength"><small>X</small></a></td>
+    <td>Actual length</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Breakdown Line Length (Metres or Feet)":T99<br>D: Breakdown line length (Metres or Feet)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>390</td>
+    <td>CaseNum</td>
+    <td><a href="00-cross-c.html#CaseNum"><small>X</small></a></td>
+    <td>Case Number</td>
+    <td>integer</td>
+    <td>zzzzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Case number":T99<br>D: Case Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>Comments</td>
+    <td><a href="00-cross-c.html#Comments"><small>X</small></a></td>
+    <td>Comments</td>
+    <td>character</td>
+    <td>X(250)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>e</i> <i>sv</i>
+<i>sz</i> 45 BY 3.57 <i>tt</i> "Comments":T99<br>D: Comments</td>
+  </tr>
+  <tr class="evenrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>480</td>
+    <td>CreatedBy</td>
+    <td><a href="00-cross-c.html#CreatedBy"><small>X</small></a></td>
+    <td>Created by</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Created By":T99<br>D: Created By</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>CreatedFromTrace</td>
+    <td><a href="00-cross-c.html#CreatedFromTrace"><small>X</small></a></td>
+    <td>Created by</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Created via standard processes
+1 = Created from re-work trace header via Palletise Outers</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>GluingLine</td>
+    <td><a href="00-cross-g.html#GluingLine"><small>X</small></a></td>
+    <td>Gluing line</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Gluing Line Id":T99<br>D: Required on outer label (as a barcode) for use by the automated packing conveyor system to route the outer into a specific gluing line.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>350</td>
+    <td>HHScanCheckDigit</td>
+    <td><a href="00-cross-h.html#HHScanCheckDigit"><small>X</small></a></td>
+    <td>Handheld scan check digit</td>
+    <td>character</td>
+    <td>x(2)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Handheld scan check digit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>InventoryRef</td>
+    <td><a href="00-cross-i.html#InventoryRef"><small>X</small></a></td>
+    <td>Inventory reference</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Inventory Reference":T99<br>D: Inventory reference</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>ItemCode</td>
+    <td><a href="00-cross-i.html#ItemCode"><small>X</small></a></td>
+    <td>Item</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Item":T99<br>D: Item Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>JobCode</td>
+    <td><a href="00-cross-j.html#JobCode"><small>X</small></a></td>
+    <td>Job code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Job Code":T99<br>D: Job code
+(only used for un-palletised outers)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>JobLineNum</td>
+    <td><a href="00-cross-j.html#JobLineNum"><small>X</small></a></td>
+    <td>Job Line</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job Line Number":T99<br>D: The line number of this job line within the job.
+(only used for un-palletised outers)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>370</td>
+    <td>LineID</td>
+    <td><a href="00-cross-l.html#LineID"><small>X</small></a></td>
+    <td>Line ID</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Line ID":T32<br>D: LineID</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>LineNum</td>
+    <td><a href="00-cross-l.html#LineNum"><small>X</small></a></td>
+    <td>Line</td>
+    <td>integer</td>
+    <td>zzzzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Breakdown line number":T99<br>D: Line number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>LineQty</td>
+    <td><a href="00-cross-l.html#LineQty"><small>X</small></a></td>
+    <td>Quantity</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Breakdown Line Quantity":T99<br>D: Breakdown line quantity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>LineRef</td>
+    <td><a href="00-cross-l.html#LineRef"><small>X</small></a></td>
+    <td>Reference</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Line Reference":T99<br>D: Breakdown line reference</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>LineStatus</td>
+    <td><a href="00-cross-l.html#LineStatus"><small>X</small></a></td>
+    <td>Status</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Breakdown line status":T99<br>D: Line status</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>LineType</td>
+    <td><a href="00-cross-l.html#LineType"><small>X</small></a></td>
+    <td>Type</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Breakdown line type":T99<br>D: Line type
+1=Packing ; 2=Goods</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>LineWeight</td>
+    <td><a href="00-cross-l.html#LineWeight"><small>X</small></a></td>
+    <td>Weight</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Line weight":T99<br>D: Line weight in base weight units (ie. kgs/lbs)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>LinkedLineNum</td>
+    <td><a href="00-cross-l.html#LinkedLineNum"><small>X</small></a></td>
+    <td>Linked line</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Linked breakdown line number":T99<br>D: Linked Line number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>510</td>
+    <td>NumberOfUnit1</td>
+    <td><a href="00-cross-n.html#NumberOfUnit1"><small>X</small></a></td>
+    <td>Units per outer</td>
+    <td>integer</td>
+    <td>zzzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of unit 1 per outer":T99<br>D: Number of unit 1 per outer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>NumberOfUnit2</td>
+    <td><a href="00-cross-n.html#NumberOfUnit2"><small>X</small></a></td>
+    <td>Units per outer 2</td>
+    <td>integer</td>
+    <td>zzz,zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of unit 2 per outer":T99<br>D: Number of unit 2 this outer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>OuterGenMethod</td>
+    <td><a href="00-cross-o.html#OuterGenMethod"><small>X</small></a></td>
+    <td>Outer generation method</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Outer Generation Method":T99<br>D: 0 = Maintain Inv breakdown / WIP Inventory programs
+1 = Maintain Outers program
+2 = WIP Tracking pre-receipt/receipt</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>OvenLine</td>
+    <td><a href="00-cross-o.html#OvenLine"><small>X</small></a></td>
+    <td>Oven line</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Oven Line Id":T99<br>D: Required on outer label (as a barcode) for use by the automated packing conveyor system to route the outer through a specific oven to heat the outer shrink wrap.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>PackingWeight</td>
+    <td><a href="00-cross-p.html#PackingWeight"><small>X</small></a></td>
+    <td>Packing weight</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Core weight. Either actual weight (if entered) or estimated weight.":T99<br>D: Either actual (if entered) or estimated weight of all packing for this outer. </td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>PalletisingLine</td>
+    <td><a href="00-cross-p.html#PalletisingLine"><small>X</small></a></td>
+    <td>Palletising line</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Palletising Line Id":T99<br>D: Required on outer label (as a barcode) for use by the automated packing conveyor system to route the outer into a specific palletising line.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>490</td>
+    <td>PalletRef</td>
+    <td><a href="00-cross-p.html#PalletRef"><small>X</small></a></td>
+    <td>Pallet reference</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>PerLineType</td>
+    <td><a href="00-cross-p.html#PerLineType"><small>X</small></a></td>
+    <td>Per type</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Per breakdown line type":T99<br>D: Per Line type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>PrintChange</td>
+    <td><a href="00-cross-p.html#PrintChange"><small>X</small></a></td>
+    <td>Print change</td>
+    <td>integer</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Sheet number from which outers have been produced":T99<br>D: Sheet number from within the job/estimate from which the outer(s) have been produced.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>QualityNum</td>
+    <td><a href="00-cross-q.html#QualityNum"><small>X</small></a></td>
+    <td>Quality certificate number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Quality Certificate Number":T99<br>D: The quality certificate number.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>ReceiptRef</td>
+    <td><a href="00-cross-r.html#ReceiptRef"><small>X</small></a></td>
+    <td>Receipt reference</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Receipt Reference":T99<br>D: Receipt reference</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>ReelNum</td>
+    <td><a href="00-cross-r.html#ReelNum"><small>X</small></a></td>
+    <td>Reel number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Reel number":T99<br>D: Reel number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>360</td>
+    <td>ReturnedQty</td>
+    <td><a href="00-cross-r.html#ReturnedQty"><small>X</small></a></td>
+    <td>Returned quantity</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Breakdown Returned Quantity":T99<br>D: Quantity which has been returned against this breakdown record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>550</td>
+    <td>RibbonID</td>
+    <td><a href="00-cross-r.html#RibbonID"><small>X</small></a></td>
+    <td>Ribbon ID</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Ribbon ID</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>Samples</td>
+    <td><a href="00-cross-s.html#Samples"><small>X</small></a></td>
+    <td>Samples</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Are these goods samples?":T99<br>D: Are these goods 'Samples'?
+(Only applicable to goods.)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>SampleType</td>
+    <td><a href="00-cross-s.html#SampleType"><small>X</small></a></td>
+    <td>Sample type</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Sample type":T99<br>D: Sample type</td>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>ScanStatus</td>
+    <td><a href="00-cross-s.html#ScanStatus"><small>X</small></a></td>
+    <td>Scan status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Not Required,
+1 = Scanned ok,
+2 = Waiting Scanning</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>SerialNum</td>
+    <td><a href="00-cross-s.html#SerialNum"><small>X</small></a></td>
+    <td>Serial Number</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Serial Number":T99<br>D: Case/outer serial number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>340</td>
+    <td>SetNum</td>
+    <td><a href="00-cross-s.html#SetNum"><small>X</small></a></td>
+    <td>Set Number</td>
+    <td>integer</td>
+    <td>&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>310</td>
+    <td>SFDCCreationType</td>
+    <td><a href="00-cross-s.html#SFDCCreationType"><small>X</small></a></td>
+    <td>Creation type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: SFDC Creation Type:-
+0 = Final Process
+1 = Intermediate Process</td>
+  </tr>
+  <tr class="oddrow">
+    <td>540</td>
+    <td>ShippingPONumber</td>
+    <td><a href="00-cross-s.html#ShippingPONumber"><small>X</small></a></td>
+    <td>PO number</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Shipping PO Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>470</td>
+    <td>ShipReqLineNum</td>
+    <td><a href="00-cross-s.html#ShipReqLineNum"><small>X</small></a></td>
+    <td>Shipping request line</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shipping Request Line":T99<br>D: Shipping request line number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>460</td>
+    <td>ShipReqNum</td>
+    <td><a href="00-cross-s.html#ShipReqNum"><small>X</small></a></td>
+    <td>Shipping request number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shipping Request Number":T99<br>D: Shipping request number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td><a href="inv_trchdr.html">TraceID</a></td>
+    <td><a href="00-cross-t.html#TraceID"><small>X</small></a></td>
+    <td>Trace ID</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Trace ID":T32<br>D: TraceID</td>
+  </tr>
+  <tr class="evenrow">
+    <td>330</td>
+    <td>TrackNum</td>
+    <td><a href="00-cross-t.html#TrackNum"><small>X</small></a></td>
+    <td>Track</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Track number of output roll if it was slit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>500</td>
+    <td>Unit1Qty</td>
+    <td><a href="00-cross-u.html#Unit1Qty"><small>X</small></a></td>
+    <td>Items per unit</td>
+    <td>integer</td>
+    <td>zzzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Items per unit 1":T99<br>D: Items per unit 1</td>
+  </tr>
+  <tr class="evenrow">
+    <td>520</td>
+    <td>Unit2Qty</td>
+    <td><a href="00-cross-u.html#Unit2Qty"><small>X</small></a></td>
+    <td>Items per unit</td>
+    <td>integer</td>
+    <td>zzz,zzz,zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Items per unit 2":T99<br>D: Items per unit 2</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>WorkcCode</td>
+    <td><a href="00-cross-w.html#WorkcCode"><small>X</small></a></td>
+    <td>Work centre code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Work Centre Code":T99<br>D: Work centre code.</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>InventoryRef</td>
+    <td><a href="00-cross-i.html#InventoryRef"><small>X</small></a></td>
+    <td>Inventory reference</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Inventory Reference":T99<br>D: Inventory reference</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>LineNum</td>
+    <td><a href="00-cross-l.html#LineNum"><small>X</small></a></td>
+    <td>Line</td>
+    <td>integer</td>
+    <td>zzzzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Breakdown line number":T99<br>D: Line number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>LineType</td>
+    <td><a href="00-cross-l.html#LineType"><small>X</small></a></td>
+    <td>Type</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Breakdown line type":T99<br>D: Line type
+1=Packing ; 2=Goods</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>ItemCode</td>
+    <td><a href="00-cross-i.html#ItemCode"><small>X</small></a></td>
+    <td>Item</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Item":T99<br>D: Item Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>LineQty</td>
+    <td><a href="00-cross-l.html#LineQty"><small>X</small></a></td>
+    <td>Quantity</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Breakdown Line Quantity":T99<br>D: Breakdown line quantity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>LinkedLineNum</td>
+    <td><a href="00-cross-l.html#LinkedLineNum"><small>X</small></a></td>
+    <td>Linked line</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Linked breakdown line number":T99<br>D: Linked Line number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>PerLineType</td>
+    <td><a href="00-cross-p.html#PerLineType"><small>X</small></a></td>
+    <td>Per type</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Per breakdown line type":T99<br>D: Per Line type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>LineRef</td>
+    <td><a href="00-cross-l.html#LineRef"><small>X</small></a></td>
+    <td>Reference</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Line Reference":T99<br>D: Breakdown line reference</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>LineStatus</td>
+    <td><a href="00-cross-l.html#LineStatus"><small>X</small></a></td>
+    <td>Status</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Breakdown line status":T99<br>D: Line status</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>LineWeight</td>
+    <td><a href="00-cross-l.html#LineWeight"><small>X</small></a></td>
+    <td>Weight</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Line weight":T99<br>D: Line weight in base weight units (ie. kgs/lbs)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>Comments</td>
+    <td><a href="00-cross-c.html#Comments"><small>X</small></a></td>
+    <td>Comments</td>
+    <td>character</td>
+    <td>X(250)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>e</i> <i>sv</i>
+<i>sz</i> 45 BY 3.57 <i>tt</i> "Comments":T99<br>D: Comments</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>Samples</td>
+    <td><a href="00-cross-s.html#Samples"><small>X</small></a></td>
+    <td>Samples</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Are these goods samples?":T99<br>D: Are these goods 'Samples'?
+(Only applicable to goods.)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>SampleType</td>
+    <td><a href="00-cross-s.html#SampleType"><small>X</small></a></td>
+    <td>Sample type</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Sample type":T99<br>D: Sample type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>JobCode</td>
+    <td><a href="00-cross-j.html#JobCode"><small>X</small></a></td>
+    <td>Job code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Job Code":T99<br>D: Job code
+(only used for un-palletised outers)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>JobLineNum</td>
+    <td><a href="00-cross-j.html#JobLineNum"><small>X</small></a></td>
+    <td>Job Line</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job Line Number":T99<br>D: The line number of this job line within the job.
+(only used for un-palletised outers)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>OuterGenMethod</td>
+    <td><a href="00-cross-o.html#OuterGenMethod"><small>X</small></a></td>
+    <td>Outer generation method</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Outer Generation Method":T99<br>D: 0 = Maintain Inv breakdown / WIP Inventory programs
+1 = Maintain Outers program
+2 = WIP Tracking pre-receipt/receipt</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>PrintChange</td>
+    <td><a href="00-cross-p.html#PrintChange"><small>X</small></a></td>
+    <td>Print change</td>
+    <td>integer</td>
+    <td>&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Sheet number from which outers have been produced":T99<br>D: Sheet number from within the job/estimate from which the outer(s) have been produced.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>ReceiptRef</td>
+    <td><a href="00-cross-r.html#ReceiptRef"><small>X</small></a></td>
+    <td>Receipt reference</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Receipt Reference":T99<br>D: Receipt reference</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>GluingLine</td>
+    <td><a href="00-cross-g.html#GluingLine"><small>X</small></a></td>
+    <td>Gluing line</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Gluing Line Id":T99<br>D: Required on outer label (as a barcode) for use by the automated packing conveyor system to route the outer into a specific gluing line.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>OvenLine</td>
+    <td><a href="00-cross-o.html#OvenLine"><small>X</small></a></td>
+    <td>Oven line</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Oven Line Id":T99<br>D: Required on outer label (as a barcode) for use by the automated packing conveyor system to route the outer through a specific oven to heat the outer shrink wrap.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>PalletisingLine</td>
+    <td><a href="00-cross-p.html#PalletisingLine"><small>X</small></a></td>
+    <td>Palletising line</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Palletising Line Id":T99<br>D: Required on outer label (as a barcode) for use by the automated packing conveyor system to route the outer into a specific palletising line.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>QualityNum</td>
+    <td><a href="00-cross-q.html#QualityNum"><small>X</small></a></td>
+    <td>Quality certificate number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Quality Certificate Number":T99<br>D: The quality certificate number.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td><a href="inv_trchdr.html">TraceID</a></td>
+    <td><a href="00-cross-t.html#TraceID"><small>X</small></a></td>
+    <td>Trace ID</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Trace ID":T32<br>D: TraceID</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>ReelNum</td>
+    <td><a href="00-cross-r.html#ReelNum"><small>X</small></a></td>
+    <td>Reel number</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Reel number":T99<br>D: Reel number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>CreatedFromTrace</td>
+    <td><a href="00-cross-c.html#CreatedFromTrace"><small>X</small></a></td>
+    <td>Created by</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Created via standard processes
+1 = Created from re-work trace header via Palletise Outers</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>ScanStatus</td>
+    <td><a href="00-cross-s.html#ScanStatus"><small>X</small></a></td>
+    <td>Scan status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = Not Required,
+1 = Scanned ok,
+2 = Waiting Scanning</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>SFDCCreationType</td>
+    <td><a href="00-cross-s.html#SFDCCreationType"><small>X</small></a></td>
+    <td>Creation type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: SFDC Creation Type:-
+0 = Final Process
+1 = Intermediate Process</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>ActualLength</td>
+    <td><a href="00-cross-a.html#ActualLength"><small>X</small></a></td>
+    <td>Actual length</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Breakdown Line Length (Metres or Feet)":T99<br>D: Breakdown line length (Metres or Feet)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>TrackNum</td>
+    <td><a href="00-cross-t.html#TrackNum"><small>X</small></a></td>
+    <td>Track</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Track number of output roll if it was slit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>SetNum</td>
+    <td><a href="00-cross-s.html#SetNum"><small>X</small></a></td>
+    <td>Set Number</td>
+    <td>integer</td>
+    <td>&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>HHScanCheckDigit</td>
+    <td><a href="00-cross-h.html#HHScanCheckDigit"><small>X</small></a></td>
+    <td>Handheld scan check digit</td>
+    <td>character</td>
+    <td>x(2)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Handheld scan check digit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>ReturnedQty</td>
+    <td><a href="00-cross-r.html#ReturnedQty"><small>X</small></a></td>
+    <td>Returned quantity</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Breakdown Returned Quantity":T99<br>D: Quantity which has been returned against this breakdown record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>LineID</td>
+    <td><a href="00-cross-l.html#LineID"><small>X</small></a></td>
+    <td>Line ID</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Line ID":T32<br>D: LineID</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>PackingWeight</td>
+    <td><a href="00-cross-p.html#PackingWeight"><small>X</small></a></td>
+    <td>Packing weight</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Core weight. Either actual weight (if entered) or estimated weight.":T99<br>D: Either actual (if entered) or estimated weight of all packing for this outer. </td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>CaseNum</td>
+    <td><a href="00-cross-c.html#CaseNum"><small>X</small></a></td>
+    <td>Case Number</td>
+    <td>integer</td>
+    <td>zzzzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Case number":T99<br>D: Case Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>SerialNum</td>
+    <td><a href="00-cross-s.html#SerialNum"><small>X</small></a></td>
+    <td>Serial Number</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Serial Number":T99<br>D: Case/outer serial number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>WorkcCode</td>
+    <td><a href="00-cross-w.html#WorkcCode"><small>X</small></a></td>
+    <td>Work centre code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Work Centre Code":T99<br>D: Work centre code.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>ShipReqNum</td>
+    <td><a href="00-cross-s.html#ShipReqNum"><small>X</small></a></td>
+    <td>Shipping request number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shipping Request Number":T99<br>D: Shipping request number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>ShipReqLineNum</td>
+    <td><a href="00-cross-s.html#ShipReqLineNum"><small>X</small></a></td>
+    <td>Shipping request line</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shipping Request Line":T99<br>D: Shipping request line number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>CreatedBy</td>
+    <td><a href="00-cross-c.html#CreatedBy"><small>X</small></a></td>
+    <td>Created by</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Created By":T99<br>D: Created By</td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>PalletRef</td>
+    <td><a href="00-cross-p.html#PalletRef"><small>X</small></a></td>
+    <td>Pallet reference</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>500</td>
+    <td>Unit1Qty</td>
+    <td><a href="00-cross-u.html#Unit1Qty"><small>X</small></a></td>
+    <td>Items per unit</td>
+    <td>integer</td>
+    <td>zzzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Items per unit 1":T99<br>D: Items per unit 1</td>
+  </tr>
+  <tr class="oddrow">
+    <td>510</td>
+    <td>NumberOfUnit1</td>
+    <td><a href="00-cross-n.html#NumberOfUnit1"><small>X</small></a></td>
+    <td>Units per outer</td>
+    <td>integer</td>
+    <td>zzzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of unit 1 per outer":T99<br>D: Number of unit 1 per outer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>520</td>
+    <td>Unit2Qty</td>
+    <td><a href="00-cross-u.html#Unit2Qty"><small>X</small></a></td>
+    <td>Items per unit</td>
+    <td>integer</td>
+    <td>zzz,zzz,zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Items per unit 2":T99<br>D: Items per unit 2</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>NumberOfUnit2</td>
+    <td><a href="00-cross-n.html#NumberOfUnit2"><small>X</small></a></td>
+    <td>Units per outer 2</td>
+    <td>integer</td>
+    <td>zzz,zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of unit 2 per outer":T99<br>D: Number of unit 2 this outer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>540</td>
+    <td>ShippingPONumber</td>
+    <td><a href="00-cross-s.html#ShippingPONumber"><small>X</small></a></td>
+    <td>PO number</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Shipping PO Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>550</td>
+    <td>RibbonID</td>
+    <td><a href="00-cross-r.html#RibbonID"><small>X</small></a></td>
+    <td>Ribbon ID</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Ribbon ID</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>JobItemShipreqIdx</td>
+    <td>P       </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ItemCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ShipReqNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>LineRef (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>BreakdownLine</td>
+    <td>  U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>InventoryRef (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>LineNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>CompPlantLineref</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>LineRef (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>CompPlantLinetypeLineref</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>LineType (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>LineRef (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>JobIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>InventoryRef (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobLineNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>LineRef (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>JobStatIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobLineNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>LineStatus (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>LineIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>LineID (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>LinerefJobItemIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>LineRef (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ItemCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>LineRefSeq</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>LineRef (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>LineTypeIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>InventoryRef (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>LineType (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>PalletLinerefIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PalletRef (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>LineRef (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>ReceiptRefIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ReceiptRef (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>RefIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>InventoryRef (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>TraceIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>TraceID (+)</td>
+    <td>character</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 29-7-2020 12:15</small></i></td></tr>
+</table>
+</body>
+</html>

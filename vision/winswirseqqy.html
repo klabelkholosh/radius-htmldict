@@ -1,0 +1,746 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.wi-seqqty</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="winswirtrans.html">wi-rtransfer</a></td>
+    <td class="navbar" style="width:20%;">  <a href="winswiseqqty.html">wi-seqqtyitem</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.wi-seqqty</h1>
+<p>WI sequence qty</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Estimating</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> winswirseqqy      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> WI sequence qty      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>400</td>
+    <td><a href="itemclass.html">ClassId</a></td>
+    <td><a href="00-cross-c.html#ClassId"><small>X</small></a></td>
+    <td>Class ID</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Class ID for reference to PV_Class</td>
+  </tr>
+  <tr class="evenrow">
+    <td>430</td>
+    <td>FinishAt</td>
+    <td><a href="00-cross-f.html#FinishAt"><small>X</small></a></td>
+    <td>Finish at</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Finish at 0=Same plant 1=Different plant 2=Several plants</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>k-plant</td>
+    <td><a href="00-cross-k.html#k-plant"><small>X</small></a></td>
+    <td>Plant Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plant Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>10</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Company number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>korder</td>
+    <td><a href="00-cross-k.html#korder"><small>X</small></a></td>
+    <td>Order</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Order number that version is linked to</td>
+  </tr>
+  <tr class="evenrow">
+    <td>370</td>
+    <td>PrepressPlantCode</td>
+    <td><a href="00-cross-p.html#PrepressPlantCode"><small>X</small></a></td>
+    <td>Pre press plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+  <i>tt</i> "Pre Press plant code":T99<br>D: Pre Press plant code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>380</td>
+    <td>SOItemTypeCode</td>
+    <td><a href="00-cross-s.html#SOItemTypeCode"><small>X</small></a></td>
+    <td>Sales order item type code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Sales Order Item Type Code":T99<br>D: Sales Order Item Type Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>390</td>
+    <td>SOSourceCode</td>
+    <td><a href="00-cross-s.html#SOSourceCode"><small>X</small></a></td>
+    <td>Sales order source code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Sales Order Source Code":T99<br>D: Sales Order Source Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>440</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>410</td>
+    <td><a href="itemunitmeas.html">UnitCode</a></td>
+    <td><a href="00-cross-u.html#UnitCode"><small>X</small></a></td>
+    <td>Unit Code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unit Code for reference to PM_Units</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>wi-sq-BFRouteType</td>
+    <td><a href="00-cross-w.html#wi-sq-BFRouteType"><small>X</small></a></td>
+    <td>Business Forms route type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 1=Unit press, 2=Strip/collate, 3=Sheet printing, 4=Pre-Collated</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>wi-sq-BFTandem</td>
+    <td><a href="00-cross-w.html#wi-sq-BFTandem"><small>X</small></a></td>
+    <td>Business Forms tandem prod.</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Business Forms tandem production</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>wi-sq-calc-reqd</td>
+    <td><a href="00-cross-w.html#wi-sq-calc-reqd"><small>X</small></a></td>
+    <td>Calculation Reqd</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Calculation Reqd</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>wi-sq-date-reqd</td>
+    <td><a href="00-cross-w.html#wi-sq-date-reqd"><small>X</small></a></td>
+    <td>Date Required</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>wi-sq-desc</td>
+    <td><a href="00-cross-w.html#wi-sq-desc"><small>X</small></a></td>
+    <td>qty desc</td>
+    <td>character</td>
+    <td>X(40)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: qty desc</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>wi-sq-est-qty</td>
+    <td><a href="00-cross-w.html#wi-sq-est-qty"><small>X</small></a></td>
+    <td>Estimate quantity</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate quantity</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>wi-sq-est-unit-type</td>
+    <td><a href="00-cross-w.html#wi-sq-est-unit-type"><small>X</small></a></td>
+    <td>Quantity unit type</td>
+    <td>character</td>
+    <td>x</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Quantity unit type:e=rolls,r=repeats,m=metres,s=sqm,k=kilos,i=items</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>wi-sq-estimating</td>
+    <td><a href="00-cross-w.html#wi-sq-estimating"><small>X</small></a></td>
+    <td>Estimate</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimating estimate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>wi-sq-master-seq</td>
+    <td><a href="00-cross-w.html#wi-sq-master-seq"><small>X</small></a></td>
+    <td>Master estimate version</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Master estimate version this estimate was created from</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>wi-sq-order-processing</td>
+    <td><a href="00-cross-w.html#wi-sq-order-processing"><small>X</small></a></td>
+    <td>Order Processing</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Order processing estimate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>420</td>
+    <td>wi-sq-order-qty</td>
+    <td><a href="00-cross-w.html#wi-sq-order-qty"><small>X</small></a></td>
+    <td>Estimate order quantity</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate order quantity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>wi-sq-ordered</td>
+    <td><a href="00-cross-w.html#wi-sq-ordered"><small>X</small></a></td>
+    <td>Ordered</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Has an order been created from the version</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>wi-sq-production</td>
+    <td><a href="00-cross-w.html#wi-sq-production"><small>X</small></a></td>
+    <td>Production</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Production Estimate</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>wi-sq-production-ok</td>
+    <td><a href="00-cross-w.html#wi-sq-production-ok"><small>X</small></a></td>
+    <td>Valid Prod. Est.</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Valid production estimate (Yes/No)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>wi-sq-qty</td>
+    <td><a href="00-cross-w.html#wi-sq-qty"><small>X</small></a></td>
+    <td>Estimate qty</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate Qty</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>wi-sq-quoted</td>
+    <td><a href="00-cross-w.html#wi-sq-quoted"><small>X</small></a></td>
+    <td>Quoted</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Has the version been quoted</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>wi-sq-type</td>
+    <td><a href="00-cross-w.html#wi-sq-type"><small>X</small></a></td>
+    <td>Type</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td>T</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Quantity type indicator</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Company number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>wi-sq-qty</td>
+    <td><a href="00-cross-w.html#wi-sq-qty"><small>X</small></a></td>
+    <td>Estimate qty</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate Qty</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>wi-sq-desc</td>
+    <td><a href="00-cross-w.html#wi-sq-desc"><small>X</small></a></td>
+    <td>qty desc</td>
+    <td>character</td>
+    <td>X(40)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: qty desc</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>wi-sq-type</td>
+    <td><a href="00-cross-w.html#wi-sq-type"><small>X</small></a></td>
+    <td>Type</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td>T</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Quantity type indicator</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>wi-sq-quoted</td>
+    <td><a href="00-cross-w.html#wi-sq-quoted"><small>X</small></a></td>
+    <td>Quoted</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Has the version been quoted</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>wi-sq-ordered</td>
+    <td><a href="00-cross-w.html#wi-sq-ordered"><small>X</small></a></td>
+    <td>Ordered</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Has an order been created from the version</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>korder</td>
+    <td><a href="00-cross-k.html#korder"><small>X</small></a></td>
+    <td>Order</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Order number that version is linked to</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>wi-sq-calc-reqd</td>
+    <td><a href="00-cross-w.html#wi-sq-calc-reqd"><small>X</small></a></td>
+    <td>Calculation Reqd</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Calculation Reqd</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>wi-sq-production</td>
+    <td><a href="00-cross-w.html#wi-sq-production"><small>X</small></a></td>
+    <td>Production</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Production Estimate</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>wi-sq-estimating</td>
+    <td><a href="00-cross-w.html#wi-sq-estimating"><small>X</small></a></td>
+    <td>Estimate</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimating estimate</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>wi-sq-order-processing</td>
+    <td><a href="00-cross-w.html#wi-sq-order-processing"><small>X</small></a></td>
+    <td>Order Processing</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Order processing estimate</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>wi-sq-date-reqd</td>
+    <td><a href="00-cross-w.html#wi-sq-date-reqd"><small>X</small></a></td>
+    <td>Date Required</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>k-plant</td>
+    <td><a href="00-cross-k.html#k-plant"><small>X</small></a></td>
+    <td>Plant Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plant Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>wi-sq-production-ok</td>
+    <td><a href="00-cross-w.html#wi-sq-production-ok"><small>X</small></a></td>
+    <td>Valid Prod. Est.</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Valid production estimate (Yes/No)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>wi-sq-est-qty</td>
+    <td><a href="00-cross-w.html#wi-sq-est-qty"><small>X</small></a></td>
+    <td>Estimate quantity</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate quantity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>wi-sq-est-unit-type</td>
+    <td><a href="00-cross-w.html#wi-sq-est-unit-type"><small>X</small></a></td>
+    <td>Quantity unit type</td>
+    <td>character</td>
+    <td>x</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Quantity unit type:e=rolls,r=repeats,m=metres,s=sqm,k=kilos,i=items</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>wi-sq-master-seq</td>
+    <td><a href="00-cross-w.html#wi-sq-master-seq"><small>X</small></a></td>
+    <td>Master estimate version</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Master estimate version this estimate was created from</td>
+  </tr>
+  <tr class="evenrow">
+    <td>350</td>
+    <td>wi-sq-BFRouteType</td>
+    <td><a href="00-cross-w.html#wi-sq-BFRouteType"><small>X</small></a></td>
+    <td>Business Forms route type</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 1=Unit press, 2=Strip/collate, 3=Sheet printing, 4=Pre-Collated</td>
+  </tr>
+  <tr class="oddrow">
+    <td>360</td>
+    <td>wi-sq-BFTandem</td>
+    <td><a href="00-cross-w.html#wi-sq-BFTandem"><small>X</small></a></td>
+    <td>Business Forms tandem prod.</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Business Forms tandem production</td>
+  </tr>
+  <tr class="evenrow">
+    <td>370</td>
+    <td>PrepressPlantCode</td>
+    <td><a href="00-cross-p.html#PrepressPlantCode"><small>X</small></a></td>
+    <td>Pre press plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+  <i>tt</i> "Pre Press plant code":T99<br>D: Pre Press plant code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>380</td>
+    <td>SOItemTypeCode</td>
+    <td><a href="00-cross-s.html#SOItemTypeCode"><small>X</small></a></td>
+    <td>Sales order item type code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Sales Order Item Type Code":T99<br>D: Sales Order Item Type Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>390</td>
+    <td>SOSourceCode</td>
+    <td><a href="00-cross-s.html#SOSourceCode"><small>X</small></a></td>
+    <td>Sales order source code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Sales Order Source Code":T99<br>D: Sales Order Source Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>400</td>
+    <td><a href="itemclass.html">ClassId</a></td>
+    <td><a href="00-cross-c.html#ClassId"><small>X</small></a></td>
+    <td>Class ID</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Class ID for reference to PV_Class</td>
+  </tr>
+  <tr class="evenrow">
+    <td>410</td>
+    <td><a href="itemunitmeas.html">UnitCode</a></td>
+    <td><a href="00-cross-u.html#UnitCode"><small>X</small></a></td>
+    <td>Unit Code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unit Code for reference to PM_Units</td>
+  </tr>
+  <tr class="oddrow">
+    <td>420</td>
+    <td>wi-sq-order-qty</td>
+    <td><a href="00-cross-w.html#wi-sq-order-qty"><small>X</small></a></td>
+    <td>Estimate order quantity</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimate order quantity</td>
+  </tr>
+  <tr class="evenrow">
+    <td>430</td>
+    <td>FinishAt</td>
+    <td><a href="00-cross-f.html#FinishAt"><small>X</small></a></td>
+    <td>Finish at</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Finish at 0=Same plant 1=Different plant 2=Several plants</td>
+  </tr>
+  <tr class="oddrow">
+    <td>440</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>wi-sq-index1</td>
+    <td>P U     </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>korder (+)</td>
+    <td>character</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 11-4-2016 13:05</small></i></td></tr>
+</table>
+</body>
+</html>

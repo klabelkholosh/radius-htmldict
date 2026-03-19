@@ -1,0 +1,2398 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.estseqprice</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="pestestvermw.html">estseqmultiweb</a></td>
+    <td class="navbar" style="width:20%;">  <a href="pestestseqqt.html">estseqqty</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.estseqprice</h1>
+<p>Stores pricing informatin at version, set or profile level (estsp-price-</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Estimating</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> pestestseqpr      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> Estimate pricing details      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>estsp-added-value</td>
+    <td><a href="00-cross-e.html#estsp-added-value"><small>X</small></a></td>
+    <td>Added value</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Added value, Nett sales value - (Non labour costs + royalties)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>estsp-added-value-perc</td>
+    <td><a href="00-cross-e.html#estsp-added-value-perc"><small>X</small></a></td>
+    <td>Added value %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Added value %, added value / nett sales value * 100</td>
+  </tr>
+  <tr class="oddrow">
+    <td>590</td>
+    <td>estsp-calc-method</td>
+    <td><a href="00-cross-e.html#estsp-calc-method"><small>X</small></a></td>
+    <td>Calculation method</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Quantity indicator - e=rolls r=repeats m=metres s=sq metres k=kilos i=it</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>estsp-curr-rate</td>
+    <td><a href="00-cross-e.html#estsp-curr-rate"><small>X</small></a></td>
+    <td>Exchange rate</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Exchange rate, if an alternative currency is specified this is the fixed</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>estsp-currency</td>
+    <td><a href="00-cross-e.html#estsp-currency"><small>X</small></a></td>
+    <td>Currency</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Currency code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>510</td>
+    <td>estsp-date</td>
+    <td><a href="00-cross-e.html#estsp-date"><small>X</small></a></td>
+    <td>Priced Date</td>
+    <td>date</td>
+    <td>99/99/9999</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Date the estimate version was priced</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>estsp-finance-cost</td>
+    <td><a href="00-cross-e.html#estsp-finance-cost"><small>X</small></a></td>
+    <td>Finance cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: allowances; finance cost calculated from finance %</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>estsp-finance-perc</td>
+    <td><a href="00-cross-e.html#estsp-finance-perc"><small>X</small></a></td>
+    <td>?</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allowances - finance % applied to total summary cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>estsp-gross-sales</td>
+    <td><a href="00-cross-e.html#estsp-gross-sales"><small>X</small></a></td>
+    <td>Gross sales value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Gross sales value, total cost + margin + settlement discount + rebate</td>
+  </tr>
+  <tr class="evenrow">
+    <td>330</td>
+    <td>estsp-gross-sales-curr</td>
+    <td><a href="00-cross-e.html#estsp-gross-sales-curr"><small>X</small></a></td>
+    <td>Gross sales</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Gross sales value in alternate currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>630</td>
+    <td>estsp-kf2-margin</td>
+    <td><a href="00-cross-e.html#estsp-kf2-margin"><small>X</small></a></td>
+    <td>Margin + Overheads</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin + Overheads</td>
+  </tr>
+  <tr class="evenrow">
+    <td>640</td>
+    <td>estsp-kf2-margin-perc</td>
+    <td><a href="00-cross-e.html#estsp-kf2-margin-perc"><small>X</small></a></td>
+    <td>Margin + Overheads %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin + Overheads expressed as a % of net sales</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>estsp-level</td>
+    <td><a href="00-cross-e.html#estsp-level"><small>X</small></a></td>
+    <td>?</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pricing level, records may apply to version (T), sets (S), or profiles(P</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>estsp-margin</td>
+    <td><a href="00-cross-e.html#estsp-margin"><small>X</small></a></td>
+    <td>Margin</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin, Nett sales value - total cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>estsp-margin-perc</td>
+    <td><a href="00-cross-e.html#estsp-margin-perc"><small>X</small></a></td>
+    <td>Margin %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin %, margin / nett sales value * 100</td>
+  </tr>
+  <tr class="evenrow">
+    <td>920</td>
+    <td>estsp-margin01-perc</td>
+    <td><a href="00-cross-e.html#estsp-margin01-perc"><small>X</small></a></td>
+    <td>Margin percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin percent</td>
+  </tr>
+  <tr class="oddrow">
+    <td>930</td>
+    <td>estsp-margin02-perc</td>
+    <td><a href="00-cross-e.html#estsp-margin02-perc"><small>X</small></a></td>
+    <td>Margin percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin percent</td>
+  </tr>
+  <tr class="evenrow">
+    <td>940</td>
+    <td>estsp-margin03-perc</td>
+    <td><a href="00-cross-e.html#estsp-margin03-perc"><small>X</small></a></td>
+    <td>Margin percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin percent</td>
+  </tr>
+  <tr class="oddrow">
+    <td>950</td>
+    <td>estsp-margin04-perc</td>
+    <td><a href="00-cross-e.html#estsp-margin04-perc"><small>X</small></a></td>
+    <td>Margin percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin percent</td>
+  </tr>
+  <tr class="evenrow">
+    <td>960</td>
+    <td>estsp-margin05-perc</td>
+    <td><a href="00-cross-e.html#estsp-margin05-perc"><small>X</small></a></td>
+    <td>Margin percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin percent</td>
+  </tr>
+  <tr class="oddrow">
+    <td>970</td>
+    <td>estsp-margin06-perc</td>
+    <td><a href="00-cross-e.html#estsp-margin06-perc"><small>X</small></a></td>
+    <td>Margin percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin percent</td>
+  </tr>
+  <tr class="evenrow">
+    <td>980</td>
+    <td>estsp-margin07-perc</td>
+    <td><a href="00-cross-e.html#estsp-margin07-perc"><small>X</small></a></td>
+    <td>Margin percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin percent</td>
+  </tr>
+  <tr class="oddrow">
+    <td>990</td>
+    <td>estsp-margin08-perc</td>
+    <td><a href="00-cross-e.html#estsp-margin08-perc"><small>X</small></a></td>
+    <td>Margin percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin percent</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1000</td>
+    <td>estsp-margin09-perc</td>
+    <td><a href="00-cross-e.html#estsp-margin09-perc"><small>X</small></a></td>
+    <td>Margin percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin percent</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1010</td>
+    <td>estsp-margin10-perc</td>
+    <td><a href="00-cross-e.html#estsp-margin10-perc"><small>X</small></a></td>
+    <td>Margin percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin percent</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1020</td>
+    <td>estsp-margin11-perc</td>
+    <td><a href="00-cross-e.html#estsp-margin11-perc"><small>X</small></a></td>
+    <td>Margin percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin percent</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>estsp-markup-perc</td>
+    <td><a href="00-cross-e.html#estsp-markup-perc"><small>X</small></a></td>
+    <td>Markup %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Markup %, margin / total cost * 100</td>
+  </tr>
+  <tr class="evenrow">
+    <td>350</td>
+    <td>estsp-markup01-perc</td>
+    <td><a href="00-cross-e.html#estsp-markup01-perc"><small>X</small></a></td>
+    <td>Markup %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Markup %, margin /sub total cost * 100</td>
+  </tr>
+  <tr class="oddrow">
+    <td>360</td>
+    <td>estsp-markup02-perc</td>
+    <td><a href="00-cross-e.html#estsp-markup02-perc"><small>X</small></a></td>
+    <td>Markup %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Markup %, margin /sub total cost * 100</td>
+  </tr>
+  <tr class="evenrow">
+    <td>370</td>
+    <td>estsp-markup03-perc</td>
+    <td><a href="00-cross-e.html#estsp-markup03-perc"><small>X</small></a></td>
+    <td>Markup %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Markup %, margin /sub total cost * 100</td>
+  </tr>
+  <tr class="oddrow">
+    <td>380</td>
+    <td>estsp-markup04-perc</td>
+    <td><a href="00-cross-e.html#estsp-markup04-perc"><small>X</small></a></td>
+    <td>Markup %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Markup %, margin /sub total cost * 100</td>
+  </tr>
+  <tr class="evenrow">
+    <td>390</td>
+    <td>estsp-markup05-perc</td>
+    <td><a href="00-cross-e.html#estsp-markup05-perc"><small>X</small></a></td>
+    <td>Markup %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Markup %, margin /sub total cost * 100</td>
+  </tr>
+  <tr class="oddrow">
+    <td>400</td>
+    <td>estsp-markup06-perc</td>
+    <td><a href="00-cross-e.html#estsp-markup06-perc"><small>X</small></a></td>
+    <td>Markup %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Markup %, margin /sub total cost * 100</td>
+  </tr>
+  <tr class="evenrow">
+    <td>410</td>
+    <td>estsp-markup07-perc</td>
+    <td><a href="00-cross-e.html#estsp-markup07-perc"><small>X</small></a></td>
+    <td>Markup %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Markup %, margin /sub total cost * 100</td>
+  </tr>
+  <tr class="oddrow">
+    <td>420</td>
+    <td>estsp-markup08-perc</td>
+    <td><a href="00-cross-e.html#estsp-markup08-perc"><small>X</small></a></td>
+    <td>Markup %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Markup %, margin /sub total cost * 100</td>
+  </tr>
+  <tr class="evenrow">
+    <td>430</td>
+    <td>estsp-markup09-perc</td>
+    <td><a href="00-cross-e.html#estsp-markup09-perc"><small>X</small></a></td>
+    <td>Markup %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Markup %, margin /sub total cost * 100</td>
+  </tr>
+  <tr class="oddrow">
+    <td>440</td>
+    <td>estsp-markup10-perc</td>
+    <td><a href="00-cross-e.html#estsp-markup10-perc"><small>X</small></a></td>
+    <td>Markup %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Markup %, margin /sub total cost * 100</td>
+  </tr>
+  <tr class="evenrow">
+    <td>450</td>
+    <td>estsp-markup11-perc</td>
+    <td><a href="00-cross-e.html#estsp-markup11-perc"><small>X</small></a></td>
+    <td>Markup %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Markup %, margin /sub total cost * 100</td>
+  </tr>
+  <tr class="oddrow">
+    <td>480</td>
+    <td>estsp-nett-sales</td>
+    <td><a href="00-cross-e.html#estsp-nett-sales"><small>X</small></a></td>
+    <td>Nett sales value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: nett sales value, total cost + margin </td>
+  </tr>
+  <tr class="evenrow">
+    <td>500</td>
+    <td>estsp-non-labour-cost</td>
+    <td><a href="00-cross-e.html#estsp-non-labour-cost"><small>X</small></a></td>
+    <td>Non-labour cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Accumulated costs that the user has defined as non-labour, used in the a</td>
+  </tr>
+  <tr class="oddrow">
+    <td>520</td>
+    <td>estsp-press-cont</td>
+    <td><a href="00-cross-e.html#estsp-press-cont"><small>X</small></a></td>
+    <td>Press Contribution</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Press contribution</td>
+  </tr>
+  <tr class="evenrow">
+    <td>830</td>
+    <td>estsp-price-coating</td>
+    <td><a href="00-cross-e.html#estsp-price-coating"><small>X</small></a></td>
+    <td>Coating price</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating price per 1000</td>
+  </tr>
+  <tr class="oddrow">
+    <td>850</td>
+    <td>estsp-price-coating-curr</td>
+    <td><a href="00-cross-e.html#estsp-price-coating-curr"><small>X</small></a></td>
+    <td>Coating price in currency</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating price per 1000 in currency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>670</td>
+    <td>estsp-price-mat</td>
+    <td><a href="00-cross-e.html#estsp-price-mat"><small>X</small></a></td>
+    <td>Material price</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material price</td>
+  </tr>
+  <tr class="oddrow">
+    <td>680</td>
+    <td>estsp-price-mat-curr</td>
+    <td><a href="00-cross-e.html#estsp-price-mat-curr"><small>X</small></a></td>
+    <td>Material price in currency</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material price in currency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>estsp-price-method</td>
+    <td><a href="00-cross-e.html#estsp-price-method"><small>X</small></a></td>
+    <td>?</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pricing method applied to the record, may be 1-Markup %, 2-Margin3-Margi</td>
+  </tr>
+  <tr class="oddrow">
+    <td>740</td>
+    <td>estsp-price-non-mat</td>
+    <td><a href="00-cross-e.html#estsp-price-non-mat"><small>X</small></a></td>
+    <td>Material price</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material price</td>
+  </tr>
+  <tr class="evenrow">
+    <td>750</td>
+    <td>estsp-price-non-mat-curr</td>
+    <td><a href="00-cross-e.html#estsp-price-non-mat-curr"><small>X</small></a></td>
+    <td>Material price in currency</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material price in currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>estsp-price-per</td>
+    <td><a href="00-cross-e.html#estsp-price-per"><small>X</small></a></td>
+    <td>Price</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Price per defined unit, gross sales value / quantity * unit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>estsp-price-per-curr</td>
+    <td><a href="00-cross-e.html#estsp-price-per-curr"><small>X</small></a></td>
+    <td>Price</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Price per defined unit, in alternate currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>720</td>
+    <td>estsp-price-run-back</td>
+    <td><a href="00-cross-e.html#estsp-price-run-back"><small>X</small></a></td>
+    <td>Run back</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Back</td>
+  </tr>
+  <tr class="evenrow">
+    <td>730</td>
+    <td>estsp-price-run-back-curr</td>
+    <td><a href="00-cross-e.html#estsp-price-run-back-curr"><small>X</small></a></td>
+    <td>Run back in currency</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run back in currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>760</td>
+    <td>estsp-price-run-back-mat</td>
+    <td><a href="00-cross-e.html#estsp-price-run-back-mat"><small>X</small></a></td>
+    <td>Run back</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Back</td>
+  </tr>
+  <tr class="evenrow">
+    <td>770</td>
+    <td>estsp-price-run-back-mat-curr</td>
+    <td><a href="00-cross-e.html#estsp-price-run-back-mat-curr"><small>X</small></a></td>
+    <td>Run back in currency</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run back in currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>780</td>
+    <td>estsp-price-run-back-non-mat</td>
+    <td><a href="00-cross-e.html#estsp-price-run-back-non-mat"><small>X</small></a></td>
+    <td>Run on</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run on</td>
+  </tr>
+  <tr class="evenrow">
+    <td>790</td>
+    <td>estsp-price-run-back-non-mat-cur</td>
+    <td><a href="00-cross-e.html#estsp-price-run-back-non-mat-cur"><small>X</small></a></td>
+    <td>Run on in currency</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run on in currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>estsp-price-run-on</td>
+    <td><a href="00-cross-e.html#estsp-price-run-on"><small>X</small></a></td>
+    <td>Run on</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run on</td>
+  </tr>
+  <tr class="evenrow">
+    <td>840</td>
+    <td>estsp-price-run-on-coating</td>
+    <td><a href="00-cross-e.html#estsp-price-run-on-coating"><small>X</small></a></td>
+    <td>Coating run on</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating run on price</td>
+  </tr>
+  <tr class="oddrow">
+    <td>860</td>
+    <td>estsp-price-run-on-coating-curr</td>
+    <td><a href="00-cross-e.html#estsp-price-run-on-coating-curr"><small>X</small></a></td>
+    <td>Coating run on in currency</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating run on price in currency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>690</td>
+    <td>estsp-price-run-on-curr</td>
+    <td><a href="00-cross-e.html#estsp-price-run-on-curr"><small>X</small></a></td>
+    <td>Run on in currency</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run on in currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>700</td>
+    <td>estsp-price-run-on-mat</td>
+    <td><a href="00-cross-e.html#estsp-price-run-on-mat"><small>X</small></a></td>
+    <td>Run on material</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run on material</td>
+  </tr>
+  <tr class="evenrow">
+    <td>710</td>
+    <td>estsp-price-run-on-mat-curr</td>
+    <td><a href="00-cross-e.html#estsp-price-run-on-mat-curr"><small>X</small></a></td>
+    <td>Run on in currency</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run on in currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>800</td>
+    <td>estsp-price-run-on-non-mat</td>
+    <td><a href="00-cross-e.html#estsp-price-run-on-non-mat"><small>X</small></a></td>
+    <td>Run on material</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run on material</td>
+  </tr>
+  <tr class="evenrow">
+    <td>810</td>
+    <td>estsp-price-run-on-non-mat-curr</td>
+    <td><a href="00-cross-e.html#estsp-price-run-on-non-mat-curr"><small>X</small></a></td>
+    <td>Run on in currency</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run on in currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>820</td>
+    <td>estsp-price-split</td>
+    <td><a href="00-cross-e.html#estsp-price-split"><small>X</small></a></td>
+    <td>Price split</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No separate material price, 1 = Separate paper price, 2 = Separate paper and ink price</td>
+  </tr>
+  <tr class="evenrow">
+    <td>570</td>
+    <td>estsp-qty-area</td>
+    <td><a href="00-cross-e.html#estsp-qty-area"><small>X</small></a></td>
+    <td>Area</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Area (flex reels)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>560</td>
+    <td>estsp-qty-length</td>
+    <td><a href="00-cross-e.html#estsp-qty-length"><small>X</small></a></td>
+    <td>Length</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Length</td>
+  </tr>
+  <tr class="evenrow">
+    <td>550</td>
+    <td>estsp-qty-repeats</td>
+    <td><a href="00-cross-e.html#estsp-qty-repeats"><small>X</small></a></td>
+    <td>Repeat qty</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Repeat qty</td>
+  </tr>
+  <tr class="oddrow">
+    <td>540</td>
+    <td>estsp-qty-rolls</td>
+    <td><a href="00-cross-e.html#estsp-qty-rolls"><small>X</small></a></td>
+    <td>Roll Qty</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Roll Qty</td>
+  </tr>
+  <tr class="evenrow">
+    <td>580</td>
+    <td>estsp-qty-weight</td>
+    <td><a href="00-cross-e.html#estsp-qty-weight"><small>X</small></a></td>
+    <td>Weight</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Weight</td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>estsp-quantity</td>
+    <td><a href="00-cross-e.html#estsp-quantity"><small>X</small></a></td>
+    <td>Quantity</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Depending on the record type, this may hold the version qty, the profile</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>estsp-rebate-costs</td>
+    <td><a href="00-cross-e.html#estsp-rebate-costs"><small>X</small></a></td>
+    <td>Rebate</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allowances; rebate costs as calculated from rebate %</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>estsp-rebate-perc</td>
+    <td><a href="00-cross-e.html#estsp-rebate-perc"><small>X</small></a></td>
+    <td>?</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: allowances; rebate % applied to gross sales value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>estsp-royalties-cost</td>
+    <td><a href="00-cross-e.html#estsp-royalties-cost"><small>X</small></a></td>
+    <td>Royalties cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allowances; royalties cost as calculated from royalties %</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>estsp-royalties-perc</td>
+    <td><a href="00-cross-e.html#estsp-royalties-perc"><small>X</small></a></td>
+    <td>?</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: allowances; royalties %, applied to nett sales value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>660</td>
+    <td>estsp-run-back-price</td>
+    <td><a href="00-cross-e.html#estsp-run-back-price"><small>X</small></a></td>
+    <td>Run back price</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run back price</td>
+  </tr>
+  <tr class="oddrow">
+    <td>650</td>
+    <td>estsp-separate-mat-price</td>
+    <td><a href="00-cross-e.html#estsp-separate-mat-price"><small>X</small></a></td>
+    <td>Separate materials price</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Separate materials price</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>estsp-settlement-cost</td>
+    <td><a href="00-cross-e.html#estsp-settlement-cost"><small>X</small></a></td>
+    <td>Settlement</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Settlement cost as calculated from settlement %</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>estsp-settlement-perc</td>
+    <td><a href="00-cross-e.html#estsp-settlement-perc"><small>X</small></a></td>
+    <td>?</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: allowances; settlement % applied to gross sales value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>620</td>
+    <td>estsp-show-price-per</td>
+    <td><a href="00-cross-e.html#estsp-show-price-per"><small>X</small></a></td>
+    <td>Show price per unit</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>610</td>
+    <td>estsp-show-run-on</td>
+    <td><a href="00-cross-e.html#estsp-show-run-on"><small>X</small></a></td>
+    <td>Show run on price</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>estsp-storage-base-perc</td>
+    <td><a href="00-cross-e.html#estsp-storage-base-perc"><small>X</small></a></td>
+    <td>?</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allowances; storage cost % applied to total summary cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>estsp-storage-cost</td>
+    <td><a href="00-cross-e.html#estsp-storage-cost"><small>X</small></a></td>
+    <td>storage cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allowances; storage cost as calculated from storage %</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>estsp-storage-fdays</td>
+    <td><a href="00-cross-e.html#estsp-storage-fdays"><small>X</small></a></td>
+    <td>?</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: allowances; storage fixed days (supplier credit) used to calculate stora</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>estsp-storage-pdays</td>
+    <td><a href="00-cross-e.html#estsp-storage-pdays"><small>X</small></a></td>
+    <td>?</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: allowances; storage payment days, used to calc storage cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>estsp-storage-sdays</td>
+    <td><a href="00-cross-e.html#estsp-storage-sdays"><small>X</small></a></td>
+    <td>?</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: allowances; storage days, used to calc storage cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>460</td>
+    <td>estsp-summ-total-cost</td>
+    <td><a href="00-cross-e.html#estsp-summ-total-cost"><small>X</small></a></td>
+    <td>Summary total cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Total cost not including finance/storage/royalties</td>
+  </tr>
+  <tr class="evenrow">
+    <td>470</td>
+    <td>estsp-total-cost</td>
+    <td><a href="00-cross-e.html#estsp-total-cost"><small>X</small></a></td>
+    <td>Total cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Total cost  including finance/storage/royalties</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>estsp-unit</td>
+    <td><a href="00-cross-e.html#estsp-unit"><small>X</small></a></td>
+    <td>unit</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unit used in pricing eg "per 1000"</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>estsp-unit-value</td>
+    <td><a href="00-cross-e.html#estsp-unit-value"><small>X</small></a></td>
+    <td>Unit ratio</td>
+    <td>decimal-4</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Ratio applied to gross sales value/qty to calculate price per unit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>900</td>
+    <td>ExcludedCost</td>
+    <td><a href="00-cross-e.html#ExcludedCost"><small>X</small></a></td>
+    <td>Exclude from total cost</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Exclude from total cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>k-cmp-no</td>
+    <td><a href="00-cross-k.html#k-cmp-no"><small>X</small></a></td>
+    <td>Component</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Component</td>
+  </tr>
+  <tr class="oddrow">
+    <td>20</td>
+    <td>k-est-code</td>
+    <td><a href="00-cross-k.html#k-est-code"><small>X</small></a></td>
+    <td>Estimate code</td>
+    <td>character</td>
+    <td>X(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: estimate code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>600</td>
+    <td>k-item-code</td>
+    <td><a href="00-cross-k.html#k-item-code"><small>X</small></a></td>
+    <td>Item Code</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Item Code - Matches kvar-code on the Pecas.OVariety table</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>k-profile</td>
+    <td><a href="00-cross-k.html#k-profile"><small>X</small></a></td>
+    <td>Profile</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Profile</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>k-seq</td>
+    <td><a href="00-cross-k.html#k-seq"><small>X</small></a></td>
+    <td>Sequence</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: unique qty seq number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>k-set</td>
+    <td><a href="00-cross-k.html#k-set"><small>X</small></a></td>
+    <td>Set</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>10</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Company number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>910</td>
+    <td>LeadTime</td>
+    <td><a href="00-cross-l.html#LeadTime"><small>X</small></a></td>
+    <td>Sales order lead time</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sales order lead time</td>
+  </tr>
+  <tr class="evenrow">
+    <td>880</td>
+    <td>StandardPrice</td>
+    <td><a href="00-cross-s.html#StandardPrice"><small>X</small></a></td>
+    <td>Standard price</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Standard Price</td>
+  </tr>
+  <tr class="oddrow">
+    <td>890</td>
+    <td>StandardPriceIndex</td>
+    <td><a href="00-cross-s.html#StandardPriceIndex"><small>X</small></a></td>
+    <td>Standard price index %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Standard Price Index %</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Company number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>k-est-code</td>
+    <td><a href="00-cross-k.html#k-est-code"><small>X</small></a></td>
+    <td>Estimate code</td>
+    <td>character</td>
+    <td>X(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: estimate code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>k-seq</td>
+    <td><a href="00-cross-k.html#k-seq"><small>X</small></a></td>
+    <td>Sequence</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: unique qty seq number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>k-cmp-no</td>
+    <td><a href="00-cross-k.html#k-cmp-no"><small>X</small></a></td>
+    <td>Component</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Component</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>k-set</td>
+    <td><a href="00-cross-k.html#k-set"><small>X</small></a></td>
+    <td>Set</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>k-profile</td>
+    <td><a href="00-cross-k.html#k-profile"><small>X</small></a></td>
+    <td>Profile</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Profile</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>estsp-level</td>
+    <td><a href="00-cross-e.html#estsp-level"><small>X</small></a></td>
+    <td>?</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pricing level, records may apply to version (T), sets (S), or profiles(P</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>estsp-price-method</td>
+    <td><a href="00-cross-e.html#estsp-price-method"><small>X</small></a></td>
+    <td>?</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Pricing method applied to the record, may be 1-Markup %, 2-Margin3-Margi</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>estsp-finance-perc</td>
+    <td><a href="00-cross-e.html#estsp-finance-perc"><small>X</small></a></td>
+    <td>?</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allowances - finance % applied to total summary cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>estsp-storage-base-perc</td>
+    <td><a href="00-cross-e.html#estsp-storage-base-perc"><small>X</small></a></td>
+    <td>?</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allowances; storage cost % applied to total summary cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>estsp-storage-sdays</td>
+    <td><a href="00-cross-e.html#estsp-storage-sdays"><small>X</small></a></td>
+    <td>?</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: allowances; storage days, used to calc storage cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>estsp-storage-pdays</td>
+    <td><a href="00-cross-e.html#estsp-storage-pdays"><small>X</small></a></td>
+    <td>?</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: allowances; storage payment days, used to calc storage cost</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>estsp-storage-fdays</td>
+    <td><a href="00-cross-e.html#estsp-storage-fdays"><small>X</small></a></td>
+    <td>?</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: allowances; storage fixed days (supplier credit) used to calculate stora</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>estsp-royalties-perc</td>
+    <td><a href="00-cross-e.html#estsp-royalties-perc"><small>X</small></a></td>
+    <td>?</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: allowances; royalties %, applied to nett sales value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>estsp-settlement-perc</td>
+    <td><a href="00-cross-e.html#estsp-settlement-perc"><small>X</small></a></td>
+    <td>?</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: allowances; settlement % applied to gross sales value</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>estsp-rebate-perc</td>
+    <td><a href="00-cross-e.html#estsp-rebate-perc"><small>X</small></a></td>
+    <td>?</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: allowances; rebate % applied to gross sales value</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>estsp-finance-cost</td>
+    <td><a href="00-cross-e.html#estsp-finance-cost"><small>X</small></a></td>
+    <td>Finance cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: allowances; finance cost calculated from finance %</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>estsp-storage-cost</td>
+    <td><a href="00-cross-e.html#estsp-storage-cost"><small>X</small></a></td>
+    <td>storage cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allowances; storage cost as calculated from storage %</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>estsp-royalties-cost</td>
+    <td><a href="00-cross-e.html#estsp-royalties-cost"><small>X</small></a></td>
+    <td>Royalties cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allowances; royalties cost as calculated from royalties %</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>estsp-settlement-cost</td>
+    <td><a href="00-cross-e.html#estsp-settlement-cost"><small>X</small></a></td>
+    <td>Settlement</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Settlement cost as calculated from settlement %</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>estsp-rebate-costs</td>
+    <td><a href="00-cross-e.html#estsp-rebate-costs"><small>X</small></a></td>
+    <td>Rebate</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Allowances; rebate costs as calculated from rebate %</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>estsp-markup-perc</td>
+    <td><a href="00-cross-e.html#estsp-markup-perc"><small>X</small></a></td>
+    <td>Markup %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Markup %, margin / total cost * 100</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>estsp-margin</td>
+    <td><a href="00-cross-e.html#estsp-margin"><small>X</small></a></td>
+    <td>Margin</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin, Nett sales value - total cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>estsp-margin-perc</td>
+    <td><a href="00-cross-e.html#estsp-margin-perc"><small>X</small></a></td>
+    <td>Margin %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin %, margin / nett sales value * 100</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>estsp-gross-sales</td>
+    <td><a href="00-cross-e.html#estsp-gross-sales"><small>X</small></a></td>
+    <td>Gross sales value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Gross sales value, total cost + margin + settlement discount + rebate</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>estsp-price-per</td>
+    <td><a href="00-cross-e.html#estsp-price-per"><small>X</small></a></td>
+    <td>Price</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Price per defined unit, gross sales value / quantity * unit</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>estsp-unit-value</td>
+    <td><a href="00-cross-e.html#estsp-unit-value"><small>X</small></a></td>
+    <td>Unit ratio</td>
+    <td>decimal-4</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Ratio applied to gross sales value/qty to calculate price per unit</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>estsp-unit</td>
+    <td><a href="00-cross-e.html#estsp-unit"><small>X</small></a></td>
+    <td>unit</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unit used in pricing eg "per 1000"</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>estsp-added-value</td>
+    <td><a href="00-cross-e.html#estsp-added-value"><small>X</small></a></td>
+    <td>Added value</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Added value, Nett sales value - (Non labour costs + royalties)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>estsp-added-value-perc</td>
+    <td><a href="00-cross-e.html#estsp-added-value-perc"><small>X</small></a></td>
+    <td>Added value %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Added value %, added value / nett sales value * 100</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>estsp-currency</td>
+    <td><a href="00-cross-e.html#estsp-currency"><small>X</small></a></td>
+    <td>Currency</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Currency code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>estsp-curr-rate</td>
+    <td><a href="00-cross-e.html#estsp-curr-rate"><small>X</small></a></td>
+    <td>Exchange rate</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Exchange rate, if an alternative currency is specified this is the fixed</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>estsp-gross-sales-curr</td>
+    <td><a href="00-cross-e.html#estsp-gross-sales-curr"><small>X</small></a></td>
+    <td>Gross sales</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Gross sales value in alternate currency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>estsp-price-per-curr</td>
+    <td><a href="00-cross-e.html#estsp-price-per-curr"><small>X</small></a></td>
+    <td>Price</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Price per defined unit, in alternate currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>350</td>
+    <td>estsp-markup01-perc</td>
+    <td><a href="00-cross-e.html#estsp-markup01-perc"><small>X</small></a></td>
+    <td>Markup %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Markup %, margin /sub total cost * 100</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>estsp-markup02-perc</td>
+    <td><a href="00-cross-e.html#estsp-markup02-perc"><small>X</small></a></td>
+    <td>Markup %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Markup %, margin /sub total cost * 100</td>
+  </tr>
+  <tr class="oddrow">
+    <td>370</td>
+    <td>estsp-markup03-perc</td>
+    <td><a href="00-cross-e.html#estsp-markup03-perc"><small>X</small></a></td>
+    <td>Markup %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Markup %, margin /sub total cost * 100</td>
+  </tr>
+  <tr class="evenrow">
+    <td>380</td>
+    <td>estsp-markup04-perc</td>
+    <td><a href="00-cross-e.html#estsp-markup04-perc"><small>X</small></a></td>
+    <td>Markup %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Markup %, margin /sub total cost * 100</td>
+  </tr>
+  <tr class="oddrow">
+    <td>390</td>
+    <td>estsp-markup05-perc</td>
+    <td><a href="00-cross-e.html#estsp-markup05-perc"><small>X</small></a></td>
+    <td>Markup %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Markup %, margin /sub total cost * 100</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>estsp-markup06-perc</td>
+    <td><a href="00-cross-e.html#estsp-markup06-perc"><small>X</small></a></td>
+    <td>Markup %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Markup %, margin /sub total cost * 100</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>estsp-markup07-perc</td>
+    <td><a href="00-cross-e.html#estsp-markup07-perc"><small>X</small></a></td>
+    <td>Markup %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Markup %, margin /sub total cost * 100</td>
+  </tr>
+  <tr class="evenrow">
+    <td>420</td>
+    <td>estsp-markup08-perc</td>
+    <td><a href="00-cross-e.html#estsp-markup08-perc"><small>X</small></a></td>
+    <td>Markup %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Markup %, margin /sub total cost * 100</td>
+  </tr>
+  <tr class="oddrow">
+    <td>430</td>
+    <td>estsp-markup09-perc</td>
+    <td><a href="00-cross-e.html#estsp-markup09-perc"><small>X</small></a></td>
+    <td>Markup %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Markup %, margin /sub total cost * 100</td>
+  </tr>
+  <tr class="evenrow">
+    <td>440</td>
+    <td>estsp-markup10-perc</td>
+    <td><a href="00-cross-e.html#estsp-markup10-perc"><small>X</small></a></td>
+    <td>Markup %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Markup %, margin /sub total cost * 100</td>
+  </tr>
+  <tr class="oddrow">
+    <td>450</td>
+    <td>estsp-markup11-perc</td>
+    <td><a href="00-cross-e.html#estsp-markup11-perc"><small>X</small></a></td>
+    <td>Markup %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Markup %, margin /sub total cost * 100</td>
+  </tr>
+  <tr class="evenrow">
+    <td>460</td>
+    <td>estsp-summ-total-cost</td>
+    <td><a href="00-cross-e.html#estsp-summ-total-cost"><small>X</small></a></td>
+    <td>Summary total cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Total cost not including finance/storage/royalties</td>
+  </tr>
+  <tr class="oddrow">
+    <td>470</td>
+    <td>estsp-total-cost</td>
+    <td><a href="00-cross-e.html#estsp-total-cost"><small>X</small></a></td>
+    <td>Total cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Total cost  including finance/storage/royalties</td>
+  </tr>
+  <tr class="evenrow">
+    <td>480</td>
+    <td>estsp-nett-sales</td>
+    <td><a href="00-cross-e.html#estsp-nett-sales"><small>X</small></a></td>
+    <td>Nett sales value</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: nett sales value, total cost + margin </td>
+  </tr>
+  <tr class="oddrow">
+    <td>490</td>
+    <td>estsp-quantity</td>
+    <td><a href="00-cross-e.html#estsp-quantity"><small>X</small></a></td>
+    <td>Quantity</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Depending on the record type, this may hold the version qty, the profile</td>
+  </tr>
+  <tr class="evenrow">
+    <td>500</td>
+    <td>estsp-non-labour-cost</td>
+    <td><a href="00-cross-e.html#estsp-non-labour-cost"><small>X</small></a></td>
+    <td>Non-labour cost</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Accumulated costs that the user has defined as non-labour, used in the a</td>
+  </tr>
+  <tr class="oddrow">
+    <td>510</td>
+    <td>estsp-date</td>
+    <td><a href="00-cross-e.html#estsp-date"><small>X</small></a></td>
+    <td>Priced Date</td>
+    <td>date</td>
+    <td>99/99/9999</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Date the estimate version was priced</td>
+  </tr>
+  <tr class="evenrow">
+    <td>520</td>
+    <td>estsp-press-cont</td>
+    <td><a href="00-cross-e.html#estsp-press-cont"><small>X</small></a></td>
+    <td>Press Contribution</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Press contribution</td>
+  </tr>
+  <tr class="oddrow">
+    <td>530</td>
+    <td>estsp-price-run-on</td>
+    <td><a href="00-cross-e.html#estsp-price-run-on"><small>X</small></a></td>
+    <td>Run on</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run on</td>
+  </tr>
+  <tr class="evenrow">
+    <td>540</td>
+    <td>estsp-qty-rolls</td>
+    <td><a href="00-cross-e.html#estsp-qty-rolls"><small>X</small></a></td>
+    <td>Roll Qty</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Roll Qty</td>
+  </tr>
+  <tr class="oddrow">
+    <td>550</td>
+    <td>estsp-qty-repeats</td>
+    <td><a href="00-cross-e.html#estsp-qty-repeats"><small>X</small></a></td>
+    <td>Repeat qty</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Repeat qty</td>
+  </tr>
+  <tr class="evenrow">
+    <td>560</td>
+    <td>estsp-qty-length</td>
+    <td><a href="00-cross-e.html#estsp-qty-length"><small>X</small></a></td>
+    <td>Length</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Length</td>
+  </tr>
+  <tr class="oddrow">
+    <td>570</td>
+    <td>estsp-qty-area</td>
+    <td><a href="00-cross-e.html#estsp-qty-area"><small>X</small></a></td>
+    <td>Area</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Area (flex reels)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>580</td>
+    <td>estsp-qty-weight</td>
+    <td><a href="00-cross-e.html#estsp-qty-weight"><small>X</small></a></td>
+    <td>Weight</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Weight</td>
+  </tr>
+  <tr class="oddrow">
+    <td>590</td>
+    <td>estsp-calc-method</td>
+    <td><a href="00-cross-e.html#estsp-calc-method"><small>X</small></a></td>
+    <td>Calculation method</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Quantity indicator - e=rolls r=repeats m=metres s=sq metres k=kilos i=it</td>
+  </tr>
+  <tr class="evenrow">
+    <td>600</td>
+    <td>k-item-code</td>
+    <td><a href="00-cross-k.html#k-item-code"><small>X</small></a></td>
+    <td>Item Code</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Item Code - Matches kvar-code on the Pecas.OVariety table</td>
+  </tr>
+  <tr class="oddrow">
+    <td>610</td>
+    <td>estsp-show-run-on</td>
+    <td><a href="00-cross-e.html#estsp-show-run-on"><small>X</small></a></td>
+    <td>Show run on price</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>620</td>
+    <td>estsp-show-price-per</td>
+    <td><a href="00-cross-e.html#estsp-show-price-per"><small>X</small></a></td>
+    <td>Show price per unit</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>yes</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>630</td>
+    <td>estsp-kf2-margin</td>
+    <td><a href="00-cross-e.html#estsp-kf2-margin"><small>X</small></a></td>
+    <td>Margin + Overheads</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin + Overheads</td>
+  </tr>
+  <tr class="evenrow">
+    <td>640</td>
+    <td>estsp-kf2-margin-perc</td>
+    <td><a href="00-cross-e.html#estsp-kf2-margin-perc"><small>X</small></a></td>
+    <td>Margin + Overheads %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin + Overheads expressed as a % of net sales</td>
+  </tr>
+  <tr class="oddrow">
+    <td>650</td>
+    <td>estsp-separate-mat-price</td>
+    <td><a href="00-cross-e.html#estsp-separate-mat-price"><small>X</small></a></td>
+    <td>Separate materials price</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Separate materials price</td>
+  </tr>
+  <tr class="evenrow">
+    <td>660</td>
+    <td>estsp-run-back-price</td>
+    <td><a href="00-cross-e.html#estsp-run-back-price"><small>X</small></a></td>
+    <td>Run back price</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run back price</td>
+  </tr>
+  <tr class="oddrow">
+    <td>670</td>
+    <td>estsp-price-mat</td>
+    <td><a href="00-cross-e.html#estsp-price-mat"><small>X</small></a></td>
+    <td>Material price</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material price</td>
+  </tr>
+  <tr class="evenrow">
+    <td>680</td>
+    <td>estsp-price-mat-curr</td>
+    <td><a href="00-cross-e.html#estsp-price-mat-curr"><small>X</small></a></td>
+    <td>Material price in currency</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material price in currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>690</td>
+    <td>estsp-price-run-on-curr</td>
+    <td><a href="00-cross-e.html#estsp-price-run-on-curr"><small>X</small></a></td>
+    <td>Run on in currency</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run on in currency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>700</td>
+    <td>estsp-price-run-on-mat</td>
+    <td><a href="00-cross-e.html#estsp-price-run-on-mat"><small>X</small></a></td>
+    <td>Run on material</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run on material</td>
+  </tr>
+  <tr class="oddrow">
+    <td>710</td>
+    <td>estsp-price-run-on-mat-curr</td>
+    <td><a href="00-cross-e.html#estsp-price-run-on-mat-curr"><small>X</small></a></td>
+    <td>Run on in currency</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run on in currency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>720</td>
+    <td>estsp-price-run-back</td>
+    <td><a href="00-cross-e.html#estsp-price-run-back"><small>X</small></a></td>
+    <td>Run back</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Back</td>
+  </tr>
+  <tr class="oddrow">
+    <td>730</td>
+    <td>estsp-price-run-back-curr</td>
+    <td><a href="00-cross-e.html#estsp-price-run-back-curr"><small>X</small></a></td>
+    <td>Run back in currency</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run back in currency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>740</td>
+    <td>estsp-price-non-mat</td>
+    <td><a href="00-cross-e.html#estsp-price-non-mat"><small>X</small></a></td>
+    <td>Material price</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material price</td>
+  </tr>
+  <tr class="oddrow">
+    <td>750</td>
+    <td>estsp-price-non-mat-curr</td>
+    <td><a href="00-cross-e.html#estsp-price-non-mat-curr"><small>X</small></a></td>
+    <td>Material price in currency</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Material price in currency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>760</td>
+    <td>estsp-price-run-back-mat</td>
+    <td><a href="00-cross-e.html#estsp-price-run-back-mat"><small>X</small></a></td>
+    <td>Run back</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run Back</td>
+  </tr>
+  <tr class="oddrow">
+    <td>770</td>
+    <td>estsp-price-run-back-mat-curr</td>
+    <td><a href="00-cross-e.html#estsp-price-run-back-mat-curr"><small>X</small></a></td>
+    <td>Run back in currency</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run back in currency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>780</td>
+    <td>estsp-price-run-back-non-mat</td>
+    <td><a href="00-cross-e.html#estsp-price-run-back-non-mat"><small>X</small></a></td>
+    <td>Run on</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run on</td>
+  </tr>
+  <tr class="oddrow">
+    <td>790</td>
+    <td>estsp-price-run-back-non-mat-cur</td>
+    <td><a href="00-cross-e.html#estsp-price-run-back-non-mat-cur"><small>X</small></a></td>
+    <td>Run on in currency</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run on in currency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>800</td>
+    <td>estsp-price-run-on-non-mat</td>
+    <td><a href="00-cross-e.html#estsp-price-run-on-non-mat"><small>X</small></a></td>
+    <td>Run on material</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run on material</td>
+  </tr>
+  <tr class="oddrow">
+    <td>810</td>
+    <td>estsp-price-run-on-non-mat-curr</td>
+    <td><a href="00-cross-e.html#estsp-price-run-on-non-mat-curr"><small>X</small></a></td>
+    <td>Run on in currency</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Run on in currency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>820</td>
+    <td>estsp-price-split</td>
+    <td><a href="00-cross-e.html#estsp-price-split"><small>X</small></a></td>
+    <td>Price split</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: 0 = No separate material price, 1 = Separate paper price, 2 = Separate paper and ink price</td>
+  </tr>
+  <tr class="oddrow">
+    <td>830</td>
+    <td>estsp-price-coating</td>
+    <td><a href="00-cross-e.html#estsp-price-coating"><small>X</small></a></td>
+    <td>Coating price</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating price per 1000</td>
+  </tr>
+  <tr class="evenrow">
+    <td>840</td>
+    <td>estsp-price-run-on-coating</td>
+    <td><a href="00-cross-e.html#estsp-price-run-on-coating"><small>X</small></a></td>
+    <td>Coating run on</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating run on price</td>
+  </tr>
+  <tr class="oddrow">
+    <td>850</td>
+    <td>estsp-price-coating-curr</td>
+    <td><a href="00-cross-e.html#estsp-price-coating-curr"><small>X</small></a></td>
+    <td>Coating price in currency</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating price per 1000 in currency</td>
+  </tr>
+  <tr class="evenrow">
+    <td>860</td>
+    <td>estsp-price-run-on-coating-curr</td>
+    <td><a href="00-cross-e.html#estsp-price-run-on-coating-curr"><small>X</small></a></td>
+    <td>Coating run on in currency</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating run on price in currency</td>
+  </tr>
+  <tr class="oddrow">
+    <td>880</td>
+    <td>StandardPrice</td>
+    <td><a href="00-cross-s.html#StandardPrice"><small>X</small></a></td>
+    <td>Standard price</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Standard Price</td>
+  </tr>
+  <tr class="evenrow">
+    <td>890</td>
+    <td>StandardPriceIndex</td>
+    <td><a href="00-cross-s.html#StandardPriceIndex"><small>X</small></a></td>
+    <td>Standard price index %</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Standard Price Index %</td>
+  </tr>
+  <tr class="oddrow">
+    <td>900</td>
+    <td>ExcludedCost</td>
+    <td><a href="00-cross-e.html#ExcludedCost"><small>X</small></a></td>
+    <td>Exclude from total cost</td>
+    <td>decimal-6</td>
+    <td>-&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.999999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Exclude from total cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>910</td>
+    <td>LeadTime</td>
+    <td><a href="00-cross-l.html#LeadTime"><small>X</small></a></td>
+    <td>Sales order lead time</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Sales order lead time</td>
+  </tr>
+  <tr class="oddrow">
+    <td>920</td>
+    <td>estsp-margin01-perc</td>
+    <td><a href="00-cross-e.html#estsp-margin01-perc"><small>X</small></a></td>
+    <td>Margin percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin percent</td>
+  </tr>
+  <tr class="evenrow">
+    <td>930</td>
+    <td>estsp-margin02-perc</td>
+    <td><a href="00-cross-e.html#estsp-margin02-perc"><small>X</small></a></td>
+    <td>Margin percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin percent</td>
+  </tr>
+  <tr class="oddrow">
+    <td>940</td>
+    <td>estsp-margin03-perc</td>
+    <td><a href="00-cross-e.html#estsp-margin03-perc"><small>X</small></a></td>
+    <td>Margin percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin percent</td>
+  </tr>
+  <tr class="evenrow">
+    <td>950</td>
+    <td>estsp-margin04-perc</td>
+    <td><a href="00-cross-e.html#estsp-margin04-perc"><small>X</small></a></td>
+    <td>Margin percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin percent</td>
+  </tr>
+  <tr class="oddrow">
+    <td>960</td>
+    <td>estsp-margin05-perc</td>
+    <td><a href="00-cross-e.html#estsp-margin05-perc"><small>X</small></a></td>
+    <td>Margin percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin percent</td>
+  </tr>
+  <tr class="evenrow">
+    <td>970</td>
+    <td>estsp-margin06-perc</td>
+    <td><a href="00-cross-e.html#estsp-margin06-perc"><small>X</small></a></td>
+    <td>Margin percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin percent</td>
+  </tr>
+  <tr class="oddrow">
+    <td>980</td>
+    <td>estsp-margin07-perc</td>
+    <td><a href="00-cross-e.html#estsp-margin07-perc"><small>X</small></a></td>
+    <td>Margin percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin percent</td>
+  </tr>
+  <tr class="evenrow">
+    <td>990</td>
+    <td>estsp-margin08-perc</td>
+    <td><a href="00-cross-e.html#estsp-margin08-perc"><small>X</small></a></td>
+    <td>Margin percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin percent</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1000</td>
+    <td>estsp-margin09-perc</td>
+    <td><a href="00-cross-e.html#estsp-margin09-perc"><small>X</small></a></td>
+    <td>Margin percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin percent</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1010</td>
+    <td>estsp-margin10-perc</td>
+    <td><a href="00-cross-e.html#estsp-margin10-perc"><small>X</small></a></td>
+    <td>Margin percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin percent</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1020</td>
+    <td>estsp-margin11-perc</td>
+    <td><a href="00-cross-e.html#estsp-margin11-perc"><small>X</small></a></td>
+    <td>Margin percent</td>
+    <td>decimal-2</td>
+    <td>-&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Margin percent</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>estsp-index1</td>
+    <td>P U     </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-est-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-seq (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-set (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-profile (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-item-code (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>estsp-index2</td>
+    <td>        </td>
+    <td>k-seq (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 30-3-2020 11:03</small></i></td></tr>
+</table>
+</body>
+</html>

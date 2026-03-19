@@ -1,0 +1,964 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_JobComponent</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="costjobcatba.html">PV_JobCatBalance</a></td>
+    <td class="navbar" style="width:20%;">  <a href="costjobcosts.html">PV_JobCosts</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_JobComponent</h1>
+<p>Job Component details</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> costjobcomp      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>Caliper</td>
+    <td><a href="00-cross-c.html#Caliper"><small>X</small></a></td>
+    <td>Caliper</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Die Caliper":T99<br>D: Caliper (Die components only)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>CmpSize1</td>
+    <td><a href="00-cross-c.html#CmpSize1"><small>X</small></a></td>
+    <td>Component size 1</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Component size 1</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>CmpSize2</td>
+    <td><a href="00-cross-c.html#CmpSize2"><small>X</small></a></td>
+    <td>Component size 2</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Component size 2</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>CmpType</td>
+    <td><a href="00-cross-c.html#CmpType"><small>X</small></a></td>
+    <td>Component type</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Step Component Type":T99<br>D: Component type indicator for this step
+01 = Pre-press total
+02 = Pre-press profile
+03 = Pre-press impression
+04 = Made Material
+05 = Die Making
+06 = Multi-web
+07 = Impression
+08 = Sub-Component finishing
+09 = Component finishing
+10 = Assembly</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>CuttingDieAllocation</td>
+    <td><a href="00-cross-c.html#CuttingDieAllocation"><small>X</small></a></td>
+    <td>Cutting die allocation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool allocation for cutting dies":T99<br>D: Tool allocation for cutting die:
+0 = Not required; 
+1 = To be allocated;
+2 = Allocated;</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>CylinderAllocation</td>
+    <td><a href="00-cross-c.html#CylinderAllocation"><small>X</small></a></td>
+    <td>Cylinder allocation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool allocation for cylinders":T99<br>D: Tool allocation for cylinders:
+0 = Not required; 
+1 = To be allocated;
+2 = Allocated;</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>DieGearCode</td>
+    <td><a href="00-cross-d.html#DieGearCode"><small>X</small></a></td>
+    <td>Gear</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Die Gear":T99<br>D: Die cylinder gear code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>DieGearTeeth</td>
+    <td><a href="00-cross-d.html#DieGearTeeth"><small>X</small></a></td>
+    <td>Teeth</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Die Gear Teeth":T99<br>D: Die gears</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>DieRepeat</td>
+    <td><a href="00-cross-d.html#DieRepeat"><small>X</small></a></td>
+    <td>Die repeat</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Die repeat length":T99<br>D: Die repeat length</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>EstCmpNum</td>
+    <td><a href="00-cross-e.html#EstCmpNum"><small>X</small></a></td>
+    <td>Estimate component num</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimate Component Number":T99<br>D: Link back to estimate - estimate component number </td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>FoilStampAllocation</td>
+    <td><a href="00-cross-f.html#FoilStampAllocation"><small>X</small></a></td>
+    <td>Foil stamping allocation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool allocation for foil stamping":T99<br>D: Tool allocation for foil stamping:
+0 = Not required; 
+1 = To be allocated;
+2 = Allocated;</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>GSM</td>
+    <td><a href="00-cross-g.html#GSM"><small>X</small></a></td>
+    <td>GSM</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Die GSM":T99<br>D: GSM (Die components only)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>JobCmpLevel</td>
+    <td><a href="00-cross-j.html#JobCmpLevel"><small>X</small></a></td>
+    <td>Job component level</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job Component Level Number":T99<br>D: Job component level number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>JobCmpNum</td>
+    <td><a href="00-cross-j.html#JobCmpNum"><small>X</small></a></td>
+    <td>Job component num</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job Component Number":T99<br>D: Job component number </td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>JobCode</td>
+    <td><a href="00-cross-j.html#JobCode"><small>X</small></a></td>
+    <td>Job code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Job Code":T99<br>D: Job code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>JobCompDesc</td>
+    <td><a href="00-cross-j.html#JobCompDesc"><small>X</small></a></td>
+    <td>Component</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Component description":T99<br>D: Component description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>LaydownSubComp</td>
+    <td><a href="00-cross-l.html#LaydownSubComp"><small>X</small></a></td>
+    <td>Laydown sub component mode</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Indicates if this component is a sub component that is consumed on the laydown route":T99<br>D: Indicates if this component is a sub component that is consumed on the laydown route.
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>NumberUp</td>
+    <td><a href="00-cross-n.html#NumberUp"><small>X</small></a></td>
+    <td>Number up</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number up on component":T99<br>D: Number up on component</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>NumPrintChanges</td>
+    <td><a href="00-cross-n.html#NumPrintChanges"><small>X</small></a></td>
+    <td>Print changes</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of print changes for this step":T99<br>D: Number of print changes for this step</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>PrintGearCode</td>
+    <td><a href="00-cross-p.html#PrintGearCode"><small>X</small></a></td>
+    <td>Print gear code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print Gear Code":T99<br>D: Print cylinder gear code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>PrintGearTeeth</td>
+    <td><a href="00-cross-p.html#PrintGearTeeth"><small>X</small></a></td>
+    <td>Teeth</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print Gear Teeth":T99<br>D: Print cylinder gears</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>PrintRepeat</td>
+    <td><a href="00-cross-p.html#PrintRepeat"><small>X</small></a></td>
+    <td>Print repeat</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print impression repeat length for web printing":T99<br>D: Print impression repeat length for web printing</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>StructureBW</td>
+    <td><a href="00-cross-s.html#StructureBW"><small>X</small></a></td>
+    <td>Structure BW</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Extrusion structure GSM":T99<br>D: Extrusion Structure Basis Weight</td>
+  </tr>
+  <tr class="oddrow">
+    <td>320</td>
+    <td>StructureCalcMethod</td>
+    <td><a href="00-cross-s.html#StructureCalcMethod"><small>X</small></a></td>
+    <td>Structure method</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Structure Calculation Method:
+1 = Gauge
+2 = GSM
+3 = Basis weight
+4 = Area yield</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>StructureCaliper</td>
+    <td><a href="00-cross-s.html#StructureCaliper"><small>X</small></a></td>
+    <td>?</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Extrusion structure caliper":T99<br>D: Extrusion Structure Caliper</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>StructureCode</td>
+    <td><a href="00-cross-s.html#StructureCode"><small>X</small></a></td>
+    <td>Structure code</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Die structure code":T99<br>D: Die Structure code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>StructureGSM</td>
+    <td><a href="00-cross-s.html#StructureGSM"><small>X</small></a></td>
+    <td>Structure GSM</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Extrusion structure GSM":T99<br>D: Extrusion Structure GSM</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>StructureLayerEntryMode</td>
+    <td><a href="00-cross-s.html#StructureLayerEntryMode"><small>X</small></a></td>
+    <td>Layer entry mode</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Structure Layer Entry Mode:
+0 = Layer percenatge
+1 = Layer values</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>JobCode</td>
+    <td><a href="00-cross-j.html#JobCode"><small>X</small></a></td>
+    <td>Job code</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Job Code":T99<br>D: Job code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>JobCmpNum</td>
+    <td><a href="00-cross-j.html#JobCmpNum"><small>X</small></a></td>
+    <td>Job component num</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job Component Number":T99<br>D: Job component number </td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>JobCmpLevel</td>
+    <td><a href="00-cross-j.html#JobCmpLevel"><small>X</small></a></td>
+    <td>Job component level</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Job Component Level Number":T99<br>D: Job component level number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>JobCompDesc</td>
+    <td><a href="00-cross-j.html#JobCompDesc"><small>X</small></a></td>
+    <td>Component</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Component description":T99<br>D: Component description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>CmpType</td>
+    <td><a href="00-cross-c.html#CmpType"><small>X</small></a></td>
+    <td>Component type</td>
+    <td>integer</td>
+    <td>zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Step Component Type":T99<br>D: Component type indicator for this step
+01 = Pre-press total
+02 = Pre-press profile
+03 = Pre-press impression
+04 = Made Material
+05 = Die Making
+06 = Multi-web
+07 = Impression
+08 = Sub-Component finishing
+09 = Component finishing
+10 = Assembly</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>EstCmpNum</td>
+    <td><a href="00-cross-e.html#EstCmpNum"><small>X</small></a></td>
+    <td>Estimate component num</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimate Component Number":T99<br>D: Link back to estimate - estimate component number </td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>CylinderAllocation</td>
+    <td><a href="00-cross-c.html#CylinderAllocation"><small>X</small></a></td>
+    <td>Cylinder allocation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool allocation for cylinders":T99<br>D: Tool allocation for cylinders:
+0 = Not required; 
+1 = To be allocated;
+2 = Allocated;</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>CuttingDieAllocation</td>
+    <td><a href="00-cross-c.html#CuttingDieAllocation"><small>X</small></a></td>
+    <td>Cutting die allocation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool allocation for cutting dies":T99<br>D: Tool allocation for cutting die:
+0 = Not required; 
+1 = To be allocated;
+2 = Allocated;</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>FoilStampAllocation</td>
+    <td><a href="00-cross-f.html#FoilStampAllocation"><small>X</small></a></td>
+    <td>Foil stamping allocation</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Tool allocation for foil stamping":T99<br>D: Tool allocation for foil stamping:
+0 = Not required; 
+1 = To be allocated;
+2 = Allocated;</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>NumberUp</td>
+    <td><a href="00-cross-n.html#NumberUp"><small>X</small></a></td>
+    <td>Number up</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number up on component":T99<br>D: Number up on component</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>PrintRepeat</td>
+    <td><a href="00-cross-p.html#PrintRepeat"><small>X</small></a></td>
+    <td>Print repeat</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print impression repeat length for web printing":T99<br>D: Print impression repeat length for web printing</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>NumPrintChanges</td>
+    <td><a href="00-cross-n.html#NumPrintChanges"><small>X</small></a></td>
+    <td>Print changes</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of print changes for this step":T99<br>D: Number of print changes for this step</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>PrintGearCode</td>
+    <td><a href="00-cross-p.html#PrintGearCode"><small>X</small></a></td>
+    <td>Print gear code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print Gear Code":T99<br>D: Print cylinder gear code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>PrintGearTeeth</td>
+    <td><a href="00-cross-p.html#PrintGearTeeth"><small>X</small></a></td>
+    <td>Teeth</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print Gear Teeth":T99<br>D: Print cylinder gears</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>DieRepeat</td>
+    <td><a href="00-cross-d.html#DieRepeat"><small>X</small></a></td>
+    <td>Die repeat</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Die repeat length":T99<br>D: Die repeat length</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>DieGearCode</td>
+    <td><a href="00-cross-d.html#DieGearCode"><small>X</small></a></td>
+    <td>Gear</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Die Gear":T99<br>D: Die cylinder gear code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>DieGearTeeth</td>
+    <td><a href="00-cross-d.html#DieGearTeeth"><small>X</small></a></td>
+    <td>Teeth</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Die Gear Teeth":T99<br>D: Die gears</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>CmpSize1</td>
+    <td><a href="00-cross-c.html#CmpSize1"><small>X</small></a></td>
+    <td>Component size 1</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Component size 1</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>CmpSize2</td>
+    <td><a href="00-cross-c.html#CmpSize2"><small>X</small></a></td>
+    <td>Component size 2</td>
+    <td>decimal-4</td>
+    <td>zzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Component size 2</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>GSM</td>
+    <td><a href="00-cross-g.html#GSM"><small>X</small></a></td>
+    <td>GSM</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Die GSM":T99<br>D: GSM (Die components only)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>Caliper</td>
+    <td><a href="00-cross-c.html#Caliper"><small>X</small></a></td>
+    <td>Caliper</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Die Caliper":T99<br>D: Caliper (Die components only)</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>StructureCode</td>
+    <td><a href="00-cross-s.html#StructureCode"><small>X</small></a></td>
+    <td>Structure code</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Die structure code":T99<br>D: Die Structure code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>StructureGSM</td>
+    <td><a href="00-cross-s.html#StructureGSM"><small>X</small></a></td>
+    <td>Structure GSM</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Extrusion structure GSM":T99<br>D: Extrusion Structure GSM</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>StructureCaliper</td>
+    <td><a href="00-cross-s.html#StructureCaliper"><small>X</small></a></td>
+    <td>?</td>
+    <td>decimal-4</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Extrusion structure caliper":T99<br>D: Extrusion Structure Caliper</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>LaydownSubComp</td>
+    <td><a href="00-cross-l.html#LaydownSubComp"><small>X</small></a></td>
+    <td>Laydown sub component mode</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Indicates if this component is a sub component that is consumed on the laydown route":T99<br>D: Indicates if this component is a sub component that is consumed on the laydown route.
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>StructureCalcMethod</td>
+    <td><a href="00-cross-s.html#StructureCalcMethod"><small>X</small></a></td>
+    <td>Structure method</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Structure Calculation Method:
+1 = Gauge
+2 = GSM
+3 = Basis weight
+4 = Area yield</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>StructureLayerEntryMode</td>
+    <td><a href="00-cross-s.html#StructureLayerEntryMode"><small>X</small></a></td>
+    <td>Layer entry mode</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Structure Layer Entry Mode:
+0 = Layer percenatge
+1 = Layer values</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>StructureBW</td>
+    <td><a href="00-cross-s.html#StructureBW"><small>X</small></a></td>
+    <td>Structure BW</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Extrusion structure GSM":T99<br>D: Extrusion Structure Basis Weight</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>JobCmp</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCmpNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>CmpType (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>ComponentIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>JobCompDesc (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>TableRecidIdx</td>
+    <td>        </td>
+    <td>TableRecId (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 3-8-2020 13:46</small></i></td></tr>
+</table>
+</body>
+</html>

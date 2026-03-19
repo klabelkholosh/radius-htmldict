@@ -1,0 +1,749 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.estauto-route</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="pestestanals.html">estanalset</a></td>
+    <td class="navbar" style="width:20%;">  <a href="pestestattyp.html">estauto-type</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.estauto-route</h1>
+<p>Holds the sequence of work centres for each route type
+</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Estimating</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> pestestatrte      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> Auto estimating routes      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>980</td>
+    <td>estautor-number-out</td>
+    <td><a href="00-cross-e.html#estautor-number-out"><small>X</small></a></td>
+    <td>Number out</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number out</td>
+  </tr>
+  <tr class="evenrow">
+    <td>960</td>
+    <td>estautor-p-cunitsf</td>
+    <td><a href="00-cross-e.html#estautor-p-cunitsf"><small>X</small></a></td>
+    <td>Coating units front</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating units front</td>
+  </tr>
+  <tr class="oddrow">
+    <td>970</td>
+    <td>estautor-p-cunitsr</td>
+    <td><a href="00-cross-e.html#estautor-p-cunitsr"><small>X</small></a></td>
+    <td>Coating units reverse</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating units reverse</td>
+  </tr>
+  <tr class="evenrow">
+    <td>161</td>
+    <td>estautor-p-printf</td>
+    <td><a href="00-cross-e.html#estautor-p-printf"><small>X</small></a></td>
+    <td>Print front</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print front</td>
+  </tr>
+  <tr class="oddrow">
+    <td>162</td>
+    <td>estautor-p-printr</td>
+    <td><a href="00-cross-e.html#estautor-p-printr"><small>X</small></a></td>
+    <td>Print reverse</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print reverse</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>estautor-p-punits</td>
+    <td><a href="00-cross-e.html#estautor-p-punits"><small>X</small></a></td>
+    <td>Print Units</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print Units</td>
+  </tr>
+  <tr class="oddrow">
+    <td>121</td>
+    <td>estautor-p-punitsf</td>
+    <td><a href="00-cross-e.html#estautor-p-punitsf"><small>X</small></a></td>
+    <td>Print Units Front</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print Units Front</td>
+  </tr>
+  <tr class="evenrow">
+    <td>122</td>
+    <td>estautor-p-punitsr</td>
+    <td><a href="00-cross-e.html#estautor-p-punitsr"><small>X</small></a></td>
+    <td>Print Units Reverse</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print Units Reverse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>163</td>
+    <td>estautor-p-varnf</td>
+    <td><a href="00-cross-e.html#estautor-p-varnf"><small>X</small></a></td>
+    <td>Varnish front</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Varnish front</td>
+  </tr>
+  <tr class="evenrow">
+    <td>164</td>
+    <td>estautor-p-varnr</td>
+    <td><a href="00-cross-e.html#estautor-p-varnr"><small>X</small></a></td>
+    <td>Varnish reverse</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Varnish reverse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>estautor-p-vartype</td>
+    <td><a href="00-cross-e.html#estautor-p-vartype"><small>X</small></a></td>
+    <td>Varnish type</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td>N</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Varnish type N = None P = Print Unit C = Coater</td>
+  </tr>
+  <tr class="evenrow">
+    <td>123</td>
+    <td>estautor-p-vunitsf</td>
+    <td><a href="00-cross-e.html#estautor-p-vunitsf"><small>X</small></a></td>
+    <td>Varnish units front</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Varnish units front</td>
+  </tr>
+  <tr class="oddrow">
+    <td>124</td>
+    <td>estautor-p-vunitsr</td>
+    <td><a href="00-cross-e.html#estautor-p-vunitsr"><small>X</small></a></td>
+    <td>Varnish units reverse</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Varnish units reverse</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1040</td>
+    <td>estautor-plant</td>
+    <td><a href="00-cross-e.html#estautor-plant"><small>X</small></a></td>
+    <td>WC Plant Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Workcentre Plant Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1030</td>
+    <td>estautor-print-side</td>
+    <td><a href="00-cross-e.html#estautor-print-side"><small>X</small></a></td>
+    <td>Print side</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print side</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>k-format</td>
+    <td><a href="00-cross-k.html#k-format"><small>X</small></a></td>
+    <td>Format description</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Format description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>k-module</td>
+    <td><a href="00-cross-k.html#k-module"><small>X</small></a></td>
+    <td>Module</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimating module</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1000</td>
+    <td>k-plant</td>
+    <td><a href="00-cross-k.html#k-plant"><small>X</small></a></td>
+    <td>Plant Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plant Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1020</td>
+    <td>k-route-desc</td>
+    <td><a href="00-cross-k.html#k-route-desc"><small>X</small></a></td>
+    <td>Route desc</td>
+    <td>character</td>
+    <td>x(40)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Route desc</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>k-route-seq</td>
+    <td><a href="00-cross-k.html#k-route-seq"><small>X</small></a></td>
+    <td>Seq in Route</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Seq in Route</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1010</td>
+    <td>k-route-type</td>
+    <td><a href="00-cross-k.html#k-route-type"><small>X</small></a></td>
+    <td>Route type</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Route type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>800</td>
+    <td>k-type</td>
+    <td><a href="00-cross-k.html#k-type"><small>X</small></a></td>
+    <td>GUI Type</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: GUI Type</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Company</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>kconfig</td>
+    <td><a href="00-cross-k.html#kconfig"><small>X</small></a></td>
+    <td>Config</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Config</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>kdeptsn</td>
+    <td><a href="00-cross-k.html#kdeptsn"><small>X</small></a></td>
+    <td>Dept</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Department</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>kwcsn</td>
+    <td><a href="00-cross-k.html#kwcsn"><small>X</small></a></td>
+    <td>Work Centre Short name</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Work Centre Short name</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestcmprpatl.html">kco</a></td>
+    <td><a href="00-cross-k.html#kco"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>D: Company</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>k-format</td>
+    <td><a href="00-cross-k.html#k-format"><small>X</small></a></td>
+    <td>Format description</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Format description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>k-module</td>
+    <td><a href="00-cross-k.html#k-module"><small>X</small></a></td>
+    <td>Module</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Estimating module</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>k-route-seq</td>
+    <td><a href="00-cross-k.html#k-route-seq"><small>X</small></a></td>
+    <td>Seq in Route</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Seq in Route</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>kdeptsn</td>
+    <td><a href="00-cross-k.html#kdeptsn"><small>X</small></a></td>
+    <td>Dept</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Department</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>kwcsn</td>
+    <td><a href="00-cross-k.html#kwcsn"><small>X</small></a></td>
+    <td>Work Centre Short name</td>
+    <td>character</td>
+    <td>X(6)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Work Centre Short name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td>kconfig</td>
+    <td><a href="00-cross-k.html#kconfig"><small>X</small></a></td>
+    <td>Config</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Config</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>estautor-p-punits</td>
+    <td><a href="00-cross-e.html#estautor-p-punits"><small>X</small></a></td>
+    <td>Print Units</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print Units</td>
+  </tr>
+  <tr class="oddrow">
+    <td>121</td>
+    <td>estautor-p-punitsf</td>
+    <td><a href="00-cross-e.html#estautor-p-punitsf"><small>X</small></a></td>
+    <td>Print Units Front</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print Units Front</td>
+  </tr>
+  <tr class="evenrow">
+    <td>122</td>
+    <td>estautor-p-punitsr</td>
+    <td><a href="00-cross-e.html#estautor-p-punitsr"><small>X</small></a></td>
+    <td>Print Units Reverse</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print Units Reverse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>123</td>
+    <td>estautor-p-vunitsf</td>
+    <td><a href="00-cross-e.html#estautor-p-vunitsf"><small>X</small></a></td>
+    <td>Varnish units front</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Varnish units front</td>
+  </tr>
+  <tr class="evenrow">
+    <td>124</td>
+    <td>estautor-p-vunitsr</td>
+    <td><a href="00-cross-e.html#estautor-p-vunitsr"><small>X</small></a></td>
+    <td>Varnish units reverse</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Varnish units reverse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>161</td>
+    <td>estautor-p-printf</td>
+    <td><a href="00-cross-e.html#estautor-p-printf"><small>X</small></a></td>
+    <td>Print front</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print front</td>
+  </tr>
+  <tr class="evenrow">
+    <td>162</td>
+    <td>estautor-p-printr</td>
+    <td><a href="00-cross-e.html#estautor-p-printr"><small>X</small></a></td>
+    <td>Print reverse</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print reverse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>163</td>
+    <td>estautor-p-varnf</td>
+    <td><a href="00-cross-e.html#estautor-p-varnf"><small>X</small></a></td>
+    <td>Varnish front</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Varnish front</td>
+  </tr>
+  <tr class="evenrow">
+    <td>164</td>
+    <td>estautor-p-varnr</td>
+    <td><a href="00-cross-e.html#estautor-p-varnr"><small>X</small></a></td>
+    <td>Varnish reverse</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Varnish reverse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>estautor-p-vartype</td>
+    <td><a href="00-cross-e.html#estautor-p-vartype"><small>X</small></a></td>
+    <td>Varnish type</td>
+    <td>character</td>
+    <td>X(1)</td>
+    <td>N</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Varnish type N = None P = Print Unit C = Coater</td>
+  </tr>
+  <tr class="evenrow">
+    <td>800</td>
+    <td>k-type</td>
+    <td><a href="00-cross-k.html#k-type"><small>X</small></a></td>
+    <td>GUI Type</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: GUI Type</td>
+  </tr>
+  <tr class="oddrow">
+    <td>960</td>
+    <td>estautor-p-cunitsf</td>
+    <td><a href="00-cross-e.html#estautor-p-cunitsf"><small>X</small></a></td>
+    <td>Coating units front</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating units front</td>
+  </tr>
+  <tr class="evenrow">
+    <td>970</td>
+    <td>estautor-p-cunitsr</td>
+    <td><a href="00-cross-e.html#estautor-p-cunitsr"><small>X</small></a></td>
+    <td>Coating units reverse</td>
+    <td>integer</td>
+    <td> &gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Coating units reverse</td>
+  </tr>
+  <tr class="oddrow">
+    <td>980</td>
+    <td>estautor-number-out</td>
+    <td><a href="00-cross-e.html#estautor-number-out"><small>X</small></a></td>
+    <td>Number out</td>
+    <td>decimal-2</td>
+    <td>&gt;&gt;9.99</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Number out</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1000</td>
+    <td>k-plant</td>
+    <td><a href="00-cross-k.html#k-plant"><small>X</small></a></td>
+    <td>Plant Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Plant Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1010</td>
+    <td>k-route-type</td>
+    <td><a href="00-cross-k.html#k-route-type"><small>X</small></a></td>
+    <td>Route type</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Route type</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1020</td>
+    <td>k-route-desc</td>
+    <td><a href="00-cross-k.html#k-route-desc"><small>X</small></a></td>
+    <td>Route desc</td>
+    <td>character</td>
+    <td>x(40)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Route desc</td>
+  </tr>
+  <tr class="oddrow">
+    <td>1030</td>
+    <td>estautor-print-side</td>
+    <td><a href="00-cross-e.html#estautor-print-side"><small>X</small></a></td>
+    <td>Print side</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Print side</td>
+  </tr>
+  <tr class="evenrow">
+    <td>1040</td>
+    <td>estautor-plant</td>
+    <td><a href="00-cross-e.html#estautor-plant"><small>X</small></a></td>
+    <td>WC Plant Code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Workcentre Plant Code</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>index1</td>
+    <td>P U     </td>
+    <td>kco (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-plant (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-module (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-format (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-route-type (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-route-desc (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>k-route-seq (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 11-4-2016 13:05</small></i></td></tr>
+</table>
+</body>
+</html>

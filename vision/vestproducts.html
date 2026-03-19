@@ -1,0 +1,892 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.VE_Products</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="vestprodpart.html">VE_ProductParts</a></td>
+    <td class="navbar" style="width:20%;">  <a href="vestqgd.html">VE_QtyGroupDetail</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.VE_Products</h1>
+<p></p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> vestproducts      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td><a href="itemclass.html">ClassId</a></td>
+    <td><a href="00-cross-c.html#ClassId"><small>X</small></a></td>
+    <td>Class</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>4</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Class identifier":T99<br>D: Class Identifier
+1=Roll material
+2=Sheet material
+4=Quantity
+5=Weight
+6=Length
+7=Area
+11=Finished rolls
+20=Pricing group</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>CoatingMethod</td>
+    <td><a href="00-cross-c.html#CoatingMethod"><small>X</small></a></td>
+    <td>Coating method</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Coating definition method":T99<br>D: Method of defining coatings:
+0 = Not applicable
+1 = Coating Type
+2 = Actual coating codes
+3 = Item coatings</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>CommonPrint</td>
+    <td><a href="00-cross-c.html#CommonPrint"><small>X</small></a></td>
+    <td>Common print</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Common print":T99<br>D: Common Print:
+0 = All items different
+1 = All items same
+2 = Some items same</td>
+  </tr>
+  <tr class="evenrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Company number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>CoreItemCode</td>
+    <td><a href="00-cross-c.html#CoreItemCode"><small>X</small></a></td>
+    <td>Core</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Core material code":T99<br>D: Core material code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>DimA</td>
+    <td><a href="00-cross-d.html#DimA"><small>X</small></a></td>
+    <td>Size</td>
+    <td>decimal-4</td>
+    <td>&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "First <i>sz</i> dimension":T99<br>D: First Size Dimension</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>DimB</td>
+    <td><a href="00-cross-d.html#DimB"><small>X</small></a></td>
+    <td>x</td>
+    <td>decimal-4</td>
+    <td>&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Second <i>sz</i> dimension":T99<br>D: Second Size Dimension</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>DimC</td>
+    <td><a href="00-cross-d.html#DimC"><small>X</small></a></td>
+    <td>x</td>
+    <td>decimal-4</td>
+    <td>&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Third <i>sz</i> dimension":T99<br>D: Third Size Dimension</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>DimG</td>
+    <td><a href="00-cross-d.html#DimG"><small>X</small></a></td>
+    <td>Gusset</td>
+    <td>decimal-4</td>
+    <td>&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Gusset <i>sz</i> dimension":T99<br>D: Gusset Size Dimension</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>DimJ</td>
+    <td><a href="00-cross-d.html#DimJ"><small>X</small></a></td>
+    <td>J-Fold short</td>
+    <td>decimal-4</td>
+    <td>&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "J-Fold Short <i>sz</i> Dimension":T99<br>D: J-Fold Short Size Dimension</td>
+  </tr>
+  <tr class="oddrow">
+    <td>20</td>
+    <td>EstCode</td>
+    <td><a href="00-cross-e.html#EstCode"><small>X</small></a></td>
+    <td>Estimate code</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimate code":T99<br>D: Estimate code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td>FinishAs</td>
+    <td><a href="00-cross-f.html#FinishAs"><small>X</small></a></td>
+    <td>Finish as</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Finish as":T99<br>D: Finish as identifier
+1 = Single piece
+2 = Roll
+3 = Fanfold
+4 = Sheets
+5 = Bound
+6 = Pad
+7 = Assembled</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "User who last amended this record":T99<br>D: User who last amended this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>NumberAcross</td>
+    <td><a href="00-cross-n.html#NumberAcross"><small>X</small></a></td>
+    <td>Number across</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number across finished roll":T99<br>D: Number across finished roll</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>NumLinkedParts</td>
+    <td><a href="00-cross-n.html#NumLinkedParts"><small>X</small></a></td>
+    <td>Linked Parts</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of product parts linked to this finished product":T99<br>D: Number of product parts linked to this finished product</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>OpenDimA</td>
+    <td><a href="00-cross-o.html#OpenDimA"><small>X</small></a></td>
+    <td>Open size</td>
+    <td>decimal-4</td>
+    <td>&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Open flat <i>sz</i> first dimension":T99<br>D: Open Flat Size First Dimension</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>OpenDimB</td>
+    <td><a href="00-cross-o.html#OpenDimB"><small>X</small></a></td>
+    <td>x</td>
+    <td>decimal-4</td>
+    <td>&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Open flat <i>sz</i> second dimension":T99<br>D: Open Flat Size Second Dimension</td>
+  </tr>
+  <tr class="evenrow">
+    <td>70</td>
+    <td>ProductDesc</td>
+    <td><a href="00-cross-p.html#ProductDesc"><small>X</small></a></td>
+    <td>Product Description</td>
+    <td>character</td>
+    <td>x(1000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>e</i> <i>sz</i> 30 BY 5<br>D: Product Description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>ProductId</td>
+    <td><a href="00-cross-p.html#ProductId"><small>X</small></a></td>
+    <td>Product Id</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Product identifier":T99<br>D: Unique identifier for this product on this estimate</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>ProductMode</td>
+    <td><a href="00-cross-p.html#ProductMode"><small>X</small></a></td>
+    <td>Mode</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Product mode":T99<br>D: Product Mode:
+0 = Finished Product
+1 = Product Part</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>ProductName</td>
+    <td><a href="00-cross-p.html#ProductName"><small>X</small></a></td>
+    <td>Product name</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Product name":T99<br>D: Product Name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>ProductType</td>
+    <td><a href="00-cross-p.html#ProductType"><small>X</small></a></td>
+    <td>Product type</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Product type":T99<br>D: ProductType
+0 = Not applicable
+1 = Single wound sheet
+2 = Centre fold
+3 = Lay flat tube
+4 = Gusset flat tube</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>RollQty</td>
+    <td><a href="00-cross-r.html#RollQty"><small>X</small></a></td>
+    <td>Quantity per roll</td>
+    <td>decimal-3</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Quantity per roll":T99<br>D: Quantity per roll</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>RollUnit</td>
+    <td><a href="00-cross-r.html#RollUnit"><small>X</small></a></td>
+    <td>Unit</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Roll quantity unit":T99<br>D: Roll quantity unit
+0 = Products
+1 = Length (Metres/Feet)
+2 = Weight (kilos/lbs)
+3 = Area  (Sq. Metres/Sq. Ft.)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>Source</td>
+    <td><a href="00-cross-s.html#Source"><small>X</small></a></td>
+    <td>Source</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Product source":T30<br>D: Product source:
+0 = Produced
+1 = Outsourced
+2 = Stock issue
+3 = Customer supplied</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Unique ID</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique identifier for this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td><a href="itemunitmeas.html">UnitCode</a></td>
+    <td><a href="00-cross-u.html#UnitCode"><small>X</small></a></td>
+    <td>Unit</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Stock Unit":T99<br>D: The stock unit for this product.  </td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>WindOutside</td>
+    <td><a href="00-cross-w.html#WindOutside"><small>X</small></a></td>
+    <td>Winding</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Final outside winding code":T99<br>D: Final outside winding code</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Company number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>EstCode</td>
+    <td><a href="00-cross-e.html#EstCode"><small>X</small></a></td>
+    <td>Estimate code</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Estimate code":T99<br>D: Estimate code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user code</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "User who last amended this record":T99<br>D: User who last amended this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td><a href="systdboption.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Unique ID</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique identifier for this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>ProductId</td>
+    <td><a href="00-cross-p.html#ProductId"><small>X</small></a></td>
+    <td>Product Id</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Product identifier":T99<br>D: Unique identifier for this product on this estimate</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>ProductName</td>
+    <td><a href="00-cross-p.html#ProductName"><small>X</small></a></td>
+    <td>Product name</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Product name":T99<br>D: Product Name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>ProductDesc</td>
+    <td><a href="00-cross-p.html#ProductDesc"><small>X</small></a></td>
+    <td>Product Description</td>
+    <td>character</td>
+    <td>x(1000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>e</i> <i>sz</i> 30 BY 5<br>D: Product Description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td><a href="itemclass.html">ClassId</a></td>
+    <td><a href="00-cross-c.html#ClassId"><small>X</small></a></td>
+    <td>Class</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>4</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Class identifier":T99<br>D: Class Identifier
+1=Roll material
+2=Sheet material
+4=Quantity
+5=Weight
+6=Length
+7=Area
+11=Finished rolls
+20=Pricing group</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>FinishAs</td>
+    <td><a href="00-cross-f.html#FinishAs"><small>X</small></a></td>
+    <td>Finish as</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Finish as":T99<br>D: Finish as identifier
+1 = Single piece
+2 = Roll
+3 = Fanfold
+4 = Sheets
+5 = Bound
+6 = Pad
+7 = Assembled</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>ProductType</td>
+    <td><a href="00-cross-p.html#ProductType"><small>X</small></a></td>
+    <td>Product type</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Product type":T99<br>D: ProductType
+0 = Not applicable
+1 = Single wound sheet
+2 = Centre fold
+3 = Lay flat tube
+4 = Gusset flat tube</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>RollQty</td>
+    <td><a href="00-cross-r.html#RollQty"><small>X</small></a></td>
+    <td>Quantity per roll</td>
+    <td>decimal-3</td>
+    <td>&gt;&gt;&gt;,&gt;&gt;9.999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Quantity per roll":T99<br>D: Quantity per roll</td>
+  </tr>
+  <tr class="evenrow">
+    <td>120</td>
+    <td>RollUnit</td>
+    <td><a href="00-cross-r.html#RollUnit"><small>X</small></a></td>
+    <td>Unit</td>
+    <td>integer</td>
+    <td>&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Roll quantity unit":T99<br>D: Roll quantity unit
+0 = Products
+1 = Length (Metres/Feet)
+2 = Weight (kilos/lbs)
+3 = Area  (Sq. Metres/Sq. Ft.)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>CoreItemCode</td>
+    <td><a href="00-cross-c.html#CoreItemCode"><small>X</small></a></td>
+    <td>Core</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Core material code":T99<br>D: Core material code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>WindOutside</td>
+    <td><a href="00-cross-w.html#WindOutside"><small>X</small></a></td>
+    <td>Winding</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Final outside winding code":T99<br>D: Final outside winding code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>150</td>
+    <td>DimA</td>
+    <td><a href="00-cross-d.html#DimA"><small>X</small></a></td>
+    <td>Size</td>
+    <td>decimal-4</td>
+    <td>&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "First <i>sz</i> dimension":T99<br>D: First Size Dimension</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>DimB</td>
+    <td><a href="00-cross-d.html#DimB"><small>X</small></a></td>
+    <td>x</td>
+    <td>decimal-4</td>
+    <td>&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Second <i>sz</i> dimension":T99<br>D: Second Size Dimension</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>DimC</td>
+    <td><a href="00-cross-d.html#DimC"><small>X</small></a></td>
+    <td>x</td>
+    <td>decimal-4</td>
+    <td>&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Third <i>sz</i> dimension":T99<br>D: Third Size Dimension</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>DimG</td>
+    <td><a href="00-cross-d.html#DimG"><small>X</small></a></td>
+    <td>Gusset</td>
+    <td>decimal-4</td>
+    <td>&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Gusset <i>sz</i> dimension":T99<br>D: Gusset Size Dimension</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>NumberAcross</td>
+    <td><a href="00-cross-n.html#NumberAcross"><small>X</small></a></td>
+    <td>Number across</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;9</td>
+    <td>1</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number across finished roll":T99<br>D: Number across finished roll</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>DimJ</td>
+    <td><a href="00-cross-d.html#DimJ"><small>X</small></a></td>
+    <td>J-Fold short</td>
+    <td>decimal-4</td>
+    <td>&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "J-Fold Short <i>sz</i> Dimension":T99<br>D: J-Fold Short Size Dimension</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>OpenDimA</td>
+    <td><a href="00-cross-o.html#OpenDimA"><small>X</small></a></td>
+    <td>Open size</td>
+    <td>decimal-4</td>
+    <td>&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Open flat <i>sz</i> first dimension":T99<br>D: Open Flat Size First Dimension</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>OpenDimB</td>
+    <td><a href="00-cross-o.html#OpenDimB"><small>X</small></a></td>
+    <td>x</td>
+    <td>decimal-4</td>
+    <td>&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Open flat <i>sz</i> second dimension":T99<br>D: Open Flat Size Second Dimension</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>ProductMode</td>
+    <td><a href="00-cross-p.html#ProductMode"><small>X</small></a></td>
+    <td>Mode</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Product mode":T99<br>D: Product Mode:
+0 = Finished Product
+1 = Product Part</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>NumLinkedParts</td>
+    <td><a href="00-cross-n.html#NumLinkedParts"><small>X</small></a></td>
+    <td>Linked Parts</td>
+    <td>integer</td>
+    <td>-&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of product parts linked to this finished product":T99<br>D: Number of product parts linked to this finished product</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>CommonPrint</td>
+    <td><a href="00-cross-c.html#CommonPrint"><small>X</small></a></td>
+    <td>Common print</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Common print":T99<br>D: Common Print:
+0 = All items different
+1 = All items same
+2 = Some items same</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>Source</td>
+    <td><a href="00-cross-s.html#Source"><small>X</small></a></td>
+    <td>Source</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Product source":T30<br>D: Product source:
+0 = Produced
+1 = Outsourced
+2 = Stock issue
+3 = Customer supplied</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td><a href="itemunitmeas.html">UnitCode</a></td>
+    <td><a href="00-cross-u.html#UnitCode"><small>X</small></a></td>
+    <td>Unit</td>
+    <td>character</td>
+    <td>X(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Stock Unit":T99<br>D: The stock unit for this product.  </td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>CoatingMethod</td>
+    <td><a href="00-cross-c.html#CoatingMethod"><small>X</small></a></td>
+    <td>Coating method</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Coating definition method":T99<br>D: Method of defining coatings:
+0 = Not applicable
+1 = Coating Type
+2 = Actual coating codes
+3 = Item coatings</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>MainIdx</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>EstCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ProductId (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>FinishAsIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>EstCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>FinishAs (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ProductId (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>NameIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>EstCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ProductName (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ProductId (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 11-4-2016 13:05</small></i></td></tr>
+</table>
+</body>
+</html>

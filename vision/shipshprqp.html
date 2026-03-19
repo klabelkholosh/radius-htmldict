@@ -1,0 +1,987 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_ShipReqPick</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="shipshprql.html">PV_ShipReqLine</a></td>
+    <td class="navbar" style="width:20%;">  <a href="pv_shipreqtracking.html">PV_ShipReqTracking</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_ShipReqPick</h1>
+<p>Shipping Request Picking File:
+This file holds details of inventory picked and/or to be picked for the associated Shipping Request Line</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> shipshprqp      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>ContainerNum</td>
+    <td><a href="00-cross-c.html#ContainerNum"><small>X</small></a></td>
+    <td>Container number</td>
+    <td>integer</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>DimA</td>
+    <td><a href="00-cross-d.html#DimA"><small>X</small></a></td>
+    <td>Size</td>
+    <td>decimal-4</td>
+    <td>zzzzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 13 BY 1
+ <i>tt</i> 'Dimension A':T99<br>D: Item dimension A</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>DimB</td>
+    <td><a href="00-cross-d.html#DimB"><small>X</small></a></td>
+    <td>x</td>
+    <td>decimal-4</td>
+    <td>zzzzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 13 BY 1
+<i>tt</i> 'Dimension B':T99<br>D: Item dimension B</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>DimC</td>
+    <td><a href="00-cross-d.html#DimC"><small>X</small></a></td>
+    <td>x</td>
+    <td>decimal-4</td>
+    <td>zzzzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 13 BY 1
+ <i>tt</i> 'Dimension C':T99<br>D: Item dimension C</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>GrossQty</td>
+    <td><a href="00-cross-g.html#GrossQty"><small>X</small></a></td>
+    <td>Gross weight</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Gross Weight":T99<br>D: Gross Weight</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>ItemCode</td>
+    <td><a href="00-cross-i.html#ItemCode"><small>X</small></a></td>
+    <td>Item Code</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Item":T99<br>D: Item Code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>NettQty</td>
+    <td><a href="00-cross-n.html#NettQty"><small>X</small></a></td>
+    <td>Nett weight</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Nett Weight":T99<br>D: Nett Weight</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>NoOfCases</td>
+    <td><a href="00-cross-n.html#NoOfCases"><small>X</small></a></td>
+    <td>Number of cases</td>
+    <td>integer</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>NoPallets</td>
+    <td><a href="00-cross-n.html#NoPallets"><small>X</small></a></td>
+    <td>No. of pallets</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of pallets":T99<br>D: Number of pallets</td>
+  </tr>
+  <tr class="evenrow">
+    <td>350</td>
+    <td>OrigOuterRef</td>
+    <td><a href="00-cross-o.html#OrigOuterRef"><small>X</small></a></td>
+    <td>Original outer ref</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Original outer ref":T99<br>D: Original outer ref</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>OrigReqIds</td>
+    <td><a href="00-cross-o.html#OrigReqIds"><small>X</small></a></td>
+    <td>Original requirements</td>
+    <td>character</td>
+    <td>X(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Original requirement links":T99<br>D: List of requirement ids inventory was reserved against when picked - in case of cancel/remove from pick</td>
+  </tr>
+  <tr class="evenrow">
+    <td>345</td>
+    <td>OverwriteCases</td>
+    <td><a href="00-cross-o.html#OverwriteCases"><small>X</small></a></td>
+    <td>Cases overwrite</td>
+    <td>logical</td>
+    <td>true/false</td>
+    <td>false</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of cases overwritten":T99<br>D: No of cases has been overwritten, true/false</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>OverwriteGross</td>
+    <td><a href="00-cross-o.html#OverwriteGross"><small>X</small></a></td>
+    <td>Gross overwrite</td>
+    <td>logical</td>
+    <td>true/false</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Gross weight overwritten":T99<br>D: Gross weight has been overwritten, true/false</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>OverwriteNett</td>
+    <td><a href="00-cross-o.html#OverwriteNett"><small>X</small></a></td>
+    <td>Nett overwrite</td>
+    <td>logical</td>
+    <td>true/false</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Nett weight overwritten":T99<br>D: Nett weight has been overwritten, true/false</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>OverwritePallets</td>
+    <td><a href="00-cross-o.html#OverwritePallets"><small>X</small></a></td>
+    <td>Pallet overwrite</td>
+    <td>logical</td>
+    <td>true/false</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of pallets overwritten":T99<br>D: No of pallets has been overwritten, true/false</td>
+  </tr>
+  <tr class="evenrow">
+    <td>310</td>
+    <td>PackageID</td>
+    <td><a href="00-cross-p.html#PackageID"><small>X</small></a></td>
+    <td>Package ID</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Package ID</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>PickedDate</td>
+    <td><a href="00-cross-p.html#PickedDate"><small>X</small></a></td>
+    <td>Picked date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>PickedInvRef</td>
+    <td><a href="00-cross-p.html#PickedInvRef"><small>X</small></a></td>
+    <td>Picked inventory reference</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Picked Inventory Reference":T99<br>D: Inventory reference which was actually picked for shipment against this shipping request..</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>PickedInvStatus</td>
+    <td><a href="00-cross-p.html#PickedInvStatus"><small>X</small></a></td>
+    <td>Picked inventory status</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Picked Inventory Status":T99<br>D: 1 = Picked
+2 = Picked from free
+3 = Picked from other Sales Order</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>PickedQty</td>
+    <td><a href="00-cross-p.html#PickedQty"><small>X</small></a></td>
+    <td>Picked quantity</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Picked Quantity":T99<br>D: The quantity of inventory actually picked.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>PickLineNum</td>
+    <td><a href="00-cross-p.html#PickLineNum"><small>X</small></a></td>
+    <td>Pick line number</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Pick Line Number":T99<br>D:  A number generated automatically to provide a unique key of Company / Plant / Ship Request / Ship Req Line / Pick Line.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>ReservationType</td>
+    <td><a href="00-cross-r.html#ReservationType"><small>X</small></a></td>
+    <td>Reservation type</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Reservation Type":T99<br>D: Inventory reservation type:
+0 = None ; 1 = Pre-existed ; 2 = Auto Gen ; 3 = Not For This Req</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>ReturnableQty</td>
+    <td><a href="00-cross-r.html#ReturnableQty"><small>X</small></a></td>
+    <td>Returnable quantity</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Returnable Quantity":T99<br>D: The quantity of this receipt which is returnable.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>ReturnQty</td>
+    <td><a href="00-cross-r.html#ReturnQty"><small>X</small></a></td>
+    <td>Returned quantity</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Return Quantity":T99<br>D: Any quantity of this receipt that has been returned to the supplier.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>ShippingTag</td>
+    <td><a href="00-cross-s.html#ShippingTag"><small>X</small></a></td>
+    <td>Shipping tag</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shipping tag number":T99<br>D: shipping tag number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>ShipReqLineNum</td>
+    <td><a href="00-cross-s.html#ShipReqLineNum"><small>X</small></a></td>
+    <td>Shipping request line</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shipping Request Line":T99<br>D: Shipping request line number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>30</td>
+    <td>ShipReqNum</td>
+    <td><a href="00-cross-s.html#ShipReqNum"><small>X</small></a></td>
+    <td>Shipping request number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shipping Request Number":T99<br>D: Shipping request number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>TrackingNum</td>
+    <td><a href="00-cross-t.html#TrackingNum"><small>X</small></a></td>
+    <td>Tracking #</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Tracking #</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>ShipReqNum</td>
+    <td><a href="00-cross-s.html#ShipReqNum"><small>X</small></a></td>
+    <td>Shipping request number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shipping Request Number":T99<br>D: Shipping request number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>ShipReqLineNum</td>
+    <td><a href="00-cross-s.html#ShipReqLineNum"><small>X</small></a></td>
+    <td>Shipping request line</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shipping Request Line":T99<br>D: Shipping request line number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>PickLineNum</td>
+    <td><a href="00-cross-p.html#PickLineNum"><small>X</small></a></td>
+    <td>Pick line number</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Pick Line Number":T99<br>D:  A number generated automatically to provide a unique key of Company / Plant / Ship Request / Ship Req Line / Pick Line.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>ItemCode</td>
+    <td><a href="00-cross-i.html#ItemCode"><small>X</small></a></td>
+    <td>Item Code</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Item":T99<br>D: Item Code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>DimA</td>
+    <td><a href="00-cross-d.html#DimA"><small>X</small></a></td>
+    <td>Size</td>
+    <td>decimal-4</td>
+    <td>zzzzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 13 BY 1
+ <i>tt</i> 'Dimension A':T99<br>D: Item dimension A</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>DimB</td>
+    <td><a href="00-cross-d.html#DimB"><small>X</small></a></td>
+    <td>x</td>
+    <td>decimal-4</td>
+    <td>zzzzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 13 BY 1
+<i>tt</i> 'Dimension B':T99<br>D: Item dimension B</td>
+  </tr>
+  <tr class="oddrow">
+    <td>90</td>
+    <td>DimC</td>
+    <td><a href="00-cross-d.html#DimC"><small>X</small></a></td>
+    <td>x</td>
+    <td>decimal-4</td>
+    <td>zzzzz9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 13 BY 1
+ <i>tt</i> 'Dimension C':T99<br>D: Item dimension C</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>ReservationType</td>
+    <td><a href="00-cross-r.html#ReservationType"><small>X</small></a></td>
+    <td>Reservation type</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Reservation Type":T99<br>D: Inventory reservation type:
+0 = None ; 1 = Pre-existed ; 2 = Auto Gen ; 3 = Not For This Req</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>PickedInvRef</td>
+    <td><a href="00-cross-p.html#PickedInvRef"><small>X</small></a></td>
+    <td>Picked inventory reference</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Picked Inventory Reference":T99<br>D: Inventory reference which was actually picked for shipment against this shipping request..</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>PickedQty</td>
+    <td><a href="00-cross-p.html#PickedQty"><small>X</small></a></td>
+    <td>Picked quantity</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Picked Quantity":T99<br>D: The quantity of inventory actually picked.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>PickedInvStatus</td>
+    <td><a href="00-cross-p.html#PickedInvStatus"><small>X</small></a></td>
+    <td>Picked inventory status</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Picked Inventory Status":T99<br>D: 1 = Picked
+2 = Picked from free
+3 = Picked from other Sales Order</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>ReturnQty</td>
+    <td><a href="00-cross-r.html#ReturnQty"><small>X</small></a></td>
+    <td>Returned quantity</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Return Quantity":T99<br>D: Any quantity of this receipt that has been returned to the supplier.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>ReturnableQty</td>
+    <td><a href="00-cross-r.html#ReturnableQty"><small>X</small></a></td>
+    <td>Returnable quantity</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>sz</i> 21 BY 1 
+<i>tt</i> "Returnable Quantity":T99<br>D: The quantity of this receipt which is returnable.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>220</td>
+    <td>OrigReqIds</td>
+    <td><a href="00-cross-o.html#OrigReqIds"><small>X</small></a></td>
+    <td>Original requirements</td>
+    <td>character</td>
+    <td>X(256)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Original requirement links":T99<br>D: List of requirement ids inventory was reserved against when picked - in case of cancel/remove from pick</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>NoPallets</td>
+    <td><a href="00-cross-n.html#NoPallets"><small>X</small></a></td>
+    <td>No. of pallets</td>
+    <td>integer</td>
+    <td>zzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of pallets":T99<br>D: Number of pallets</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>GrossQty</td>
+    <td><a href="00-cross-g.html#GrossQty"><small>X</small></a></td>
+    <td>Gross weight</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Gross Weight":T99<br>D: Gross Weight</td>
+  </tr>
+  <tr class="oddrow">
+    <td>250</td>
+    <td>NettQty</td>
+    <td><a href="00-cross-n.html#NettQty"><small>X</small></a></td>
+    <td>Nett weight</td>
+    <td>decimal-3</td>
+    <td>z,zzz,zz9.999-</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Nett Weight":T99<br>D: Nett Weight</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>OverwritePallets</td>
+    <td><a href="00-cross-o.html#OverwritePallets"><small>X</small></a></td>
+    <td>Pallet overwrite</td>
+    <td>logical</td>
+    <td>true/false</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of pallets overwritten":T99<br>D: No of pallets has been overwritten, true/false</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>OverwriteGross</td>
+    <td><a href="00-cross-o.html#OverwriteGross"><small>X</small></a></td>
+    <td>Gross overwrite</td>
+    <td>logical</td>
+    <td>true/false</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Gross weight overwritten":T99<br>D: Gross weight has been overwritten, true/false</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>OverwriteNett</td>
+    <td><a href="00-cross-o.html#OverwriteNett"><small>X</small></a></td>
+    <td>Nett overwrite</td>
+    <td>logical</td>
+    <td>true/false</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Nett weight overwritten":T99<br>D: Nett weight has been overwritten, true/false</td>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>ContainerNum</td>
+    <td><a href="00-cross-c.html#ContainerNum"><small>X</small></a></td>
+    <td>Container number</td>
+    <td>integer</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>ShippingTag</td>
+    <td><a href="00-cross-s.html#ShippingTag"><small>X</small></a></td>
+    <td>Shipping tag</td>
+    <td>integer</td>
+    <td>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Shipping tag number":T99<br>D: shipping tag number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>PackageID</td>
+    <td><a href="00-cross-p.html#PackageID"><small>X</small></a></td>
+    <td>Package ID</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Package ID</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>TrackingNum</td>
+    <td><a href="00-cross-t.html#TrackingNum"><small>X</small></a></td>
+    <td>Tracking #</td>
+    <td>character</td>
+    <td>x(20)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Tracking #</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>PickedDate</td>
+    <td><a href="00-cross-p.html#PickedDate"><small>X</small></a></td>
+    <td>Picked date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>NoOfCases</td>
+    <td><a href="00-cross-n.html#NoOfCases"><small>X</small></a></td>
+    <td>Number of cases</td>
+    <td>integer</td>
+    <td>&gt;,&gt;&gt;&gt;,&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>345</td>
+    <td>OverwriteCases</td>
+    <td><a href="00-cross-o.html#OverwriteCases"><small>X</small></a></td>
+    <td>Cases overwrite</td>
+    <td>logical</td>
+    <td>true/false</td>
+    <td>false</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Number of cases overwritten":T99<br>D: No of cases has been overwritten, true/false</td>
+  </tr>
+  <tr class="evenrow">
+    <td>350</td>
+    <td>OrigOuterRef</td>
+    <td><a href="00-cross-o.html#OrigOuterRef"><small>X</small></a></td>
+    <td>Original outer ref</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Original outer ref":T99<br>D: Original outer ref</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>PickLineNum</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ShipReqNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ShipReqLineNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PickLineNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>Invref</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PickedInvRef (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>PackageID_idx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ShipReqNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PackageID (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>PickQty</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ShipReqNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ShipReqLineNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PickedQty (+)</td>
+    <td>decimal</td>
+  </tr>
+  <tr class="oddrow">
+    <td>ShipTagIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>ShippingTag (+)</td>
+    <td>integer</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 16-3-2020 15:36</small></i></td></tr>
+</table>
+</body>
+</html>

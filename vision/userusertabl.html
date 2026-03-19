@@ -1,0 +1,1134 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PM_User</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="itemunitmeas.html">PM_Units</a></td>
+    <td class="navbar" style="width:20%;">  <a href="usercomp.html">PM_UserCompany</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PM_User</h1>
+<p>User Table</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> userusertabl      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> User      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>AccessLevel</td>
+    <td><a href="00-cross-a.html#AccessLevel"><small>X</small></a></td>
+    <td>Access level</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> "Standard     ",0,
+"Executive    ",1,
+"Super        ",2
+<i>tt</i> "Access Level":T99<br>D: User access level.
+
+0 = Standard  (cannot move between plants or companies(
+1 = Executive (can move between plants but not companies)
+2 = Super (can move between plants & companies)
+"Standard",0,"Executive",1,"Super",2</td>
+  </tr>
+  <tr class="evenrow">
+    <td>80</td>
+    <td>allowMenuChange</td>
+    <td><a href="00-cross-a.html#allowMenuChange"><small>X</small></a></td>
+    <td>Allow menu change?</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i>
+<i>tt</i> "Allow User To Change Menu?":T99<br>D: set to yes if the user is allowed to change menu.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>410</td>
+    <td>BackgroundProcessingLimit</td>
+    <td><a href="00-cross-b.html#BackgroundProcessingLimit"><small>X</small></a></td>
+    <td>Background processing limit</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>CellPhone</td>
+    <td><a href="00-cross-c.html#CellPhone"><small>X</small></a></td>
+    <td>Cell phone</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Cell Phone":T99<br>D: Cell Phone</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>300</td>
+    <td>CRMGroupCode</td>
+    <td><a href="00-cross-c.html#CRMGroupCode"><small>X</small></a></td>
+    <td>CRM Group</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "CRM Group Code":T99<br>D: CRM group code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>310</td>
+    <td>CRMGroupOR</td>
+    <td><a href="00-cross-c.html#CRMGroupOR"><small>X</small></a></td>
+    <td>CRM group override</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "CRM group override":T99<br>D: Is this user allowed to override the CRM group allocated</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>CSRUser</td>
+    <td><a href="00-cross-c.html#CSRUser"><small>X</small></a></td>
+    <td>CSR</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is this user a customer services representative":T99<br>D: Is this user a customer services representative</td>
+  </tr>
+  <tr class="oddrow">
+    <td>340</td>
+    <td>DefaultPrintQueuePrinterCode</td>
+    <td><a href="00-cross-d.html#DefaultPrintQueuePrinterCode"><small>X</small></a></td>
+    <td>Print Queue</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default printer for prints on print queue</td>
+  </tr>
+  <tr class="evenrow">
+    <td>390</td>
+    <td>eCRMuser</td>
+    <td><a href="00-cross-e.html#eCRMuser"><small>X</small></a></td>
+    <td>eCRM User</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is this user an eCRM User":T99<br>D: Is this user an eCRM User</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>Email</td>
+    <td><a href="00-cross-e.html#Email"><small>X</small></a></td>
+    <td>E-mail</td>
+    <td>character</td>
+    <td>X(255)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "E-Mail":T99<br>D: E-Mail</td>
+  </tr>
+  <tr class="evenrow">
+    <td>280</td>
+    <td>EstConnectParam</td>
+    <td><a href="00-cross-e.html#EstConnectParam"><small>X</small></a></td>
+    <td>Other connection parameters</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Other Connection Parameters":T99<br>D: Any other connection parameters specified in the correct format.
+
+eg  "-d dmy -L 200"</td>
+  </tr>
+  <tr class="oddrow">
+    <td>270</td>
+    <td>EstimateDB</td>
+    <td><a href="00-cross-e.html#EstimateDB"><small>X</small></a></td>
+    <td>Estimate database</td>
+    <td>character</td>
+    <td>x(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Full path name of the local estimate database":T99<br>D: Full path name of the local estimate database</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>EstimatingUser</td>
+    <td><a href="00-cross-e.html#EstimatingUser"><small>X</small></a></td>
+    <td>Estimating user</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Is this an estimating user?":T99<br>D: Is this an estimating user?</td>
+  </tr>
+  <tr class="oddrow">
+    <td>170</td>
+    <td>GUIUserGroup</td>
+    <td><a href="00-cross-g.html#GUIUserGroup"><small>X</small></a></td>
+    <td>Group code</td>
+    <td>character</td>
+    <td>X(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "User group code":T99<br>D: User group code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td>HHMenuCode</td>
+    <td><a href="00-cross-h.html#HHMenuCode"><small>X</small></a></td>
+    <td>Handheld menu</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Handheld Menu Name":T99<br>D: Handheld/Scanner menu code for this user.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>230</td>
+    <td>HomePhone</td>
+    <td><a href="00-cross-h.html#HomePhone"><small>X</small></a></td>
+    <td>Home telephone</td>
+    <td>character</td>
+    <td>X(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Home Telephone":T99<br>D: Home Telephone</td>
+  </tr>
+  <tr class="evenrow">
+    <td>360</td>
+    <td>IssueDiffMat</td>
+    <td><a href="00-cross-i.html#IssueDiffMat"><small>X</small></a></td>
+    <td>Allow issue of different materials</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "This works in conjunction with the new password parameters on the handheld and SFDC parameters":T124<br>D: Allow issue of different materials (handheld and SFDC only)
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>380</td>
+    <td>iWorkFlowPassword</td>
+    <td><a href="00-cross-i.html#iWorkFlowPassword"><small>X</small></a></td>
+    <td>iWorkFlow Password</td>
+    <td>character</td>
+    <td>x(50)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: iWorkFlow Password which should be same in iWorkFlow Application</td>
+  </tr>
+  <tr class="evenrow">
+    <td>370</td>
+    <td>iWorkFlowUserId</td>
+    <td><a href="00-cross-i.html#iWorkFlowUserId"><small>X</small></a></td>
+    <td>iWorkFlow User Id</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: iWorkFlow User Id which should be Same in iWorkFlow Application</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td>JobDescription</td>
+    <td><a href="00-cross-j.html#JobDescription"><small>X</small></a></td>
+    <td>Contact title</td>
+    <td>character</td>
+    <td>X(200)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Contact Title/Job Description":T99<br>D: Contact Title/Job Description</td>
+  </tr>
+  <tr class="evenrow">
+    <td>430</td>
+    <td>LastActivityUTC</td>
+    <td><a href="00-cross-l.html#LastActivityUTC"><small>X</small></a></td>
+    <td>Last activity UTC</td>
+    <td>datetime-tz</td>
+    <td>99/99/9999 HH:MM:SS.SSS+HH:MM</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Last activity date/time with timezone details (UTC date/time)":T99<br>D: Last activity date/time with timezone details (UTC date/time)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>420</td>
+    <td>LastUpdatedDateTime</td>
+    <td><a href="00-cross-l.html#LastUpdatedDateTime"><small>X</small></a></td>
+    <td>Last updated date time</td>
+    <td>datetime-tz</td>
+    <td>99/99/9999 HH:MM:SS.SSS+HH:MM</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Last Updated Date Time with Time Zone</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>130</td>
+    <td>MainLanguage</td>
+    <td><a href="00-cross-m.html#MainLanguage"><small>X</small></a></td>
+    <td>Language</td>
+    <td>character</td>
+    <td>X(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Users Main Language":T99<br>D: Users main language</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td><a href="userpecasmen.html">MenuCode</a></td>
+    <td><a href="00-cross-m.html#MenuCode"><small>X</small></a></td>
+    <td>Menu</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Menu Name":T99<br>D: Menu code of the initial menu for this user.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>MenuLevel</td>
+    <td><a href="00-cross-m.html#MenuLevel"><small>X</small></a></td>
+    <td>Menu access level</td>
+    <td>integer</td>
+    <td>-&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Menu Access Level":T99<br>D: User Menu Access Level Restricts Available User Menus</td>
+  </tr>
+  <tr class="evenrow">
+    <td>160</td>
+    <td>MultipleAccess</td>
+    <td><a href="00-cross-m.html#MultipleAccess"><small>X</small></a></td>
+    <td>Multiple access</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Allow Multiple Login Access For This User":T99<br>D: Indicates if multiple login access is allowed for this user </td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>OfficePhone</td>
+    <td><a href="00-cross-o.html#OfficePhone"><small>X</small></a></td>
+    <td>Office telephone</td>
+    <td>character</td>
+    <td>X(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Office Telephone":T99<br>D: Office Telephone</td>
+  </tr>
+  <tr class="evenrow">
+    <td>240</td>
+    <td>Pager</td>
+    <td><a href="00-cross-p.html#Pager"><small>X</small></a></td>
+    <td>Pager</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Pager":T99<br>D: Pager</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>Password</td>
+    <td><a href="00-cross-p.html#Password"><small>X</small></a></td>
+    <td>Password</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Password":T99<br>D: User Password</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>PasswordExpiryDate</td>
+    <td><a href="00-cross-p.html#PasswordExpiryDate"><small>X</small></a></td>
+    <td>Password expiry date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Password expiry date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>330</td>
+    <td>SalesRepUser</td>
+    <td><a href="00-cross-s.html#SalesRepUser"><small>X</small></a></td>
+    <td>Sales rep</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is this user a sales representative":T99<br>D: Is this user a sales representative</td>
+  </tr>
+  <tr class="oddrow">
+    <td>190</td>
+    <td>SFDCUser</td>
+    <td><a href="00-cross-s.html#SFDCUser"><small>X</small></a></td>
+    <td>SFDC user</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Is this an SFDC user?":T99<br>D: Is this an SFDC user?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="userussupd.html">UserCode</a></td>
+    <td><a href="00-cross-u.html#UserCode"><small>X</small></a></td>
+    <td>User code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: User code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>350</td>
+    <td><a href="pm_usergroup.html">UserGroup</a></td>
+    <td><a href="00-cross-u.html#UserGroup"><small>X</small></a></td>
+    <td>User group</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "User group":T99<br>D: User group</td>
+  </tr>
+  <tr class="oddrow">
+    <td>40</td>
+    <td>UserName</td>
+    <td><a href="00-cross-u.html#UserName"><small>X</small></a></td>
+    <td>User</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Name":T99<br>D: User Name</td>
+  </tr>
+  <tr class="evenrow">
+    <td>400</td>
+    <td>WorkbenchRoleLevel</td>
+    <td><a href="00-cross-w.html#WorkbenchRoleLevel"><small>X</small></a></td>
+    <td>Workbench Role Level</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Determines level at which workbench roles have been defined for the user.
+0 = Job Title
+1 = User</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="userussupd.html">UserCode</a></td>
+    <td><a href="00-cross-u.html#UserCode"><small>X</small></a></td>
+    <td>User code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: User code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>UserName</td>
+    <td><a href="00-cross-u.html#UserName"><small>X</small></a></td>
+    <td>User</td>
+    <td>character</td>
+    <td>X(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Name":T99<br>D: User Name</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>Password</td>
+    <td><a href="00-cross-p.html#Password"><small>X</small></a></td>
+    <td>Password</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Password":T99<br>D: User Password</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>AccessLevel</td>
+    <td><a href="00-cross-a.html#AccessLevel"><small>X</small></a></td>
+    <td>Access level</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> "Standard     ",0,
+"Executive    ",1,
+"Super        ",2
+<i>tt</i> "Access Level":T99<br>D: User access level.
+
+0 = Standard  (cannot move between plants or companies(
+1 = Executive (can move between plants but not companies)
+2 = Super (can move between plants & companies)
+"Standard",0,"Executive",1,"Super",2</td>
+  </tr>
+  <tr class="oddrow">
+    <td>80</td>
+    <td>allowMenuChange</td>
+    <td><a href="00-cross-a.html#allowMenuChange"><small>X</small></a></td>
+    <td>Allow menu change?</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i>
+<i>tt</i> "Allow User To Change Menu?":T99<br>D: set to yes if the user is allowed to change menu.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>90</td>
+    <td><a href="userpecasmen.html">MenuCode</a></td>
+    <td><a href="00-cross-m.html#MenuCode"><small>X</small></a></td>
+    <td>Menu</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Menu Name":T99<br>D: Menu code of the initial menu for this user.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>100</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>110</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>120</td>
+    <td>MenuLevel</td>
+    <td><a href="00-cross-m.html#MenuLevel"><small>X</small></a></td>
+    <td>Menu access level</td>
+    <td>integer</td>
+    <td>-&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> 
+<i>tt</i> "Menu Access Level":T99<br>D: User Menu Access Level Restricts Available User Menus</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>MainLanguage</td>
+    <td><a href="00-cross-m.html#MainLanguage"><small>X</small></a></td>
+    <td>Language</td>
+    <td>character</td>
+    <td>X(12)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Users Main Language":T99<br>D: Users main language</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record Id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>MultipleAccess</td>
+    <td><a href="00-cross-m.html#MultipleAccess"><small>X</small></a></td>
+    <td>Multiple access</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Allow Multiple Login Access For This User":T99<br>D: Indicates if multiple login access is allowed for this user </td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>GUIUserGroup</td>
+    <td><a href="00-cross-g.html#GUIUserGroup"><small>X</small></a></td>
+    <td>Group code</td>
+    <td>character</td>
+    <td>X(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "User group code":T99<br>D: User group code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>EstimatingUser</td>
+    <td><a href="00-cross-e.html#EstimatingUser"><small>X</small></a></td>
+    <td>Estimating user</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Is this an estimating user?":T99<br>D: Is this an estimating user?</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td>SFDCUser</td>
+    <td><a href="00-cross-s.html#SFDCUser"><small>X</small></a></td>
+    <td>SFDC user</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>tb</i> <i>tt</i> "Is this an SFDC user?":T99<br>D: Is this an SFDC user?</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td>HHMenuCode</td>
+    <td><a href="00-cross-h.html#HHMenuCode"><small>X</small></a></td>
+    <td>Handheld menu</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Handheld Menu Name":T99<br>D: Handheld/Scanner menu code for this user.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td>JobDescription</td>
+    <td><a href="00-cross-j.html#JobDescription"><small>X</small></a></td>
+    <td>Contact title</td>
+    <td>character</td>
+    <td>X(200)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Contact Title/Job Description":T99<br>D: Contact Title/Job Description</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td>OfficePhone</td>
+    <td><a href="00-cross-o.html#OfficePhone"><small>X</small></a></td>
+    <td>Office telephone</td>
+    <td>character</td>
+    <td>X(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Office Telephone":T99<br>D: Office Telephone</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td>HomePhone</td>
+    <td><a href="00-cross-h.html#HomePhone"><small>X</small></a></td>
+    <td>Home telephone</td>
+    <td>character</td>
+    <td>X(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Home Telephone":T99<br>D: Home Telephone</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>Pager</td>
+    <td><a href="00-cross-p.html#Pager"><small>X</small></a></td>
+    <td>Pager</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Pager":T99<br>D: Pager</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>CellPhone</td>
+    <td><a href="00-cross-c.html#CellPhone"><small>X</small></a></td>
+    <td>Cell phone</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Cell Phone":T99<br>D: Cell Phone</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>Email</td>
+    <td><a href="00-cross-e.html#Email"><small>X</small></a></td>
+    <td>E-mail</td>
+    <td>character</td>
+    <td>X(255)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "E-Mail":T99<br>D: E-Mail</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>EstimateDB</td>
+    <td><a href="00-cross-e.html#EstimateDB"><small>X</small></a></td>
+    <td>Estimate database</td>
+    <td>character</td>
+    <td>x(60)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Full path name of the local estimate database":T99<br>D: Full path name of the local estimate database</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>EstConnectParam</td>
+    <td><a href="00-cross-e.html#EstConnectParam"><small>X</small></a></td>
+    <td>Other connection parameters</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Other Connection Parameters":T99<br>D: Any other connection parameters specified in the correct format.
+
+eg  "-d dmy -L 200"</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>PasswordExpiryDate</td>
+    <td><a href="00-cross-p.html#PasswordExpiryDate"><small>X</small></a></td>
+    <td>Password expiry date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Password expiry date</td>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>CRMGroupCode</td>
+    <td><a href="00-cross-c.html#CRMGroupCode"><small>X</small></a></td>
+    <td>CRM Group</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "CRM Group Code":T99<br>D: CRM group code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>310</td>
+    <td>CRMGroupOR</td>
+    <td><a href="00-cross-c.html#CRMGroupOR"><small>X</small></a></td>
+    <td>CRM group override</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "CRM group override":T99<br>D: Is this user allowed to override the CRM group allocated</td>
+  </tr>
+  <tr class="oddrow">
+    <td>320</td>
+    <td>CSRUser</td>
+    <td><a href="00-cross-c.html#CSRUser"><small>X</small></a></td>
+    <td>CSR</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is this user a customer services representative":T99<br>D: Is this user a customer services representative</td>
+  </tr>
+  <tr class="evenrow">
+    <td>330</td>
+    <td>SalesRepUser</td>
+    <td><a href="00-cross-s.html#SalesRepUser"><small>X</small></a></td>
+    <td>Sales rep</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is this user a sales representative":T99<br>D: Is this user a sales representative</td>
+  </tr>
+  <tr class="oddrow">
+    <td>340</td>
+    <td>DefaultPrintQueuePrinterCode</td>
+    <td><a href="00-cross-d.html#DefaultPrintQueuePrinterCode"><small>X</small></a></td>
+    <td>Print Queue</td>
+    <td>character</td>
+    <td>x(10)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Default printer for prints on print queue</td>
+  </tr>
+  <tr class="evenrow">
+    <td>350</td>
+    <td><a href="pm_usergroup.html">UserGroup</a></td>
+    <td><a href="00-cross-u.html#UserGroup"><small>X</small></a></td>
+    <td>User group</td>
+    <td>character</td>
+    <td>x(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "User group":T99<br>D: User group</td>
+  </tr>
+  <tr class="oddrow">
+    <td>360</td>
+    <td>IssueDiffMat</td>
+    <td><a href="00-cross-i.html#IssueDiffMat"><small>X</small></a></td>
+    <td>Allow issue of different materials</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "This works in conjunction with the new password parameters on the handheld and SFDC parameters":T124<br>D: Allow issue of different materials (handheld and SFDC only)
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>370</td>
+    <td>iWorkFlowUserId</td>
+    <td><a href="00-cross-i.html#iWorkFlowUserId"><small>X</small></a></td>
+    <td>iWorkFlow User Id</td>
+    <td>character</td>
+    <td>x(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: iWorkFlow User Id which should be Same in iWorkFlow Application</td>
+  </tr>
+  <tr class="oddrow">
+    <td>380</td>
+    <td>iWorkFlowPassword</td>
+    <td><a href="00-cross-i.html#iWorkFlowPassword"><small>X</small></a></td>
+    <td>iWorkFlow Password</td>
+    <td>character</td>
+    <td>x(50)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: iWorkFlow Password which should be same in iWorkFlow Application</td>
+  </tr>
+  <tr class="evenrow">
+    <td>390</td>
+    <td>eCRMuser</td>
+    <td><a href="00-cross-e.html#eCRMuser"><small>X</small></a></td>
+    <td>eCRM User</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Is this user an eCRM User":T99<br>D: Is this user an eCRM User</td>
+  </tr>
+  <tr class="oddrow">
+    <td>400</td>
+    <td>WorkbenchRoleLevel</td>
+    <td><a href="00-cross-w.html#WorkbenchRoleLevel"><small>X</small></a></td>
+    <td>Workbench Role Level</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Determines level at which workbench roles have been defined for the user.
+0 = Job Title
+1 = User</td>
+  </tr>
+  <tr class="evenrow">
+    <td>410</td>
+    <td>BackgroundProcessingLimit</td>
+    <td><a href="00-cross-b.html#BackgroundProcessingLimit"><small>X</small></a></td>
+    <td>Background processing limit</td>
+    <td>integer</td>
+    <td>&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td></td>
+  </tr>
+  <tr class="oddrow">
+    <td>420</td>
+    <td>LastUpdatedDateTime</td>
+    <td><a href="00-cross-l.html#LastUpdatedDateTime"><small>X</small></a></td>
+    <td>Last updated date time</td>
+    <td>datetime-tz</td>
+    <td>99/99/9999 HH:MM:SS.SSS+HH:MM</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Last Updated Date Time with Time Zone</td>
+  </tr>
+  <tr class="evenrow">
+    <td>430</td>
+    <td>LastActivityUTC</td>
+    <td><a href="00-cross-l.html#LastActivityUTC"><small>X</small></a></td>
+    <td>Last activity UTC</td>
+    <td>datetime-tz</td>
+    <td>99/99/9999 HH:MM:SS.SSS+HH:MM</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Last activity date/time with timezone details (UTC date/time)":T99<br>D: Last activity date/time with timezone details (UTC date/time)</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>NamePassword</td>
+    <td>P U     </td>
+    <td>UserName (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>Password (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>IdxLastActivity</td>
+    <td>        </td>
+    <td>LastActivityUTC (+)</td>
+    <td>datetime-tz</td>
+  </tr>
+  <tr class="oddrow">
+    <td>MenuCode</td>
+    <td>        </td>
+    <td>MenuCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>Password</td>
+    <td>        </td>
+    <td>Password (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>UserCode</td>
+    <td>  U     </td>
+    <td>UserCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>UserGroup</td>
+    <td>        </td>
+    <td>UserGroup (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>UserCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>UserName</td>
+    <td>  U     </td>
+    <td>UserName (+)</td>
+    <td>character</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 9-7-2019 13:41</small></i></td></tr>
+</table>
+</body>
+</html>

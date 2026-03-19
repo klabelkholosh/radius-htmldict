@@ -1,0 +1,950 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta name="generator" content="HtmlDict.w version 11">
+  <meta name="author"    content="Patrick Tingen [patrick at tingen dot nl]">
+  <link rel="stylesheet" title="Default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="blue" type="text/css" href="../blue.css">
+  <link rel="alternate stylesheet" title="default" type="text/css" href="../default.css">
+  <link rel="alternate stylesheet" title="green" type="text/css" href="../green.css">
+  <link rel="alternate stylesheet" title="oldstyle" type="text/css" href="../oldstyle.css">
+  <link rel="alternate stylesheet" title="red" type="text/css" href="../red.css">
+  <link rel="shortcut icon" href="../htmldict.ico">
+  <link rel="stylesheet" media="print" type="text/css" href="../print.css">
+  <script src="../swapstyle.js"    type="text/javascript"></script>
+  <script src="../stylechooser.js" type="text/javascript"></script>
+  <script src="../dbchooser.js"    type="text/javascript"></script>
+  <script src="../htmldict.js"     type="text/javascript"></script>
+  <title> Schema vision.PV_BOL</title>
+</head>
+
+<body onload="useStyleAgain('HtmlDict');" onunload="rememberStyle('HtmlDict',10);">
+<div><a name="top"></a></div>
+ 
+
+<table style="width:100%;">
+  <tr>
+    <td class="navbar" style="width:40%;"><a href="../00-index.html"target="_top">DB</a>
+ | <a href="00-area.html"target="main">Areas</a>
+ | <a href="00-cross.html"target="main">X-idx</a>
+ | <a href="00-main.html"target="main">Tables</a>
+ | <a href="00-sequences.html"target="main">Sequences</a>
+</td>
+    <td class="navbar" style="width:20%;">  &lt;- <a href="compbilltran.html">PV_BillTran</a></td>
+    <td class="navbar" style="width:20%;">  <a href="pv_cadoptions.html">PV_CADOptions</a> -&gt;</td>
+    <td class="navbar" style="width:20%; text-align:right;"><a href="../htmldict.html"target="_top">HtmlDict 11</a></td>
+  </tr>
+</table>
+<h1>vision.PV_BOL</h1>
+<p>Details of each Bill of Lading</p>
+<hr>
+<div class="clearboth">
+  <div class="tbdetcol">
+    <h2>Table details</h2>
+    <table style="border-style:none;" >
+      <tr class="shadedrow"><th>Area</th>
+                            <td><a href="00-area.html">Large</a></td></tr>
+      <tr class="shadedrow"><th>Dumpname </th>
+                            <td> shipdtlbol      </td></tr>
+      <tr class="shadedrow"><th>Label    </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.exp  </th>     
+                            <td> ?      </td></tr>
+      <tr class="shadedrow"><th>Val.msg  </th>     
+                            <td>       </td></tr>
+    </table>
+  </div>
+<div class="clearboth"></div>
+<hr style="margin-top:20px;">
+<h2>Fields</h2>
+
+<div id=SortName  style="display:none;">
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Order<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>Field Name</th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>290</td>
+    <td>AccessKey</td>
+    <td><a href="00-cross-a.html#AccessKey"><small>X</small></a></td>
+    <td>Access key</td>
+    <td>character</td>
+    <td>x(49)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Identifier for document being sent to external interface":T99<br>D: Ecuadorian tax Interface: Identifier for document being sent to external interface</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>ActualShipDate</td>
+    <td><a href="00-cross-a.html#ActualShipDate"><small>X</small></a></td>
+    <td>Actual ship date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Actual Shipment Date":T99<br>D: Actual date of shipment</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>ActualShipTime</td>
+    <td><a href="00-cross-a.html#ActualShipTime"><small>X</small></a></td>
+    <td>Actual ship time</td>
+    <td>character</td>
+    <td>x(5)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Actual Shipping Time":T99<br>D: Actual shipping time of day in HH:MM format</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>ActualShipTimeSecs</td>
+    <td><a href="00-cross-a.html#ActualShipTimeSecs"><small>X</small></a></td>
+    <td>Actual ship time seconds</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Actual shipping time of day in seconds after midnight format</td>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>AuthCode</td>
+    <td><a href="00-cross-a.html#AuthCode"><small>X</small></a></td>
+    <td>Authorisation code</td>
+    <td>character</td>
+    <td>x(37)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Authorisation code allocated by external approval system":T99<br>D: Ecuadorian Tax Interface: Authorisation code allocated by external approval system</td>
+  </tr>
+  <tr class="evenrow">
+    <td>260</td>
+    <td>BOLComment</td>
+    <td><a href="00-cross-b.html#BOLComment"><small>X</small></a></td>
+    <td>BOL Comments</td>
+    <td>character</td>
+    <td>x(2000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: BOL comments</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>BOLNum</td>
+    <td><a href="00-cross-b.html#BOLNum"><small>X</small></a></td>
+    <td>Bill of lading number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Bill of Lading Number":T99<br>D: Bill of Lading number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>140</td>
+    <td>BOLStatus</td>
+    <td><a href="00-cross-b.html#BOLStatus"><small>X</small></a></td>
+    <td>Status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> "Not Printed         ", 0,
+                "Printed             ", 2,
+                "SmartLinc Complete  ", 8,
+                "Completed           ", 9
+<i>tt</i> "Bill of Lading Status":T99<br>D: Status of BOL
+0 = Not printed ; 2 = Printed ; 8 = SmartLinc Complete ; 9 = Completed</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>CarrierCode</td>
+    <td><a href="00-cross-c.html#CarrierCode"><small>X</small></a></td>
+    <td>Carrier code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Carrier Code":T99<br>D: Code for carrier handling this Bill of Lading</td>
+  </tr>
+  <tr class="evenrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="oddrow">
+    <td>210</td>
+    <td><a href="systdeltrm.html">DeliveryTerms</a></td>
+    <td><a href="00-cross-d.html#DeliveryTerms"><small>X</small></a></td>
+    <td>Delivery terms</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Terms of delivery":T99<br>D: Terms of delivery</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>ExternalAppType</td>
+    <td><a href="00-cross-e.html#ExternalAppType"><small>X</small></a></td>
+    <td>Integration application</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Which application did this come from.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>LastUpdatedDateTime</td>
+    <td><a href="00-cross-l.html#LastUpdatedDateTime"><small>X</small></a></td>
+    <td>Last updated date time</td>
+    <td>datetime-tz</td>
+    <td>99/99/9999 HH:MM:SS.SSS+HH:MM</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Last Updated Date Time with Time Zone</td>
+  </tr>
+  <tr class="evenrow">
+    <td>180</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="oddrow">
+    <td>340</td>
+    <td>Mileage</td>
+    <td><a href="00-cross-m.html#Mileage"><small>X</small></a></td>
+    <td>Mileage</td>
+    <td>integer</td>
+    <td>zzz,zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Mileage</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>PendingSmartLinc</td>
+    <td><a href="00-cross-p.html#PendingSmartLinc"><small>X</small></a></td>
+    <td>Pending SmartLinc</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Set to True when a BOL has be passed to a SmartLinc application for shipping details to be completed.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>20</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>200</td>
+    <td><a href="systlangdtal.html">PrintLang</a></td>
+    <td><a href="00-cross-p.html#PrintLang"><small>X</small></a></td>
+    <td>Language code</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print Language Code":T99<br>D: Language code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>PRONumber</td>
+    <td><a href="00-cross-p.html#PRONumber"><small>X</small></a></td>
+    <td>PRO number</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "PRO Number. Progressive number supplied by carrier":T99<br>D: PRO Number. Progressive number supplied by carrier.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>Routing</td>
+    <td><a href="00-cross-r.html#Routing"><small>X</small></a></td>
+    <td>Routing</td>
+    <td>character</td>
+    <td>X(35)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Routing":T99<br>D: Details of route</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>SealRef</td>
+    <td><a href="00-cross-s.html#SealRef"><small>X</small></a></td>
+    <td>Seal reference</td>
+    <td>character</td>
+    <td>X(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Seal Reference":T99<br>D: Id of any seal on vehicle</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>ShipDate</td>
+    <td><a href="00-cross-s.html#ShipDate"><small>X</small></a></td>
+    <td>Ship date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Planned Shipment Date":T99<br>D: Date shipment is planned for.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>ShippingCost</td>
+    <td><a href="00-cross-s.html#ShippingCost"><small>X</small></a></td>
+    <td>Shipping cost</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Shipping cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>50</td>
+    <td>ShipTime</td>
+    <td><a href="00-cross-s.html#ShipTime"><small>X</small></a></td>
+    <td>Ship time</td>
+    <td>character</td>
+    <td>x(5)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Planned Shipping Time":T99<br>D: Shipping time of day in HH:MM format</td>
+  </tr>
+  <tr class="oddrow">
+    <td>60</td>
+    <td>ShipTimeSecs</td>
+    <td><a href="00-cross-s.html#ShipTimeSecs"><small>X</small></a></td>
+    <td>Ship time secs</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Shipping time of day in seconds after midnight format</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Record Indentifier":T99<br>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>320</td>
+    <td>TrailerPlan</td>
+    <td><a href="00-cross-t.html#TrailerPlan"><small>X</small></a></td>
+    <td>Trailer Planning</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Transport Id exists in Trailer Planning
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>TransportId</td>
+    <td><a href="00-cross-t.html#TransportId"><small>X</small></a></td>
+    <td>Transport Id</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transport Id":T99<br>D: Transport Id ( e.g. Truck reg no.)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td><a href="systtrnsmd.html">TransportMode</a></td>
+    <td><a href="00-cross-t.html#TransportMode"><small>X</small></a></td>
+    <td>Transport mode</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transport mode":T99<br>D: Transport mode</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td><a href="systtrnsty.html">TransportType</a></td>
+    <td><a href="00-cross-t.html#TransportType"><small>X</small></a></td>
+    <td>Transport type</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transport type":T99<br>D: Transport type</td>
+  </tr>
+</table>
+</div>
+<div id=SortOrder >
+<table style="width:100%; border-style:none;">
+  <tr>
+    <th>Order</th>
+    <th><script type="text/javascript">
+    <!--
+    writeToggleBegin();
+    // -->
+    </script>Field Name<script type="text/javascript">
+    <!--
+    writeToggleEnd();
+    // -->
+    </script></th>
+    <th>x</th>
+    <th>Label</th>
+    <th>Datatype</th>
+    <th>Format</th>
+    <th>Initial</th>
+    <th>Mand</th>
+    <th>Description</th>
+  </tr>
+  <tr class="oddrow">
+    <td>10</td>
+    <td><a href="pestbsfrmpar.html">CompNum</a></td>
+    <td><a href="00-cross-c.html#CompNum"><small>X</small></a></td>
+    <td>Company Number</td>
+    <td>integer</td>
+    <td>zzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> 
+  <i>tt</i> "Company Number":T99<br>D: Company Number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>20</td>
+    <td>PlantCode</td>
+    <td><a href="00-cross-p.html#PlantCode"><small>X</small></a></td>
+    <td>Plant code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Plant Code":T99<br>D: Plant code</td>
+  </tr>
+  <tr class="oddrow">
+    <td>30</td>
+    <td>BOLNum</td>
+    <td><a href="00-cross-b.html#BOLNum"><small>X</small></a></td>
+    <td>Bill of lading number</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled checked /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Bill of Lading Number":T99<br>D: Bill of Lading number</td>
+  </tr>
+  <tr class="evenrow">
+    <td>40</td>
+    <td>ShipDate</td>
+    <td><a href="00-cross-s.html#ShipDate"><small>X</small></a></td>
+    <td>Ship date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Planned Shipment Date":T99<br>D: Date shipment is planned for.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>50</td>
+    <td>ShipTime</td>
+    <td><a href="00-cross-s.html#ShipTime"><small>X</small></a></td>
+    <td>Ship time</td>
+    <td>character</td>
+    <td>x(5)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Planned Shipping Time":T99<br>D: Shipping time of day in HH:MM format</td>
+  </tr>
+  <tr class="evenrow">
+    <td>60</td>
+    <td>ShipTimeSecs</td>
+    <td><a href="00-cross-s.html#ShipTimeSecs"><small>X</small></a></td>
+    <td>Ship time secs</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Shipping time of day in seconds after midnight format</td>
+  </tr>
+  <tr class="oddrow">
+    <td>70</td>
+    <td>CarrierCode</td>
+    <td><a href="00-cross-c.html#CarrierCode"><small>X</small></a></td>
+    <td>Carrier code</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Carrier Code":T99<br>D: Code for carrier handling this Bill of Lading</td>
+  </tr>
+  <tr class="evenrow">
+    <td>100</td>
+    <td>TransportId</td>
+    <td><a href="00-cross-t.html#TransportId"><small>X</small></a></td>
+    <td>Transport Id</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transport Id":T99<br>D: Transport Id ( e.g. Truck reg no.)</td>
+  </tr>
+  <tr class="oddrow">
+    <td>110</td>
+    <td>SealRef</td>
+    <td><a href="00-cross-s.html#SealRef"><small>X</small></a></td>
+    <td>Seal reference</td>
+    <td>character</td>
+    <td>X(15)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Seal Reference":T99<br>D: Id of any seal on vehicle</td>
+  </tr>
+  <tr class="evenrow">
+    <td>130</td>
+    <td>Routing</td>
+    <td><a href="00-cross-r.html#Routing"><small>X</small></a></td>
+    <td>Routing</td>
+    <td>character</td>
+    <td>X(35)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Routing":T99<br>D: Details of route</td>
+  </tr>
+  <tr class="oddrow">
+    <td>140</td>
+    <td>BOLStatus</td>
+    <td><a href="00-cross-b.html#BOLStatus"><small>X</small></a></td>
+    <td>Status</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>cb</i>
+<i>lip</i> "Not Printed         ", 0,
+                "Printed             ", 2,
+                "SmartLinc Complete  ", 8,
+                "Completed           ", 9
+<i>tt</i> "Bill of Lading Status":T99<br>D: Status of BOL
+0 = Not printed ; 2 = Printed ; 8 = SmartLinc Complete ; 9 = Completed</td>
+  </tr>
+  <tr class="evenrow">
+    <td>150</td>
+    <td>ActualShipDate</td>
+    <td><a href="00-cross-a.html#ActualShipDate"><small>X</small></a></td>
+    <td>Actual ship date</td>
+    <td>date</td>
+    <td>99/99/99</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Actual Shipment Date":T99<br>D: Actual date of shipment</td>
+  </tr>
+  <tr class="oddrow">
+    <td>160</td>
+    <td>ActualShipTime</td>
+    <td><a href="00-cross-a.html#ActualShipTime"><small>X</small></a></td>
+    <td>Actual ship time</td>
+    <td>character</td>
+    <td>x(5)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Actual Shipping Time":T99<br>D: Actual shipping time of day in HH:MM format</td>
+  </tr>
+  <tr class="evenrow">
+    <td>170</td>
+    <td>ActualShipTimeSecs</td>
+    <td><a href="00-cross-a.html#ActualShipTimeSecs"><small>X</small></a></td>
+    <td>Actual ship time seconds</td>
+    <td>integer</td>
+    <td>zzzzzzz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Actual shipping time of day in seconds after midnight format</td>
+  </tr>
+  <tr class="oddrow">
+    <td>180</td>
+    <td>LastUserCode</td>
+    <td><a href="00-cross-l.html#LastUserCode"><small>X</small></a></td>
+    <td>Last user</td>
+    <td>character</td>
+    <td>X(8)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "User Code":T99<br>D: Last user to modify this record</td>
+  </tr>
+  <tr class="evenrow">
+    <td>190</td>
+    <td><a href="pm_copycriteria.html">TableRecId</a></td>
+    <td><a href="00-cross-t.html#TableRecId"><small>X</small></a></td>
+    <td>Record id</td>
+    <td>integer</td>
+    <td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i>
+<i>tt</i> "Record Indentifier":T99<br>D: Unique Table Record Identifier</td>
+  </tr>
+  <tr class="oddrow">
+    <td>200</td>
+    <td><a href="systlangdtal.html">PrintLang</a></td>
+    <td><a href="00-cross-p.html#PrintLang"><small>X</small></a></td>
+    <td>Language code</td>
+    <td>character</td>
+    <td>X(3)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Print Language Code":T99<br>D: Language code</td>
+  </tr>
+  <tr class="evenrow">
+    <td>210</td>
+    <td><a href="systdeltrm.html">DeliveryTerms</a></td>
+    <td><a href="00-cross-d.html#DeliveryTerms"><small>X</small></a></td>
+    <td>Delivery terms</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Terms of delivery":T99<br>D: Terms of delivery</td>
+  </tr>
+  <tr class="oddrow">
+    <td>220</td>
+    <td><a href="systtrnsmd.html">TransportMode</a></td>
+    <td><a href="00-cross-t.html#TransportMode"><small>X</small></a></td>
+    <td>Transport mode</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transport mode":T99<br>D: Transport mode</td>
+  </tr>
+  <tr class="evenrow">
+    <td>230</td>
+    <td><a href="systtrnsty.html">TransportType</a></td>
+    <td><a href="00-cross-t.html#TransportType"><small>X</small></a></td>
+    <td>Transport type</td>
+    <td>character</td>
+    <td>X(30)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Transport type":T99<br>D: Transport type</td>
+  </tr>
+  <tr class="oddrow">
+    <td>240</td>
+    <td>PRONumber</td>
+    <td><a href="00-cross-p.html#PRONumber"><small>X</small></a></td>
+    <td>PRO number</td>
+    <td>character</td>
+    <td>x(25)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "PRO Number. Progressive number supplied by carrier":T99<br>D: PRO Number. Progressive number supplied by carrier.</td>
+  </tr>
+  <tr class="evenrow">
+    <td>250</td>
+    <td>PendingSmartLinc</td>
+    <td><a href="00-cross-p.html#PendingSmartLinc"><small>X</small></a></td>
+    <td>Pending SmartLinc</td>
+    <td>logical</td>
+    <td>yes/no</td>
+    <td>no</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Set to True when a BOL has be passed to a SmartLinc application for shipping details to be completed.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>260</td>
+    <td>BOLComment</td>
+    <td><a href="00-cross-b.html#BOLComment"><small>X</small></a></td>
+    <td>BOL Comments</td>
+    <td>character</td>
+    <td>x(2000)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: BOL comments</td>
+  </tr>
+  <tr class="evenrow">
+    <td>270</td>
+    <td>ExternalAppType</td>
+    <td><a href="00-cross-e.html#ExternalAppType"><small>X</small></a></td>
+    <td>Integration application</td>
+    <td>integer</td>
+    <td>z9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Which application did this come from.</td>
+  </tr>
+  <tr class="oddrow">
+    <td>280</td>
+    <td>LastUpdatedDateTime</td>
+    <td><a href="00-cross-l.html#LastUpdatedDateTime"><small>X</small></a></td>
+    <td>Last updated date time</td>
+    <td>datetime-tz</td>
+    <td>99/99/9999 HH:MM:SS.SSS+HH:MM</td>
+    <td>?</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Last Updated Date Time with Time Zone</td>
+  </tr>
+  <tr class="evenrow">
+    <td>290</td>
+    <td>AccessKey</td>
+    <td><a href="00-cross-a.html#AccessKey"><small>X</small></a></td>
+    <td>Access key</td>
+    <td>character</td>
+    <td>x(49)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Identifier for document being sent to external interface":T99<br>D: Ecuadorian tax Interface: Identifier for document being sent to external interface</td>
+  </tr>
+  <tr class="oddrow">
+    <td>300</td>
+    <td>AuthCode</td>
+    <td><a href="00-cross-a.html#AuthCode"><small>X</small></a></td>
+    <td>Authorisation code</td>
+    <td>character</td>
+    <td>x(37)</td>
+    <td></td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>V: <i>fi</i> <i>tt</i> "Authorisation code allocated by external approval system":T99<br>D: Ecuadorian Tax Interface: Authorisation code allocated by external approval system</td>
+  </tr>
+  <tr class="evenrow">
+    <td>320</td>
+    <td>TrailerPlan</td>
+    <td><a href="00-cross-t.html#TrailerPlan"><small>X</small></a></td>
+    <td>Trailer Planning</td>
+    <td>integer</td>
+    <td>9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Transport Id exists in Trailer Planning
+0 = No
+1 = Yes</td>
+  </tr>
+  <tr class="oddrow">
+    <td>330</td>
+    <td>ShippingCost</td>
+    <td><a href="00-cross-s.html#ShippingCost"><small>X</small></a></td>
+    <td>Shipping cost</td>
+    <td>decimal-4</td>
+    <td>-&gt;&gt;,&gt;&gt;&gt;,&gt;&gt;9.9999</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Shipping cost</td>
+  </tr>
+  <tr class="evenrow">
+    <td>340</td>
+    <td>Mileage</td>
+    <td><a href="00-cross-m.html#Mileage"><small>X</small></a></td>
+    <td>Mileage</td>
+    <td>integer</td>
+    <td>zzz,zz9</td>
+    <td>0</td>
+    <td style="text-align: center;"> <input type="checkbox" disabled         /> </td>
+    <td>D: Mileage</td>
+  </tr>
+</table>
+</div>
+
+<hr>
+
+<h2>Indexes</h2>
+<table style="width:100%;">
+  <tr>
+    <th>Index name</th>
+    <th>Flags</th>
+    <th>Fields</th>
+    <th>Datatype</th>
+  </tr>
+  <tr class="oddrow">
+    <td>BOLNumber</td>
+    <td>P U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>BOLNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>AccessKey</td>
+    <td>        </td>
+    <td>AccessKey (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>BOLCarrier</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>CarrierCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>BOLStatus</td>
+    <td>  U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>BOLStatus (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>BOLNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>DateTimeIdx</td>
+    <td>        </td>
+    <td>LastUpdatedDateTime (+)</td>
+    <td>datetime-tz</td>
+  </tr>
+  <tr class="evenrow">
+    <td>IdxDelTerms</td>
+    <td>        </td>
+    <td>DeliveryTerms (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>LangIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PrintLang (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>SmartLincBOL</td>
+    <td>  U     </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PendingSmartLinc (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="evenrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>BOLNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>TransportIdx</td>
+    <td>        </td>
+    <td>CompNum (+)</td>
+    <td>integer</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PlantCode (+)</td>
+    <td>character</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>PendingSmartLinc (+)</td>
+    <td>logical</td>
+  </tr>
+  <tr class="oddrow">
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>TransportId (+)</td>
+    <td>character</td>
+  </tr>
+</table>
+<table style="width:100%; margin-top:10px;">
+  <tr>
+    <td>+ = Ascending</td>
+    <td>- = Descending</td>
+    <td>P = Primary</td>
+    <td>U = Unique</td>
+    <td>I = Inactive</td>
+    <td>W = Wordindex</td>
+  </tr>
+</table> 
+<hr>
+<table style="width:100%; margin-top:10px;">
+  <tr><td style="text-align:right;"><i><small>generated 30-7-2020 10:55</small></i></td></tr>
+</table>
+</body>
+</html>
